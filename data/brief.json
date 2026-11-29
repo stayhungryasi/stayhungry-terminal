@@ -1,33 +1,53 @@
 {
  "kind": "brief",
  "schema": 1,
- "date": "2026-11-28",
- "generated_kst": "2026-11-28 10:08",
+ "date": "2026-11-29",
+ "generated_kst": "2026-11-29 10:09",
  "editor": "Claude",
  "lines": [
   {
-   "href": "#radar",
-   "ko": "<b>위기 근접도 40.6→31.9, 8.7점 하락.</b> 11/27 보고 '경계' 유지. 변동성·국채는 낮아졌지만 CCC 가산금리·CCC–BB 격차 2개는 여전히 빨간불. VIX 26.8(11/26). <a href=\"#radar\">위기 레이더</a>",
-   "en": "<b>Crisis proximity 40.6→31.9, down 8.7.</b> Still 'watch' on 11/27. Two reds remain: CCC spread and CCC–BB gap. VIX 26.8 (11/26). <a href=\"#radar\">Radar</a>",
-   "es": "<b>Proximidad de crisis 40,6→31,9, −8,7.</b> Sigue en 'vigilancia' (27/11). Dos rojos: diferencial CCC y brecha CCC–BB. VIX 26,8 (26/11). <a href=\"#radar\">Radar</a>",
-   "ja": "<b>危機接近度40.6→31.9、8.7ポイント低下。</b>11/27報告で「警戒」維持。CCCスプレッドとCCC–BB格差の2つは依然赤信号。VIX 26.8(11/26)。<a href=\"#radar\">危機レーダー</a>"
+   "href": "#schedule",
+   "ko": "<b>내일 AWS re:Invent 개막, 이번 주 시작.</b> 11/30 라스베이거스 AWS re:Invent(확정), 12/1 09:00 한국 11월 수출입동향(추정), 12/2 04:00 젠슨 황 GTC DC 기조연설(한국시간). <a href=\"#schedule\">핵심 일정</a>",
+   "en": "<b>AWS re:Invent opens tomorrow.</b> 11/30 (confirmed); 12/1 09:00 KST Korea Nov trade (estimated); 12/2 04:00 KST Huang GTC DC keynote. <a href=\"#schedule\">Agenda</a>",
+   "es": "<b>AWS re:Invent arranca mañana</b> (30/11, confirmado). 1/12 09:00 KST comercio de Corea (estimado); 2/12 04:00 KST Huang en GTC DC. <a href=\"#schedule\">Agenda</a>",
+   "ja": "<b>明日AWS re:Invent開幕、今週がスタート。</b>11/30ラスベガスでAWS re:Invent(確定)、12/1 09:00韓国11月輸出入動向(推定)、12/2 04:00フアンGTC DC基調講演(韓国時間)。<a href=\"#schedule\">主要日程</a>"
   },
   {
    "href": "#spcxlock",
-   "ko": "<b>스페이스X, 12/1 점검 후 락업 D-12.</b> 12/1 Grok 소송(T18)·아마존 레오(T4) 확인점, 12/9 7.976억 주(≈$1,016억) 거래 시작 시 거래 가능 물량 +17.6%. <a href=\"#spcxlock\">락업 레이더</a>",
-   "en": "<b>SpaceX: 12/1 checkpoint, then lock-up D-12.</b> Grok suits (T18), Amazon Leo (T4) on 12/1; 797.6M shares (≈$101.6B) trade 12/9. <a href=\"#spcxlock\">Lock-up</a>",
-   "es": "<b>SpaceX: control 1/12, lock-up D-12.</b> Grok (T18) y Amazon Leo (T4) el 1/12; el 9/12 cotizan 797,6 M acciones (≈US$101,6 mil M). <a href=\"#spcxlock\">Lock-up</a>",
-   "ja": "<b>スペースX、12/1点検の後ロックアップD-12。</b>12/1にGrok訴訟(T18)・アマゾンLeo(T4)を確認、12/9に7.976億株(≈$1,016億)売買開始で流通株+17.6%。<a href=\"#spcxlock\">ロックアップ</a>"
+   "ko": "<b>SPCX, 공모가 $135 턱밑.</b> 11/27 종가 $133.59(+4.83%), 공모가 대비 −1.0%. 12/9 락업 해제 물량 7.976억 주의 가치는 ≈$1,066억으로 불었다. <a href=\"#spcxlock\">락업 레이더</a>",
+   "en": "<b>SPCX nears its $135 IPO price.</b> 11/27 close $133.59 (+4.83%), −1.0% vs IPO. The 797.6M shares unlocking 12/9 are now worth ≈$106.6B. <a href=\"#spcxlock\">Lock-up</a>",
+   "es": "<b>SPCX roza su OPI de US$135.</b> Cierre 27/11: US$133,59 (+4,83%), −1,0%. Las 797,6 M acciones liberadas el 9/12 valen ≈US$106,6 mil M. <a href=\"#spcxlock\">Lock-up</a>",
+   "ja": "<b>SPCX、公開価格$135に迫る。</b>11/27終値$133.59(+4.83%)、公開価格比−1.0%。12/9にロックアップ解除となる7.976億株の価値は≈$1,066億に。<a href=\"#spcxlock\">ロックアップ</a>"
   },
   {
-   "href": "#schedule",
-   "ko": "<b>이번 주 AI·매크로 일정 확정.</b> 11/30 AWS re:Invent → 12/2 04:00 젠슨 황 GTC DC 기조연설, 06:05 크레도·06:30 마벨 실적 → 12/4 22:30 미국 고용보고서(한국시간). <a href=\"#schedule\">핵심 일정</a>",
-   "en": "<b>This week: AI and macro.</b> 11/30 AWS re:Invent; 12/2 04:00 KST Huang at GTC DC, then Credo, Marvell results; 12/4 22:30 KST US jobs. <a href=\"#schedule\">Agenda</a>",
-   "es": "<b>Semana de IA y macro.</b> 30/11 AWS re:Invent; 2/12 04:00 KST Huang en GTC DC, luego Credo y Marvell; 4/12 22:30 KST empleo EE. UU. <a href=\"#schedule\">Agenda</a>",
-   "ja": "<b>今週のAI・マクロ日程が確定。</b>11/30 AWS re:Invent → 12/2 04:00 フアンGTC DC基調講演、06:05クレド・06:30マーベル決算 → 12/4 22:30 米雇用統計(韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   "href": "#buffett",
+   "ko": "<b>VIX 23.81, 한 주 새 −12.08.</b> 11/20 35.89에서 11/27 23.81로. VIX/VIX3M 1.0으로 단기 공포 역전은 풀렸다. 버핏지수는 228.12%(추정, 백분위 99.7). <a href=\"#buffett\">버핏지수×VIX</a>",
+   "en": "<b>VIX 23.81, down 12.08 in a week.</b> 35.89 (11/20) → 23.81 (11/27); VIX/VIX3M 1.0. Buffett Index 228.12% (estimated, pct 99.7). <a href=\"#buffett\">Buffett×VIX</a>",
+   "es": "<b>VIX 23,81, −12,08 en una semana.</b> 35,89 (20/11) → 23,81 (27/11); VIX/VIX3M 1,0. Índice Buffett 228,12% (estimado, pct 99,7). <a href=\"#buffett\">Buffett×VIX</a>",
+   "ja": "<b>VIX 23.81、1週間で−12.08。</b>11/20の35.89から11/27に23.81へ。VIX/VIX3Mは1.0で短期の恐怖逆転は解消。バフェット指数は228.12%(推定、百分位99.7)。<a href=\"#buffett\">バフェット指数×VIX</a>"
   }
  ],
  "checkpoints": [
+  {
+   "d": {
+    "ko": "11/30(월)",
+    "en": "Mon 11/30",
+    "es": "lun 30/11",
+    "ja": "11/30(月)"
+   },
+   "x": {
+    "ko": "AWS re:Invent(라스베이거스)",
+    "en": "AWS re:Invent (Las Vegas)",
+    "es": "AWS re:Invent (Las Vegas)",
+    "ja": "AWS re:Invent(ラスベガス)"
+   },
+   "y": {
+    "ko": "확정 · AI·산업",
+    "en": "Confirmed · AI & industry",
+    "es": "Confirmado · IA e industria",
+    "ja": "確定・AI・産業"
+   }
+  },
   {
    "d": {
     "ko": "12/1(화)",
@@ -67,40 +87,23 @@
     "es": "Confirmado · IA e industria",
     "ja": "確定・AI・産業"
    }
-  },
-  {
-   "d": {
-    "ko": "12/4(금) 22:30",
-    "en": "Fri 12/4 22:30 KST",
-    "es": "vie 4/12 22:30 KST",
-    "ja": "12/4(金) 22:30"
-   },
-   "x": {
-    "ko": "미국 11월 고용보고서",
-    "en": "US November jobs report",
-    "es": "Informe de empleo de noviembre en EE. UU.",
-    "ja": "米11月雇用統計"
-   },
-   "y": {
-    "ko": "확정 · 미국 매크로",
-    "en": "Confirmed · US macro",
-    "es": "Confirmado · macro EE. UU.",
-    "ja": "確定・米国マクロ"
-   }
   }
  ],
  "why": {
-  "ko": "위기 근접도가 지난 보고 대비 8.7점(5점 초과) 움직여 1순위로 올렸다. 스페이스X는 주가가 어제와 같아(11/25 종가) 빼고, 새로 다가온 12/1 확인점과 D-12만 썼다. 일정은 이번 주 확정 일정만 묶었고, 날짜 추정인 12/1 수출입동향과 11/25 기준인 신용융자·버핏지수(변화 없음)는 뺐다.",
-  "en": "Crisis proximity moved 8.7 points (over 5) since the last report, so it leads. SpaceX's price is unchanged from yesterday (11/25 close), so only the new 12/1 checkpoint and D-12 are used. The agenda line keeps only this week's confirmed dates; the estimated 12/1 Korea trade data and the 11/25 leverage data and unchanged Buffett index were left out.",
-  "es": "La proximidad de crisis se movió 8,7 puntos (más de 5) desde el último informe, así que va primero. El precio de SpaceX no cambió desde ayer (cierre del 25/11), así que solo se usan el control del 1/12 y el D-12. La agenda recoge solo fechas confirmadas de esta semana; se omiten el comercio exterior coreano del 1/12 (fecha estimada), los datos de apalancamiento del 25/11 y el índice Buffett sin cambios.",
-  "ja": "危機接近度が前回報告から8.7ポイント(5超)動いたため首位に。スペースXは株価が昨日と同じ(11/25終値)なので外し、新たに近づいた12/1確認点とD-12のみ記載。日程は今週の確定分だけをまとめ、日付推定の12/1韓国輸出入動向、11/25時点の信用融資データ、変化のないバフェット指数は外した。"
+  "ko": "내일(11/30) 실제로 열리는 일정을 맨 앞에, 새로 바뀐 숫자 두 가지(SPCX 종가 +4.83%·해제 물량 가치 ≈$1,066억, VIX 한 주 −12.08)를 뒤에 두었다. 위기 근접도 31.9는 어제와 같은 11/27 보고라 뺐고, 레버리지 모니터(11/25 기준)는 2일이 넘어 쓰지 않았다. 고용보고서·크레도·마벨은 이미 두 번 다뤄 체크포인트에서도 뺐다.",
+  "en": "Tomorrow's real event (11/30) leads; two numbers that changed follow (SPCX close +4.83%, unlocking shares ≈$106.6B; VIX −12.08 in a week). Crisis proximity 31.9 is the same 11/27 report as yesterday, so it is out; the leverage monitor (as of 11/25) is over two days old. Jobs, Credo and Marvell were already covered twice.",
+  "es": "Primero, lo que ocurre mañana (30/11); después, dos cifras que cambiaron (cierre de SPCX +4,83%, acciones liberadas ≈US$106,6 mil M; VIX −12,08 en una semana). La proximidad de crisis 31,9 es el mismo informe del 27/11, así que queda fuera; el monitor de apalancamiento (25/11) tiene más de dos días. Empleo, Credo y Marvell ya se trataron dos veces.",
+  "ja": "明日(11/30)実際に開かれる日程を先頭に、新たに変わった数字2つ(SPCX終値+4.83%・解除株の価値≈$1,066億、VIX 1週間で−12.08)を続けた。危機接近度31.9は昨日と同じ11/27報告のため外し、レバレッジ監視(11/25時点)は2日を超えたため使わなかった。雇用統計・クレド・マーベルは既に2回扱った。"
  },
  "facts": [
-  "crisis score 31.9 (watch), previous 40.6 (report 2026-11-23), report 2026-11-27 12:48; red: ccc, ccc_bb — Crisis bot",
-  "VIX 26.8 as of 2026-11-26 — Buffett Index x VIX",
-  "lock-up trade 2026-12-09, D-12, 797.6M shares, +17.6% vs tradable, ≈$101.6B — SpaceX lock-up radar asof 2026-11-27",
-  "next monthly 2026-12-01; T4 Amazon Leo, T18 Grok AG lawsuits, checkpoint 12/01 — SpaceX overnight agent",
-  "11/30 AWS re:Invent; 12/2 04:00 GTC DC keynote; 12/2 06:05 Credo FQ2; 12/2 06:30 Marvell FQ3; 12/4 22:30 US Nov jobs, all confirmed KST — Key dates bot data 2026-11-27"
+  "AWS re:Invent 2026-11-30 KST confirmed — key dates bot (data 2026-11-27)",
+  "Korea Nov exports/imports 2026-12-01 09:00 KST estimated — key dates bot",
+  "Nvidia GTC DC Jensen Huang keynote 2026-12-02 04:00 KST confirmed — key dates bot",
+  "SPCX $133.59 close 2026-11-27, +4.83% d/d, -1.0% vs IPO $135 — SpaceX lock-up radar (asof 2026-11-28)",
+  "797.6M shares trade 2026-12-09, ≈$106.6B — SpaceX lock-up radar",
+  "SpaceX monthly agent 2026-12-01, triggers T4/T18 — SpaceX overnight agent (run 2026-11-24-event)",
+  "VIX 23.81 as of 2026-11-27, 1w -12.08 (35.89 on 2026-11-20 in series), VIX/VIX3M 1.0 — live/fear.json (check run 2026-11-28 12:32)",
+  "Buffett 228.12% estimated, pct 99.7 — live/fear.json"
  ],
  "x": {
   "order": [
@@ -108,7 +111,7 @@
    3,
    1
   ],
-  "hook": "SpaceX: 12/1 checkpoint on the Grok lawsuits, then 797.6M shares unlock on 12/9 (D-12). Plus this week's AI and macro dates."
+  "hook": "SpaceX trades within 1% of its $135 IPO price as 797.6M shares head for a Dec 9 unlock."
  },
  "credit": "stayhungryasi.com",
  "note": "Picked from the hub's live feeds. Not investment advice.",
