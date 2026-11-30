@@ -1,117 +1,116 @@
 {
  "kind": "brief",
  "schema": 1,
- "date": "2026-11-29",
- "generated_kst": "2026-11-29 10:09",
+ "date": "2026-11-30",
+ "generated_kst": "2026-11-30 10:09",
  "editor": "Claude",
  "lines": [
   {
    "href": "#schedule",
-   "ko": "<b>내일 AWS re:Invent 개막, 이번 주 시작.</b> 11/30 라스베이거스 AWS re:Invent(확정), 12/1 09:00 한국 11월 수출입동향(추정), 12/2 04:00 젠슨 황 GTC DC 기조연설(한국시간). <a href=\"#schedule\">핵심 일정</a>",
-   "en": "<b>AWS re:Invent opens tomorrow.</b> 11/30 (confirmed); 12/1 09:00 KST Korea Nov trade (estimated); 12/2 04:00 KST Huang GTC DC keynote. <a href=\"#schedule\">Agenda</a>",
-   "es": "<b>AWS re:Invent arranca mañana</b> (30/11, confirmado). 1/12 09:00 KST comercio de Corea (estimado); 2/12 04:00 KST Huang en GTC DC. <a href=\"#schedule\">Agenda</a>",
-   "ja": "<b>明日AWS re:Invent開幕、今週がスタート。</b>11/30ラスベガスでAWS re:Invent(確定)、12/1 09:00韓国11月輸出入動向(推定)、12/2 04:00フアンGTC DC基調講演(韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   "ko": "<b>오늘 AWS re:Invent 개막, AI 주간 시작.</b> 12/2 04:00 젠슨 황 GTC DC 기조연설, 06:05 크레도·06:30 마벨 실적(모두 확정, 한국시간). <a href=\"#schedule\">핵심 일정</a>",
+   "en": "<b>AWS re:Invent opens today.</b> 12/2 KST: 04:00 Huang GTC DC keynote, 06:05 Credo, 06:30 Marvell earnings (confirmed). <a href=\"#schedule\">Agenda</a>",
+   "es": "<b>Hoy abre AWS re:Invent.</b> 2/12 KST: 04:00 Huang en GTC DC; 06:05 Credo y 06:30 Marvell, resultados (confirmado). <a href=\"#schedule\">Agenda</a>",
+   "ja": "<b>本日AWS re:Invent開幕、AIウィークが始まる。</b>12/2 04:00フアンGTC DC基調講演、06:05クレド・06:30マーベル決算(いずれも確定、韓国時間)。<a href=\"#schedule\">主要日程</a>"
   },
   {
-   "href": "#spcxlock",
-   "ko": "<b>SPCX, 공모가 $135 턱밑.</b> 11/27 종가 $133.59(+4.83%), 공모가 대비 −1.0%. 12/9 락업 해제 물량 7.976억 주의 가치는 ≈$1,066억으로 불었다. <a href=\"#spcxlock\">락업 레이더</a>",
-   "en": "<b>SPCX nears its $135 IPO price.</b> 11/27 close $133.59 (+4.83%), −1.0% vs IPO. The 797.6M shares unlocking 12/9 are now worth ≈$106.6B. <a href=\"#spcxlock\">Lock-up</a>",
-   "es": "<b>SPCX roza su OPI de US$135.</b> Cierre 27/11: US$133,59 (+4,83%), −1,0%. Las 797,6 M acciones liberadas el 9/12 valen ≈US$106,6 mil M. <a href=\"#spcxlock\">Lock-up</a>",
-   "ja": "<b>SPCX、公開価格$135に迫る。</b>11/27終値$133.59(+4.83%)、公開価格比−1.0%。12/9にロックアップ解除となる7.976億株の価値は≈$1,066億に。<a href=\"#spcxlock\">ロックアップ</a>"
+   "href": "#agent",
+   "ko": "<b>내일 스페이스X 점검일.</b> 12/1 Grok 이미지 소송(버지니아·오리건, T18)·아마존 레오 상용 개시(T4) 확인점 D-1. 10-Q 소송 충당금은 $350M(사건별 배분 없음). <a href=\"#agent\">스페이스X 에이전트</a>",
+   "en": "<b>SpaceX checkpoint tomorrow.</b> 12/1: Grok image suits (T18) and Amazon Leo launch (T4), D-1. 10-Q litigation accrual: $350M, not by case. <a href=\"#agent\">Agent</a>",
+   "es": "<b>Mañana, control de SpaceX.</b> 1/12: demandas por Grok (T18) y Amazon Leo (T4), D-1. Provisión del 10-Q: US$350 M, sin reparto por caso. <a href=\"#agent\">Agente</a>",
+   "ja": "<b>明日はスペースXの確認日。</b>12/1にGrok画像訴訟(バージニア・オレゴン、T18)とアマゾン・レオ米国開始(T4)がD-1。10-Qの訴訟引当金は$3.5億(案件別配分なし)。<a href=\"#agent\">スペースXエージェント</a>"
   },
   {
-   "href": "#buffett",
-   "ko": "<b>VIX 23.81, 한 주 새 −12.08.</b> 11/20 35.89에서 11/27 23.81로. VIX/VIX3M 1.0으로 단기 공포 역전은 풀렸다. 버핏지수는 228.12%(추정, 백분위 99.7). <a href=\"#buffett\">버핏지수×VIX</a>",
-   "en": "<b>VIX 23.81, down 12.08 in a week.</b> 35.89 (11/20) → 23.81 (11/27); VIX/VIX3M 1.0. Buffett Index 228.12% (estimated, pct 99.7). <a href=\"#buffett\">Buffett×VIX</a>",
-   "es": "<b>VIX 23,81, −12,08 en una semana.</b> 35,89 (20/11) → 23,81 (27/11); VIX/VIX3M 1,0. Índice Buffett 228,12% (estimado, pct 99,7). <a href=\"#buffett\">Buffett×VIX</a>",
-   "ja": "<b>VIX 23.81、1週間で−12.08。</b>11/20の35.89から11/27に23.81へ。VIX/VIX3Mは1.0で短期の恐怖逆転は解消。バフェット指数は228.12%(推定、百分位99.7)。<a href=\"#buffett\">バフェット指数×VIX</a>"
+   "href": "#rank",
+   "ko": "<b>스페이스X, 세계 시총 7위.</b> 11/30 기준 $1조 8,140억으로 테슬라($1조 5,810억)보다 위. 12/9 락업 해제 7.976억 주(≈$1,066억) 거래 시작까지 D-10. <a href=\"#rank\">시총 Top 20</a>",
+   "en": "<b>SpaceX: world #7.</b> $1.814T on 11/30, above Tesla ($1.581T). 797.6M lock-up shares (≈$106.6B) trade from 12/9: D-10. <a href=\"#rank\">Top 20</a>",
+   "es": "<b>SpaceX, 7.ª del mundo.</b> US$1.814 mil M (30/11), sobre Tesla (US$1.581 mil M). 797,6 M acciones (≈US$106,6 mil M) libres el 9/12: D-10. <a href=\"#rank\">Top 20</a>",
+   "ja": "<b>スペースX、世界時価総額7位。</b>11/30時点で1兆8,140億ドル、テスラ(1兆5,810億ドル)を上回る。12/9のロックアップ解除7.976億株(≈$1,066億)の取引開始までD-10。<a href=\"#rank\">時価総額Top20</a>"
   }
  ],
  "checkpoints": [
   {
    "d": {
-    "ko": "11/30(월)",
-    "en": "Mon 11/30",
-    "es": "lun 30/11",
-    "ja": "11/30(月)"
+    "ko": "12/2(수)",
+    "en": "Wed 12/2",
+    "es": "mié 2/12",
+    "ja": "12/2(水)"
    },
    "x": {
-    "ko": "AWS re:Invent(라스베이거스)",
-    "en": "AWS re:Invent (Las Vegas)",
-    "es": "AWS re:Invent (Las Vegas)",
-    "ja": "AWS re:Invent(ラスベガス)"
+    "ko": "04:00 젠슨 황 GTC DC 기조연설 · 06:05 크레도 · 06:30 마벨 실적",
+    "en": "04:00 Huang GTC DC keynote · 06:05 Credo · 06:30 Marvell earnings",
+    "es": "04:00 Huang en GTC DC · 06:05 Credo · 06:30 resultados de Marvell",
+    "ja": "04:00 フアンGTC DC基調講演・06:05 クレド・06:30 マーベル決算"
    },
    "y": {
-    "ko": "확정 · AI·산업",
-    "en": "Confirmed · AI & industry",
-    "es": "Confirmado · IA e industria",
-    "ja": "確定・AI・産業"
+    "ko": "확정 · 한국시간",
+    "en": "Confirmed · KST",
+    "es": "Confirmado · KST",
+    "ja": "確定・韓国時間"
    }
   },
   {
    "d": {
-    "ko": "12/1(화)",
-    "en": "Tue 12/1",
-    "es": "mar 1/12",
-    "ja": "12/1(火)"
+    "ko": "12/4(금)",
+    "en": "Fri 12/4",
+    "es": "vie 4/12",
+    "ja": "12/4(金)"
    },
    "x": {
-    "ko": "스페이스X 월간 점검(T4·T18 확인점)",
-    "en": "SpaceX monthly check (T4, T18 checkpoints)",
-    "es": "Revisión mensual de SpaceX (T4, T18)",
-    "ja": "スペースX月次点検(T4・T18確認点)"
+    "ko": "06:00 테슬라 정기 주주총회 · 22:30 미국 11월 고용보고서",
+    "en": "06:00 Tesla annual meeting · 22:30 US November jobs report",
+    "es": "06:00 junta anual de Tesla · 22:30 informe de empleo de EE. UU. (noviembre)",
+    "ja": "06:00 テスラ定時株主総会・22:30 米11月雇用統計"
    },
    "y": {
-    "ko": "야간 에이전트",
-    "en": "Overnight agent",
-    "es": "Agente nocturno",
-    "ja": "夜間エージェント"
+    "ko": "확정 · 한국시간",
+    "en": "Confirmed · KST",
+    "es": "Confirmado · KST",
+    "ja": "確定・韓国時間"
    }
   },
   {
    "d": {
-    "ko": "12/2(수) 04:00",
-    "en": "Wed 12/2 04:00 KST",
-    "es": "mié 2/12 04:00 KST",
-    "ja": "12/2(水) 04:00"
+    "ko": "12/9(수)",
+    "en": "Wed 12/9",
+    "es": "mié 9/12",
+    "ja": "12/9(水)"
    },
    "x": {
-    "ko": "엔비디아 GTC DC 젠슨 황 기조연설",
-    "en": "Nvidia GTC DC keynote by Jensen Huang",
-    "es": "Discurso de Jensen Huang en Nvidia GTC DC",
-    "ja": "エヌビディアGTC DC ジェンスン・フアン基調講演"
+    "ko": "스페이스X 180일 락업 해제 7.976억 주 거래 시작 · 브로드컴 실적(장 마감 후)",
+    "en": "SpaceX 180-day lock-up: 797.6M shares tradable · Broadcom earnings (after close)",
+    "es": "Lock-up de 180 días de SpaceX: 797,6 M acciones negociables · resultados de Broadcom (al cierre)",
+    "ja": "スペースX 180日ロックアップ解除7.976億株の取引開始・ブロードコム決算(引け後)"
    },
    "y": {
-    "ko": "확정 · AI·산업",
-    "en": "Confirmed · AI & industry",
-    "es": "Confirmado · IA e industria",
-    "ja": "確定・AI・産業"
+    "ko": "D-10 · 거래 가능 물량 +17.6%",
+    "en": "D-10 · +17.6% tradable float",
+    "es": "D-10 · +17,6% de capital negociable",
+    "ja": "D-10・取引可能株式+17.6%"
    }
   }
  ],
  "why": {
-  "ko": "내일(11/30) 실제로 열리는 일정을 맨 앞에, 새로 바뀐 숫자 두 가지(SPCX 종가 +4.83%·해제 물량 가치 ≈$1,066억, VIX 한 주 −12.08)를 뒤에 두었다. 위기 근접도 31.9는 어제와 같은 11/27 보고라 뺐고, 레버리지 모니터(11/25 기준)는 2일이 넘어 쓰지 않았다. 고용보고서·크레도·마벨은 이미 두 번 다뤄 체크포인트에서도 뺐다.",
-  "en": "Tomorrow's real event (11/30) leads; two numbers that changed follow (SPCX close +4.83%, unlocking shares ≈$106.6B; VIX −12.08 in a week). Crisis proximity 31.9 is the same 11/27 report as yesterday, so it is out; the leverage monitor (as of 11/25) is over two days old. Jobs, Credo and Marvell were already covered twice.",
-  "es": "Primero, lo que ocurre mañana (30/11); después, dos cifras que cambiaron (cierre de SPCX +4,83%, acciones liberadas ≈US$106,6 mil M; VIX −12,08 en una semana). La proximidad de crisis 31,9 es el mismo informe del 27/11, así que queda fuera; el monitor de apalancamiento (25/11) tiene más de dos días. Empleo, Credo y Marvell ya se trataron dos veces.",
-  "ja": "明日(11/30)実際に開かれる日程を先頭に、新たに変わった数字2つ(SPCX終値+4.83%・解除株の価値≈$1,066億、VIX 1週間で−12.08)を続けた。危機接近度31.9は昨日と同じ11/27報告のため外し、レバレッジ監視(11/25時点)は2日を超えたため使わなかった。雇用統計・クレド・マーベルは既に2回扱った。"
+  "ko": "오늘 실제로 열리는 AWS re:Invent와 이틀 뒤 AI 일정, 내일 스페이스X 확인점(T18·T4), 오늘 새로 나온 시총 순위를 골랐다. 위기 근접도(31.9, 11/27 보고)와 VIX는 어제와 달라진 숫자가 없어 뺐고, K-레버리지(11/25 기준)는 오래돼 뺐으며, 12/1 수출입동향은 날짜가 추정이라 줄로 올리지 않았다.",
+  "en": "Picked what happens today (AWS re:Invent) and this week in AI, tomorrow's SpaceX checkpoints (T18, T4), and today's fresh market-cap ranking. Crisis proximity (31.9, 11/27 report) and VIX are unchanged since yesterday; the K-leverage data (as of 11/25) is stale; Korea's 12/1 trade release has only an estimated date, so it was left out.",
+  "es": "Elegimos lo que ocurre hoy (AWS re:Invent) y la semana de la IA, los puntos de control de SpaceX de mañana (T18, T4) y el ranking de capitalización de hoy. La proximidad de crisis (31,9; informe del 27/11) y el VIX no cambiaron desde ayer; los datos de apalancamiento coreano (al 25/11) son antiguos, y el dato comercial de Corea del 1/12 solo tiene fecha estimada, así que quedaron fuera.",
+  "ja": "本日開幕のAWS re:Inventと今週のAI日程、明日のスペースX確認点(T18・T4)、本日更新の時価総額ランキングを選んだ。危機近接度(31.9、11/27報告)とVIXは昨日から変化がなく、Kレバレッジ(11/25時点)は古く、12/1の韓国輸出入動向は日付が推定のため外した。"
  },
  "facts": [
-  "AWS re:Invent 2026-11-30 KST confirmed — key dates bot (data 2026-11-27)",
-  "Korea Nov exports/imports 2026-12-01 09:00 KST estimated — key dates bot",
-  "Nvidia GTC DC Jensen Huang keynote 2026-12-02 04:00 KST confirmed — key dates bot",
-  "SPCX $133.59 close 2026-11-27, +4.83% d/d, -1.0% vs IPO $135 — SpaceX lock-up radar (asof 2026-11-28)",
-  "797.6M shares trade 2026-12-09, ≈$106.6B — SpaceX lock-up radar",
-  "SpaceX monthly agent 2026-12-01, triggers T4/T18 — SpaceX overnight agent (run 2026-11-24-event)",
-  "VIX 23.81 as of 2026-11-27, 1w -12.08 (35.89 on 2026-11-20 in series), VIX/VIX3M 1.0 — live/fear.json (check run 2026-11-28 12:32)",
-  "Buffett 228.12% estimated, pct 99.7 — live/fear.json"
+  "AWS re:Invent 2026-11-30 confirmed (Key dates bot, data 2026-11-27)",
+  "Huang GTC DC keynote 2026-12-02 04:00 KST, Credo FQ2 06:05, Marvell FQ3 06:30, all confirmed (Key dates bot)",
+  "Tesla annual meeting 2026-12-04 06:00 KST, US Nov jobs 22:30 KST, confirmed (Key dates bot)",
+  "T18 Grok lawsuit (Virginia, Oregon) and T4 Amazon Leo checkpoints D-1 on 12/01; litigation accrual $350M unallocated (SpaceX overnight agent run 2026-11-24-event)",
+  "SPCX #7 $1,814bn, TSLA #10 $1,581bn (univertrix snapshot 2026-11-30)",
+  "Lock-up trade 2026-12-09, D-10, 797.6M shares, ≈$106.6B, +17.6% vs tradable (SpaceX lock-up radar asof 2026-11-29)",
+  "AVGO earnings 2026-12-09 amc (earnings calendar)"
  ],
  "x": {
   "order": [
-   2,
    3,
+   2,
    1
   ],
-  "hook": "SpaceX trades within 1% of its $135 IPO price as 797.6M shares head for a Dec 9 unlock."
+  "hook": "SpaceX is now the world's #7 company at $1.814T, 10 days before 797.6M lock-up shares hit the market."
  },
  "credit": "stayhungryasi.com",
  "note": "Picked from the hub's live feeds. Not investment advice.",
