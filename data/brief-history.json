@@ -1214,5 +1214,37 @@
    "es": "Elegimos lo que ocurre hoy (AWS re:Invent) y la semana de la IA, los puntos de control de SpaceX de mañana (T18, T4) y el ranking de capitalización de hoy. La proximidad de crisis (31,9; informe del 27/11) y el VIX no cambiaron desde ayer; los datos de apalancamiento coreano (al 25/11) son antiguos, y el dato comercial de Corea del 1/12 solo tiene fecha estimada, así que quedaron fuera.",
    "ja": "本日開幕のAWS re:Inventと今週のAI日程、明日のスペースX確認点(T18・T4)、本日更新の時価総額ランキングを選んだ。危機近接度(31.9、11/27報告)とVIXは昨日から変化がなく、Kレバレッジ(11/25時点)は古く、12/1の韓国輸出入動向は日付が推定のため外した。"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<b>내일 새벽 AI 3연전.</b> 12/2 04:00 젠슨 황 GTC DC 기조연설, 06:05 크레도 FQ2·06:30 마벨 FQ3 실적(모두 확정, 한국시간). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>AI triple-header overnight.</b> 12/2 KST: 04:00 Huang GTC DC keynote, 06:05 Credo FQ2, 06:30 Marvell FQ3 earnings (all confirmed). <a href=\"#schedule\">Agenda</a>",
+    "es": "<b>Madrugada de IA.</b> 2/12 KST: 04:00 Huang en GTC DC; 06:05 Credo FQ2 y 06:30 Marvell FQ3, resultados (todo confirmado). <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>明日未明にAI三連戦。</b>12/2 04:00フアンGTC DC基調講演、06:05クレドFQ2・06:30マーベルFQ3決算(いずれも確定、韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X 락업 해제 D-9.</b> 12/9 7.976억 주(≈$1,066억) 거래 시작, 거래 가능 물량 +17.6%. 오늘은 Grok 소송(T18)·아마존 레오(T4) 확인점. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX lock-up: D-9.</b> 797.6M shares (≈$106.6B) trade from 12/9, +17.6% tradable. Today: Grok suits (T18), Amazon Leo (T4) checks. <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>Desbloqueo de SpaceX: D-9.</b> 797,6 M acciones (≈US$106,6 mil M) libres el 9/12, +17,6% del flotante. Hoy: Grok (T18) y Amazon Leo (T4). <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースXロックアップ解除D-9。</b>12/9に7.976億株(≈1,066億ドル)が売買開始、流通株+17.6%。本日はGrok訴訟(T18)・アマゾン・レオ(T4)の確認日。<a href=\"#spcxlock\">ロックアップ</a>"
+   },
+   {
+    "href": "#radar",
+    "ko": "<b>위기 근접도 31.9→35.0, 3.1점 상승.</b> 11/30 보고. CCC 가산금리·CCC–BB 격차 2개 빨간불 유지, 2층(60)·3층(50)이 가장 높다. <a href=\"#radar\">위기 레이더</a>",
+    "en": "<b>Crisis proximity 31.9→35.0, up 3.1.</b> 11/30 report. CCC spread and CCC–BB gap stay red; layers 2 (60) and 3 (50) run highest. <a href=\"#radar\">Radar</a>",
+    "es": "<b>Proximidad de crisis 31,9→35,0, +3,1.</b> Informe 30/11. CCC y brecha CCC–BB siguen en rojo; capas 2 (60) y 3 (50), las más altas. <a href=\"#radar\">Radar</a>",
+    "ja": "<b>危機接近度31.9→35.0、3.1pt上昇。</b>11/30レポート。CCCスプレッド・CCC–BB格差の2つが赤信号のまま、第2層(60)・第3層(50)が最も高い。<a href=\"#radar\">危機レーダー</a>"
+   }
+  ],
+  "why": {
+   "ko": "내일 새벽 확정 일정(GTC DC·크레도·마벨)을 1순위로, D-9로 다가온 스페이스X 락업과 오늘 확인점을 2순위로, 새로 나온 위기 근접도 상승(+3.1점, 5점 미만)을 3순위로 골랐다. 한국 수출입동향은 날짜가 추정이고 숫자가 없어, 버핏지수·VIX는 11/27~28 기준 그대로라 뺐다. 이 판단은 작성자 편집이다.",
+   "en": "Tomorrow's confirmed events (GTC DC, Credo, Marvell) lead; the SpaceX lock-up at D-9 plus today's checkpoints come second; the fresh rise in crisis proximity (+3.1, under the 5-point trigger) is third. Left out: Korea's export data (date estimated, no figure yet) and Buffett/VIX (unchanged since 11/27–28). Editor's judgment.",
+   "es": "Primero, los eventos confirmados de mañana (GTC DC, Credo, Marvell); segundo, el desbloqueo de SpaceX a D-9 y los controles de hoy; tercero, la nueva subida de la proximidad de crisis (+3,1, bajo el umbral de 5). Fuera: exportaciones de Corea (fecha estimada, sin cifra) y Buffett/VIX (sin cambios desde 27–28/11). Criterio del editor.",
+   "ja": "明日未明の確定日程(GTC DC・クレド・マーベル)を1位、D-9に迫ったスペースXロックアップと本日の確認日を2位、新たな危機接近度の上昇(+3.1pt、5pt未満)を3位とした。韓国輸出入動向は日付が推定で数値がなく、バフェット指数・VIXは11/27〜28から変化がないため外した。編集者の判断。"
+  }
  }
 ]
