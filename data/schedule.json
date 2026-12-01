@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-11-27 09:22",
- "data_updated": "2026-11-27",
- "last_sent_kst": "2026-11-27 09:21",
- "next_send": "2026-12-01",
+ "generated_kst": "2026-12-01 09:22",
+ "data_updated": "2026-12-01",
+ "last_sent_kst": "2026-12-01 09:22",
+ "next_send": "2026-12-04",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -37,46 +37,8 @@
    "LG전자"
   ]
  },
- "count": 62,
+ "count": 60,
  "events": [
-  {
-   "id": "us-ppi-oct",
-   "date": "2026-11-13",
-   "time": "22:30",
-   "approx": false,
-   "end": null,
-   "local": "미국 11/13(금) 08:30",
-   "title": "미국 10월 PPI",
-   "point": "",
-   "cat": "미국 매크로",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "US October PPI",
-     "p": "",
-     "l": "US Nov 13 (Fri) 08:30",
-     "c": ""
-    },
-    "es": {
-     "t": "IPP de EE. UU. de octubre",
-     "p": "",
-     "l": "EE. UU., 13 nov (vie) 08:30",
-     "c": ""
-    },
-    "ja": {
-     "t": "米国 10月PPI",
-     "p": "",
-     "l": "米国 11/13(金) 08:30",
-     "c": ""
-    }
-   }
-  },
   {
    "id": "sc26",
    "date": "2026-11-15",
@@ -112,46 +74,6 @@
      "p": "",
      "l": "米国現地日付",
      "c": ""
-    }
-   }
-  },
-  {
-   "id": "sk-q3",
-   "date": "2026-11-16",
-   "time": "16:00",
-   "approx": true,
-   "end": null,
-   "local": "",
-   "title": "SK 3분기 실적",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "034730"
-   ],
-   "imp": 2,
-   "status": "estimated",
-   "country": "kr",
-   "source": "https://www.sk-inc.com/kr/ir/irArchive.aspx",
-   "updated": "2026-11-13",
-   "change": "실적 캘린더 기준 11/13~16 범위 → 11/16 16:00 예상(공시 전, 추정 유지)",
-   "i18n": {
-    "en": {
-     "t": "SK Inc. Q3 results",
-     "p": "",
-     "l": "",
-     "c": "Narrowed from Nov 13–16 range to Nov 16 16:00 per earnings calendar (estimate, pending filing)"
-    },
-    "es": {
-     "t": "Resultados del 3T de SK Inc.",
-     "p": "",
-     "l": "",
-     "c": "Rango 13–16 nov acotado a 16 nov 16:00 según calendario de resultados (estimado, sin aviso oficial)"
-    },
-    "ja": {
-     "t": "SK Inc. 第3四半期決算",
-     "p": "",
-     "l": "",
-     "c": "決算カレンダーにより11/13~16の範囲 → 11/16 16:00予想(開示前、推定のまま)"
     }
    }
   },
@@ -2447,6 +2369,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
