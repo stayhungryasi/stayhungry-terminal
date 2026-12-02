@@ -1246,5 +1246,37 @@
    "es": "Primero, los eventos confirmados de mañana (GTC DC, Credo, Marvell); segundo, el desbloqueo de SpaceX a D-9 y los controles de hoy; tercero, la nueva subida de la proximidad de crisis (+3,1, bajo el umbral de 5). Fuera: exportaciones de Corea (fecha estimada, sin cifra) y Buffett/VIX (sin cambios desde 27–28/11). Criterio del editor.",
    "ja": "明日未明の確定日程(GTC DC・クレド・マーベル)を1位、D-9に迫ったスペースXロックアップと本日の確認日を2位、新たな危機接近度の上昇(+3.1pt、5pt未満)を3位とした。韓国輸出入動向は日付が推定で数値がなく、バフェット指数・VIXは11/27〜28から変化がないため外した。編集者の判断。"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<b>모레 새벽·밤 연속 일정.</b> 12/4 06:00 테슬라 정기 주주총회, 같은 날 22:30 미국 11월 고용보고서(모두 확정, 한국시간). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>Back-to-back on Dec 4.</b> 06:00 KST Tesla annual meeting, then 22:30 KST US November jobs report (both confirmed). <a href=\"#schedule\">Agenda</a>",
+    "es": "<b>Doble cita el 4/12.</b> 06:00 KST junta anual de Tesla y 22:30 KST empleo de EE. UU. de noviembre (ambos confirmados). <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>12/4は未明と夜に連続日程。</b>06:00テスラ定時株主総会、22:30米国11月雇用統計(いずれも確定、韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X 락업 해제 D-8.</b> 12/9 7.976억 주 거래 시작, 가치 ≈$1,100억. SPCX 11/30 종가 $137.92로 공모가 $135를 2.2% 웃돌았다. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX lock-up: D-8.</b> 797.6M shares (≈$110.0B) trade from 12/9. SPCX closed 11/30 at $137.92, 2.2% above the $135 IPO price. <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>Desbloqueo de SpaceX: D-8.</b> 797,6 M acciones (≈US$110 mil M) libres el 9/12. SPCX cerró el 30/11 en US$137,92, 2,2% sobre la OPV. <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースXロックアップ解除D-8。</b>12/9に7.976億株(≈1,100億ドル)が売買開始。SPCXは11/30終値137.92ドルで公開価格135ドルを2.2%上回った。<a href=\"#spcxlock\">ロックアップ</a>"
+   },
+   {
+    "href": "#buffett",
+    "ko": "<b>VIX 19.96, 20 아래로.</b> 12/1 기준 한 주 새 −6.4, VIX/VIX3M 0.939. 버핏지수는 230.88%(추정, 백분위 99.7)로 여전히 최고 구간. <a href=\"#buffett\">버핏지수×VIX</a>",
+    "en": "<b>VIX 19.96, under 20.</b> As of 12/1, −6.4 in a week; VIX/VIX3M 0.939. Buffett Index 230.88% (est., 99.7th pct), still at the top. <a href=\"#buffett\">Buffett×VIX</a>",
+    "es": "<b>VIX en 19,96, bajo 20.</b> Al 1/12, −6,4 en la semana; VIX/VIX3M 0,939. Índice Buffett 230,88% (estimado, pct. 99,7). <a href=\"#buffett\">Buffett×VIX</a>",
+    "ja": "<b>VIX19.96、20割れ。</b>12/1時点で1週間に−6.4、VIX/VIX3M0.939。バフェット指数は230.88%(推計、百分位99.7)で依然最高圏。<a href=\"#buffett\">バフェット×VIX</a>"
+   }
+  ],
+  "why": {
+   "ko": "이번 주 확정 일정(12/4 테슬라 주총·고용보고서)을 1순위로, D-8로 줄고 SPCX가 공모가 위로 올라선 락업을 2순위로, 20 아래로 내려온 VIX를 새 숫자로 골랐다. 위기 근접도 35.0은 11/30 보고 이후 그대로라 어제와 반복이 되어 뺐고, 오늘 새벽 GTC·크레도·마벨은 결과가 허브 피드에 아직 없어 쓰지 않았다(작성자 판단).",
+   "en": "This week's confirmed dates (Tesla meeting and jobs report on 12/4) come first; the lock-up, now D-8 with SPCX back above its IPO price, second; VIX dipping under 20 is the fresh number. Crisis proximity (35.0) has not changed since the 11/30 report, so it was dropped to avoid a repeat, and this morning's GTC, Credo and Marvell results are not yet in the hub feeds (editor's call).",
+   "es": "Primero, las citas confirmadas de esta semana (junta de Tesla y empleo el 4/12); después, el desbloqueo, ya en D-8 con SPCX sobre su precio de OPV; y el VIX bajo 20 como dato nuevo. La proximidad de crisis (35,0) no cambia desde el informe del 30/11, así que se omitió para no repetir, y los resultados de GTC, Credo y Marvell de esta madrugada aún no están en los datos del hub (criterio del editor).",
+   "ja": "今週の確定日程(12/4テスラ総会・雇用統計)を最優先に、D-8となりSPCXが公開価格を上回ったロックアップを2番目に、20を割ったVIXを新しい数字として選んだ。危機接近度35.0は11/30レポート以降変わらず昨日の繰り返しになるため外し、本日未明のGTC・クレド・マーベルは結果がまだハブのフィードにないため書かなかった(編集者判断)。"
+  }
  }
 ]
