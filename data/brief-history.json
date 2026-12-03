@@ -1278,5 +1278,37 @@
    "es": "Primero, las citas confirmadas de esta semana (junta de Tesla y empleo el 4/12); después, el desbloqueo, ya en D-8 con SPCX sobre su precio de OPV; y el VIX bajo 20 como dato nuevo. La proximidad de crisis (35,0) no cambia desde el informe del 30/11, así que se omitió para no repetir, y los resultados de GTC, Credo y Marvell de esta madrugada aún no están en los datos del hub (criterio del editor).",
    "ja": "今週の確定日程(12/4テスラ総会・雇用統計)を最優先に、D-8となりSPCXが公開価格を上回ったロックアップを2番目に、20を割ったVIXを新しい数字として選んだ。危機接近度35.0は11/30レポート以降変わらず昨日の繰り返しになるため外し、本日未明のGTC・クレド・マーベルは結果がまだハブのフィードにないため書かなかった(編集者判断)。"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<b>내일(D-1) 새벽·밤 두 번.</b> 12/4 06:00 테슬라 정기 주주총회, 22:30 미국 11월 고용보고서(모두 확정, 한국시간). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>Tomorrow (D-1), two calls.</b> Dec 4: Tesla annual meeting at 06:00 KST, US November jobs report at 22:30 KST (both confirmed). <a href=\"#schedule\">Agenda</a>",
+    "es": "<b>Mañana (D-1), dos citas.</b> 4/12: junta anual de Tesla a las 06:00 KST y empleo de EE. UU. de noviembre a las 22:30 KST (confirmados). <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>明日(D-1)は未明と夜の2本。</b>12/4 06:00テスラ定時株主総会、22:30米国11月雇用統計(いずれも確定、韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<b>12/10 하루에 네 개가 겹친다.</b> 04:00 FOMC·점도표, 06:05 브로드컴 4Q FY26 실적, 22:30 미국 11월 CPI, 선물옵션 동시만기(모두 확정, 한국시간). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>Four events on Dec 10.</b> 04:00 KST FOMC + dot plot, 06:05 Broadcom Q4 FY26, 22:30 US November CPI, plus quad witching (all confirmed). <a href=\"#schedule\">Agenda</a>",
+    "es": "<b>Cuatro citas el 10/12.</b> 04:00 KST FOMC, 06:05 Broadcom 4T FY26, 22:30 IPC de EE. UU. y cuádruple vencimiento (confirmados). <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>12/10は4つが重なる。</b>04:00 FOMC・ドットチャート、06:05ブロードコム4Q FY26決算、22:30米国11月CPI、先物オプション同時満期(いずれも確定、韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X 락업 해제 D-6.</b> 12/9 7.976억 주(≈$1,097억) 거래 시작. SPCX 12/1 종가 $137.5(−0.3%), 공모가 $135 대비 +1.9%로 여유가 줄었다. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX lock-up: D-6.</b> 797.6M shares (≈$109.7B) trade from 12/9. SPCX closed 12/1 at $137.5 (−0.3%), 1.9% above its $135 IPO. <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>Desbloqueo de SpaceX: D-6.</b> 797,6 M acciones (≈US$109,7 mil M) libres el 9/12. SPCX: US$137,5 (1/12), +1,9% sobre la OPV. <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースXロックアップ解除D-6。</b>12/9に7.976億株(≈1,097億ドル)が売買開始。SPCXは12/1終値137.5ドル(−0.3%)、公開価格135ドル比+1.9%まで縮小。<a href=\"#spcxlock\">ロックアップ</a>"
+   }
+  ],
+  "why": {
+   "ko": "내일 실제로 열리는 테슬라 주총·고용보고서(어제는 D-2, 오늘 D-1)를 1순위로, 이번 주 처음 다루는 12/10 4중 일정을 2순위로, D-6으로 줄고 SPCX가 공모가 대비 +1.9%까지 내려온 락업을 3순위로 골랐다. 위기 근접도 35.0은 11/30 보고 이후 새 숫자가 없어 뺐고, VIX 18.81(12/2)은 이틀 연속 같은 지표라 뺐다.",
+   "en": "Tesla's meeting and the jobs report happen tomorrow (D-2 yesterday, D-1 now), so they lead; the Dec 10 four-event day is new this week; the lock-up is down to D-6 with SPCX only 1.9% above its IPO price. Crisis proximity (35.0) has no new reading since the 11/30 report, and VIX 18.81 (12/2) would repeat yesterday's theme, so both were left out.",
+   "es": "La junta de Tesla y el empleo son mañana (D-2 ayer, D-1 hoy), por eso abren; el 10/12 con cuatro citas es nuevo esta semana; el desbloqueo baja a D-6 con SPCX solo 1,9% sobre la OPV. La proximidad de crisis (35,0) no tiene lectura nueva desde el 30/11 y el VIX 18,81 (2/12) repetiría el tema de ayer, así que quedaron fuera.",
+   "ja": "明日実際に行われるテスラ総会と雇用統計(昨日D-2、今日D-1)を1位に、今週初めて取り上げる12/10の4重日程を2位に、D-6に縮みSPCXが公開価格比+1.9%まで下がったロックアップを3位に選んだ。危機接近度35.0は11/30報告以降新しい数値がなく、VIX18.81(12/2)は2日連続の同テーマになるため外した。"
+  }
  }
 ]
