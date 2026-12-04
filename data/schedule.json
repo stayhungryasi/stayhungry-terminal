@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-01 09:22",
- "data_updated": "2026-12-01",
- "last_sent_kst": "2026-12-01 09:22",
- "next_send": "2026-12-04",
+ "generated_kst": "2026-12-04 09:22",
+ "data_updated": "2026-12-04",
+ "last_sent_kst": "2026-12-04 09:22",
+ "next_send": "2026-12-08",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -37,7 +37,7 @@
    "LG전자"
   ]
  },
- "count": 60,
+ "count": 55,
  "events": [
   {
    "id": "sc26",
@@ -114,202 +114,6 @@
      "p": "",
      "l": "米国現地日付",
      "c": ""
-    }
-   }
-  },
-  {
-   "id": "kr-k200-ann",
-   "date": "2026-11-18",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "코스피200·코스닥150 정기변경 발표",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 1,
-   "status": "estimated",
-   "country": "kr",
-   "source": "https://www.krx.co.kr/",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "KOSPI 200 / KOSDAQ 150 periodic rebalancing announcement",
-     "p": "",
-     "l": "",
-     "c": ""
-    },
-    "es": {
-     "t": "Anuncio del rebalanceo periódico del KOSPI 200 y KOSDAQ 150",
-     "p": "",
-     "l": "",
-     "c": ""
-    },
-    "ja": {
-     "t": "KOSPI200・KOSDAQ150 定期変更発表",
-     "p": "",
-     "l": "",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "nvda-q",
-   "date": "2026-11-18",
-   "time": "06:20",
-   "approx": false,
-   "end": null,
-   "local": "미국 11/17(화) 장 마감 후(콜 17:00 ET)",
-   "title": "엔비디아 FQ3 실적",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "NVDA"
-   ],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
-   "updated": "2026-11-03",
-   "change": "회사 공지로 확정, 11/19 → 11/18 06:20 KST",
-   "i18n": {
-    "en": {
-     "t": "NVIDIA FQ3 results",
-     "p": "",
-     "l": "US Nov 17 (Tue), after the close (call 5 p.m. ET)",
-     "c": "Confirmed by company notice; Nov 19 → Nov 18 KST"
-    },
-    "es": {
-     "t": "Resultados del FQ3 de NVIDIA",
-     "p": "",
-     "l": "EE. UU., 17 nov (mar), tras el cierre (llamada 5 p. m. ET)",
-     "c": "Confirmado por la empresa; 19 nov → 18 nov (hora de Corea)"
-    },
-    "ja": {
-     "t": "エヌビディア FQ3決算",
-     "p": "",
-     "l": "米国 11/17(火) 引け後(電話会議 17:00 ET)",
-     "c": "会社発表で確定、11/19 → 11/18(韓国時間)"
-    }
-   }
-  },
-  {
-   "id": "anth-price",
-   "date": "2026-11-19",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 11/18(수) 장 마감 후",
-   "title": "Anthropic IPO 공모가 결정 예정",
-   "point": "범위 $70~78 대비 최종 가격·배정 규모",
-   "cat": "IPO",
-   "tickers": [
-    "AVGO"
-   ],
-   "imp": 3,
-   "status": "report",
-   "country": "us",
-   "source": "https://www.rttnews.com/3712632/anthropic-sets-ipo-price-range-at-70-78-per-share-launches-roadshow.aspx",
-   "updated": "2026-11-17",
-   "change": "신규: 공모가 결정 11/18(미국) 보도",
-   "i18n": {
-    "en": {
-     "t": "Anthropic IPO pricing expected",
-     "p": "Final price vs. $70–78 range and allocation size",
-     "l": "US Nov 18 (Wed) after close",
-     "c": "New: pricing reported for Nov 18 (US)"
-    },
-    "es": {
-     "t": "Fijación de precio de la OPI de Anthropic prevista",
-     "p": "Precio final vs. rango $70–78 y tamaño de la asignación",
-     "l": "EE. UU. 18 nov (mié) tras el cierre",
-     "c": "Nuevo: precio previsto el 18 nov (EE. UU.) según reportes"
-    },
-    "ja": {
-     "t": "Anthropic IPO 公募価格決定予定",
-     "p": "レンジ$70~78に対する最終価格と配分規模",
-     "l": "米国 11/18(水) 引け後",
-     "c": "新規:公募価格決定11/18(米国)との報道"
-    }
-   }
-  },
-  {
-   "id": "fomc-min-oct",
-   "date": "2026-11-19",
-   "time": "04:00",
-   "approx": false,
-   "end": null,
-   "local": "미국 11/18(수) 14:00",
-   "title": "FOMC 의사록",
-   "point": "",
-   "cat": "연준",
-   "tickers": [],
-   "imp": 1,
-   "status": "estimated",
-   "country": "us",
-   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "FOMC minutes",
-     "p": "",
-     "l": "US Nov 18 (Wed) 14:00",
-     "c": ""
-    },
-    "es": {
-     "t": "Minutas del FOMC",
-     "p": "",
-     "l": "EE. UU., 18 nov (mié) 14:00",
-     "c": ""
-    },
-    "ja": {
-     "t": "FOMC議事要旨",
-     "p": "",
-     "l": "米国 11/18(水) 14:00",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "anth-list",
-   "date": "2026-11-19",
-   "time": "23:30",
-   "approx": true,
-   "end": null,
-   "local": "미국 11/19(목) 개장",
-   "title": "Anthropic 나스닥 상장·거래 시작 예정(ANT)",
-   "point": "공모가 범위 $70~78, 825백만 주",
-   "cat": "IPO",
-   "tickers": [
-    "AVGO"
-   ],
-   "imp": 3,
-   "status": "report",
-   "country": "us",
-   "source": "https://www.rttnews.com/3712632/anthropic-sets-ipo-price-range-at-70-78-per-share-launches-roadshow.aspx",
-   "updated": "2026-11-17",
-   "change": "수정 S-1·보도로 거래 개시 11/19 예정, 11/25 → 11/19",
-   "i18n": {
-    "en": {
-     "t": "Anthropic Nasdaq listing, trading expected to begin (ANT)",
-     "p": "Price range $70–78, 825M shares",
-     "l": "US Nov 19 (Thu) market open",
-     "c": "Amended S-1 and reports point to trading on Nov 19; Nov 25 → Nov 19"
-    },
-    "es": {
-     "t": "Cotización de Anthropic en Nasdaq, inicio de operaciones previsto (ANT)",
-     "p": "Rango de precio $70–78, 825M acciones",
-     "l": "EE. UU. 19 nov (jue) apertura",
-     "c": "S-1 enmendado e informes apuntan a operar el 19 nov; 25 nov → 19 nov"
-    },
-    "ja": {
-     "t": "Anthropic ナスダック上場・取引開始予定(ANT)",
-     "p": "公募価格レンジ $70~78、8.25億株",
-     "l": "米国 11/19(木) 寄り付き",
-     "c": "修正S-1と報道で取引開始11/19予定、11/25 → 11/19"
     }
    }
   },
@@ -1402,6 +1206,46 @@
    }
   },
   {
+   "id": "mu-q",
+   "date": "2026-12-18",
+   "time": "06:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 12/17(목) 16:30 ET(2:30 p.m. MT) 컨퍼런스콜",
+   "title": "마이크론 FQ1 실적",
+   "point": "",
+   "cat": "실적",
+   "tickers": [
+    "MU"
+   ],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+   "updated": "2026-12-04",
+   "change": "회사 공지(11/19)로 확정, 12/24 06:05경 → 12/18 06:30",
+   "i18n": {
+    "en": {
+     "t": "Micron FQ1 results",
+     "p": "",
+     "l": "US Dec 17 (Thu), 4:30 p.m. ET (2:30 p.m. MT) conference call",
+     "c": "Confirmed by company notice (Nov 19): Dec 24 ~06:05 → Dec 18 06:30"
+    },
+    "es": {
+     "t": "Resultados del FQ1 de Micron",
+     "p": "",
+     "l": "EE. UU., 17 dic (jue), 16:30 ET (14:30 MT), conferencia telefónica",
+     "c": "Confirmado por aviso de la empresa (19 nov): 24 dic ~06:05 → 18 dic 06:30"
+    },
+    "ja": {
+     "t": "マイクロン FQ1決算",
+     "p": "",
+     "l": "米国 12/17(木) 16:30 ET(14:30 MT) 電話会議",
+     "c": "会社発表(11/19)で確定、12/24 06:05頃 → 12/18 06:30"
+    }
+   }
+  },
+  {
    "id": "boj-dec",
    "date": "2026-12-18",
    "time": "12:00",
@@ -1473,46 +1317,6 @@
      "t": "米国 第3四半期GDP確定値 + 11月PCE",
      "p": "",
      "l": "米国 12/23(水) 08:30",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "mu-q",
-   "date": "2026-12-24",
-   "time": "06:05",
-   "approx": true,
-   "end": null,
-   "local": "미국 12/23(수) 장 마감 후",
-   "title": "마이크론 FQ1 실적",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "MU"
-   ],
-   "imp": 2,
-   "status": "estimated",
-   "country": "us",
-   "source": "https://www.wallstreethorizon.com/micron-earnings-calendar",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "Micron FQ1 results",
-     "p": "",
-     "l": "US Dec 23 (Wed), after the close",
-     "c": ""
-    },
-    "es": {
-     "t": "Resultados del FQ1 de Micron",
-     "p": "",
-     "l": "EE. UU., 23 dic (mié), tras el cierre",
-     "c": ""
-    },
-    "ja": {
-     "t": "マイクロン FQ1決算",
-     "p": "",
-     "l": "米国 12/23(水) 引け後",
      "c": ""
     }
    }
@@ -2369,6 +2173,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
