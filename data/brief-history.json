@@ -1310,5 +1310,37 @@
    "es": "La junta de Tesla y el empleo son mañana (D-2 ayer, D-1 hoy), por eso abren; el 10/12 con cuatro citas es nuevo esta semana; el desbloqueo baja a D-6 con SPCX solo 1,9% sobre la OPV. La proximidad de crisis (35,0) no tiene lectura nueva desde el 30/11 y el VIX 18,81 (2/12) repetiría el tema de ayer, así que quedaron fuera.",
    "ja": "明日実際に行われるテスラ総会と雇用統計(昨日D-2、今日D-1)を1位に、今週初めて取り上げる12/10の4重日程を2位に、D-6に縮みSPCXが公開価格比+1.9%まで下がったロックアップを3位に選んだ。危機接近度35.0は11/30報告以降新しい数値がなく、VIX18.81(12/2)は2日連続の同テーマになるため外した。"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<b>오늘 밤 미국 고용보고서.</b> 12/4 22:30(한국시간, 확정) 11월 고용 발표. 다음 주 12/10 FOMC·CPI로 이어지는 첫 관문이다(작성자 판단). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>US jobs report tonight.</b> November data Dec 4, 22:30 KST (confirmed), first gate before the Dec 10 FOMC and CPI (editor's view). <a href=\"#schedule\">Agenda</a>",
+    "es": "<b>Empleo de EE. UU. hoy.</b> Noviembre, 4/12 22:30 KST (confirmado): primer filtro antes de FOMC e IPC del 10/12 (opinión). <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>今夜、米雇用統計。</b>12/4 22:30(韓国時間、確定)に11月分を発表。12/10のFOMC・CPIへ続く最初の関門だ(筆者の見方)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X 락업 해제 D-5.</b> 12/9(일정 봇은 추정) 7.976억 주(≈$1,107억) 거래 시작. SPCX 12/3 종가 $138.74(−0.81%), 공모가 $135 대비 +2.8%. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX lock-up: D-5.</b> 797.6M shares (≈$110.7B) trade from Dec 9 (agenda: estimated). SPCX $138.74 on Dec 3 (−0.81%), +2.8% vs $135 IPO. <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>SpaceX: desbloqueo D-5.</b> 797,6 M acciones (≈US$110,7 mil M) el 9/12 (estimado). SPCX US$138,74 (3/12, −0,81%), +2,8% vs OPV. <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースXロックアップ解除D-5。</b>12/9(日程ボットは推定)に7.976億株(≈1,107億ドル)が売買開始。SPCXは12/3終値138.74ドル(−0.81%)、公開価格135ドル比+2.8%。<a href=\"#spcxlock\">ロックアップ</a>"
+   },
+   {
+    "href": "#earnings",
+    "ko": "<b>마이크론 실적일 확정, 6일 당겨졌다.</b> 회사 공지(11/19)로 FQ1 실적이 12/24 06:05경 → 12/18 06:30(한국시간). <a href=\"#earnings\">실적 캘린더</a>",
+    "en": "<b>Micron date confirmed, six days earlier.</b> Per the company's Nov 19 notice, FQ1 results move from ~Dec 24 06:05 to Dec 18 06:30 KST. <a href=\"#earnings\">Earnings</a>",
+    "es": "<b>Micron adelanta seis días.</b> Aviso del 19/11: resultados FQ1 de ~24/12 06:05 a 18/12 06:30 KST (confirmado). <a href=\"#earnings\">Resultados</a>",
+    "ja": "<b>マイクロン決算日が確定、6日前倒し。</b>会社告知(11/19)でFQ1決算は12/24 06:05頃→12/18 06:30(韓国時間)。<a href=\"#earnings\">決算カレンダー</a>"
+   }
+  ],
+  "why": {
+   "ko": "오늘 밤 실제로 나오는 고용보고서를 1순위로, 거래 물량이 확정된 스페이스X 락업(D-5, 주가·가치 갱신)을 2순위로, 새로 확정·변경된 마이크론 일정을 3순위로 골랐습니다. 어제 쓴 12/10 4중 일정은 체크포인트로만 남겼고, 위기 근접도(11/30 보고)·K-레버리지(11/25)는 2일 넘게 지난 피드라 뺐습니다. VIX 18.43과 버핏지수 231.61%(추정)는 큰 변화가 없어 제외했습니다. 새벽 테슬라 주총은 결과 데이터가 없어 다루지 않았습니다.",
+   "en": "Tonight's jobs report comes first because it actually happens today; the SpaceX lock-up (D-5, refreshed price and value) is second; Micron's newly confirmed, earlier date is third. Yesterday's four-event Dec 10 line stays only as a checkpoint. Crisis proximity (Nov 30 report) and K-leverage (Nov 25) were left out as feeds older than two days; VIX 18.43 and the Buffett Index 231.61% (estimated) had no major change. This morning's Tesla meeting is not covered: no result data in the feeds.",
+   "es": "Primero, el informe de empleo de esta noche, porque ocurre hoy; segundo, el desbloqueo de SpaceX (D-5, precio y valor actualizados); tercero, la nueva fecha confirmada y adelantada de Micron. Las cuatro citas del 10/12 de ayer quedan solo como punto de control. Se omitieron la proximidad de crisis (informe del 30/11) y el apalancamiento coreano (25/11) por tener más de dos días; el VIX 18,43 y el índice Buffett 231,61% (estimado) no cambiaron mucho. La junta de Tesla de esta madrugada no se trata: no hay datos del resultado.",
+   "ja": "今夜実際に出る雇用統計を1位、売買株数が固まったスペースXロックアップ(D-5、株価・価値を更新)を2位、新たに確定・変更されたマイクロン日程を3位にした。昨日書いた12/10の4重日程はチェックポイントのみに残した。危機近接度(11/30報告)・韓国レバレッジ(11/25)は2日超前のデータのため外し、VIX 18.43とバフェット指数231.61%(推定)は大きな変化がなく除外。未明のテスラ株主総会は結果データがないため扱わなかった。"
+  }
  }
 ]
