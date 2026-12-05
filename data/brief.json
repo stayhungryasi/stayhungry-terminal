@@ -1,53 +1,33 @@
 {
  "kind": "brief",
  "schema": 1,
- "date": "2026-12-04",
- "generated_kst": "2026-12-04 10:09",
+ "date": "2026-12-05",
+ "generated_kst": "2026-12-05 10:09",
  "editor": "Claude",
  "lines": [
   {
-   "href": "#schedule",
-   "ko": "<b>오늘 밤 미국 고용보고서.</b> 12/4 22:30(한국시간, 확정) 11월 고용 발표. 다음 주 12/10 FOMC·CPI로 이어지는 첫 관문이다(작성자 판단). <a href=\"#schedule\">핵심 일정</a>",
-   "en": "<b>US jobs report tonight.</b> November data Dec 4, 22:30 KST (confirmed), first gate before the Dec 10 FOMC and CPI (editor's view). <a href=\"#schedule\">Agenda</a>",
-   "es": "<b>Empleo de EE. UU. hoy.</b> Noviembre, 4/12 22:30 KST (confirmado): primer filtro antes de FOMC e IPC del 10/12 (opinión). <a href=\"#schedule\">Agenda</a>",
-   "ja": "<b>今夜、米雇用統計。</b>12/4 22:30(韓国時間、確定)に11月分を発表。12/10のFOMC・CPIへ続く最初の関門だ(筆者の見方)。<a href=\"#schedule\">主要日程</a>"
+   "href": "#agent",
+   "ko": "<b>스페이스X, 최대 $513억 GPU 리스 공시.</b> 12/4 장 마감 뒤 8-K: Apollo 계열 임대인과 마스터 리스, 트랜치당 약 5년, 가중평균 이자 약 8.28%, 15% 선납(전량 약 $77억). <a href=\"#agent\">야간 에이전트</a>",
+   "en": "<b>SpaceX files up to $51.3B GPU lease.</b> 8-K after Dec 4 close: Apollo-linked lessor, ~5y tranches, ~8.28% rate, 15% prepaid (~$7.7B). <a href=\"#agent\">Agent</a>",
+   "es": "<b>SpaceX: leasing de GPU de hasta US$51,3 mil M.</b> 8-K del 4/12 tras el cierre: tramos de ~5 años, ~8,28%, 15% adelantado. <a href=\"#agent\">Agente</a>",
+   "ja": "<b>スペースX、最大513億ドルのGPUリース開示。</b>12/4引け後の8-K:アポロ系貸主とマスターリース、各トランシェ約5年、加重平均金利約8.28%、15%前払い(全量で約77億ドル)。<a href=\"#agent\">夜間エージェント</a>"
   },
   {
    "href": "#spcxlock",
-   "ko": "<b>스페이스X 락업 해제 D-5.</b> 12/9(일정 봇은 추정) 7.976억 주(≈$1,107억) 거래 시작. SPCX 12/3 종가 $138.74(−0.81%), 공모가 $135 대비 +2.8%. <a href=\"#spcxlock\">락업 레이더</a>",
-   "en": "<b>SpaceX lock-up: D-5.</b> 797.6M shares (≈$110.7B) trade from Dec 9 (agenda: estimated). SPCX $138.74 on Dec 3 (−0.81%), +2.8% vs $135 IPO. <a href=\"#spcxlock\">Radar</a>",
-   "es": "<b>SpaceX: desbloqueo D-5.</b> 797,6 M acciones (≈US$110,7 mil M) el 9/12 (estimado). SPCX US$138,74 (3/12, −0,81%), +2,8% vs OPV. <a href=\"#spcxlock\">Radar</a>",
-   "ja": "<b>スペースXロックアップ解除D-5。</b>12/9(日程ボットは推定)に7.976億株(≈1,107億ドル)が売買開始。SPCXは12/3終値138.74ドル(−0.81%)、公開価格135ドル比+2.8%。<a href=\"#spcxlock\">ロックアップ</a>"
+   "ko": "<b>SPCX, 공모가 아래로.</b> 12/4 종가 $132.01(−4.85%)로 공모가 $135를 밑돌았다. 12/9(추정) 락업 해제 7.976억 주(≈$1,107억) 거래 시작을 앞두고 있다. <a href=\"#spcxlock\">락업 레이더</a>",
+   "en": "<b>SPCX below its IPO price.</b> Dec 4 close $132.01 (−4.85%) vs $135 IPO; 797.6M lock-up shares (≈$110.7B) trade from Dec 9 (est.). <a href=\"#spcxlock\">Radar</a>",
+   "es": "<b>SPCX, bajo su precio de salida.</b> Cierre 4/12: US$132,01 (−4,85%) vs. US$135; 797,6 M acciones (≈US$110,7 mil M) cotizan el 9/12 (est.). <a href=\"#spcxlock\">Radar</a>",
+   "ja": "<b>SPCX、公募価格割れ。</b>12/4終値132.01ドル(−4.85%)で公募価格135ドルを下回った。12/9(推定)にロックアップ解除分7.976億株(約1,107億ドル)の売買開始を控える。<a href=\"#spcxlock\">ロックアップレーダー</a>"
   },
   {
-   "href": "#earnings",
-   "ko": "<b>마이크론 실적일 확정, 6일 당겨졌다.</b> 회사 공지(11/19)로 FQ1 실적이 12/24 06:05경 → 12/18 06:30(한국시간). <a href=\"#earnings\">실적 캘린더</a>",
-   "en": "<b>Micron date confirmed, six days earlier.</b> Per the company's Nov 19 notice, FQ1 results move from ~Dec 24 06:05 to Dec 18 06:30 KST. <a href=\"#earnings\">Earnings</a>",
-   "es": "<b>Micron adelanta seis días.</b> Aviso del 19/11: resultados FQ1 de ~24/12 06:05 a 18/12 06:30 KST (confirmado). <a href=\"#earnings\">Resultados</a>",
-   "ja": "<b>マイクロン決算日が確定、6日前倒し。</b>会社告知(11/19)でFQ1決算は12/24 06:05頃→12/18 06:30(韓国時間)。<a href=\"#earnings\">決算カレンダー</a>"
+   "href": "#schedule",
+   "ko": "<b>다음 주 12/10~11에 몰린다.</b> 12/10 04:00 FOMC·점도표, 06:05 브로드컴 실적, 22:30 미국 11월 CPI, 12/11 미국 임시예산(CR) 만료(모두 확정, 한국시간). <a href=\"#schedule\">핵심 일정</a>",
+   "en": "<b>Next week peaks Dec 10–11.</b> Dec 10: 04:00 FOMC, 06:05 Broadcom, 22:30 US Nov CPI; Dec 11: US stopgap (CR) expires (confirmed, KST). <a href=\"#schedule\">Dates</a>",
+   "es": "<b>Semana clave: 10 y 11/12.</b> 10/12: 04:00 FOMC, 06:05 Broadcom, 22:30 IPC; 11/12: vence el presupuesto temporal (CR) (confirmado, KST). <a href=\"#schedule\">Agenda</a>",
+   "ja": "<b>来週は12/10〜11に集中。</b>12/10 04:00 FOMC・ドットチャート、06:05ブロードコム決算、22:30米国11月CPI、12/11米つなぎ予算(CR)期限(いずれも確定、韓国時間)。<a href=\"#schedule\">主要日程</a>"
   }
  ],
  "checkpoints": [
-  {
-   "d": {
-    "ko": "12/4(금) 22:30",
-    "en": "Dec 4 (Fri) 22:30",
-    "es": "4/12 (vie) 22:30",
-    "ja": "12/4(金) 22:30"
-   },
-   "x": {
-    "ko": "미국 11월 고용보고서",
-    "en": "US November jobs report",
-    "es": "Empleo de EE. UU. de noviembre",
-    "ja": "米国11月雇用統計"
-   },
-   "y": {
-    "ko": "확정 · 한국시간",
-    "en": "Confirmed · KST",
-    "es": "Confirmado · KST",
-    "ja": "確定・韓国時間"
-   }
-  },
   {
    "d": {
     "ko": "12/9(수)",
@@ -87,29 +67,48 @@
     "es": "22:30 IPC de EE. UU. · cuádruple vencimiento (confirmado)",
     "ja": "22:30 米国11月CPI・先物オプション同時満期(確定)"
    }
+  },
+  {
+   "d": {
+    "ko": "12/11(금)",
+    "en": "Dec 11 (Fri)",
+    "es": "11/12 (vie)",
+    "ja": "12/11(金)"
+   },
+   "x": {
+    "ko": "미국 임시예산(CR) 만료",
+    "en": "US stopgap funding (CR) expires",
+    "es": "Vence la financiación temporal (CR) de EE. UU.",
+    "ja": "米つなぎ予算(CR)期限"
+   },
+   "y": {
+    "ko": "확정 · 나스닥100 연간 재구성 발표는 추정",
+    "en": "Confirmed · Nasdaq-100 annual reconstitution announcement estimated",
+    "es": "Confirmado · reajuste anual del Nasdaq-100: estimado",
+    "ja": "確定・ナスダック100年次入替発表は推定"
+   }
   }
  ],
  "why": {
-  "ko": "오늘 밤 실제로 나오는 고용보고서를 1순위로, 거래 물량이 확정된 스페이스X 락업(D-5, 주가·가치 갱신)을 2순위로, 새로 확정·변경된 마이크론 일정을 3순위로 골랐습니다. 어제 쓴 12/10 4중 일정은 체크포인트로만 남겼고, 위기 근접도(11/30 보고)·K-레버리지(11/25)는 2일 넘게 지난 피드라 뺐습니다. VIX 18.43과 버핏지수 231.61%(추정)는 큰 변화가 없어 제외했습니다. 새벽 테슬라 주총은 결과 데이터가 없어 다루지 않았습니다.",
-  "en": "Tonight's jobs report comes first because it actually happens today; the SpaceX lock-up (D-5, refreshed price and value) is second; Micron's newly confirmed, earlier date is third. Yesterday's four-event Dec 10 line stays only as a checkpoint. Crisis proximity (Nov 30 report) and K-leverage (Nov 25) were left out as feeds older than two days; VIX 18.43 and the Buffett Index 231.61% (estimated) had no major change. This morning's Tesla meeting is not covered: no result data in the feeds.",
-  "es": "Primero, el informe de empleo de esta noche, porque ocurre hoy; segundo, el desbloqueo de SpaceX (D-5, precio y valor actualizados); tercero, la nueva fecha confirmada y adelantada de Micron. Las cuatro citas del 10/12 de ayer quedan solo como punto de control. Se omitieron la proximidad de crisis (informe del 30/11) y el apalancamiento coreano (25/11) por tener más de dos días; el VIX 18,43 y el índice Buffett 231,61% (estimado) no cambiaron mucho. La junta de Tesla de esta madrugada no se trata: no hay datos del resultado.",
-  "ja": "今夜実際に出る雇用統計を1位、売買株数が固まったスペースXロックアップ(D-5、株価・価値を更新)を2位、新たに確定・変更されたマイクロン日程を3位にした。昨日書いた12/10の4重日程はチェックポイントのみに残した。危機近接度(11/30報告)・韓国レバレッジ(11/25)は2日超前のデータのため外し、VIX 18.43とバフェット指数231.61%(推定)は大きな変化がなく除外。未明のテスラ株主総会は結果データがないため扱わなかった。"
+  "ko": "밤사이 새로 나온 스페이스X 8-K(최대 $513억 GPU 리스)를 1순위로, 12/4 종가 $132.01로 공모가 $135 아래로 내려간 SPCX(락업 해제 전 달라진 숫자)를 2순위로, 미국 임시예산 만료(12/11)가 더해진 다음 주 12/10~11 일정을 3순위로 골랐습니다. 주가 하락과 8-K는 장 마감 뒤 공시라 연결하지 않았습니다. 위기 근접도 32.5(전회 35.0, 50 미만)·VIX 18.43·버핏지수 231.61%(추정)는 큰 변화가 없어, K-레버리지(11/25)는 2일 넘게 지난 피드라, 마이크론 일정은 어제 썼기에 뺐습니다.",
+  "en": "First, the new overnight SpaceX 8-K (GPU lease up to $51.3B); second, SPCX closing at $132.01 on Dec 4, below its $135 IPO price — a changed number ahead of the lock-up; third, next week's Dec 10–11 cluster, now with the US stopgap funding expiry on Dec 11. The price drop is not tied to the 8-K, which came after the close. Left out: crisis proximity 32.5 (prev 35.0, under 50), VIX 18.43 and the Buffett Index 231.61% (estimated) with no major change; K-leverage (Nov 25) as a feed older than two days; Micron's date, covered yesterday.",
+  "es": "Primero, el nuevo 8-K de SpaceX (arrendamiento de GPU de hasta US$51,3 mil M); segundo, SPCX cerró el 4/12 en US$132,01, por debajo de su precio de salida de US$135, un dato nuevo antes del desbloqueo; tercero, la agenda del 10 y 11/12, ahora con el vencimiento de la financiación temporal de EE. UU. La caída no se atribuye al 8-K, presentado tras el cierre. Fuera: proximidad de crisis 32,5 (antes 35,0, bajo 50), VIX 18,43 y el índice Buffett 231,61% (estimado), sin cambios relevantes; apalancamiento coreano (25/11), dato de más de dos días; Micron, ya tratado ayer.",
+  "ja": "1位は夜間に出たスペースXの8-K(最大513億ドルのGPUリース)、2位は12/4終値132.01ドルで公募価格135ドルを割ったSPCX(ロックアップ解除前に変わった数字)、3位は米つなぎ予算期限(12/11)が加わった来週12/10〜11の日程です。株価下落は引け後の8-Kとは結び付けていません。危機近接度32.5(前回35.0、50未満)・VIX 18.43・バフェット指数231.61%(推定)は大きな変化がなく、Kレバレッジ(11/25)は2日超前のデータ、マイクロンの日程は昨日扱ったため外しました。"
  },
  "facts": [
-  "US November jobs report 2026-12-04 22:30 KST confirmed — Key dates bot",
-  "FOMC 12/10 04:00, Broadcom 12/10 06:05, US CPI 12/10 22:30, quad witching 12/10 confirmed — Key dates bot",
-  "SpaceX lock-up D-5, trade 2026-12-09, 797.6M shares, +17.6% vs tradable, ≈$110.7B — SpaceX lock-up radar (asof 2026-12-04); 12/9 marked estimated in Key dates bot",
-  "SPCX $138.74 close 2026-12-03, -0.81% d/d, +2.8% vs IPO $135 — SpaceX lock-up radar",
-  "Micron FQ1 changed 12/24 06:05 -> 12/18 06:30 KST per company notice 11/19 — Key dates bot (CHANGED); MU 2026-12-17 amc — Earnings calendar",
-  "VIX 18.43 (12/3), Buffett 231.61% estimated — Buffett x VIX bot (mentioned in why only)"
+  "GPU master lease up to ~$51.3B, ~5y per tranche, ~8.28% weighted rate, 15% prepayment (~$7.7B if full), 8-K filed after 12/4 close — SpaceX overnight agent (#agent) run 2026-12-05-event",
+  "SPCX 12/4 price $132.01 (−4.85%) — SpaceX overnight agent; IPO $135 — SpaceX lock-up radar asof 2026-12-04",
+  "Lock-up trade 2026-12-09, 797.6M shares, ≈$110.7B, +17.6% vs tradable — SpaceX lock-up radar asof 2026-12-04; date estimated on key dates bot",
+  "12/10 04:00 FOMC, 06:05 Broadcom 4Q FY26, 22:30 US Nov CPI, quad witching; 12/11 CR expiry (confirmed), Nasdaq-100 reconstitution (estimated) — key dates bot data 2026-12-04",
+  "Crisis score 32.5 (prev 35.0) report 2026-12-04; VIX 18.43 as of 2026-12-03; Buffett 231.61% estimated — excluded"
  ],
  "x": {
   "order": [
-   2,
    1,
+   2,
    3
   ],
-  "hook": "SpaceX lock-up D-5: 797.6M shares (~$110.7B) unlock Dec 9 with SPCX just 2.8% above its IPO; US jobs report lands tonight."
+  "hook": "SpaceX filed an 8-K for a GPU lease of up to $51.3B, while SPCX closed at $132.01, below its $135 IPO price, days before 797.6M lock-up shares can trade."
  },
  "credit": "stayhungryasi.com",
  "note": "Picked from the hub's live feeds. Not investment advice.",
