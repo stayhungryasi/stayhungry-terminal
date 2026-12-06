@@ -141,12 +141,14 @@ def main():
         else:
             data["text"] = plain(c)
         r = api(token, "sendMessage", data)
+        how = "" if "parse_mode" in data else " (plain text: format errors)"
         if not r.get("ok") and "parse_mode" in data:   # rejected markup: send plain text once
+            how = f" (plain text: Telegram rejected the markup: {r.get('description')})"
             data.pop("parse_mode")
             data["text"] = plain(c)
             r = api(token, "sendMessage", data)
         ok = r.get("ok")
-        print(f"card {i}: {'sent, message_id ' + str(r['result']['message_id']) if ok else 'FAILED ' + TOKEN_RE.sub('bot***', str(r.get('description')))}")
+        print(f"card {i}: {'sent, message_id ' + str(r['result']['message_id']) + how if ok else 'FAILED ' + TOKEN_RE.sub('bot***', str(r.get('description')))}")
         fails += 0 if ok else 1
         time.sleep(1.2)
     sys.exit(1 if fails else 0)
