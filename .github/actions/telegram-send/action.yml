@@ -1,0 +1,41 @@
+name: telegram-send
+description: Send a Telegram-HTML report (cards split by a '@@@' line) to the StayhungryASI.HUB channel via HUB_shafer_bot.
+# Usage in any workflow of this repo (after actions/checkout):
+#   - uses: ./.github/actions/telegram-send
+#     with:
+#       token: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+#       chat-id: ${{ secrets.TELEGRAM_CHAT_ID || vars.TELEGRAM_CHAT_ID }}
+#       file: report.md            # or: text: "<b>hello</b>"
+inputs:
+  token:
+    description: Bot token (pass a secret; never printed)
+    required: true
+  chat-id:
+    description: Chat id. Empty = probe the known HUB channel ids
+    required: false
+    default: ''
+  file:
+    description: Report file (Telegram HTML)
+    required: false
+    default: ''
+  text:
+    description: Report text instead of a file
+    required: false
+    default: ''
+  dry-run:
+    description: "'1' = check formatting only"
+    required: false
+    default: ''
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        TELEGRAM_BOT_TOKEN: ${{ inputs.token }}
+        TELEGRAM_CHAT_ID: ${{ inputs.chat-id }}
+        DRY_RUN: ${{ inputs.dry-run }}
+        IN_FILE: ${{ inputs.file }}
+        IN_TEXT: ${{ inputs.text }}
+      run: |
+        if [ -n "$IN_TEXT" ]; then python3 -B "$GITHUB_WORKSPACE/_source/tg_send.py" --text "$IN_TEXT"
+        else python3 -B "$GITHUB_WORKSPACE/_source/tg_send.py" "${IN_FILE:-report.md}"; fi
