@@ -37,6 +37,19 @@ CAT = {
     'crypto': {'en': 'Crypto', 'ko': '크립토', 'es': 'Cripto', 'ja': 'クリプト'},
     'masters': {'en': 'Investors', 'ko': '투자 거장', 'es': 'Inversionistas', 'ja': '投資家'},
 }
+# series shown on top of the categories (meta.json "series"); precedent cards come from rxtools/precedent.py
+SERIES = {
+    'precedent': {'en': 'Precedent cards', 'ko': '선례 카드', 'es': 'Tarjetas de precedentes', 'ja': '先例カード'},
+}
+
+
+def eyebrow(m, c):
+    if m.get('series') == 'precedent':
+        one = {'en': 'PRECEDENT CARD', 'ko': '선례 카드', 'es': 'TARJETA DE PRECEDENTES', 'ja': '先例カード'}[c]
+        return f'{one} #{m["precedent"]["no"]} · {m["precedent"]["event_date"]}'
+    return 'RESEARCH'
+
+
 TR = {
     'en': dict(orig='TRANSLATED FROM KOREAN', note='This is a translation of the Korean original. If anything differs, the Korean original prevails.', link='Read the Korean original →'),
     'es': dict(orig='TRADUCIDO DEL COREANO', note='Esta es una traducción del original en coreano. Si algo difiere, prevalece el original.', link='Leer el original en coreano →'),
@@ -415,7 +428,7 @@ def page_tr(m, allm, base, c):
           "publisher": {"@type": "Organization", "name": "Stayhungry.ASI", "url": base}}
     extra = alternates(m, base) + og_tags(m, base, c) + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     hattr = f' data-fix="{c}" data-langs="{",".join(m["langs"])}" data-home="{home}"'
-    eb = f'<p class="eb">RESEARCH · {E(CAT[m["category"]][c])} · {E(TR[c]["orig"])}</p>'
+    eb = f'<p class="eb">{E(eyebrow(m, c))} · {E(CAT[m["category"]][c])} · {E(TR[c]["orig"])}</p>'
     trn = f'<p class="note" style="margin:0 0 26px">{E(TR[c]["note"])} <a href="{home}?ko" hreflang="ko">{E(TR[c]["link"])}</a></p>'
     if m['kind'] == 'doc':
         body = f'<article class="doc" id="full" lang="{HTML_LANG[c]}">{rel_up(m["_tr"][c])}</article>'
@@ -440,7 +453,7 @@ def page(m, allm, base):
           "publisher": {"@type": "Organization", "name": "Stayhungry.ASI", "url": base}}
     extra = alternates(m, base) + og_tags(m, base) + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>'
     hattr = f' data-langs="{",".join(m["langs"])}" data-home="/r/{m["slug"]}/"'
-    eb = ''.join(f'<p class="eb" data-l="{c}"{"" if c == "en" else " hidden"}>RESEARCH · {E(CAT[m["category"]][c])} · {E(UI[c]["orig"])}</p>' for c in LANGS)
+    eb = ''.join(f'<p class="eb" data-l="{c}"{"" if c == "en" else " hidden"}>{E(eyebrow(m, c))} · {E(CAT[m["category"]][c])} · {E(UI[c]["orig"])}</p>' for c in LANGS)
     if m['kind'] == 'doc':
         body = f'<article class="doc" id="full" lang="ko">{m["_body"]}</article>'
         wide = ''
@@ -497,7 +510,7 @@ def build(out, base='https://stayhungryasi.com/'):
     upcoming = sorted([dict(c, slug=m['slug']) for m in allm for c in m.get('checkpoints', []) if c['date'] >= today], key=lambda c: c['date'])
     doc = {'name': 'Stayhungry.ASI research library', 'updated': today, 'count': len(pub), 'feed': f'{base}r/feed.xml',
            'rule': 'Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.',
-           'credit': 'stayhungryasi.com', 'categories': CAT, 'reports': pub, 'upcoming_checkpoints': upcoming}
+           'credit': 'stayhungryasi.com', 'categories': CAT, 'series': SERIES, 'reports': pub, 'upcoming_checkpoints': upcoming}
     open(os.path.join(out, 'data', 'research.json'), 'w', encoding='utf-8').write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
     urls.append(f'{base}r/')
     return urls

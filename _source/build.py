@@ -23,8 +23,8 @@ today = datetime.date.today().isoformat()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import research
 _RS = research.load()
-_KEEP = ('slug', 'date', 'asof', 'category', 'kind', 'minutes', 'title', 'dek', 'key', 'tickers', 'tags', 'checkpoints', 'langs')
-rs_inline = json.dumps({'categories': research.CAT, 'reports': [{k: m[k] for k in _KEEP if k in m} for m in _RS]},
+_KEEP = ('slug', 'date', 'asof', 'category', 'kind', 'minutes', 'title', 'dek', 'key', 'tickers', 'tags', 'checkpoints', 'langs', 'series', 'precedent')
+rs_inline = json.dumps({'categories': research.CAT, 'series': research.SERIES, 'reports': [{k: m[k] for k in _KEEP if k in m} for m in _RS]},
                        ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 if os.path.exists(out): shutil.rmtree(out)
 os.makedirs(out)
@@ -117,7 +117,7 @@ Base URL: https://stayhungryasi.com/data/
 | spacex-3q26.json | SpaceX 3Q26 revenue mix and results vs consensus |
 | univertrix.json | UNIVERTRIX build log: commits, pipeline runs, self-tests, legend benchmark zones |
 | brains.json | BRAINS: Buffett·Munger, Jensen and Musk thinking engines, principles and verified Q&A in 4 languages |
-| research.json | research library: every report's brief in 4 languages, key number, tickers, upcoming checkpoints (pages at /r/, RSS at /r/feed.xml) |
+| research.json | research library: every report's brief in 4 languages, key number, tickers, upcoming checkpoints, and the pre-event precedent card series (`series: "precedent"`, linked schedule event ids in `precedent.events`) (pages at /r/, RSS at /r/feed.xml) |
 | changelog.json | site changelog |
 
 ```sh

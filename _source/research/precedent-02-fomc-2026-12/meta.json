@@ -1,0 +1,183 @@
+{
+ "slug": "precedent-02-fomc-2026-12",
+ "date": "2026-12-06",
+ "asof": "2026-12-04 종가",
+ "category": "macro",
+ "series": "precedent",
+ "precedent": {
+  "no": 2,
+  "events": [
+   "fomc-dec"
+  ],
+  "event_date": "2026-12-10",
+  "kind": {
+   "ko": "FOMC",
+   "en": "FOMC",
+   "es": "FOMC",
+   "ja": "FOMC"
+  }
+ },
+ "title": {
+  "ko": "FOMC 결정일, S&P 500은 얼마나 움직였나 — 지난 15번",
+  "en": "FOMC decision days: how much the S&P 500 moved the last 15 times",
+  "es": "Días de decisión de la FOMC: cuánto se movió el S&P 500 las últimas 15 veces",
+  "ja": "FOMC決定日、S&P500はどれだけ動いたか — 過去15回"
+ },
+ "dek": {
+  "ko": "12/10(KST) 점도표 회의를 앞두고, 2025년 이후 FOMC 결정일 15번의 S&P 500 당일·5거래일 뒤 등락을 모았다.",
+  "en": "Ahead of the Dec 9 (US) dot-plot meeting: the S&P 500's day-of and five-day moves on all 15 FOMC decision days since 2025.",
+  "es": "Antes de la reunión con gráfico de puntos del 9 de dic. (EE. UU.): el movimiento del S&P 500 el día y a cinco días en las 15 decisiones de la FOMC desde 2025.",
+  "ja": "12/10(日本時間)のドットチャート会合を前に、2025年以降のFOMC決定日15回のS&P500の当日・5営業日後の騰落をまとめた。"
+ },
+ "key": {
+  "value": "0.52%",
+  "label": {
+   "ko": "FOMC 결정일 S&P 500 평균 변동폭(절대값). 2025년 이후 전체 거래일 평균은 0.72%",
+   "en": "Average S&P 500 move (absolute) on FOMC decision days; 0.72% on all trading days since 2025",
+   "es": "Movimiento medio del S&P 500 (absoluto) en días de decisión; 0,72% en todos los días hábiles desde 2025",
+   "ja": "FOMC決定日のS&P500平均値幅(絶対値)。2025年以降の全営業日平均は0.72%"
+  }
+ },
+ "points": {
+  "ko": [
+   "12/9(미국) 14:00 ET, 한국 시간 12/10 04:00 결정. 점도표(경제전망)가 함께 나오는 회의다.",
+   "2025-01~2026-10 결정일 15번 S&P 500 당일: 상승 4 · 하락 10, 평균 −0.19%, 중앙값 −0.04%, 범위 +1.08%~−1.52%. 점도표가 나온 7번의 평균 변동폭은 0.70%.",
+   "5거래일 뒤는 평균 +0.62%, 15번 중 7번 상승. 결정일 하루의 방향이 그 주의 방향을 정하지 않았다."
+  ],
+  "en": [
+   "Decision on Dec 9 at 14:00 ET (Dec 10, 04:00 KST). It is a meeting with a Summary of Economic Projections, the dot plot.",
+   "15 decision days, Jan 2025 to Oct 2026, S&P 500 day-of: 4 up, 10 down, average −0.19%, median −0.04%, range +1.08% to −1.52%. On the 7 dot-plot days the average move was 0.70%.",
+   "Five trading days later: average +0.62%, higher 7 times out of 15. The decision day's direction did not set the week's."
+  ],
+  "es": [
+   "Decisión el 9 de dic. a las 14:00 ET (10 de dic., 04:00 KST). Es una reunión con proyecciones económicas, el gráfico de puntos.",
+   "15 días de decisión, ene. 2025 a oct. 2026, S&P 500 ese día: 4 al alza, 10 a la baja, promedio −0,19%, mediana −0,04%, rango +1,08% a −1,52%. En los 7 días con gráfico de puntos el movimiento medio fue 0,70%.",
+   "Cinco días hábiles después: promedio +0,62%, al alza 7 de 15 veces. La dirección del día de la decisión no marcó la de la semana."
+  ],
+  "ja": [
+   "12/9 14:00 ET(日本時間12/10 04:00)に決定。経済見通し(ドットチャート)が出る会合だ。",
+   "2025年1月〜2026年10月の決定日15回、S&P500当日:上昇4・下落10、平均−0.19%、中央値−0.04%、範囲+1.08%〜−1.52%。ドットチャートが出た7回の平均値幅は0.70%。",
+   "5営業日後は平均+0.62%、15回中7回上昇。決定日1日の方向がその週の方向を決めたわけではない。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "선례 카드",
+   "FOMC",
+   "S&P 500",
+   "연준"
+  ],
+  "en": [
+   "Precedent card",
+   "FOMC",
+   "S&P 500",
+   "Fed"
+  ],
+  "es": [
+   "Precedentes",
+   "FOMC",
+   "S&P 500",
+   "Fed"
+  ],
+  "ja": [
+   "先例カード",
+   "FOMC",
+   "S&P500",
+   "FRB"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-10",
+   "text": {
+    "ko": "FOMC 12월 결정(04:00 KST) — 결과로 표의 16번째 행을 채운다",
+    "en": "December FOMC decision (04:00 KST): the result fills row 16 of the table",
+    "es": "Decisión de la FOMC de diciembre (04:00 KST): el resultado llena la fila 16",
+    "ja": "12月FOMC決定(日本時間04:00) — 結果で表の16行目を埋める"
+   }
+  }
+ ],
+ "cards": {
+  "ko": {
+   "label": "카드뉴스 · 선례 카드 #2",
+   "files": [
+    [
+     "card-01.webp",
+     "card-01.webp",
+     "FOMC 결정일, S&P 500은 얼마나 움직였나 — 지난 15번 1/3"
+    ],
+    [
+     "card-02.webp",
+     "card-02.webp",
+     "FOMC 결정일, S&P 500은 얼마나 움직였나 — 지난 15번 2/3"
+    ],
+    [
+     "card-03.webp",
+     "card-03.webp",
+     "FOMC 결정일, S&P 500은 얼마나 움직였나 — 지난 15번 3/3"
+    ]
+   ]
+  },
+  "en": {
+   "label": "Cards · PRECEDENT CARD #2",
+   "files": [
+    [
+     "card-01.en.webp",
+     "card-01.en.webp",
+     "FOMC decision days: how much the S&P 500 moved the last 15 times 1/3"
+    ],
+    [
+     "card-02.en.webp",
+     "card-02.en.webp",
+     "FOMC decision days: how much the S&P 500 moved the last 15 times 2/3"
+    ],
+    [
+     "card-03.en.webp",
+     "card-03.en.webp",
+     "FOMC decision days: how much the S&P 500 moved the last 15 times 3/3"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Tarjetas · TARJETA DE PRECEDENTES #2",
+   "files": [
+    [
+     "card-01.es.webp",
+     "card-01.es.webp",
+     "Días de decisión de la FOMC: cuánto se movió el S&P 500 las últimas 15 veces 1/3"
+    ],
+    [
+     "card-02.es.webp",
+     "card-02.es.webp",
+     "Días de decisión de la FOMC: cuánto se movió el S&P 500 las últimas 15 veces 2/3"
+    ],
+    [
+     "card-03.es.webp",
+     "card-03.es.webp",
+     "Días de decisión de la FOMC: cuánto se movió el S&P 500 las últimas 15 veces 3/3"
+    ]
+   ]
+  },
+  "ja": {
+   "label": "カードニュース · 先例カード #2",
+   "files": [
+    [
+     "card-01.ja.webp",
+     "card-01.ja.webp",
+     "FOMC決定日、S&P500はどれだけ動いたか — 過去15回 1/3"
+    ],
+    [
+     "card-02.ja.webp",
+     "card-02.ja.webp",
+     "FOMC決定日、S&P500はどれだけ動いたか — 過去15回 2/3"
+    ],
+    [
+     "card-03.ja.webp",
+     "card-03.ja.webp",
+     "FOMC決定日、S&P500はどれだけ動いたか — 過去15回 3/3"
+    ]
+   ]
+  }
+ }
+}
