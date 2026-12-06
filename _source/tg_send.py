@@ -1,7 +1,9 @@
 """Send a report to the StayhungryASI.HUB Telegram channel (bot: HUB_shafer_bot).
 
 Reusable by any workflow: give it a file (or --text) in Telegram HTML; a line with only '@@@' splits cards.
-Allowed tags: <b> <i> <u> <s> <code> <pre> <a href="https://...">. Escape other < > & as &lt; &gt; &amp;.
+Allowed tags: <b> <i> <u> <s> <code> <pre> <tg-spoiler> <blockquote> <blockquote expandable> <a href="https://...">.
+Escape other < > & as &lt; &gt; &amp;. <blockquote expandable> shows 3 lines and folds the rest (tap to open).
+Link buttons: a line made only of [[label|https://...]] items becomes one row of buttons under that card.
 
 Env:
   TELEGRAM_BOT_TOKEN  required, never printed
@@ -24,7 +26,10 @@ import urllib.request
 LIMIT = 3900
 # Telegram Web showed #-4341599170: Bot API id is -100<id> for a channel/supergroup, -<id> for a basic group.
 CANDIDATES = ["-1004341599170", "-4341599170"]
-ALLOWED = re.compile(r"</?(b|i|u|s|code|pre)>|<a href=\"https?://[^\"<>]+\">|</a>")
+TAGS = "b|i|u|s|code|pre|tg-spoiler|blockquote"
+ALLOWED = re.compile(rf"</?({TAGS})>|<blockquote expandable>|<a href=\"https?://[^\"<>]+\">|</a>")
+BUTTON = re.compile(r"\[\[([^\[\]|]+)\|(https?://[^\s\]]+)\]\]")
+BUTTON_LINE = re.compile(r"^\s*(\[\[[^\[\]|]+\|https?://[^\s\]]+\]\]\s*)+$")
 TOKEN_RE = re.compile(r"bot[0-9]+:[A-Za-z0-9_-]+")
 
 
@@ -62,12 +67,27 @@ def check(card):
     if "<" in rest or ">" in rest:
         return "tag not allowed, or unescaped < >"
     stack = []
-    for m in re.finditer(r"<(/?)(b|i|u|s|code|pre|a)\b[^>]*>", card):
+    for m in re.finditer(rf"<(/?)({TAGS}|a)(?=[\s>])[^>]*>", card):
         if not m.group(1):
             stack.append(m.group(2))
         elif not stack or stack.pop() != m.group(2):
             return "tags do not pair up"
     return "tag left open" if stack else None
+
+
+def split_buttons(card):
+    """Pull [[label|url]] lines out of a card -> (text, inline_keyboard rows)."""
+    rows, keep = [], []
+    for line in card.splitlines():
+        if BUTTON_LINE.match(line):
+            rows.append([{"text": t.strip(), "url": u} for t, u in BUTTON.findall(line)])
+        else:
+            keep.append(line)
+    return "\n".join(keep).strip(), rows
+
+
+def plain(card):
+    return re.sub(r"<[^>]+>", "", card).replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
 
 
 def resolve_chat(token):
@@ -100,30 +120,35 @@ def main():
         return
 
     text = a.text if a.text is not None else open(a.file or "report.md", encoding="utf-8").read()
-    cs = cards(text)
+    split = [split_buttons(c) for c in cards(text)]
+    cs, kbs = [c for c, _ in split], [k for _, k in split]
     if not cs:
         sys.exit("report is empty")
     bad = [(i + 1, e) for i, c in enumerate(cs) if (e := check(c))]
-    print(f"cards {len(cs)} · chars {[len(c) for c in cs]} · format errors {bad or 'none'}")
+    print(f"cards {len(cs)} · chars {[len(c) for c in cs]} · buttons {[sum(map(len, k)) for k in kbs]} · format errors {bad or 'none'}")
     if dry:
         sys.exit(1 if bad else 0)
     if not token:
         sys.exit("TELEGRAM_BOT_TOKEN is not set")
     chat = resolve_chat(token)
     fails = 0
-    for i, c in enumerate(cs, 1):
-        data = dict(chat_id=chat, text=c, disable_web_page_preview="true")
+    for i, (c, kb) in enumerate(zip(cs, kbs), 1):
+        data = dict(chat_id=chat, text=c, link_preview_options=json.dumps({"is_disabled": True}))
+        if kb:
+            data["reply_markup"] = json.dumps({"inline_keyboard": kb})
         if not check(c):
             data["parse_mode"] = "HTML"
         else:
-            data["text"] = re.sub(r"<[^>]+>", "", c)
+            data["text"] = plain(c)
         r = api(token, "sendMessage", data)
+        how = "" if "parse_mode" in data else " (plain text: format errors)"
         if not r.get("ok") and "parse_mode" in data:   # rejected markup: send plain text once
+            how = f" (plain text: Telegram rejected the markup: {r.get('description')})"
             data.pop("parse_mode")
-            data["text"] = re.sub(r"<[^>]+>", "", c)
+            data["text"] = plain(c)
             r = api(token, "sendMessage", data)
         ok = r.get("ok")
-        print(f"card {i}: {'sent, message_id ' + str(r['result']['message_id']) if ok else 'FAILED ' + TOKEN_RE.sub('bot***', str(r.get('description')))}")
+        print(f"card {i}: {'sent, message_id ' + str(r['result']['message_id']) + how if ok else 'FAILED ' + TOKEN_RE.sub('bot***', str(r.get('description')))}")
         fails += 0 if ok else 1
         time.sleep(1.2)
     sys.exit(1 if fails else 0)
