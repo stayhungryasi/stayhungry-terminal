@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-06",
-      "commit": "HEAD",
+      "commit": "bcaa829",
       "message": "SpaceX lock-up radar: new table of how SPCX traded on every past unlock day (same-day and five-session change vs the prior close), split into earnings-linked and date-based unlocks, with the next unlock on top and an up/down/average summary. Computed from the bot's daily closes, so it grows by itself after each unlock; also in the developer view (Esc). Past record only"
     },
     {
