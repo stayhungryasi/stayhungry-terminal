@@ -1,0 +1,401 @@
+{
+ "no": 1,
+ "events": [
+  "spcx-lock180"
+ ],
+ "event_date": "2026-12-09",
+ "date": "2026-12-06",
+ "asof": "2026-12-04 종가",
+ "category": "sector",
+ "kind": {
+  "ko": "락업 해제",
+  "en": "Lock-up expiry",
+  "es": "Fin del lock-up",
+  "ja": "ロックアップ解除"
+ },
+ "title": {
+  "ko": "스페이스X 락업 해제일, 주가는 어땠나 — 지난 8번",
+  "en": "SpaceX lock-up days: what the stock did the last 8 times",
+  "es": "Días de lock-up de SpaceX: qué hizo la acción las últimas 8 veces",
+  "ja": "スペースXのロックアップ解除日、株価はどう動いたか — 過去8回"
+ },
+ "dek": {
+  "ko": "12/9 최대 7.98억 주가 풀리기 전에, 지난 8번의 해제일 당일·5일 뒤 등락과 반대 사례를 한 장에 모았다.",
+  "en": "Before up to 797.6M shares unlock on Dec 9: the day-of and five-day moves of the last 8 unlocks, plus the cases that went the other way.",
+  "es": "Antes de que se liberen hasta 797,6 M de acciones el 9 de dic.: el movimiento del día y a cinco días de las últimas 8 liberaciones, y los casos contrarios.",
+  "ja": "12/9に最大7.98億株が解除される前に、過去8回の解除日の当日・5日後の騰落と逆の事例を1枚にまとめた。"
+ },
+ "verdict": {
+  "ko": "물량 크기만으로 당일 방향은 정해지지 않았다. 8번 중 5번 내렸지만(평균 −1.23%) 폭은 +6.14%~−9.14%로 평균보다 훨씬 넓었다.",
+  "en": "Size alone did not set the day's direction. The stock fell 5 times out of 8 (average −1.23%), but moves ranged from +6.14% to −9.14%, far wider than the average.",
+  "es": "El tamaño por sí solo no marcó la dirección del día. Cayó 5 de 8 veces (promedio −1,23%), pero el rango fue de +6,14% a −9,14%, mucho más amplio que el promedio.",
+  "ja": "解除株数の大きさだけでは当日の方向は決まらなかった。8回中5回下落(平均−1.23%)したが、値幅は+6.14%〜−9.14%と平均よりはるかに広かった。"
+ },
+ "key": {
+  "value": "5/8",
+  "label": {
+   "ko": "지난 8번 해제일 중 당일 하락한 횟수 (평균 −1.23%)",
+   "en": "Unlock days that closed lower, out of the last 8 (average −1.23%)",
+   "es": "Días de liberación que cerraron a la baja, de las últimas 8 (promedio −1,23%)",
+   "ja": "過去8回の解除日のうち当日下落した回数(平均−1.23%)"
+  }
+ },
+ "points": {
+  "ko": [
+   "12/9 해제: 최대 7.976억 주, 지금 거래 가능한 물량 대비 +17.6%, 12/4 종가($132.01) 기준 약 $1,053억. 팔 수 있게 되는 최대치이지 실제 매도량이 아니다.",
+   "지난 8번 당일: 상승 3 · 하락 5, 평균 −1.23%, 중앙값 −0.31%. 실적과 겹치지 않은 날짜형 5번만 보면 4번 하락, 평균 −1.46%.",
+   "미국 IPO 락업 1,948건 연구는 만료 전후 3일 비정상수익률 −1.5%와 거래량의 영구적인 40% 증가를 보고했다(Field & Hanka, 2001)."
+  ],
+  "en": [
+   "Dec 9 unlock: up to 797.6M shares, +17.6% versus shares tradable now, about $105.3B at the Dec 4 close ($132.01). That is the most that can be sold, not what will be sold.",
+   "Last 8 unlock days: 3 up, 5 down, average −1.23%, median −0.31%. The 5 date-based unlocks that did not coincide with earnings: 4 down, average −1.46%.",
+   "A study of 1,948 US IPO lock-ups found a −1.5% abnormal return over the three days around expiry and a permanent 40% rise in volume (Field & Hanka, 2001)."
+  ],
+  "es": [
+   "Liberación del 9 de dic.: hasta 797,6 M de acciones, +17,6% frente a las negociables hoy, unos US$105,3 mil M al cierre del 4 de dic. (US$132,01). Es lo máximo que puede venderse, no lo que se venderá.",
+   "Últimos 8 días de liberación: 3 al alza, 5 a la baja, promedio −1,23%, mediana −0,31%. Las 5 liberaciones por fecha sin resultados ese día: 4 a la baja, promedio −1,46%.",
+   "Un estudio de 1.948 lock-ups de OPI en EE. UU. halló un rendimiento anormal de −1,5% en los tres días alrededor del vencimiento y un alza permanente de 40% en el volumen (Field & Hanka, 2001)."
+  ],
+  "ja": [
+   "12/9の解除:最大7.976億株、現在の売買可能株数比+17.6%、12/4終値($132.01)で約$1,053億。売れるようになる上限であって、実際の売却量ではない。",
+   "過去8回の当日:上昇3・下落5、平均−1.23%、中央値−0.31%。決算と重ならない日付型5回に限ると4回下落、平均−1.46%。",
+   "米国IPOのロックアップ1,948件の研究は、満了前後3日の異常リターン−1.5%と出来高の恒久的な40%増加を報告した(Field & Hanka, 2001)。"
+  ]
+ },
+ "table": {
+  "title": {
+   "ko": "지난 8번의 해제일 (전 거래일 종가 대비)",
+   "en": "The last 8 unlock days (vs the prior close)",
+   "es": "Los últimos 8 días de liberación (vs el cierre previo)",
+   "ja": "過去8回の解除日(前営業日終値比)"
+  },
+  "cols": {
+   "ko": [
+    "해제일",
+    "구분",
+    "물량",
+    "유통 대비",
+    "당일",
+    "5일 뒤"
+   ],
+   "en": [
+    "Day",
+    "Type",
+    "Shares",
+    "vs float",
+    "Day-of",
+    "+5 days"
+   ],
+   "es": [
+    "Día",
+    "Tipo",
+    "Acciones",
+    "vs flotante",
+    "Ese día",
+    "+5 días"
+   ],
+   "ja": [
+    "解除日",
+    "区分",
+    "株数",
+    "流通比",
+    "当日",
+    "5日後"
+   ]
+  },
+  "rows": [
+   [
+    "08-06",
+    {
+     "ko": "2Q 실적 연동",
+     "en": "Q2 earnings-linked",
+     "es": "Ligado al 2T",
+     "ja": "2Q決算連動"
+    },
+    {
+     "ko": "9.12억 주",
+     "en": "911.5M",
+     "es": "911,5 M",
+     "ja": "9.12億株"
+    },
+    "+20.1%",
+    {
+     "p": 6.14
+    },
+    {
+     "p": 30.5
+    }
+   ],
+   [
+    "08-20",
+    {
+     "ko": "70일차",
+     "en": "Day 70",
+     "es": "Día 70",
+     "ja": "70日目"
+    },
+    {
+     "ko": "3.19억 주",
+     "en": "319.0M",
+     "es": "319,0 M",
+     "ja": "3.19億株"
+    },
+    "+7.0%",
+    {
+     "p": -4.05
+    },
+    {
+     "p": 0.87
+    }
+   ],
+   [
+    "09-09",
+    {
+     "ko": "90일차",
+     "en": "Day 90",
+     "es": "Día 90",
+     "ja": "90日目"
+    },
+    {
+     "ko": "3.19억 주",
+     "en": "319.0M",
+     "es": "319,0 M",
+     "ja": "3.19億株"
+    },
+    "+7.0%",
+    {
+     "p": -3.86
+    },
+    {
+     "p": -1.69
+    }
+   ],
+   [
+    "09-10",
+    {
+     "ko": "계열사 이연분",
+     "en": "Affiliate deferred",
+     "es": "Afiliadas diferidas",
+     "ja": "関係会社の繰延分"
+    },
+    {
+     "ko": "0.46억 주",
+     "en": "45.7M",
+     "es": "45,7 M",
+     "ja": "0.46億株"
+    },
+    "+1.0%",
+    {
+     "p": 0.43
+    },
+    {
+     "p": 4.92
+    }
+   ],
+   [
+    "09-24",
+    {
+     "ko": "105일차",
+     "en": "Day 105",
+     "es": "Día 105",
+     "ja": "105日目"
+    },
+    {
+     "ko": "3.28억 주",
+     "en": "328.4M",
+     "es": "328,4 M",
+     "ja": "3.28億株"
+    },
+    "+7.3%",
+    {
+     "p": -0.22
+    },
+    {
+     "p": -0.2
+    }
+   ],
+   [
+    "10-09",
+    {
+     "ko": "120일차",
+     "en": "Day 120",
+     "es": "Día 120",
+     "ja": "120日目"
+    },
+    {
+     "ko": "3.28억 주",
+     "en": "328.4M",
+     "es": "328,4 M",
+     "ja": "3.28億株"
+    },
+    "+7.3%",
+    {
+     "p": 1.25
+    },
+    {
+     "p": -9.06
+    }
+   ],
+   [
+    "10-22",
+    {
+     "ko": "3Q 실적 연동",
+     "en": "Q3 earnings-linked",
+     "es": "Ligado al 3T",
+     "ja": "3Q決算連動"
+    },
+    {
+     "ko": "13.10억 주",
+     "en": "1,310.0M",
+     "es": "1.310,0 M",
+     "ja": "13.10億株"
+    },
+    "+28.9%",
+    {
+     "p": -9.14
+    },
+    {
+     "p": -9.68
+    }
+   ],
+   [
+    "10-26",
+    {
+     "ko": "135일차",
+     "en": "Day 135",
+     "es": "Día 135",
+     "ja": "135日目"
+    },
+    {
+     "ko": "3.28억 주",
+     "en": "328.4M",
+     "es": "328,4 M",
+     "ja": "3.28億株"
+    },
+    "+7.3%",
+    {
+     "p": -0.4
+    },
+    {
+     "p": -7.54
+    }
+   ]
+  ],
+  "next": [
+   "12-09",
+   {
+    "ko": "180일 잔여",
+    "en": "Day 180 rest",
+    "es": "Resto día 180",
+    "ja": "180日の残り"
+   },
+   {
+    "ko": "7.98억 주",
+    "en": "797.6M",
+    "es": "797,6 M",
+    "ja": "7.98億株"
+   },
+   "+17.6%",
+   "D-3",
+   "—"
+  ],
+  "summary": {
+   "ko": "상승 3 · 하락 5 · 당일 평균 −1.23% · 5일 뒤 평균 +1.02%",
+   "en": "3 up · 5 down · day-of average −1.23% · five-day average +1.02%",
+   "es": "3 al alza · 5 a la baja · promedio del día −1,23% · promedio a 5 días +1,02%",
+   "ja": "上昇3・下落5・当日平均−1.23%・5日後平均+1.02%"
+  }
+ },
+ "counter": {
+  "ko": [
+   "8/6 2Q 실적 연동 해제: 9.12억 주로 큰 물량이었지만 당일 +6.14%, 5일 뒤 +30.5%. 실적 발표 직후라 물량보다 실적에 반응했을 가능성이 크다.",
+   "페이스북 2012-11-14: 약 8억 주가 풀린 날 장중 +12% (CNN Money). 사상 최대 규모 해제일에 오히려 올랐다."
+  ],
+  "en": [
+   "Aug 6, Q2 earnings-linked unlock: 911.5M shares, yet +6.14% on the day and +30.5% five days later. It came right after earnings, so the stock likely traded on results, not supply.",
+   "Facebook, 2012-11-14: about 800M shares unlocked and the stock rose as much as 12% intraday (CNN Money), on what was then a record unlock."
+  ],
+  "es": [
+   "6 de ago., liberación ligada al 2T: 911,5 M de acciones, pero +6,14% ese día y +30,5% cinco días después. Llegó justo tras los resultados: es probable que la acción reaccionara a ellos y no a la oferta.",
+   "Facebook, 14-11-2012: se liberaron unos 800 M de acciones y la acción llegó a subir 12% en la sesión (CNN Money), en la mayor liberación hasta entonces."
+  ],
+  "ja": [
+   "8/6の2Q決算連動解除:9.12億株と大きかったが、当日+6.14%、5日後+30.5%。決算発表直後で、株数より決算に反応した可能性が高い。",
+   "フェイスブック 2012-11-14:約8億株が解除された日に一時+12%(CNN Money)。過去最大級の解除日にむしろ上昇した。"
+  ]
+ },
+ "limit": {
+  "ko": "표본 8개, 시장 전체 등락을 빼지 않은 단순 종가 등락률이다. 12/9 주에는 FOMC·CPI가 겹쳐 락업 효과만 떼어 보기 어렵다.",
+  "en": "Only 8 cases, simple close-to-close moves with no market adjustment. FOMC and CPI land in the same week as Dec 9, so the lock-up effect will be hard to isolate.",
+  "es": "Solo 8 casos, variaciones simples de cierre a cierre sin ajustar por el mercado. La FOMC y el IPC caen en la misma semana del 9 de dic., así que será difícil aislar el efecto del lock-up.",
+  "ja": "標本は8件、市場全体の騰落を差し引かない単純な終値騰落率。12/9の週はFOMC・CPIと重なり、ロックアップの効果だけを切り分けるのは難しい。"
+ },
+ "notes": {
+  "ko": [
+   "물량이 가장 컸던 두 번(8/6, 10/22)은 방향이 정반대였다. 둘 다 실적 발표 직후였다.",
+   "'5일 뒤'는 10월의 세 번(10/9, 10/22, 10/26)이 서로 겹쳐 독립된 표본이 아니다.",
+   "해제 물량·날짜는 스페이스X 최종 투자설명서(Form 424(b)(4), 2026-06-11)를 원자료로 쓰는 허브 락업 레이더 피드에서, 등락률은 같은 피드의 일별 종가로 직접 계산했다. 가장 큰 물량(366일 락업, 64억 주)은 2027-06-14로 남아 있어 12/9가 마지막 해제는 아니다."
+  ],
+  "en": [
+   "The two largest unlocks (Aug 6, Oct 22) went in opposite directions. Both came right after earnings.",
+   "The five-day figures for the three October unlocks (Oct 9, 22, 26) overlap, so they are not independent samples.",
+   "Unlock sizes and dates come from the hub's lock-up radar feed, built from SpaceX's final prospectus (Form 424(b)(4), 2026-06-11); moves are computed from that feed's daily closes. The largest block (the 366-day lock-up, 6.4B shares) stays locked until 2027-06-14, so Dec 9 is not the last unlock."
+  ],
+  "es": [
+   "Las dos liberaciones más grandes (6 de ago., 22 de oct.) fueron en direcciones opuestas. Ambas llegaron justo después de los resultados.",
+   "Las cifras a cinco días de las tres liberaciones de octubre (9, 22 y 26) se superponen, así que no son muestras independientes.",
+   "Los tamaños y fechas vienen del radar de lock-up del hub, basado en el prospecto final de SpaceX (Form 424(b)(4), 11-06-2026); las variaciones se calculan con los cierres diarios del mismo feed. El bloque mayor (lock-up de 366 días, 6.400 M de acciones) sigue bloqueado hasta el 14-06-2027: el 9 de dic. no es la última liberación."
+  ],
+  "ja": [
+   "株数が最も大きかった2回(8/6、10/22)は方向が正反対だった。どちらも決算発表の直後だった。",
+   "10月の3回(10/9、10/22、10/26)の「5日後」は期間が重なっており、独立した標本ではない。",
+   "解除株数・日付は、スペースXの最終目論見書(Form 424(b)(4)、2026-06-11)を原資料とするハブのロックアップ・レーダーのフィードから、騰落率は同じフィードの日次終値から直接計算した。最大の塊(366日ロックアップ、64億株)は2027-06-14まで残るため、12/9が最後の解除ではない。"
+  ]
+ },
+ "sources": [
+  {
+   "t": "Stayhungry.ASI lock-up radar feed (SpaceX Form 424(b)(4), 2026-06-11; closes to 2026-12-04)",
+   "u": "https://stayhungryasi.com/data/spcx-lock.json"
+  },
+  {
+   "t": "Field & Hanka (2001), \"The Expiration of IPO Share Lockups\", Journal of Finance 56(2)",
+   "u": "https://ideas.repec.org/a/bla/jfinan/v56y2001i2p471-500.html"
+  },
+  {
+   "t": "CNN Money, \"Facebook jumps 12%\" (2012-11-14)",
+   "u": "https://money.cnn.com/2012/11/14/technology/social/facebook-lockup-stock"
+  }
+ ],
+ "tickers": [
+  "SpaceX"
+ ],
+ "tags": {
+  "ko": [
+   "스페이스X",
+   "락업"
+  ],
+  "en": [
+   "SpaceX",
+   "Lock-up"
+  ],
+  "es": [
+   "SpaceX",
+   "Lock-up"
+  ],
+  "ja": [
+   "スペースX",
+   "ロックアップ"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-09",
+   "text": {
+    "ko": "스페이스X 180일 락업 잔여분 해제 첫 거래일 — 결과로 표의 9번째 행을 채운다",
+    "en": "First trading day after SpaceX's day-180 unlock: the result fills row 9 of the table",
+    "es": "Primer día hábil tras la liberación del día 180 de SpaceX: el resultado llena la fila 9",
+    "ja": "スペースX180日ロックアップ残り解除の初日 — 結果で表の9行目を埋める"
+   }
+  }
+ ]
+}
