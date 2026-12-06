@@ -9,57 +9,6 @@ X-WR-CALDESC:日程情報であり、投資助言ではありません。 stayhu
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sc26@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261121
-SUMMARY:SC26 スーパーコンピューティング会議(シカゴ)
-DESCRIPTION:米国現地日付\nhttps://sc26.supercomputing.org/\n日程情
- 報であり、投資助言ではありません。\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://sc26.supercomputing.org/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ignite@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261121
-SUMMARY:マイクロソフト Ignite
-DESCRIPTION:米国現地日付\nhttps://moscone.com/events/microsoft-ignite
- -2026\n日程情報であり、投資助言ではありません。\nstayh
- ungryasi.com
-CATEGORIES:AI·산업
-URL:https://moscone.com/events/microsoft-ignite-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-opex-nov@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:米国 月次オプション満期
-DESCRIPTION:米国現地日付\nhttps://www.nyse.com/trade/hours-calendars\
- n日程情報であり、投資助言ではありません。\nstayhungrya
- si.com
-CATEGORIES:시장
-URL:https://www.nyse.com/trade/hours-calendars
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bmnr-fy@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART:20261120T120000Z
-DTEND:20261120T123000Z
-SUMMARY:ビットマイン FY26通期決算・10-K (推定)
-DESCRIPTION:米国 11/20(金) 寄り付き前\n≈ 21:00 KST\nhttps://www.i
- nvesting.com/equities/bitmine-immersion-tech-earnings\n日程情報であ
- り、投資助言ではありません。\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://www.investing.com/equities/bitmine-immersion-tech-earnings
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dell-q@stayhungryasi.com
 DTSTAMP:20261204T000000Z
 DTSTART:20261124T210500Z
@@ -223,14 +172,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spcx-lock180@stayhungryasi.com
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:スペースX 180日ロックアップ 全面解除(約) (推定)
-DESCRIPTION:米国現地日付\nhttps://spcx.capital/spacex-stock-lockup-da
- tes\n日程情報であり、投資助言ではありません。\nstayhun
- gryasi.com
+DTSTART:20261209T143000Z
+DTEND:20261209T150000Z
+SUMMARY:スペースX 180日ロックアップ満了 残り株式の解除(
+ 最大8.0億株)
+DESCRIPTION:米国 12/9(水) 寄り付きから取引可能(契約上 12/8 
+ 火 引け後に満了)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-edg
+ ar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=
+ 40\n日程情報であり、投資助言ではありません。\nstayhung
+ ryasi.com
 CATEGORIES:우주
-URL:https://spcx.capital/spacex-stock-lockup-dates
+URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
+ 12&type=424B4&dateb=&owner=include&count=40
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

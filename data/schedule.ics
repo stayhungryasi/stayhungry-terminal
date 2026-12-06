@@ -9,58 +9,6 @@ X-WR-CALDESC:한국시간 기준 일정 정보이며 투자 권유가 아닙니�
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sc26@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261121
-SUMMARY:SC26 슈퍼컴퓨팅 컨퍼런스(시카고)
-DESCRIPTION:미국 현지 날짜\nhttps://sc26.supercomputing.org/\n한국
- 시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhung
- ryasi.com
-CATEGORIES:AI·산업
-URL:https://sc26.supercomputing.org/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ignite@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261121
-SUMMARY:마이크로소프트 Ignite
-DESCRIPTION:미국 현지 날짜\nhttps://moscone.com/events/microsoft-igni
- te-2026\n한국시간 기준 일정 정보이며 투자 권유가 아닙
- 니다.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://moscone.com/events/microsoft-ignite-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-opex-nov@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:미국 월간 옵션 만기
-DESCRIPTION:미국 현지 날짜\nhttps://www.nyse.com/trade/hours-calendar
- s\n한국시간 기준 일정 정보이며 투자 권유가 아닙니다.\
- nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.nyse.com/trade/hours-calendars
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bmnr-fy@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART:20261120T120000Z
-DTEND:20261120T123000Z
-SUMMARY:비트마인 FY26 연간 실적·10-K (추정)
-DESCRIPTION:미국 11/20(금) 장 시작 전\n≈ 21:00 KST\nhttps://www.in
- vesting.com/equities/bitmine-immersion-tech-earnings\n한국시간 기준 
- 일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://www.investing.com/equities/bitmine-immersion-tech-earnings
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dell-q@stayhungryasi.com
 DTSTAMP:20261204T000000Z
 DTSTART:20261124T210500Z
@@ -224,14 +172,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spcx-lock180@stayhungryasi.com
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:스페이스X 180일 락업 전면 해제(약) (추정)
-DESCRIPTION:미국 현지 날짜\nhttps://spcx.capital/spacex-stock-lockup-
- dates\n한국시간 기준 일정 정보이며 투자 권유가 아닙니
- 다.\nstayhungryasi.com
+DTSTART:20261209T143000Z
+DTEND:20261209T150000Z
+SUMMARY:스페이스X 180일 락업 만료 잔여 물량 해제
+DESCRIPTION:미국 12/9(수) 개장부터 거래 가능(계약상 12/8 화 
+ 장 마감 후 만료)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-edga
+ r?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=4
+ 0\n한국시간 기준 일정 정보이며 투자 권유가 아닙니다.\
+ nstayhungryasi.com
 CATEGORIES:우주
-URL:https://spcx.capital/spacex-stock-lockup-dates
+URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
+ 12&type=424B4&dateb=&owner=include&count=40
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

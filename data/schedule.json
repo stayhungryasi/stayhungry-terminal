@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-04 09:22",
+ "generated_kst": "2026-12-06 18:04",
  "data_updated": "2026-12-04",
  "last_sent_kst": "2026-12-04 09:22",
  "next_send": "2026-12-08",
@@ -12,189 +12,33 @@
  },
  "rules": "Same public list as the Telegram briefing. Korean companies: KRX top 20 by market cap only. All times KST; status confirmed = official, estimated = custom or third party, report = press report.",
  "kr_top": {
-  "as_of": "2026-10-08",
-  "basis": "KRX 보통주 시가총액(우선주 제외), 전 영업일 종가. 매월 첫 화·금 갱신",
+  "as_of": "2026-12-04",
+  "basis": "KRX 보통주 시가총액(우선주 제외), 전 영업일 종가. 매월 첫 화·금 자동 갱신",
   "names": [
    "삼성전자",
    "SK하이닉스",
    "SK스퀘어",
    "삼성전기",
    "LG에너지솔루션",
-   "현대차",
-   "KB금융",
    "삼성바이오로직스",
+   "현대차",
    "삼성생명",
+   "KB금융",
+   "셀트리온",
    "삼성물산",
-   "두산에너빌리티",
+   "SK",
    "신한지주",
+   "기아",
    "한화에어로스페이스",
    "삼성SDI",
-   "셀트리온",
-   "기아",
-   "HD현대중공업",
-   "SK",
    "하나금융지주",
-   "LG전자"
+   "두산에너빌리티",
+   "현대모비스",
+   "HD현대중공업"
   ]
  },
- "count": 55,
+ "count": 51,
  "events": [
-  {
-   "id": "sc26",
-   "date": "2026-11-15",
-   "time": null,
-   "approx": false,
-   "end": "2026-11-20",
-   "local": "미국 현지 날짜",
-   "title": "SC26 슈퍼컴퓨팅 컨퍼런스(시카고)",
-   "point": "",
-   "cat": "AI·산업",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://sc26.supercomputing.org/",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "SC26 Supercomputing Conference (Chicago)",
-     "p": "",
-     "l": "US local date",
-     "c": ""
-    },
-    "es": {
-     "t": "Conferencia de Supercómputo SC26 (Chicago)",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": ""
-    },
-    "ja": {
-     "t": "SC26 スーパーコンピューティング会議(シカゴ)",
-     "p": "",
-     "l": "米国現地日付",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "ignite",
-   "date": "2026-11-17",
-   "time": null,
-   "approx": false,
-   "end": "2026-11-20",
-   "local": "미국 현지 날짜",
-   "title": "마이크로소프트 Ignite",
-   "point": "",
-   "cat": "AI·산업",
-   "tickers": [
-    "MSFT"
-   ],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://moscone.com/events/microsoft-ignite-2026",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "Microsoft Ignite",
-     "p": "",
-     "l": "US local date",
-     "c": ""
-    },
-    "es": {
-     "t": "Microsoft Ignite",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": ""
-    },
-    "ja": {
-     "t": "マイクロソフト Ignite",
-     "p": "",
-     "l": "米国現地日付",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "us-opex-nov",
-   "date": "2026-11-20",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "미국 월간 옵션 만기",
-   "point": "",
-   "cat": "시장",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.nyse.com/trade/hours-calendars",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "US monthly options expiration",
-     "p": "",
-     "l": "US local date",
-     "c": ""
-    },
-    "es": {
-     "t": "Vencimiento mensual de opciones en EE. UU.",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": ""
-    },
-    "ja": {
-     "t": "米国 月次オプション満期",
-     "p": "",
-     "l": "米国現地日付",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "bmnr-fy",
-   "date": "2026-11-20",
-   "time": "21:00",
-   "approx": true,
-   "end": null,
-   "local": "미국 11/20(금) 장 시작 전",
-   "title": "비트마인 FY26 연간 실적·10-K",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "BMNR"
-   ],
-   "imp": 2,
-   "status": "estimated",
-   "country": "us",
-   "source": "https://www.investing.com/equities/bitmine-immersion-tech-earnings",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "BitMine FY26 annual results & 10-K",
-     "p": "",
-     "l": "US Nov 20 (Fri), before the open",
-     "c": ""
-    },
-    "es": {
-     "t": "Resultados anuales FY26 y 10-K de BitMine",
-     "p": "",
-     "l": "EE. UU., 20 nov (vie), antes de la apertura",
-     "c": ""
-    },
-    "ja": {
-     "t": "ビットマイン FY26通期決算・10-K",
-     "p": "",
-     "l": "米国 11/20(金) 寄り付き前",
-     "c": ""
-    }
-   }
-  },
   {
    "id": "dell-q",
    "date": "2026-11-25",
@@ -666,40 +510,40 @@
   {
    "id": "spcx-lock180",
    "date": "2026-12-09",
-   "time": null,
+   "time": "23:30",
    "approx": false,
    "end": null,
-   "local": "미국 현지 날짜",
-   "title": "스페이스X 180일 락업 전면 해제(약)",
+   "local": "미국 12/9(수) 개장부터 거래 가능(계약상 12/8 화 장 마감 후 만료)",
+   "title": "스페이스X 180일 락업 만료 잔여 물량 해제",
    "point": "",
    "cat": "우주",
    "tickers": [
     "SPCX"
    ],
    "imp": 2,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "us",
-   "source": "https://spcx.capital/spacex-stock-lockup-dates",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=40",
+   "updated": "2026-12-06",
+   "change": "투자설명서(424B4) 기준 확정: 12/9 미국장 개장부터, 최대 7.98억주 (기존 추정)",
    "i18n": {
     "en": {
-     "t": "SpaceX 180-day lock-up full expiry (approx.)",
+     "t": "SpaceX 180-day lock-up expiry, remaining shares (up to 798M)",
      "p": "",
-     "l": "US local date",
-     "c": ""
+     "l": "US Dec 9 (Wed), tradable from the open (contract expiry Dec 8, Tue, after the close)",
+     "c": "Confirmed from the 424B4 prospectus: from the US open on Dec 9, up to 798M shares (was an estimate)"
     },
     "es": {
-     "t": "Vencimiento total del lock-up de 180 días de SpaceX (aprox.)",
+     "t": "Fin del lock-up de 180 días de SpaceX, acciones restantes (hasta 798 M)",
      "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": ""
+     "l": "EE. UU., 9 dic (mié), negociables desde la apertura (vencimiento contractual 8 dic, mar, tras el cierre)",
+     "c": "Confirmado con el prospecto 424B4: desde la apertura del 9 dic, hasta 798 M acciones (antes estimado)"
     },
     "ja": {
-     "t": "スペースX 180日ロックアップ 全面解除(約)",
+     "t": "スペースX 180日ロックアップ満了 残り株式の解除(最大8.0億株)",
      "p": "",
-     "l": "米国現地日付",
-     "c": ""
+     "l": "米国 12/9(水) 寄り付きから取引可能(契約上 12/8 火 引け後に満了)",
+     "c": "目論見書(424B4)基準で確定:12/9 米国市場寄り付きから、最大7.98億株(従来は推定)"
     }
    }
   },
@@ -2173,6 +2017,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }

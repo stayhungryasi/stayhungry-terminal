@@ -9,55 +9,6 @@ X-WR-CALDESC:Schedule information\, not investment advice. stayhungryasi.com
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sc26@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261121
-SUMMARY:SC26 Supercomputing Conference (Chicago)
-DESCRIPTION:US local date\nhttps://sc26.supercomputing.org/\nSchedule infor
- mation\, not investment advice.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://sc26.supercomputing.org/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ignite@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261121
-SUMMARY:Microsoft Ignite
-DESCRIPTION:US local date\nhttps://moscone.com/events/microsoft-ignite-2026
- \nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://moscone.com/events/microsoft-ignite-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-opex-nov@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:US monthly options expiration
-DESCRIPTION:US local date\nhttps://www.nyse.com/trade/hours-calendars\nSche
- dule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.nyse.com/trade/hours-calendars
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:bmnr-fy@stayhungryasi.com
-DTSTAMP:20261204T000000Z
-DTSTART:20261120T120000Z
-DTEND:20261120T123000Z
-SUMMARY:BitMine FY26 annual results & 10-K (est.)
-DESCRIPTION:US Nov 20 (Fri)\, before the open\n≈ 21:00 KST\nhttps://www.i
- nvesting.com/equities/bitmine-immersion-tech-earnings\nSchedule informatio
- n\, not investment advice.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://www.investing.com/equities/bitmine-immersion-tech-earnings
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dell-q@stayhungryasi.com
 DTSTAMP:20261204T000000Z
 DTSTART:20261124T210500Z
@@ -217,13 +168,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:spcx-lock180@stayhungryasi.com
 DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:SpaceX 180-day lock-up full expiry (approx.) (est.)
-DESCRIPTION:US local date\nhttps://spcx.capital/spacex-stock-lockup-dates\n
- Schedule information\, not investment advice.\nstayhungryasi.com
+DTSTART:20261209T143000Z
+DTEND:20261209T150000Z
+SUMMARY:SpaceX 180-day lock-up expiry\, remaining shares (up to 798M)
+DESCRIPTION:US Dec 9 (Wed)\, tradable from the open (contract expiry Dec 8\
+ , Tue\, after the close)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-ed
+ gar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count
+ =40\nSchedule information\, not investment advice.\nstayhungryasi.com
 CATEGORIES:우주
-URL:https://spcx.capital/spacex-stock-lockup-dates
+URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
+ 12&type=424B4&dateb=&owner=include&count=40
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
