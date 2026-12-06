@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-06",
-      "commit": "HEAD",
+      "commit": "1acc12a",
       "message": "New series in the research library: pre-event precedent cards. About three days before a big date, three cards answer \"what happened the last times this came up\": a one-line answer, the past-case table, the cases that went the other way and one line on limits. No. 1 is the Dec 9 SpaceX lock-up (the last 8 unlock days), No. 2 the Dec 9 (US) FOMC (S&P 500 on the 15 decision days since 2025). The key-dates screen now shows a 'See precedents' link next to each event that has a card, the library has a Precedent cards filter, and the developer view (Esc) lists the series. Past records only"
     },
     {
