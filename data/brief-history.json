@@ -1406,5 +1406,37 @@
    "es": "Primero, el desbloqueo de SpaceX (D-4, valor actualizado a ≈US$105,3 mil M), lo más cercano de la semana; segundo, la votación municipal en Starbase el mismo día (disparador del agente nocturno, según la prensa); tercero, la cercanía a crisis, que bajó 2,5 puntos a 32,5 en el informe del 4/12 (por debajo de 50). El bloque del 10–11/12 fue la línea de ayer y queda solo en los hitos. Fuera: la verificación de la cifra de 'US$1.000 M' del Pentágono (no es ingreso de SpaceX), el apalancamiento coreano (25/11, con más de dos días) y el índice Buffett en 228,43% (estimado, de fondo).",
    "ja": "今週最も近い大きな出来事であるスペースXのロックアップ解除(あと4日、金額は約1,053億ドルに更新)を1番目に、同じ日に予定されたスターベース市委員会の採決(夜間エージェントのトリガー、報道ベース)を2番目に、12/4レポートで2.5ポイント下がった危機接近度(32.5、50未満)を3番目に選びました。12/10〜11の日程は昨日の一行で書いたためチェックポイントのみに残しました。国防総省「10億ドル」報道の検証はスペースXの売上と無関係の数字のため、K-レバレッジ(11/25)は2日超前のデータのため、バフェット指数228.43%(推定)は背景指標のため外しました。"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "lines": [
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X 락업 해제, 내일 밤 확정.</b> 투자설명서 기준 12/9 23:30(한국시간) 미국장 개장부터 최대 7.976억 주(12/4 종가 기준 ≈$1,053억)가 거래 가능해진다. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX unlock confirmed for Dec 9.</b> Per the 424B4, up to 797.6M shares (≈$105.3B at Dec 4 close) can trade from the US open. <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>SpaceX: desbloqueo confirmado el 9/12.</b> Según el 424B4, hasta 797,6 M acciones (≈US$105,3 mil M al 4/12) cotizan desde la apertura. <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースXロックアップ解除、明晩に確定。</b>目論見書ベースで12/9 23:30(日本時間)の米国市場開始から最大7.976億株(12/4終値で約1,053億ドル)が売買可能に。<a href=\"#spcxlock\">ロックアップレーダー</a>"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<b>12/10, 하루에 확정 일정 4개.</b> 04:00 FOMC·점도표, 06:05 브로드컴 실적, 22:30 미국 11월 CPI에 선물옵션 동시만기까지 겹친다(한국시간). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>Dec 10: four confirmed events.</b> 04:00 FOMC + dots, 06:05 Broadcom results, 22:30 US Nov CPI, plus quad witching (KST). <a href=\"#schedule\">Key dates</a>",
+    "es": "<b>10/12: cuatro citas confirmadas.</b> 04:00 FOMC, 06:05 resultados de Broadcom, 22:30 IPC de EE. UU. y cuádruple vencimiento (Corea). <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>12/10、確定日程が1日に4つ。</b>04:00 FOMC・ドットチャート、06:05 ブロードコム決算、22:30 米11月CPIに先物・オプション同時満期まで重なる(韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#library",
+    "ko": "<b>선례 카드: 지난번엔 어땠나.</b> 스페이스X 해제일 지난 8번 중 5번 하락(평균 −1.23%), FOMC 결정일 S&P 500 평균 변동폭 0.52%(15번). 과거 기록일 뿐이다. <a href=\"#library\">라이브러리</a>",
+    "en": "<b>Precedent cards.</b> 5 of the last 8 SpaceX unlock days closed lower (avg −1.23%); the S&P 500 moved 0.52% on average on 15 FOMC days. <a href=\"#library\">Library</a>",
+    "es": "<b>Precedentes.</b> 5 de 8 desbloqueos de SpaceX cerraron en baja (media −1,23%); el S&P 500 movió 0,52% de media en 15 FOMC. <a href=\"#library\">Biblioteca</a>",
+    "ja": "<b>先例カード:前回はどうだったか。</b>スペースX解除日は過去8回中5回下落(平均−1.23%)、FOMC決定日のS&P500平均変動幅は0.52%(15回)。過去の記録にすぎない。<a href=\"#library\">ライブラリ</a>"
+   }
+  ],
+  "why": {
+   "ko": "내일 밤 실제로 일어나는 스페이스X 락업 해제를 1순위로 골랐습니다. 어제까지 '추정'이던 날짜가 투자설명서(424B4) 기준 12/9 23:30으로 확정된 것이 오늘 바뀐 점입니다. 2순위는 12/10 하루에 몰린 확정 일정 4개로, 12/5에 쓴 줄에 선물옵션 동시만기가 더해졌고 이틀 앞으로 다가왔습니다. 3순위는 아직 3줄에 오르지 않은 새 리서치인 선례 카드 두 장입니다. 위기 근접도 32.5는 전회와 같아서, 스타베이스 표결은 12/6에 쓴 뒤 새 숫자가 없어서, 버핏지수 228.43%(추정)는 배경 지표라서, K-레버리지(11/25)는 2일 넘게 지난 피드라서 뺐습니다.",
+   "en": "First, the SpaceX lock-up expiry that actually happens tomorrow night: the date, 'estimated' until yesterday, is now confirmed by the 424B4 as Dec 9 at 23:30 KST. Second, the four confirmed events packed into Dec 10, now two days out, with quad witching added to the Dec 5 line. Third, the two precedent cards, new research that had not made the brief yet. Left out: crisis proximity (32.5, unchanged), the Starbase vote (no new number since Dec 6), the Buffett Index at 228.43% (estimated, background) and K-leverage (Nov 25, older than two days).",
+   "es": "Primero, el desbloqueo de SpaceX que ocurre mañana por la noche: la fecha, 'estimada' hasta ayer, queda confirmada por el 424B4 para el 9/12 a las 23:30 (hora de Corea). Segundo, las cuatro citas confirmadas del 10/12, ya a dos días, con el cuádruple vencimiento añadido a la línea del 5/12. Tercero, las dos tarjetas de precedentes, investigación nueva que aún no había salido en el resumen. Fuera: la cercanía a crisis (32,5, sin cambios), la votación de Starbase (sin cifra nueva desde el 6/12), el índice Buffett en 228,43% (estimado, de fondo) y el apalancamiento coreano (25/11, con más de dos días).",
+   "ja": "明晩に実際に起こるスペースXのロックアップ解除を1番目に選びました。昨日まで「推定」だった日付が目論見書(424B4)で12/9 23:30に確定したことが今日の変化です。2番目は12/10の1日に集中する確定日程4つで、12/5の一行に先物・オプション同時満期が加わり、あと2日に迫りました。3番目はまだ3行に載っていない新しいリサーチ、先例カード2枚です。危機接近度32.5は前回と同じため、スターベース採決は12/6以降新しい数字がないため、バフェット指数228.43%(推定)は背景指標のため、K-レバレッジ(11/25)は2日超前のデータのため外しました。"
+  }
  }
 ]
