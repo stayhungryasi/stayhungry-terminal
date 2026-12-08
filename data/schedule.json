@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-06 18:04",
- "data_updated": "2026-12-04",
- "last_sent_kst": "2026-12-04 09:22",
- "next_send": "2026-12-08",
+ "generated_kst": "2026-12-08 09:22",
+ "data_updated": "2026-12-08",
+ "last_sent_kst": "2026-12-08 09:22",
+ "next_send": "2026-12-11",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -704,46 +704,6 @@
    }
   },
   {
-   "id": "orcl-q",
-   "date": "2026-12-10",
-   "time": "06:05",
-   "approx": true,
-   "end": null,
-   "local": "미국 12/9(수) 장 마감 후",
-   "title": "오라클 FQ2 실적",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "ORCL"
-   ],
-   "imp": 2,
-   "status": "estimated",
-   "country": "us",
-   "source": "https://nextearningsdate.com/oracle.html",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "Oracle FQ2 results",
-     "p": "",
-     "l": "US Dec 9 (Wed), after the close",
-     "c": ""
-    },
-    "es": {
-     "t": "Resultados del FQ2 de Oracle",
-     "p": "",
-     "l": "EE. UU., 9 dic (mié), tras el cierre",
-     "c": ""
-    },
-    "ja": {
-     "t": "オラクル FQ2決算",
-     "p": "",
-     "l": "米国 12/9(水) 引け後",
-     "c": ""
-    }
-   }
-  },
-  {
    "id": "us-cpi-nov",
    "date": "2026-12-10",
    "time": "22:30",
@@ -930,6 +890,46 @@
      "p": "政府閉鎖の期限",
      "l": "米国現地日付",
      "c": ""
+    }
+   }
+  },
+  {
+   "id": "orcl-q",
+   "date": "2026-12-15",
+   "time": "06:05",
+   "approx": true,
+   "end": null,
+   "local": "미국 12/14(월) 장 마감 후",
+   "title": "오라클 FQ2 실적",
+   "point": "",
+   "cat": "실적",
+   "tickers": [
+    "ORCL"
+   ],
+   "imp": 2,
+   "status": "estimated",
+   "country": "us",
+   "source": "https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026",
+   "updated": "2026-12-08",
+   "change": "Q1 실적 콜 경영진 언급(12/14) 반영, 12/10 → 12/15 (공식 공지 전, 추정 유지)",
+   "i18n": {
+    "en": {
+     "t": "Oracle FQ2 results",
+     "p": "",
+     "l": "US Dec 14 (Mon), after the close",
+     "c": "Moved Dec 10 → Dec 15 per management remark on the Q1 call (Dec 14); not yet formally announced"
+    },
+    "es": {
+     "t": "Resultados del FQ2 de Oracle",
+     "p": "",
+     "l": "EE. UU., 14 dic (lun), tras el cierre",
+     "c": "Se mueve del 10 al 15 dic según comentario de la dirección en la llamada del 1T (14 dic); sin anuncio formal aún"
+    },
+    "ja": {
+     "t": "オラクル FQ2決算",
+     "p": "",
+     "l": "米国 12/14(月) 引け後",
+     "c": "1Q決算説明会での経営陣発言(12/14)を反映し12/10 → 12/15に変更(正式発表前)"
     }
    }
   },
@@ -2017,6 +2017,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
