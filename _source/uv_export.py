@@ -7,7 +7,8 @@ Two hub pages run on universe-dominator's own daily data. The hub only reshapes 
   live/rank.json      global market-cap Top 20, every daily snapshot since the first one
                       (rank and market cap per company per day) -> RANK page (#rank)
   live/earnings.json  earnings dates of the companies in that Top 20, from universe-dominator's
-                      calendar (Finnhub), plus the ones already reported (kept 45 days)
+                      calendar (Finnhub), filled from the hub's data/schedule.json for companies
+                      the calendar misses, plus the ones already reported (kept 45 days)
                       -> EARNINGS page (#earnings)
   data/rank.json, data/earnings.json   the same, for the open data API
 
@@ -59,10 +60,23 @@ def main():
 
     # ---------------- rank ----------------
     snaps = sorted((ud / "data/snapshots").glob("*.json"))
+    loaded = [(f, read(f, {}) or {}) for f in snaps]
+    # snapshots written with the rank glued onto the ticker ("1AAPL", "16005930.KS", since
+    # 2026-12-07) would split every company in two. When most rows of a snapshot look like that,
+    # strip the rank back off (a lone real ticker such as 2222.SR at rank 2 is left alone).
+    def glued(rows):
+        n = sum(1 for r in rows if str(r.get("ticker") or "").startswith(str(r.get("rank"))) and
+                len(str(r.get("ticker") or "")) > len(str(r.get("rank"))))
+        return rows and n >= 0.8 * len(rows)
+
+    def fix_rows(rows):
+        if not glued(rows):
+            return rows
+        return [dict(r, ticker=str(r["ticker"])[len(str(r.get("rank"))):]) if r.get("ticker") else r for r in rows]
+
     days, rank, mc, name = [], {}, {}, {}
-    for f in snaps:
-        d = read(f, {}) or {}
-        rows = ((d.get("regions") or {}).get("earth")) or []
+    for f, d in loaded:
+        rows = fix_rows(((d.get("regions") or {}).get("earth")) or [])
         if len(rows) < 10:
             continue
         i = len(days)
@@ -97,6 +111,8 @@ def main():
                 t0 = next((x for x in old.get("tickers") or [] if x.get("tk") == tk), None)
                 name[tk] = ((t0 or {}).get("name") or {}).get("en") or tk
         days = odays + days
+    for tk in [t for t in rank if not any(v is not None for v in rank[t])]:   # e.g. glued tickers from an older run
+        rank.pop(tk); mc.pop(tk); name.pop(tk, None)
 
     def names_for(tk, nm):
         n = names_i18n.get(tk) or {}
@@ -117,6 +133,26 @@ def main():
         tk = e["ticker"]
         items.append({"t": tk, "date": e.get("date"), "hour": e.get("hour") or "",
                       "name": names_for(tk, e.get("name") or name.get(tk, tk))})
+    # univertrix's calendar sometimes lists almost nothing (2026-12-07: STX only), which left the
+    # EARNINGS page at 0 upcoming. Fill the companies it misses from the hub's own schedule
+    # (data/schedule.json, from schedule-bot). Those times are KST: a US release before noon KST
+    # is the prior US day after the close.
+    have = {x["t"] for x in items if (x.get("date") or "") >= today}
+    sched = read(out / "data/schedule.json", {}) or {}
+    for e in sched.get("events") or []:
+        if e.get("cat") != "실적" or not e.get("date"):
+            continue
+        for tk in e.get("tickers") or []:
+            if tk not in ever or tk in have:
+                continue
+            d, hour = e["date"], ""
+            if e.get("country") == "us" and e.get("time") and e["time"] < "12:00":
+                d, hour = (date.fromisoformat(d) - timedelta(days=1)).isoformat(), "amc"
+            if d < today:
+                continue
+            items.append({"t": tk, "date": d, "hour": hour, "src": "schedule",
+                          "name": names_for(tk, name.get(tk, tk))})
+            have.add(tk)
     prev = read(out / "live/earnings.json", {}) or {}
     cut = (now.date() - timedelta(days=KEEP_PAST_DAYS)).isoformat()
     past = {(x["t"], x["date"]): x for x in (prev.get("past") or []) if x.get("date", "") >= cut}

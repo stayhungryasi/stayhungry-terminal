@@ -27,6 +27,9 @@ Every research report lives in `_source/research/<slug>/`:
 `r/feed.xml` and `data/research.json`, adds the pages to the sitemap, and inlines the list into the
 reader page (RESEARCH tab) and the dev view (`research/LIBRARY.md`, `data/research.json`, chat command `research`).
 
+Link-preview images: `_source/rxtools/og.py` crops `og.jpg` (+ `og.<lang>.jpg`) from the first card; a report with no
+cards gets one drawn from its meta.json (title, summary, key number) by `_source/rxtools/og_title.py`.
+
 Publishing rule: pure research only. No affiliation, real name, PB/client or internal-review material,
 and no buy/sell or allocation instructions. research.py refuses to build if it finds any of that.
 Every number in a brief must appear in the original.
