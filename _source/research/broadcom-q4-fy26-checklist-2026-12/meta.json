@@ -45,18 +45,43 @@
    "経営陣の見通し(報道ベース):FY26のAI売上580億ドル→FY27約1,150億ドル→FY28約2,300億ドル。日本時間12/10 6時ごろ発表、同日にFOMC・CPI。"
   ]
  },
- "tickers": ["AVGO"],
+ "tickers": [
+  "AVGO"
+ ],
  "tags": {
-  "ko": ["브로드컴", "실적", "AI 반도체"],
-  "en": ["Broadcom", "Earnings", "AI semiconductors"],
-  "es": ["Broadcom", "Resultados", "Semiconductores de IA"],
-  "ja": ["ブロードコム", "決算", "AI半導体"]
+  "ko": [
+   "브로드컴",
+   "실적",
+   "AI 반도체"
+  ],
+  "en": [
+   "Broadcom",
+   "Earnings",
+   "AI semiconductors"
+  ],
+  "es": [
+   "Broadcom",
+   "Resultados",
+   "Semiconductores de IA"
+  ],
+  "ja": [
+   "ブロードコム",
+   "決算",
+   "AI半導体"
+  ]
  },
  "checkpoints": [
-  {"date": "2026-12-10", "text": {
-   "ko": "브로드컴 4Q·FY26 실적(06:00 KST 무렵) — AI 매출 $217억·이익률 73% 대조",
-   "en": "Broadcom 4Q / FY26 results (around 06:00 KST): check AI revenue vs $21.7B and margin vs 73%",
-   "es": "Resultados 4T / FY26 de Broadcom (hacia las 06:00 KST): IA frente a US$21.7 mil millones y margen frente a 73%",
-   "ja": "ブロードコム4Q・FY26決算(日本時間6時ごろ)— AI売上217億ドル・利益率73%と照合"}}
+  {
+   "date": "2026-12-10",
+   "text": {
+    "ko": "브로드컴 4Q·FY26 실적(06:00 KST 무렵) — AI 매출 $217억·이익률 73% 대조",
+    "en": "Broadcom 4Q / FY26 results (around 06:00 KST): check AI revenue vs $21.7B and margin vs 73%",
+    "es": "Resultados 4T / FY26 de Broadcom (hacia las 06:00 KST): IA frente a US$21.7 mil millones y margen frente a 73%",
+    "ja": "ブロードコム4Q・FY26決算(日本時間6時ごろ)— AI売上217億ドル・利益率73%と照合"
+   }
+  }
+ ],
+ "events": [
+  "avgo-q"
  ]
 }

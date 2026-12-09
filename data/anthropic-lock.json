@@ -1,0 +1,74 @@
+{
+  "note": "Anthropic (ANT) lock-up ladder shown on the lock-up page next to SpaceX: dated releases and earnings-linked releases, maximum shares eligible to sell (up to), not actual sales. Press summary of Anthropic's 424(b)(4) final prospectus (Nov 2026). All share counts are maximums (up to); the original filing was not checked.",
+  "ticker": "ANT",
+  "asof": "2026-12-09",
+  "ipo": {
+    "first_trade": "2026-11-19",
+    "price_usd": 83
+  },
+  "nasdaq100": {
+    "announced": "2026-12-03",
+    "effective": "2026-12-21"
+  },
+  "dated": [
+    {
+      "date": "2026-11-19",
+      "shares_m": 315,
+      "done": true
+    },
+    {
+      "date": "2026-12-15",
+      "shares_m": 303,
+      "note": "174M Class A + 129M Class N"
+    },
+    {
+      "date": "2027-01-05",
+      "shares_m": 303
+    },
+    {
+      "date": "2027-01-19",
+      "shares_m": 353
+    },
+    {
+      "date": "2027-02-02",
+      "shares_m": 353
+    }
+  ],
+  "dated_total_m": 1627,
+  "earnings_linked": [
+    {
+      "after": "FY2026 results (+2 trading days)",
+      "first_m": 1700,
+      "then": [
+        480,
+        5
+      ]
+    },
+    {
+      "after": "Mar-quarter 2027 results or day 180",
+      "first_m": 3000,
+      "then": [
+        447,
+        4
+      ]
+    },
+    {
+      "after": "Jun-quarter 2027 results",
+      "first_m": 558,
+      "then": [
+        502,
+        5
+      ]
+    },
+    {
+      "after": "Sep-quarter 2027 results or day 365",
+      "first_m": 1900,
+      "then": null
+    }
+  ],
+  "source": "https://fourweekmba.com/ai-up-to-1-6b-anthropic-shares-can-unlock-by-feb-2-the-dates/",
+  "basis": "Press summary of Anthropic's 424(b)(4) final prospectus (Nov 2026). All share counts are maximums (up to); the original filing was not checked.",
+  "updated": "2026-12-09",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

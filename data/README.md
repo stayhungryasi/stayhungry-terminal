@@ -7,6 +7,8 @@ Base URL: https://stayhungryasi.com/data/
 | file | what |
 |---|---|
 | index.json | list of endpoints |
+| index-events.json | yearly review cycle of the major indexes (Nasdaq-100, S&P 500, Russell, KOSPI 200, MSCI) with sources; upcoming dated index events are in live/schedule.json (category 지수 + quadruple witching) |
+| anthropic-lock.json | Anthropic (ANT) lock-up ladder: dated and earnings-linked releases, maximum shares (up to), from a press summary of the 424(b)(4) |
 | earnings.json | earnings dates of the global market-cap Top 20 from univertrix.com (calendar via Finnhub): upcoming with session, reports of the last 45 days, companies with no date yet |
 | crisis.json | crisis early-warning report: score, 5 layers, 21 indicators, charts (written by the bot after each Mon/Fri Telegram report) |
 | crisis-history.json | crisis proximity history as two rulers that are never joined: `recent` (the report's full 20 indicators, about three years, daily) and `weekly` (9 era-independent indicators without the credit layer, every Friday since late 2002); written weekly by the crisis bot's backfill |
