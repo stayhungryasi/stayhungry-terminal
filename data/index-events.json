@@ -1,0 +1,128 @@
+{
+  "note": "Index event calendar: the regular review cycle of each major index (rules and customs, with sources). The upcoming dated events are the schedule items in category 지수 (index) plus quadruple witching in https://stayhungryasi.com/live/schedule.json, which the INDEX page filters live.",
+  "live": "https://stayhungryasi.com/live/schedule.json",
+  "filter": {
+    "category": "지수",
+    "ids_containing": "quad"
+  },
+  "cycle": [
+    {
+      "id": "ndx",
+      "name": {
+        "ko": "나스닥100",
+        "en": "Nasdaq-100",
+        "es": "Nasdaq-100",
+        "ja": "ナスダック100"
+      },
+      "region": "US",
+      "cycle": {
+        "ko": "연간 재구성 12월 · 분기 리밸런싱 3·6·9·12월",
+        "en": "Annual reconstitution in December · quarterly rebalance Mar/Jun/Sep/Dec",
+        "es": "Reconstitución anual en diciembre · rebalanceo trimestral mar/jun/sep/dic",
+        "ja": "年次入替は12月・四半期リバランスは3・6・9・12月"
+      },
+      "effective": {
+        "ko": "셋째 금요일(만기일) 장 마감 후 → 다음 거래일 장 전 반영. 2026년부터 신규 상장 대형주는 Fast Entry",
+        "en": "After the close on the third Friday (expiry) → effective before the next open. From 2026, large new listings can come in by Fast Entry",
+        "es": "Tras el cierre del tercer viernes (vencimiento) → vigente antes de la siguiente apertura. Desde 2026, las grandes salidas a bolsa pueden entrar por Fast Entry",
+        "ja": "第3金曜日(満期日)の引け後 → 翌営業日の寄り付き前に反映。2026年から大型の新規上場はFast Entryで早期採用"
+      },
+      "src": "https://www.nasdaq.com/newsroom/nasdaq100-index-methodology-update-why-now"
+    },
+    {
+      "id": "spx",
+      "name": {
+        "ko": "S&P 500",
+        "en": "S&P 500",
+        "es": "S&P 500",
+        "ja": "S&P500"
+      },
+      "region": "US",
+      "cycle": {
+        "ko": "분기 리밸런싱 3·6·9·12월(수시 편입·편출 별도)",
+        "en": "Quarterly rebalance Mar/Jun/Sep/Dec (ad hoc changes in between)",
+        "es": "Rebalanceo trimestral mar/jun/sep/dic (cambios puntuales aparte)",
+        "ja": "四半期リバランス 3・6・9・12月(随時の入替は別)"
+      },
+      "effective": {
+        "ko": "보통 첫째 금요일 장 마감 후 발표 → 셋째 금요일 장 마감 후 반영(관례)",
+        "en": "Usually announced after the close on the first Friday → effective after the close on the third Friday (custom)",
+        "es": "Suele anunciarse tras el cierre del primer viernes → vigente tras el cierre del tercer viernes (costumbre)",
+        "ja": "通常は第1金曜日の引け後に発表 → 第3金曜日の引け後に反映(慣例)"
+      },
+      "src": "https://www.spglobal.com/spdji/"
+    },
+    {
+      "id": "russell",
+      "name": {
+        "ko": "러셀 미국 지수",
+        "en": "Russell US indexes",
+        "es": "Índices Russell de EE. UU.",
+        "ja": "ラッセル米国指数"
+      },
+      "region": "US",
+      "cycle": {
+        "ko": "연 2회 재구성: 6월 + 12월(12월은 2026년 시작)",
+        "en": "Reconstituted twice a year: June + December (December starts in 2026)",
+        "es": "Reconstitución dos veces al año: junio + diciembre (diciembre empieza en 2026)",
+        "ja": "年2回の入替:6月+12月(12月は2026年から)"
+      },
+      "effective": {
+        "ko": "정해진 금요일 장 마감 후 반영(FTSE 러셀 일정 공지)",
+        "en": "Effective after the close on a set Friday (FTSE Russell publishes the schedule)",
+        "es": "Vigente tras el cierre de un viernes fijado (FTSE Russell publica el calendario)",
+        "ja": "決められた金曜日の引け後に反映(FTSEラッセルが日程を公表)"
+      },
+      "src": "https://mondovisione.com/media-and-resources/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-schedule-202691"
+    },
+    {
+      "id": "k200",
+      "name": {
+        "ko": "코스피200 · 코스닥150",
+        "en": "KOSPI 200 · KOSDAQ 150",
+        "es": "KOSPI 200 · KOSDAQ 150",
+        "ja": "KOSPI200・KOSDAQ150"
+      },
+      "region": "KR",
+      "cycle": {
+        "ko": "정기변경 연 2회: 6월 · 12월",
+        "en": "Regular review twice a year: June and December",
+        "es": "Revisión ordinaria dos veces al año: junio y diciembre",
+        "ja": "定期変更は年2回:6月・12月"
+      },
+      "effective": {
+        "ko": "선물·옵션 동시만기(둘째 목요일) 다음 거래일 반영",
+        "en": "Effective the trading day after the futures and options expiry (second Thursday)",
+        "es": "Vigente el día hábil siguiente al vencimiento de futuros y opciones (segundo jueves)",
+        "ja": "先物・オプション同時満期(第2木曜日)の翌営業日に反映"
+      },
+      "src": "https://www.krx.co.kr/"
+    },
+    {
+      "id": "msci",
+      "name": {
+        "ko": "MSCI 지수",
+        "en": "MSCI indexes",
+        "es": "Índices MSCI",
+        "ja": "MSCI指数"
+      },
+      "region": "GLOBAL",
+      "cycle": {
+        "ko": "분기 리뷰 2·5·8·11월",
+        "en": "Quarterly reviews in Feb/May/Aug/Nov",
+        "es": "Revisiones trimestrales en feb/may/ago/nov",
+        "ja": "四半期レビュー 2・5・8・11月"
+      },
+      "effective": {
+        "ko": "발표 약 2주 뒤, 그달 마지막 거래일 장 마감 기준 반영",
+        "en": "About two weeks after the announcement, effective as of the close on the month's last business day",
+        "es": "Unas dos semanas después del anuncio, vigente al cierre del último día hábil del mes",
+        "ja": "発表の約2週間後、その月の最終営業日の引け時点で反映"
+      },
+      "src": "https://www.msci.com/index-review"
+    }
+  ],
+  "updated": "2026-12-09",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

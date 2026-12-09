@@ -153,6 +153,11 @@
      }
     }
    ],
+   "events": [
+    "ndx-recon",
+    "anth-ndx",
+    "anth-lock1"
+   ],
    "slug": "nasdaq100-reconstitution-anthropic-2026-12",
    "kind": "doc",
    "langs": [
@@ -253,6 +258,9 @@
       "ja": "ブロードコム4Q・FY26決算(日本時間6時ごろ)— AI売上217億ドル・利益率73%と照合"
      }
     }
+   ],
+   "events": [
+    "avgo-q"
    ],
    "slug": "broadcom-q4-fy26-checklist-2026-12",
    "kind": "doc",

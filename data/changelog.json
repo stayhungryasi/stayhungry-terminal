@@ -4,6 +4,11 @@
     {
       "date": "2026-12-09",
       "commit": "HEAD",
+      "message": "New INDEX EVENTS page next to Key dates: every index date from the schedule feed for the next 120 days (Nasdaq-100 reconstitution, Anthropic's inclusion, KOSPI 200 and Russell changes, quadruple witching), with the yearly review cycle of the Nasdaq-100, S&P 500, Russell, KOSPI 200 and MSCI and links to the research behind each date. The lock-up page now tracks Anthropic (ANT) next to SpaceX: its dated releases (up to 303M shares on Dec 15) and what unlocks after FY2026 results, from a press summary of the prospectus. Key dates link to a matching report where one exists. New open data: /data/index-events.json and /data/anthropic-lock.json. Developer view (Esc): index-events.ts, chat command 'index'. Not investment advice"
+    },
+    {
+      "date": "2026-12-09",
+      "commit": "HEAD",
       "message": "Three new reports in the research library ahead of a busy week: a Broadcom Dec 9 results checklist built from the company's own guidance (AI semiconductors about $21.7B, gross margin 75% → about 73%), the Nasdaq-100 Dec 11 annual reconstitution (Anthropic already confirmed for Dec 21, J.P. Morgan's about $12.7B estimate, the SpaceX weight precedent and Anthropic's lock-up dates), and precedent card #3: the S&P 500 on the last 21 US CPI release days (10 up, 11 down, average move 0.69% vs 0.72% on all days). Key dates now show the Nasdaq-100 reconstitution as confirmed, plus Anthropic's Dec 21 inclusion and its first lock-up release on Dec 15. Not investment advice"
     },
     {

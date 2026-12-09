@@ -45,16 +45,69 @@
    "先例スペースX:7/7採用時のウエート約1.28%、ロックアップ解除に伴い9月リバランスで約2.82%の見通し。アンソロピック初の期日型ロックアップ解除は12/15に最大3.03億株(報道ベース)。"
   ]
  },
- "tickers": ["ANT", "SPCX", "CRWV"],
+ "tickers": [
+  "ANT",
+  "SPCX",
+  "CRWV"
+ ],
  "tags": {
-  "ko": ["나스닥100", "앤트로픽", "지수 재구성", "스페이스X"],
-  "en": ["Nasdaq-100", "Anthropic", "Index reconstitution", "SpaceX"],
-  "es": ["Nasdaq-100", "Anthropic", "Reconstitución de índices", "SpaceX"],
-  "ja": ["ナスダック100", "アンソロピック", "指数入れ替え", "スペースX"]
+  "ko": [
+   "나스닥100",
+   "앤트로픽",
+   "지수 재구성",
+   "스페이스X"
+  ],
+  "en": [
+   "Nasdaq-100",
+   "Anthropic",
+   "Index reconstitution",
+   "SpaceX"
+  ],
+  "es": [
+   "Nasdaq-100",
+   "Anthropic",
+   "Reconstitución de índices",
+   "SpaceX"
+  ],
+  "ja": [
+   "ナスダック100",
+   "アンソロピック",
+   "指数入れ替え",
+   "スペースX"
+  ]
  },
  "checkpoints": [
-  {"date": "2026-12-11", "text": {"ko": "나스닥100 연간 재구성 결과 발표(미국 장 마감 후) — 편출 종목·코어위브 대조", "en": "Nasdaq-100 annual reconstitution results (after the US close): check removals and CoreWeave", "es": "Resultados de la reconstitución anual del Nasdaq-100 (tras el cierre en EE. UU.): bajas y CoreWeave", "ja": "ナスダック100年次入れ替え結果の発表(米国引け後)— 除外銘柄・コアウィーブを照合"}},
-  {"date": "2026-12-15", "text": {"ko": "앤트로픽 첫 기한형 락업 해제(최대 3.03억 주, 보도 기준)", "en": "Anthropic's first dated lock-up release (up to 303M shares, as reported)", "es": "Primera liberación fechada del lock-up de Anthropic (hasta 303 millones de acciones, según reportes)", "ja": "アンソロピック初の期日型ロックアップ解除(最大3.03億株、報道ベース)"}},
-  {"date": "2026-12-21", "text": {"ko": "재구성·앤트로픽 편입 반영(미국 장 전)", "en": "Reconstitution and Anthropic inclusion take effect (before the US open)", "es": "Entran en vigor la reconstitución y la inclusión de Anthropic (antes de la apertura en EE. UU.)", "ja": "入れ替え・アンソロピック採用の反映(米国寄り付き前)"}}
+  {
+   "date": "2026-12-11",
+   "text": {
+    "ko": "나스닥100 연간 재구성 결과 발표(미국 장 마감 후) — 편출 종목·코어위브 대조",
+    "en": "Nasdaq-100 annual reconstitution results (after the US close): check removals and CoreWeave",
+    "es": "Resultados de la reconstitución anual del Nasdaq-100 (tras el cierre en EE. UU.): bajas y CoreWeave",
+    "ja": "ナスダック100年次入れ替え結果の発表(米国引け後)— 除外銘柄・コアウィーブを照合"
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "text": {
+    "ko": "앤트로픽 첫 기한형 락업 해제(최대 3.03억 주, 보도 기준)",
+    "en": "Anthropic's first dated lock-up release (up to 303M shares, as reported)",
+    "es": "Primera liberación fechada del lock-up de Anthropic (hasta 303 millones de acciones, según reportes)",
+    "ja": "アンソロピック初の期日型ロックアップ解除(最大3.03億株、報道ベース)"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "text": {
+    "ko": "재구성·앤트로픽 편입 반영(미국 장 전)",
+    "en": "Reconstitution and Anthropic inclusion take effect (before the US open)",
+    "es": "Entran en vigor la reconstitución y la inclusión de Anthropic (antes de la apertura en EE. UU.)",
+    "ja": "入れ替え・アンソロピック採用の反映(米国寄り付き前)"
+   }
+  }
+ ],
+ "events": [
+  "ndx-recon",
+  "anth-ndx",
+  "anth-lock1"
  ]
 }
