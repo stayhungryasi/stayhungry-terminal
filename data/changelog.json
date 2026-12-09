@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-09",
-      "commit": "HEAD",
+      "commit": "541da95",
       "message": "New INDEX EVENTS page next to Key dates: every index date from the schedule feed for the next 120 days (Nasdaq-100 reconstitution, Anthropic's inclusion, KOSPI 200 and Russell changes, quadruple witching), with the yearly review cycle of the Nasdaq-100, S&P 500, Russell, KOSPI 200 and MSCI and links to the research behind each date. The lock-up page now tracks Anthropic (ANT) next to SpaceX: its dated releases (up to 303M shares on Dec 15) and what unlocks after FY2026 results, from a press summary of the prospectus. Key dates link to a matching report where one exists. New open data: /data/index-events.json and /data/anthropic-lock.json. Developer view (Esc): index-events.ts, chat command 'index'. Not investment advice"
     },
     {
