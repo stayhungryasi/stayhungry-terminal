@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-09",
+ "asof": "2026-12-08",
+ "category": "ai",
+ "title": {
+  "ko": "브로드컴 12/9 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
+  "en": "Broadcom's Dec 9 results: a checklist built from the numbers the company already gave",
+  "es": "Resultados de Broadcom del 9 de dic.: una lista con las cifras que la empresa ya dio",
+  "ja": "ブロードコム12/9決算 — 会社が事前に示した数字で見るチェックリスト"
+ },
+ "dek": {
+  "ko": "기준선은 시장 추정이 아니라 9월 가이던스(매출 약 $348억, AI 반도체 약 $217억)다. 관전 포인트는 매출총이익률 75% → 약 73% 하락 속도와 FY27 AI 매출 약 $1,150억 전망 유지 여부.",
+  "en": "The baseline is September's guidance (revenue about $34.8B, AI semiconductors about $21.7B), not the street estimate. Watch how fast gross margin slides from 75% to about 73%, and whether the FY27 AI revenue call of about $115B holds.",
+  "es": "La referencia es la guía de septiembre (ingresos de unos US$34.8 mil millones, IA unos US$21.7 mil millones), no la estimación del mercado. Hay que ver qué tan rápido baja el margen bruto de 75% a cerca de 73% y si se mantiene la previsión de unos US$115 mil millones en IA para FY27.",
+  "ja": "基準線は市場予想ではなく9月のガイダンス(売上約348億ドル、AI半導体約217億ドル)。注目は売上総利益率75%→約73%の低下スピードと、FY27のAI売上約1,150億ドル見通しの維持。"
+ },
+ "key": {
+  "value": "$21.7B",
+  "label": {
+   "ko": "4Q FY26 AI 반도체 매출 가이던스(약, +236% YoY) — 3Q 실제 $167억",
+   "en": "4Q FY26 AI semiconductor revenue guidance (about, +236% YoY); 3Q actual $16.7B",
+   "es": "Guía de ingresos de semiconductores de IA del 4T FY26 (aprox., +236% anual); real del 3T US$16.7 mil millones",
+   "ja": "4Q FY26 AI半導体売上ガイダンス(約、前年比+236%)— 3Q実績167億ドル"
+  }
+ },
+ "points": {
+  "ko": [
+   "4Q FY26 가이던스: 매출 약 $348억(+93% YoY), AI 반도체 약 $217억(+236% YoY). 3Q 실제는 매출 $295.9억(+86%), AI 반도체 $167억(+221%).",
+   "매출총이익률 3Q 75%(전 분기 대비 −2.1%p) → 4Q 약 73% 전망. 맞춤형 칩(XPU) 비중 증가 때문이라고 회사가 설명했다.",
+   "경영진 전망(보도 기준): FY26 AI 매출 $580억 → FY27 약 $1,150억 → FY28 약 $2,300억. 한국 시간 12/10 06시경 발표, 같은 날 FOMC·CPI."
+  ],
+  "en": [
+   "4Q FY26 guidance: revenue about $34.8B (+93% YoY), AI semiconductors about $21.7B (+236% YoY). Actual 3Q: revenue $29.59B (+86%), AI semiconductors $16.7B (+221%).",
+   "Gross margin 75% in 3Q (−2.1 pts QoQ) → about 73% expected in 4Q, which the company puts down to a bigger share of custom chips (XPUs).",
+   "Management outlook (as reported): FY26 AI revenue $58B → FY27 about $115B → FY28 about $230B. Results around 06:00 KST on Dec 10, the same day as the FOMC and CPI."
+  ],
+  "es": [
+   "Guía del 4T FY26: ingresos de unos US$34.8 mil millones (+93% anual), semiconductores de IA unos US$21.7 mil millones (+236% anual). Real del 3T: US$29.59 mil millones (+86%) y US$16.7 mil millones (+221%).",
+   "Margen bruto de 75% en el 3T (−2.1 pts trimestral) → cerca de 73% previsto en el 4T, por el mayor peso de los chips a medida (XPU), según la empresa.",
+   "Perspectiva de la dirección (según reportes): IA de US$58 mil millones en FY26 → unos US$115 mil millones en FY27 → unos US$230 mil millones en FY28. Resultados hacia las 06:00 KST del 10 de dic., el mismo día que la FOMC y el IPC."
+  ],
+  "ja": [
+   "4Q FY26ガイダンス:売上約348億ドル(前年比+93%)、AI半導体約217億ドル(前年比+236%)。3Q実績は売上295.9億ドル(+86%)、AI半導体167億ドル(+221%)。",
+   "売上総利益率は3Q 75%(前四半期比−2.1ポイント)→4Q約73%の見通し。カスタムチップ(XPU)比重の増加によると会社は説明。",
+   "経営陣の見通し(報道ベース):FY26のAI売上580億ドル→FY27約1,150億ドル→FY28約2,300億ドル。日本時間12/10 6時ごろ発表、同日にFOMC・CPI。"
+  ]
+ },
+ "tickers": ["AVGO"],
+ "tags": {
+  "ko": ["브로드컴", "실적", "AI 반도체"],
+  "en": ["Broadcom", "Earnings", "AI semiconductors"],
+  "es": ["Broadcom", "Resultados", "Semiconductores de IA"],
+  "ja": ["ブロードコム", "決算", "AI半導体"]
+ },
+ "checkpoints": [
+  {"date": "2026-12-10", "text": {
+   "ko": "브로드컴 4Q·FY26 실적(06:00 KST 무렵) — AI 매출 $217억·이익률 73% 대조",
+   "en": "Broadcom 4Q / FY26 results (around 06:00 KST): check AI revenue vs $21.7B and margin vs 73%",
+   "es": "Resultados 4T / FY26 de Broadcom (hacia las 06:00 KST): IA frente a US$21.7 mil millones y margen frente a 73%",
+   "ja": "ブロードコム4Q・FY26決算(日本時間6時ごろ)— AI売上217億ドル・利益率73%と照合"}}
+ ]
+}
