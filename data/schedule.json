@@ -1,8 +1,8 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-08 09:22",
- "data_updated": "2026-12-08",
+ "generated_kst": "2026-12-09 09:19",
+ "data_updated": "2026-12-09",
  "last_sent_kst": "2026-12-08 09:22",
  "next_send": "2026-12-11",
  "schedule": "Tue & Fri 10:00 KST",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 51,
+ "count": 53,
  "events": [
   {
    "id": "dell-q",
@@ -780,44 +780,6 @@
    }
   },
   {
-   "id": "ndx-recon",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "나스닥100 연간 재구성 발표",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 2,
-   "status": "estimated",
-   "country": "us",
-   "source": "https://www.nasdaq.com/press-release/annual-changes-nasdaq-100-indexr-2025-12-13",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "Nasdaq-100 annual reconstitution announcement",
-     "p": "",
-     "l": "US local date",
-     "c": ""
-    },
-    "es": {
-     "t": "Anuncio de la reconstitución anual del Nasdaq-100",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": ""
-    },
-    "ja": {
-     "t": "ナスダック100 年次銘柄入替発表",
-     "p": "",
-     "l": "米国現地日付",
-     "c": ""
-    }
-   }
-  },
-  {
    "id": "russell-dec",
    "date": "2026-12-11",
    "time": null,
@@ -890,6 +852,84 @@
      "p": "政府閉鎖の期限",
      "l": "米国現地日付",
      "c": ""
+    }
+   }
+  },
+  {
+   "id": "ndx-recon",
+   "date": "2026-12-12",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 12/11(금) 장 마감 후",
+   "title": "나스닥100 연간 재구성 발표",
+   "point": "앤트로픽은 12/3 편입 확정, 나머지 편입·편출",
+   "cat": "지수",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
+   "updated": "2026-12-09",
+   "change": "나스닥 12/3 공지로 확정: 추정 → 확정, 발표 12/11(미국) 장 마감 후 = 한국 12/12",
+   "i18n": {
+    "en": {
+     "t": "Nasdaq-100 annual reconstitution announcement (effective before the open Dec 21)",
+     "p": "Anthropic already confirmed on Dec 3; other additions and removals",
+     "l": "US Dec 11 (Fri) after close",
+     "c": "Confirmed by Nasdaq's Dec 3 notice: estimated → confirmed, announced after the US close on Dec 11 (Dec 12 KST)"
+    },
+    "es": {
+     "t": "Anuncio de la reconstitución anual del Nasdaq-100 (vigente antes de la apertura del 21 dic)",
+     "p": "Anthropic ya confirmada el 3 dic; demás altas y bajas",
+     "l": "EE. UU. 11 dic (vie) tras el cierre",
+     "c": "Confirmado por el aviso de Nasdaq del 3 dic: estimado → confirmado, anuncio tras el cierre del 11 dic en EE. UU. (12 dic KST)"
+    },
+    "ja": {
+     "t": "ナスダック100 年次銘柄入替発表(12/21寄り付き前適用)",
+     "p": "アンソロピックは12/3に採用確定、その他の採用・除外",
+     "l": "米国 12/11(金) 引け後",
+     "c": "ナスダック12/3発表で確定:推定 → 確定、米国12/11引け後発表(日本時間12/12)"
+    }
+   }
+  },
+  {
+   "id": "anth-lock1",
+   "date": "2026-12-15",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 현지 날짜",
+   "title": "앤트로픽 첫 기한형 락업 해제",
+   "point": "최대 3.03억 주",
+   "cat": "IPO",
+   "tickers": [
+    "ANT"
+   ],
+   "imp": 2,
+   "status": "report",
+   "country": "us",
+   "source": "https://fourweekmba.com/ai-up-to-1-6b-anthropic-shares-can-unlock-by-feb-2-the-dates/",
+   "updated": "2026-12-09",
+   "change": "신규: 앤트로픽 락업 해제 일정(보도)",
+   "i18n": {
+    "en": {
+     "t": "Anthropic's first dated lock-up release",
+     "p": "Up to 303M shares (174M Class A + 129M Class N)",
+     "l": "US local date",
+     "c": "New: Anthropic lock-up release dates (reported)"
+    },
+    "es": {
+     "t": "Primera liberación fechada del lock-up de Anthropic",
+     "p": "Hasta 303M acciones (174M Clase A + 129M Clase N)",
+     "l": "fecha local de EE. UU.",
+     "c": "Nuevo: fechas de liberación del lock-up de Anthropic (según reportes)"
+    },
+    "ja": {
+     "t": "アンソロピック 初の期日型ロックアップ解除",
+     "p": "最大3.03億株(A 1.74億 + N 1.29億)",
+     "l": "米国現地日付",
+     "c": "新規:アンソロピックのロックアップ解除日程(報道)"
     }
    }
   },
@@ -1124,6 +1164,46 @@
      "p": "",
      "l": "",
      "c": ""
+    }
+   }
+  },
+  {
+   "id": "anth-ndx",
+   "date": "2026-12-21",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 12/21(월) 장 전",
+   "title": "앤트로픽(ANT) 나스닥100 편입 적용",
+   "point": "Fast Entry, 연간 재구성과 같은 날",
+   "cat": "지수",
+   "tickers": [
+    "ANT"
+   ],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
+   "updated": "2026-12-09",
+   "change": "신규: 나스닥 12/3 공지로 편입 확정",
+   "i18n": {
+    "en": {
+     "t": "Anthropic (ANT) joins the Nasdaq-100",
+     "p": "Fast Entry, same day as the annual reconstitution",
+     "l": "US Dec 21 (Mon) before the open",
+     "c": "New: inclusion confirmed by Nasdaq's Dec 3 notice"
+    },
+    "es": {
+     "t": "Anthropic (ANT) entra al Nasdaq-100",
+     "p": "Fast Entry, el mismo día de la reconstitución anual",
+     "l": "EE. UU. 21 dic (lun) antes de la apertura",
+     "c": "Nuevo: inclusión confirmada por el aviso de Nasdaq del 3 dic"
+    },
+    "ja": {
+     "t": "アンソロピック(ANT) ナスダック100採用適用",
+     "p": "Fast Entry、年次入替と同日",
+     "l": "米国 12/21(月) 寄り付き前",
+     "c": "新規:ナスダック12/3発表で採用確定"
     }
    }
   },
@@ -2017,6 +2097,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
