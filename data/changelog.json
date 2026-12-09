@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-09",
+      "commit": "HEAD",
+      "message": "Three new reports in the research library ahead of a busy week: a Broadcom Dec 9 results checklist built from the company's own guidance (AI semiconductors about $21.7B, gross margin 75% → about 73%), the Nasdaq-100 Dec 11 annual reconstitution (Anthropic already confirmed for Dec 21, J.P. Morgan's about $12.7B estimate, the SpaceX weight precedent and Anthropic's lock-up dates), and precedent card #3: the S&P 500 on the last 21 US CPI release days (10 up, 11 down, average move 0.69% vs 0.72% on all days). Key dates now show the Nasdaq-100 reconstitution as confirmed, plus Anthropic's Dec 21 inclusion and its first lock-up release on Dec 15. Not investment advice"
+    },
+    {
       "date": "2026-12-06",
       "commit": "1acc12a",
       "message": "New series in the research library: pre-event precedent cards. About three days before a big date, three cards answer \"what happened the last times this came up\": a one-line answer, the past-case table, the cases that went the other way and one line on limits. No. 1 is the Dec 9 SpaceX lock-up (the last 8 unlock days), No. 2 the Dec 9 (US) FOMC (S&P 500 on the 15 decision days since 2025). The key-dates screen now shows a 'See precedents' link next to each event that has a card, the library has a Precedent cards filter, and the developer view (Esc) lists the series. Past records only"
@@ -457,7 +462,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

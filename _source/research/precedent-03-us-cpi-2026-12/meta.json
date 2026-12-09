@@ -1,0 +1,183 @@
+{
+ "slug": "precedent-03-us-cpi-2026-12",
+ "date": "2026-12-08",
+ "asof": "2026-12-07 종가",
+ "category": "macro",
+ "series": "precedent",
+ "precedent": {
+  "no": 3,
+  "events": [
+   "us-cpi-nov"
+  ],
+  "event_date": "2026-12-10",
+  "kind": {
+   "ko": "미국 CPI",
+   "en": "US CPI",
+   "es": "IPC de EE. UU.",
+   "ja": "米CPI"
+  }
+ },
+ "title": {
+  "ko": "미국 CPI 발표일, S&P 500은 얼마나 움직였나 — 지난 21번",
+  "en": "US CPI release days: how much the S&P 500 moved the last 21 times",
+  "es": "Días del IPC de EE. UU.: cuánto se movió el S&P 500 las últimas 21 veces",
+  "ja": "米CPI発表日、S&P500はどれだけ動いたか — 過去21回"
+ },
+ "dek": {
+  "ko": "12/10(미국) 11월 CPI를 앞두고, 2025년 2월 이후 CPI 발표일 21번의 S&P 500 당일·5거래일 뒤 등락을 모았다.",
+  "en": "Ahead of November CPI on Dec 10 (US): the S&P 500's day-of and five-day moves on all 21 CPI release days since February 2025.",
+  "es": "Antes del IPC de noviembre el 10 de dic. (EE. UU.): el movimiento del S&P 500 ese día y a cinco días en los 21 días de publicación del IPC desde febrero de 2025.",
+  "ja": "12/10(米国)の11月CPIを前に、2025年2月以降のCPI発表日21回のS&P500の当日・5営業日後の騰落をまとめた。"
+ },
+ "key": {
+  "value": "0.69%",
+  "label": {
+   "ko": "CPI 발표일 S&P 500 평균 변동폭(절대값). 2025년 이후 전체 거래일 평균은 0.72%",
+   "en": "Average S&P 500 move (absolute) on CPI days; 0.72% on all trading days since 2025",
+   "es": "Movimiento medio del S&P 500 (absoluto) en días del IPC; 0,72% en todos los días hábiles desde 2025",
+   "ja": "CPI発表日のS&P500平均変動幅(絶対値)。2025年以降の全営業日平均は0.72%"
+  }
+ },
+ "points": {
+  "ko": [
+   "12/10(미국) 08:30 ET, 한국 시간 12/10 22:30 발표. 이번에는 FOMC 결정(12/9)과 브로드컴 실적(12/9 장 마감 후) 다음 날이다.",
+   "2025-02~2026-11 발표일 21번 S&P 500 당일: 상승 10 · 하락 11, 평균 −0.08%, 중앙값 −0.08%, 범위 +1.13%~−3.46%.",
+   "5거래일 뒤는 평균 +0.32%, 21번 중 12번 상승. 2025-04-10(관세 유예 다음 날)을 빼면 당일 평균 변동폭은 0.55%로 더 작다."
+  ],
+  "en": [
+   "Released Dec 10 at 08:30 ET (22:30 KST). This time it comes the day after the FOMC decision (Dec 9) and Broadcom's results (Dec 9 after the close).",
+   "21 release days, Feb 2025 to Nov 2026, S&P 500 on the day: 10 up · 11 down, average −0.08%, median −0.08%, range +1.13% to −3.46%.",
+   "Five trading days later: average +0.32%, up 12 of 21. Leaving out 2025-04-10 (the day after the tariff pause), the average day-of move shrinks to 0.55%."
+  ],
+  "es": [
+   "Se publica el 10 de dic. a las 08:30 ET (22:30 KST). Esta vez llega un día después de la decisión de la FOMC (9 de dic.) y de los resultados de Broadcom (9 de dic., tras el cierre).",
+   "21 publicaciones, feb. 2025 a nov. 2026, S&P 500 ese día: 10 al alza · 11 a la baja, promedio −0,08%, mediana −0,08%, rango +1,13% a −3,46%.",
+   "A cinco días: promedio +0,32%, al alza 12 de 21. Sin el 10-04-2025 (día siguiente a la pausa arancelaria), el movimiento medio del día baja a 0,55%."
+  ],
+  "ja": [
+   "12/10(米国)08:30 ET、日本時間12/10 22:30発表。今回はFOMC決定(12/9)とブロードコム決算(12/9引け後)の翌日にあたる。",
+   "2025年2月〜2026年11月の発表日21回、S&P500当日:上昇10・下落11、平均−0.08%、中央値−0.08%、範囲+1.13%〜−3.46%。",
+   "5営業日後は平均+0.32%、21回中12回上昇。2025-04-10(関税一時停止の翌日)を除くと当日の平均変動幅は0.55%とさらに小さい。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "선례 카드",
+   "CPI",
+   "S&P 500",
+   "물가"
+  ],
+  "en": [
+   "Precedent card",
+   "CPI",
+   "S&P 500",
+   "Inflation"
+  ],
+  "es": [
+   "Precedentes",
+   "IPC",
+   "S&P 500",
+   "Inflación"
+  ],
+  "ja": [
+   "先例カード",
+   "CPI",
+   "S&P500",
+   "物価"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-10",
+   "text": {
+    "ko": "미국 11월 CPI(22:30 KST) — 결과로 표의 22번째 행을 채운다",
+    "en": "US November CPI (22:30 KST): the result fills row 22 of the table",
+    "es": "IPC de noviembre de EE. UU. (22:30 KST): el resultado llena la fila 22",
+    "ja": "米11月CPI(日本時間22:30) — 結果で表の22行目を埋める"
+   }
+  }
+ ],
+ "cards": {
+  "ko": {
+   "label": "카드뉴스 · 선례 카드 #3",
+   "files": [
+    [
+     "card-01.webp",
+     "card-01.webp",
+     "미국 CPI 발표일, S&P 500은 얼마나 움직였나 — 지난 21번 1/3"
+    ],
+    [
+     "card-02.webp",
+     "card-02.webp",
+     "미국 CPI 발표일, S&P 500은 얼마나 움직였나 — 지난 21번 2/3"
+    ],
+    [
+     "card-03.webp",
+     "card-03.webp",
+     "미국 CPI 발표일, S&P 500은 얼마나 움직였나 — 지난 21번 3/3"
+    ]
+   ]
+  },
+  "en": {
+   "label": "Cards · PRECEDENT CARD #3",
+   "files": [
+    [
+     "card-01.en.webp",
+     "card-01.en.webp",
+     "US CPI release days: how much the S&P 500 moved the last 21 times 1/3"
+    ],
+    [
+     "card-02.en.webp",
+     "card-02.en.webp",
+     "US CPI release days: how much the S&P 500 moved the last 21 times 2/3"
+    ],
+    [
+     "card-03.en.webp",
+     "card-03.en.webp",
+     "US CPI release days: how much the S&P 500 moved the last 21 times 3/3"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Tarjetas · TARJETA DE PRECEDENTES #3",
+   "files": [
+    [
+     "card-01.es.webp",
+     "card-01.es.webp",
+     "Días del IPC de EE. UU.: cuánto se movió el S&P 500 las últimas 21 veces 1/3"
+    ],
+    [
+     "card-02.es.webp",
+     "card-02.es.webp",
+     "Días del IPC de EE. UU.: cuánto se movió el S&P 500 las últimas 21 veces 2/3"
+    ],
+    [
+     "card-03.es.webp",
+     "card-03.es.webp",
+     "Días del IPC de EE. UU.: cuánto se movió el S&P 500 las últimas 21 veces 3/3"
+    ]
+   ]
+  },
+  "ja": {
+   "label": "カードニュース · 先例カード #3",
+   "files": [
+    [
+     "card-01.ja.webp",
+     "card-01.ja.webp",
+     "米CPI発表日、S&P500はどれだけ動いたか — 過去21回 1/3"
+    ],
+    [
+     "card-02.ja.webp",
+     "card-02.ja.webp",
+     "米CPI発表日、S&P500はどれだけ動いたか — 過去21回 2/3"
+    ],
+    [
+     "card-03.ja.webp",
+     "card-03.ja.webp",
+     "米CPI発表日、S&P500はどれだけ動いたか — 過去21回 3/3"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-09",
+ "asof": "2026-12-09",
+ "category": "ai",
+ "title": {
+  "ko": "나스닥100 12/11 연간 재구성: 앤트로픽은 이미 확정, 남은 관전 포인트와 스페이스X 선례",
+  "en": "Nasdaq-100's Dec 11 reconstitution: Anthropic is already in, what is left to watch, and the SpaceX precedent",
+  "es": "Reconstitución del Nasdaq-100 del 11 de dic.: Anthropic ya está dentro, lo que queda por ver y el precedente de SpaceX",
+  "ja": "ナスダック100の12/11年次入れ替え:アンソロピックは確定済み、残る注目点とスペースXの先例"
+ },
+ "dek": {
+  "ko": "앤트로픽은 12/3 공지로 12/21 장 전 편입이 확정됐다. 12/11(미국) 발표에서 남은 건 '누가 빠지나'와 '유통 물량이 적어 비중이 얼마나 눌리나'. 스페이스X는 비중 약 1.28%로 시작해 약 2.82% 전망까지 올라갔다.",
+  "en": "Nasdaq's Dec 3 notice confirmed Anthropic joins before the open on Dec 21. What is left for the Dec 11 (US) announcement: who drops out, and how much a small float holds its weight down. SpaceX started at about 1.28% and was expected to reach about 2.82%.",
+  "es": "El aviso de Nasdaq del 3 de dic. confirmó que Anthropic entra antes de la apertura del 21 de dic. Queda para el anuncio del 11 de dic. (EE. UU.): quién sale y cuánto limita su bajo flotante la ponderación. SpaceX empezó en cerca de 1.28% y se esperaba que llegara a cerca de 2.82%.",
+  "ja": "12/3の発表でアンソロピックの12/21寄り付き前採用が確定した。12/11(米国)の発表で残るのは「どこが外れるか」と「浮動株の少なさでウエートがどれだけ抑えられるか」。スペースXはウエート約1.28%で始まり、約2.82%の見通しまで上がった。"
+ },
+ "key": {
+  "value": "$12.7B",
+  "label": {
+   "ko": "앤트로픽 편입에 따른 추종 자금 매수 추정(약, J.P. 모건 추정) — 재구성 전체 약 $830억",
+   "en": "Estimated index-tracking buying for Anthropic (about, J.P. Morgan estimate); about $83B for the whole reconstitution",
+   "es": "Compras estimadas de fondos indexados por Anthropic (aprox., estimación de J.P. Morgan); unos US$83 mil millones en toda la reconstitución",
+   "ja": "アンソロピック採用に伴う連動資金の買い推計(約、J.P.モルガン推計)— 入れ替え全体で約830億ドル"
+  }
+ },
+ "points": {
+  "ko": [
+   "앤트로픽(ANT) 12/21 장 전 편입 확정(나스닥 12/3 공지, Fast Entry). 나머지 편입·편출은 12/11(금) 장 마감 후 발표, 한국 12/12 아침.",
+   "J.P. 모건 추정: 추종 자금 매수 약 $127억, 재구성 전체 약 $830억, 편입·편출 각 5건 이상, 코어위브 편출 예상. 나스닥 발표가 아닌 증권사 추정이다.",
+   "선례 스페이스X: 7/7 편입 때 비중 약 1.28%, 락업이 풀리며 9월 리밸런싱 약 2.82% 전망. 앤트로픽 첫 기한형 락업 해제는 12/15 최대 3.03억 주(보도 기준)."
+  ],
+  "en": [
+   "Anthropic (ANT) joins before the open on Dec 21 (Nasdaq notice of Dec 3, Fast Entry). Other additions and removals come after the close on Friday, Dec 11 (Dec 12 morning in Korea).",
+   "J.P. Morgan estimates: about $12.7B of index-tracking buying, about $83B for the whole reconstitution, at least five additions and five removals, CoreWeave expected out. Broker estimates, not Nasdaq announcements.",
+   "SpaceX precedent: weight about 1.28% when it joined on Jul 7, expected to rise to about 2.82% at the September rebalance as lock-ups expired. Anthropic's first dated lock-up release is up to 303M shares on Dec 15 (as reported)."
+  ],
+  "es": [
+   "Anthropic (ANT) entra antes de la apertura del 21 de dic. (aviso de Nasdaq del 3 de dic., Fast Entry). Las demás altas y bajas se anuncian tras el cierre del viernes 11 de dic. (mañana del 12 en Corea).",
+   "Estimaciones de J.P. Morgan: unos US$12.7 mil millones de compras indexadas, unos US$83 mil millones en toda la reconstitución, al menos cinco altas y cinco bajas, salida prevista de CoreWeave. Son estimaciones de un banco, no anuncios de Nasdaq.",
+   "Precedente de SpaceX: ponderación de cerca de 1.28% al entrar el 7 de jul., con alza prevista a cerca de 2.82% en el rebalanceo de septiembre al liberarse lock-ups. La primera liberación fechada de Anthropic es de hasta 303 millones de acciones el 15 de dic. (según reportes)."
+  ],
+  "ja": [
+   "アンソロピック(ANT)12/21寄り付き前の採用が確定(ナスダック12/3発表、Fast Entry)。その他の採用・除外は12/11(金)引け後発表、日本時間12/12朝。",
+   "J.P.モルガン推計:連動資金の買い約127億ドル、入れ替え全体で約830億ドル、採用・除外は各5件以上、コアウィーブ除外の見込み。ナスダックの発表ではなく証券会社の推計だ。",
+   "先例スペースX:7/7採用時のウエート約1.28%、ロックアップ解除に伴い9月リバランスで約2.82%の見通し。アンソロピック初の期日型ロックアップ解除は12/15に最大3.03億株(報道ベース)。"
+  ]
+ },
+ "tickers": ["ANT", "SPCX", "CRWV"],
+ "tags": {
+  "ko": ["나스닥100", "앤트로픽", "지수 재구성", "스페이스X"],
+  "en": ["Nasdaq-100", "Anthropic", "Index reconstitution", "SpaceX"],
+  "es": ["Nasdaq-100", "Anthropic", "Reconstitución de índices", "SpaceX"],
+  "ja": ["ナスダック100", "アンソロピック", "指数入れ替え", "スペースX"]
+ },
+ "checkpoints": [
+  {"date": "2026-12-11", "text": {"ko": "나스닥100 연간 재구성 결과 발표(미국 장 마감 후) — 편출 종목·코어위브 대조", "en": "Nasdaq-100 annual reconstitution results (after the US close): check removals and CoreWeave", "es": "Resultados de la reconstitución anual del Nasdaq-100 (tras el cierre en EE. UU.): bajas y CoreWeave", "ja": "ナスダック100年次入れ替え結果の発表(米国引け後)— 除外銘柄・コアウィーブを照合"}},
+  {"date": "2026-12-15", "text": {"ko": "앤트로픽 첫 기한형 락업 해제(최대 3.03억 주, 보도 기준)", "en": "Anthropic's first dated lock-up release (up to 303M shares, as reported)", "es": "Primera liberación fechada del lock-up de Anthropic (hasta 303 millones de acciones, según reportes)", "ja": "アンソロピック初の期日型ロックアップ解除(最大3.03億株、報道ベース)"}},
+  {"date": "2026-12-21", "text": {"ko": "재구성·앤트로픽 편입 반영(미국 장 전)", "en": "Reconstitution and Anthropic inclusion take effect (before the US open)", "es": "Entran en vigor la reconstitución y la inclusión de Anthropic (antes de la apertura en EE. UU.)", "ja": "入れ替え・アンソロピック採用の反映(米国寄り付き前)"}}
+ ]
+}
