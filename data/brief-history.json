@@ -1438,5 +1438,37 @@
    "es": "Primero, el desbloqueo de SpaceX que ocurre mañana por la noche: la fecha, 'estimada' hasta ayer, queda confirmada por el 424B4 para el 9/12 a las 23:30 (hora de Corea). Segundo, las cuatro citas confirmadas del 10/12, ya a dos días, con el cuádruple vencimiento añadido a la línea del 5/12. Tercero, las dos tarjetas de precedentes, investigación nueva que aún no había salido en el resumen. Fuera: la cercanía a crisis (32,5, sin cambios), la votación de Starbase (sin cifra nueva desde el 6/12), el índice Buffett en 228,43% (estimado, de fondo) y el apalancamiento coreano (25/11, con más de dos días).",
    "ja": "明晩に実際に起こるスペースXのロックアップ解除を1番目に選びました。昨日まで「推定」だった日付が目論見書(424B4)で12/9 23:30に確定したことが今日の変化です。2番目は12/10の1日に集中する確定日程4つで、12/5の一行に先物・オプション同時満期が加わり、あと2日に迫りました。3番目はまだ3行に載っていない新しいリサーチ、先例カード2枚です。危機接近度32.5は前回と同じため、スターベース採決は12/6以降新しい数字がないため、バフェット指数228.43%(推定)は背景指標のため、K-レバレッジ(11/25)は2日超前のデータのため外しました。"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "lines": [
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X 락업 해제, 오늘 밤 23:30.</b> 미국장 개장부터 최대 7.976억 주가 거래 가능해진다. 12/7 종가 $128.2(공모가 대비 −5.0%) 기준 ≈$1,023억. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX lock-up ends tonight.</b> Up to 797.6M shares trade from the US open (23:30 KST), ≈$102.3B at $128.2 (Dec 7, −5.0% vs IPO). <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>Vence hoy el lock-up de SpaceX.</b> Desde las 23:30 KST, hasta 797,6 M de acciones, ≈US$102,3 mil M a US$128,2 (7/12, −5,0% vs. OPV). <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースXのロックアップ解除、今夜23:30。</b>米国市場の寄り付きから最大7.976億株が売買可能に。12/7終値128.2ドル(公開価格比−5.0%)で約1,023億ドル。<a href=\"#spcxlock\">ロックアップレーダー</a>"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<b>내일 새벽 FOMC, 이어 브로드컴.</b> 12/10 04:00 FOMC·점도표, 06:05 브로드컴 실적(4Q AI 반도체 가이던스 약 $217억), 22:30 미국 11월 CPI(한국시간). <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>Fed, then Broadcom.</b> Dec 10 KST: FOMC and dots 04:00, Broadcom 06:05 (4Q AI chip guide ≈$21.7B), US Nov CPI 22:30. <a href=\"#schedule\">Key dates</a>",
+    "es": "<b>Fed y luego Broadcom.</b> 10/12 KST: FOMC 04:00, Broadcom 06:05 (guía IA 4T ≈US$21,7 mil M), IPC de nov. 22:30. <a href=\"#schedule\">Fechas clave</a>",
+    "ja": "<b>明朝FOMC、続いてブロードコム。</b>12/10 04:00 FOMC・ドットチャート、06:05 ブロードコム決算(4Q AI半導体ガイダンス約217億ドル)、22:30 米11月CPI(韓国時間)。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#library",
+    "ko": "<b>나스닥100 재구성, 12/12 발표.</b> 앤트로픽은 12/21 편입이 이미 확정, 추종 자금 매수는 약 $127억(J.P. 모건 추정). 12/15 첫 락업 해제(보도)도 앞뒀다. <a href=\"#library\">리서치</a>",
+    "en": "<b>Nasdaq-100 reshuffle Dec 12 KST.</b> Anthropic joins Dec 21, ≈$12.7B index buying (J.P. Morgan est.); lock-up release Dec 15 (reported). <a href=\"#library\">Report</a>",
+    "es": "<b>Nasdaq-100: anuncio el 12/12.</b> Anthropic entra el 21/12, ≈US$12,7 mil M de compras (est. J.P. Morgan); lock-up el 15/12 (prensa). <a href=\"#library\">Informe</a>",
+    "ja": "<b>ナスダック100入れ替え、12/12発表。</b>アンソロピックの12/21採用は確定済みで、連動資金の買いは約127億ドル(J.P.モルガン推計)。12/15には初のロックアップ解除(報道)も控える。<a href=\"#library\">リサーチ</a>"
+   }
+  ],
+  "why": {
+   "ko": "오늘 밤 실제로 일어나는 스페이스X 해제를 1순위로, 내일 새벽부터 이어지는 확정 일정(FOMC·브로드컴·CPI)을 2순위로, 오늘 새로 올라온 나스닥100 재구성 리서치를 3순위로 골랐다. 위기 근접도(32.5, 변화 없음)·VIX·버핏지수는 새 변화가 없어 뺐고, 스타베이스 감면 표결(12/9, 보도 기준)과 빚투 지표(11/25 기준, 오래됨)도 뺐다.",
+   "en": "Tonight's SpaceX release comes first because it happens today; the confirmed run of FOMC, Broadcom and CPI from tomorrow morning is second; today's new Nasdaq-100 reconstitution report is third. Left out: crisis proximity (32.5, unchanged), VIX and the Buffett Index with no new move, the Starbase tax vote (Dec 9, press reports) and the leverage gauge (data from Nov 25, stale).",
+   "es": "Primero, el fin del lock-up de SpaceX, porque ocurre hoy; segundo, la serie confirmada de FOMC, Broadcom e IPC desde mañana temprano; tercero, el nuevo informe sobre la reconstitución del Nasdaq-100. Quedaron fuera la proximidad de crisis (32,5, sin cambios), el VIX y el índice Buffett sin movimientos nuevos, la votación fiscal de Starbase (9/12, según prensa) y el indicador de apalancamiento (datos del 25/11, desfasados).",
+   "ja": "今夜実際に起きるスペースXの解除を1位、明朝から続く確定日程(FOMC・ブロードコム・CPI)を2位、本日掲載のナスダック100入れ替えリサーチを3位とした。危機接近度(32.5、変化なし)・VIX・バフェット指数は新たな変化がなく外し、スターベース減免採決(12/9、報道ベース)と信用取引指標(11/25時点で古い)も外した。"
+  }
  }
 ]
