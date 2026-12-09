@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-09",
- "count": 32,
+ "count": 33,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -174,6 +174,108 @@
     "en": "https://stayhungryasi.com/r/nasdaq100-reconstitution-anthropic-2026-12/en/",
     "es": "https://stayhungryasi.com/r/nasdaq100-reconstitution-anthropic-2026-12/es/",
     "ja": "https://stayhungryasi.com/r/nasdaq100-reconstitution-anthropic-2026-12/ja/"
+   }
+  },
+  {
+   "slug": "musk-ai-compute-curves-2026-12",
+   "date": "2026-12-09",
+   "asof": "2026-12-09 KST: public sources to Dec 8",
+   "category": "ai",
+   "title": {
+    "ko": "머스크 \"곡선은 더 가팔라진다\": 2029년 AI 컴퓨트 차트 전수검증",
+    "en": "Musk Says the Curves Will Be Steeper: A Full Check of the 2029 AI Compute Chart",
+    "es": "Musk dice que las curvas serán más empinadas: verificación completa de la gráfica de cómputo de IA 2029",
+    "ja": "マスク「曲線はさらに急になる」:2029年AIコンピュート図の全数検証"
+   },
+   "dek": {
+    "ko": "일론 머스크가 12월 8일 X에서 '2029년 기업별 AI 컴퓨트 전력' 차트에 \"이 곡선들의 기울기는 훨씬 더 가팔라질 것\"이라고 답했다. 차트는 익명 계정이 편집한 이미지이고 2028~2029년 값에는 출처가 없다. 그런데 SpaceX 선은 머스크의 실적콜 가이던스를 거의 그대로 그린 것이어서, 이 말은 가이던스 이상을 주장하는 셈이다. 회사 공시와 실적콜, Epoch AI 자료로 10개 회사 수치를 대조하고, 단가 산수와 반대 근거, 세 가지 시나리오를 정리했다.",
+    "en": "On Dec 8, Elon Musk replied on X to a chart of 'AI compute power by company in 2029,' saying 'the slope of these curves will be much steeper.' The chart is an image edited by an anonymous account, with no source for its 2028-2029 values. Yet its SpaceX line is Musk's earnings-call guidance drawn almost as given, so the remark amounts to a claim beyond guidance. This report checks the ten companies' figures against filings, earnings calls and Epoch AI data, then lays out the unit math, the case against and three scenarios.",
+    "es": "El 8 de diciembre, Elon Musk respondió en X a una gráfica de 'potencia de cómputo de IA por empresa en 2029' diciendo que 'la pendiente de estas curvas será mucho más pronunciada'. La gráfica es una imagen editada por una cuenta anónima, sin fuente para sus valores de 2028-2029. Aun así, su línea de SpaceX es la guía de Musk en la llamada de resultados dibujada casi tal cual, por lo que el comentario equivale a afirmar algo más allá de la guía. El informe contrasta las cifras de las diez empresas con reportes, llamadas de resultados y datos de Epoch AI, y luego expone el cálculo unitario, los argumentos en contra y tres escenarios.",
+    "ja": "イーロン・マスクは12月8日、Xで「2029年の企業別AIコンピュート電力」の図に対し「これらの曲線の傾きははるかに急になる」と返信した。図は匿名アカウントが編集した画像で、2028~2029年の値には出典がない。それでもSpaceXの線はマスクの決算説明会のガイダンスをほぼそのまま描いたもので、この発言はガイダンス以上を主張していることになる。会社の開示、決算説明会、Epoch AIの資料で10社の数値を照合し、単価の計算、反対の根拠、三つのシナリオを整理した。"
+   },
+   "key": {
+    "value": "22.5 GW",
+    "label": {
+     "ko": "차트가 제시한 SpaceX의 2029년 AI 컴퓨트 전력. 회사의 9월 30일 명판 용량은 1.7 GW였고, 머스크의 2027년 말 가이던스는 13 GW 이상이다",
+     "en": "SpaceX's 2029 AI compute power as shown on the chart. The company's nameplate capacity was 1.7 GW on Sep 30, and Musk's end-2027 guidance is 13 GW or more",
+     "es": "Potencia de cómputo de IA de SpaceX en 2029 según la gráfica. La capacidad nominal de la empresa era de 1.7 GW al 30 de septiembre, y la guía de Musk para fines de 2027 es de 13 GW o más",
+     "ja": "図が示すSpaceXの2029年AIコンピュート電力。会社の9月30日の定格容量は1.7 GWで、マスクの2027年末ガイダンスは13 GW以上だ"
+    }
+   },
+   "points": {
+    "ko": [
+     "출처: 차트는 @SmokeAwayyy가 편집한 이미지로 X의 'AI로 제작됨' 라벨이 붙어 있다. 2028~2029년 값에는 출처가 없고 GW의 정의도 없다. 머스크의 답글은 캡처로만 확인했다.",
+     "SpaceX: 용량은 6월 30일 1.4 GW, 9월 30일 1.7 GW, 10월 말 약 2.2 GW였다. 머스크는 2027년 말 13 GW 이상을 제시했다. 차트의 22.5 GW는 연 10 GW 속도를 2028년 말까지 이은 값(약 23 GW)과 거의 같다.",
+     "산수와 반대 근거: 구글이 내는 임차료는 연 와트당 약 $50(작성자 계산)이고 구축비는 $30~35/W(단일 출처)여서 회수 기간은 1년 미만이다. 다만 2027년 10 GW에는 $3,000억~3,500억이 필요하고, 구글·앤트로픽 계약에는 90일 해지 조항이 있다. 시나리오 확률(작성자 판단)은 감속 40%, 가이던스 경로 45%, 머스크 상단 15%다."
+    ],
+    "en": [
+     "Source: the chart is an image edited by @SmokeAwayyy and carries X's 'Made with AI' label. Its 2028-2029 values have no source and its GW is not defined. Musk's reply was confirmed only from a screenshot.",
+     "SpaceX: capacity was 1.4 GW on Jun 30, 1.7 GW on Sep 30 and about 2.2 GW at the end of October. Musk guided to 13 GW or more by end-2027. The chart's 22.5 GW is nearly the same as extending 10 GW a year to end-2028 (about 23 GW).",
+     "Math and the case against: Google's rent works out to about $50 per watt a year (author's calculation) against a build cost of $30-35/W (single source), so payback is under a year. But 10 GW in 2027 needs $300-350 billion, and the Google and Anthropic leases carry 90-day termination clauses. Scenario odds (author's judgment): slowdown 40%, guidance path 45%, Musk upside 15%."
+    ],
+    "es": [
+     "Fuente: la gráfica es una imagen editada por @SmokeAwayyy y lleva la etiqueta 'Hecho con IA' de X. Sus valores de 2028-2029 no tienen fuente y no define el GW. La respuesta de Musk se confirmó solo con una captura.",
+     "SpaceX: la capacidad era de 1.4 GW al 30 de junio, 1.7 GW al 30 de septiembre y unos 2.2 GW a fines de octubre. Musk dio una guía de 13 GW o más para fines de 2027. Los 22.5 GW de la gráfica casi igualan extender 10 GW por año hasta fines de 2028 (unos 23 GW).",
+     "Cuentas y argumentos en contra: la renta de Google equivale a unos $50 por watt al año (cálculo del autor) frente a un costo de construcción de $30-35/W (fuente única), así que la recuperación tarda menos de un año. Pero 10 GW en 2027 requieren $300 mil millones-$350 mil millones, y los contratos con Google y Anthropic tienen cláusulas de terminación a 90 días. Probabilidades (juicio del autor): desaceleración 40%, ruta de la guía 45%, escenario alto de Musk 15%."
+    ],
+    "ja": [
+     "出典:図は@SmokeAwayyyが編集した画像で、Xの「AIで作成」ラベルが付いている。2028~2029年の値には出典がなく、GWの定義もない。マスクの返信はキャプチャでのみ確認した。",
+     "SpaceX:容量は6月30日1.4 GW、9月30日1.7 GW、10月末約2.2 GWだった。マスクは2027年末に13 GW以上を示した。図の22.5 GWは、年10 GWのペースを2028年末まで続けた値(約23 GW)とほぼ同じだ。",
+     "計算と反対の根拠:グーグルが払う賃料は年1Wあたり約$50(筆者の計算)、建設費は$30~35/W(単一の出典)で、回収期間は1年未満だ。ただし2027年の10 GWには$3,000億~3,500億が必要で、グーグル・アンソロピックの契約には90日解約条項がある。シナリオの確率(筆者の判断)は減速40%、ガイダンスの経路45%、マスクの上振れ15%。"
+    ]
+   },
+   "tickers": [
+    "SPCX",
+    "GOOGL",
+    "MSFT",
+    "AMZN",
+    "META",
+    "ORCL",
+    "CRWV",
+    "NVDA"
+   ],
+   "tags": {
+    "ko": [
+     "AI 컴퓨트",
+     "SpaceX",
+     "데이터센터 전력",
+     "전수검증"
+    ],
+    "en": [
+     "AI compute",
+     "SpaceX",
+     "Data center power",
+     "Fact-checked"
+    ],
+    "es": [
+     "Cómputo de IA",
+     "SpaceX",
+     "Energía de centros de datos",
+     "Verificado"
+    ],
+    "ja": [
+     "AIコンピュート",
+     "SpaceX",
+     "データセンター電力",
+     "全数検証"
+    ]
+   },
+   "checkpoints": [],
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 9,
+   "sources": 14,
+   "url": "https://stayhungryasi.com/r/musk-ai-compute-curves-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/musk-ai-compute-curves-2026-12/",
+    "en": "https://stayhungryasi.com/r/musk-ai-compute-curves-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/musk-ai-compute-curves-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/musk-ai-compute-curves-2026-12/ja/"
    }
   },
   {

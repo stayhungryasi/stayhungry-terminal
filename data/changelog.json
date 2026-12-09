@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-09",
+      "commit": "HEAD",
+      "message": "New in the research library: a full check of Elon Musk's Dec 8 remark that 'the slope of these curves will be much steeper,' made under a chart of 2029 AI compute power by company (SpaceX 22.5 GW). The chart is an edited image with no source for 2028-2029, yet its SpaceX line matches Musk's own guidance (13 GW or more by end-2027). Includes the unit math (about $50 per watt a year, payback under a year), the case against (90-day lease clauses, a funding gap) and three scenarios, with 10 cards in four languages. Not investment advice"
+    },
+    {
+      "date": "2026-12-09",
       "commit": "541da95",
       "message": "New INDEX EVENTS page next to Key dates: every index date from the schedule feed for the next 120 days (Nasdaq-100 reconstitution, Anthropic's inclusion, KOSPI 200 and Russell changes, quadruple witching), with the yearly review cycle of the Nasdaq-100, S&P 500, Russell, KOSPI 200 and MSCI and links to the research behind each date. The lock-up page now tracks Anthropic (ANT) next to SpaceX: its dated releases (up to 303M shares on Dec 15) and what unlocks after FY2026 results, from a press summary of the prospectus. Key dates link to a matching report where one exists. New open data: /data/index-events.json and /data/anthropic-lock.json. Developer view (Esc): index-events.ts, chat command 'index'. Not investment advice"
     },
