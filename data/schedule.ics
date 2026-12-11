@@ -204,11 +204,12 @@ UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:코스피200·코스닥150 정기변경 적용 (추정)
-DESCRIPTION:https://www.krx.co.kr/\n한국시간 기준 일정 정보이며
-  투자 권유가 아닙니다.\nstayhungryasi.com
+SUMMARY:코스피200·코스닥150 정기변경 적용
+DESCRIPTION:https://news.mtn.co.kr/article/2026111816262536506\n한국시
+ 간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungrya
+ si.com
 CATEGORIES:지수
-URL:https://www.krx.co.kr/
+URL:https://news.mtn.co.kr/article/2026111816262536506
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

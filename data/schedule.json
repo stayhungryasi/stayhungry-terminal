@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-11 09:22",
+ "generated_kst": "2026-12-11 09:54",
  "data_updated": "2026-12-11",
  "last_sent_kst": "2026-12-11 09:22",
  "next_send": "2026-12-15",
@@ -599,29 +599,29 @@
    "cat": "지수",
    "tickers": [],
    "imp": 1,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "kr",
-   "source": "https://www.krx.co.kr/",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://news.mtn.co.kr/article/2026111816262536506",
+   "updated": "2026-12-11",
+   "change": "거래소 11/18 확정 반영: 추정 → 확정",
    "i18n": {
     "en": {
      "t": "KOSPI 200 / KOSDAQ 150 periodic rebalancing effective",
-     "p": "",
+     "p": "Confirmed by KRX on Nov 18: KOSPI 200 adds 11, drops 12 (incl. Hyosung, Daeduck Electronics, Seoul Guarantee Insurance in); KOSDAQ 150 swaps 16",
      "l": "",
-     "c": ""
+     "c": "Confirmed by KRX on Nov 18: estimated → confirmed"
     },
     "es": {
      "t": "Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150",
-     "p": "",
+     "p": "Confirmado por KRX el 18 nov: KOSPI 200 incorpora 11 y excluye 12 (entran Hyosung, Daeduck Electronics, Seoul Guarantee Insurance, entre otras); KOSDAQ 150 cambia 16",
      "l": "",
-     "c": ""
+     "c": "Confirmado por KRX el 18 nov: estimado → confirmado"
     },
     "ja": {
      "t": "KOSPI200・KOSDAQ150 定期変更適用",
-     "p": "",
+     "p": "韓国取引所が11/18確定:KOSPI200は11銘柄採用・12銘柄除外(暁星・大徳電子・ソウル保証保険など採用)、KOSDAQ150は16銘柄入替",
      "l": "",
-     "c": ""
+     "c": "韓国取引所11/18確定を反映:推定 → 確定"
     }
    }
   },

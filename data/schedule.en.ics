@@ -199,11 +199,13 @@ UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:KOSPI 200 / KOSDAQ 150 periodic rebalancing effective (est.)
-DESCRIPTION:https://www.krx.co.kr/\nSchedule information\, not investment a
- dvice.\nstayhungryasi.com
+SUMMARY:KOSPI 200 / KOSDAQ 150 periodic rebalancing effective
+DESCRIPTION:Confirmed by KRX on Nov 18: KOSPI 200 adds 11\, drops 12 (incl.
+  Hyosung\, Daeduck Electronics\, Seoul Guarantee Insurance in)\; KOSDAQ 15
+ 0 swaps 16\nhttps://news.mtn.co.kr/article/2026111816262536506\nSchedule i
+ nformation\, not investment advice.\nstayhungryasi.com
 CATEGORIES:지수
-URL:https://www.krx.co.kr/
+URL:https://news.mtn.co.kr/article/2026111816262536506
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -206,12 +206,14 @@ UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150 
- (estimado)
-DESCRIPTION:https://www.krx.co.kr/\nInformación de calendario\, no es ases
- oría de inversión.\nstayhungryasi.com
+SUMMARY:Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150
+DESCRIPTION:Confirmado por KRX el 18 nov: KOSPI 200 incorpora 11 y excluye 
+ 12 (entran Hyosung\, Daeduck Electronics\, Seoul Guarantee Insurance\, ent
+ re otras)\; KOSDAQ 150 cambia 16\nhttps://news.mtn.co.kr/article/202611181
+ 6262536506\nInformación de calendario\, no es asesoría de inversión.\ns
+ tayhungryasi.com
 CATEGORIES:지수
-URL:https://www.krx.co.kr/
+URL:https://news.mtn.co.kr/article/2026111816262536506
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

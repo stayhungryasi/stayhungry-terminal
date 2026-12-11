@@ -204,11 +204,14 @@ UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:KOSPI200・KOSDAQ150 定期変更適用 (推定)
-DESCRIPTION:https://www.krx.co.kr/\n日程情報であり、投資助言で
- はありません。\nstayhungryasi.com
+SUMMARY:KOSPI200・KOSDAQ150 定期変更適用
+DESCRIPTION:韓国取引所が11/18確定:KOSPI200は11銘柄採用・12銘
+ 柄除外(暁星・大徳電子・ソウル保証保険など採用)、KOS
+ DAQ150は16銘柄入替\nhttps://news.mtn.co.kr/article/202611181626253650
+ 6\n日程情報であり、投資助言ではありません。\nstayhungr
+ yasi.com
 CATEGORIES:지수
-URL:https://www.krx.co.kr/
+URL:https://news.mtn.co.kr/article/2026111816262536506
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
