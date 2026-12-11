@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-11",
-      "commit": "HEAD",
+      "commit": "9b413e7",
       "message": "New in the research library: a memory cycle dashboard that puts Micron, SK hynix and Samsung Electronics side by side in their own reported numbers and words, updated every quarter. Latest quarter: SK hynix operating margin 80%, Samsung DS about 72% (calc.), Micron non-GAAP gross margin 87.0%; Micron's guidance-vs-actual table, the only disclosed price figures (DRAM up in the high teens, NAND about 30%), and each company's supply-demand and long-term-contract statements. Next update with Micron's Dec 18 results. Not investment advice"
     },
     {
