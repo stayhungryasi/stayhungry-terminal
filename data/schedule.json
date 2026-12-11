@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-11 09:54",
+ "generated_kst": "2026-12-11 10:25",
  "data_updated": "2026-12-11",
  "last_sent_kst": "2026-12-11 09:22",
  "next_send": "2026-12-15",
@@ -58,24 +58,28 @@
    "source": "https://aws.amazon.com/events/reinvent/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "AWS re:Invent (Las Vegas)",
      "p": "Trainium",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "AWS re:Invent (Las Vegas)",
      "p": "Trainium",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "AWS re:Invent(ラスベガス)",
      "p": "Trainium",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -96,24 +100,28 @@
    "source": "https://www.motie.go.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Korea November trade data",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Comercio exterior de Corea de noviembre",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "韓国 11月輸出入動向",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -136,24 +144,28 @@
    "source": "https://www.nvidia.com/en-us/gtc-dc/attend/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "NVIDIA GTC DC: Jensen Huang keynote",
      "p": "",
      "l": "US Dec 1 (Tue) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "NVIDIA GTC DC: conferencia magistral de Jensen Huang",
      "p": "",
      "l": "EE. UU., 1 dic (mar) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "エヌビディア GTC DC ジェンスン・フアン基調講演",
      "p": "",
      "l": "米国 12/1(火) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -176,24 +188,28 @@
    "source": "https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf",
    "updated": "2026-11-20",
    "change": "회사 공지(11/11)로 확정, 12/2 06:05경 유지",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Credo FQ2 results",
      "p": "",
      "l": "US Dec 1 (Tue), after the close",
-     "c": "Confirmed by company notice (Nov 11); Dec 2 ~06:05 unchanged"
+     "c": "Confirmed by company notice (Nov 11); Dec 2 ~06:05 unchanged",
+     "r": ""
     },
     "es": {
      "t": "Resultados del FQ2 de Credo",
      "p": "",
      "l": "EE. UU., 1 dic (mar), tras el cierre",
-     "c": "Confirmado por aviso de la empresa (11 nov); 2 dic ~06:05 sin cambios"
+     "c": "Confirmado por aviso de la empresa (11 nov); 2 dic ~06:05 sin cambios",
+     "r": ""
     },
     "ja": {
      "t": "クレド FQ2決算",
      "p": "",
      "l": "米国 12/1(火) 引け後",
-     "c": "会社発表(11/11)で確定、12/2 06:05頃 変更なし"
+     "c": "会社発表(11/11)で確定、12/2 06:05頃 変更なし",
+     "r": ""
     }
    }
   },
@@ -216,24 +232,28 @@
    "source": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
    "updated": "2026-11-13",
    "change": "회사 공지(11/6)로 확정, 12/2 06:05경 → 12/2 06:30(콜 시각)",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Marvell FQ3 results",
      "p": "Custom silicon",
      "l": "US Dec 1 (Tue), after the close; call 1:30 p.m. PT",
-     "c": "Confirmed by company notice (Nov 6); Dec 2 ~06:05 → Dec 2 06:30 (call time)"
+     "c": "Confirmed by company notice (Nov 6); Dec 2 ~06:05 → Dec 2 06:30 (call time)",
+     "r": ""
     },
     "es": {
      "t": "Resultados del FQ3 de Marvell",
      "p": "Silicio personalizado",
      "l": "EE. UU., 1 dic (mar), tras el cierre; llamada 13:30 PT",
-     "c": "Confirmado por aviso de la empresa (6 nov); 2 dic ~06:05 → 2 dic 06:30 (hora de la llamada)"
+     "c": "Confirmado por aviso de la empresa (6 nov); 2 dic ~06:05 → 2 dic 06:30 (hora de la llamada)",
+     "r": ""
     },
     "ja": {
      "t": "マーベル FQ3決算",
      "p": "カスタムシリコン",
      "l": "米国 12/1(火) 引け後、電話会議 13:30 PT",
-     "c": "会社発表(11/6)で確定、12/2 06:05頃 → 12/2 06:30(電話会議時刻)"
+     "c": "会社発表(11/6)で確定、12/2 06:05頃 → 12/2 06:30(電話会議時刻)",
+     "r": ""
     }
    }
   },
@@ -254,24 +274,28 @@
    "source": "https://www.spglobal.com/spdji/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "S&P quarterly rebalance announcement (after the close)",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Anuncio del rebalanceo trimestral de S&P (tras el cierre)",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "S&P 四半期リバランス発表(引け後)",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -294,24 +318,28 @@
    "source": "https://www.votetesla.com/annual-meeting-details/",
    "updated": "2026-11-26",
    "change": "신규: 테슬라 2026 정기 주주총회 12/4(금) 06:00",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Tesla annual shareholder meeting",
      "p": "Election of three directors, advisory vote on pay, auditor ratification",
      "l": "US Dec 3 (Thu), 3:00 PM CT",
-     "c": "New: Tesla 2026 annual shareholder meeting, Dec 4 (Fri) 06:00 KST"
+     "c": "New: Tesla 2026 annual shareholder meeting, Dec 4 (Fri) 06:00 KST",
+     "r": ""
     },
     "es": {
      "t": "Junta anual de accionistas de Tesla",
      "p": "Elección de tres consejeros, voto consultivo sobre retribución, ratificación del auditor",
      "l": "EE. UU., 3 dic (jue), 15:00 CT",
-     "c": "Nuevo: junta anual de accionistas de Tesla 2026, 4 dic (vie) 06:00 KST"
+     "c": "Nuevo: junta anual de accionistas de Tesla 2026, 4 dic (vie) 06:00 KST",
+     "r": ""
     },
     "ja": {
      "t": "テスラ 定時株主総会",
      "p": "取締役3名の選任、報酬に関する勧告的決議、監査人の承認",
      "l": "米国 12/3(木) 15:00 CT",
-     "c": "新規:テスラ 2026年定時株主総会 12/4(金) 06:00"
+     "c": "新規:テスラ 2026年定時株主総会 12/4(金) 06:00",
+     "r": ""
     }
    }
   },
@@ -332,24 +360,28 @@
    "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US November jobs report",
      "p": "",
      "l": "US Dec 4 (Fri) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Informe de empleo de EE. UU. de noviembre",
      "p": "",
      "l": "EE. UU., 4 dic (vie) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 11月雇用統計",
      "p": "",
      "l": "米国 12/4(金) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -372,24 +404,28 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=40",
    "updated": "2026-12-06",
    "change": "투자설명서(424B4) 기준 확정: 12/9 미국장 개장부터, 최대 7.98억주 (기존 추정)",
+   "result": "",
    "i18n": {
     "en": {
      "t": "SpaceX 180-day lock-up expiry, remaining shares (up to 798M)",
      "p": "",
      "l": "US Dec 9 (Wed), tradable from the open (contract expiry Dec 8, Tue, after the close)",
-     "c": "Confirmed from the 424B4 prospectus: from the US open on Dec 9, up to 798M shares (was an estimate)"
+     "c": "Confirmed from the 424B4 prospectus: from the US open on Dec 9, up to 798M shares (was an estimate)",
+     "r": ""
     },
     "es": {
      "t": "Fin del lock-up de 180 días de SpaceX, acciones restantes (hasta 798 M)",
      "p": "",
      "l": "EE. UU., 9 dic (mié), negociables desde la apertura (vencimiento contractual 8 dic, mar, tras el cierre)",
-     "c": "Confirmado con el prospecto 424B4: desde la apertura del 9 dic, hasta 798 M acciones (antes estimado)"
+     "c": "Confirmado con el prospecto 424B4: desde la apertura del 9 dic, hasta 798 M acciones (antes estimado)",
+     "r": ""
     },
     "ja": {
      "t": "スペースX 180日ロックアップ満了 残り株式の解除(最大8.0億株)",
      "p": "",
      "l": "米国 12/9(水) 寄り付きから取引可能(契約上 12/8 火 引け後に満了)",
-     "c": "目論見書(424B4)基準で確定:12/9 米国市場寄り付きから、最大7.98億株(従来は推定)"
+     "c": "目論見書(424B4)基準で確定:12/9 米国市場寄り付きから、最大7.98億株(従来は推定)",
+     "r": ""
     }
    }
   },
@@ -410,24 +446,28 @@
    "source": "https://www.krx.co.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Futures & options simultaneous expiration (quadruple witching)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Vencimiento simultáneo de futuros y opciones (cuádruple hora bruja)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "先物・オプション同時満期(クアドルプル・ウィッチング)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -450,24 +490,28 @@
    "source": "https://investor.tsmc.com/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "TSMC November monthly revenue",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Ingresos mensuales de noviembre de TSMC",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "TSMC 11月月次売上高",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -488,24 +532,28 @@
    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "0.25%p 인상 → 4.00~4.25%, 12대 0 만장일치",
    "i18n": {
     "en": {
      "t": "FOMC rate decision + dot plot",
      "p": "Same day as AVGO results",
      "l": "US Dec 9 (Wed) 14:00",
-     "c": ""
+     "c": "",
+     "r": "Raised 0.25 pt to 4.00–4.25%, 12-0 vote"
     },
     "es": {
      "t": "Decisión de tasas del FOMC + gráfico de puntos",
      "p": "Mismo día que los resultados de AVGO",
      "l": "EE. UU., 9 dic (mié) 14:00",
-     "c": ""
+     "c": "",
+     "r": "Alza de 0.25 pts a 4.00–4.25%, votación 12-0"
     },
     "ja": {
      "t": "FOMC 政策金利決定 + ドットチャート",
      "p": "AVGO決算と同日",
      "l": "米国 12/9(水) 14:00",
-     "c": ""
+     "c": "",
+     "r": "0.25ポイント引き上げ → 4.00〜4.25%、12対0の全会一致"
     }
    }
   },
@@ -528,24 +576,28 @@
    "source": "https://www.webull.com/news/15511095937917952",
    "updated": "2026-10-09",
    "change": "",
+   "result": "매출 $354.4억(가이던스 약 $348억)·AI 반도체 $223억(약 $217억) 모두 상회, 다음 분기 AI 가이던스 $260억",
    "i18n": {
     "en": {
      "t": "Broadcom Q4 FY26 results",
      "p": "AI $21.7B · FY27 $115B · financial exposure",
      "l": "US Dec 9 (Wed), after the close",
-     "c": ""
+     "c": "",
+     "r": "Revenue $35.44B (guide ~$34.8B), AI semis $22.3B (~$21.7B), both above; next-quarter AI guide $26.0B"
     },
     "es": {
      "t": "Resultados del 4T FY26 de Broadcom",
      "p": "IA US$21.7 mil millones · FY27 US$115 mil millones · exposición financiera",
      "l": "EE. UU., 9 dic (mié), tras el cierre",
-     "c": ""
+     "c": "",
+     "r": "Ingresos US$35.44 mil millones (guía ~US$34.8 mil millones), IA US$22.3 mil millones (~US$21.7 mil millones), ambos por encima; guía de IA del siguiente trimestre US$26.0 mil millones"
     },
     "ja": {
      "t": "ブロードコム FY26第4四半期決算",
      "p": "AI $21.7B・FY27 $115B・金融エクスポージャー",
      "l": "米国 12/9(水) 引け後",
-     "c": ""
+     "c": "",
+     "r": "売上354.4億ドル(ガイダンス約348億ドル)・AI半導体223億ドル(約217億ドル)いずれも上回る、次四半期AIガイダンス260億ドル"
     }
    }
   },
@@ -566,24 +618,28 @@
    "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "전월 대비 −0.1%, 전년 대비 3.7%, 근원 전년 대비 2.9%",
    "i18n": {
     "en": {
      "t": "US November CPI",
      "p": "",
      "l": "US Dec 10 (Thu) 08:30",
-     "c": ""
+     "c": "",
+     "r": "−0.1% m/m, 3.7% y/y; core 2.9% y/y"
     },
     "es": {
      "t": "IPC de EE. UU. de noviembre",
      "p": "",
      "l": "EE. UU., 10 dic (jue) 08:30",
-     "c": ""
+     "c": "",
+     "r": "−0.1% mensual, 3.7% anual; subyacente 2.9% anual"
     },
     "ja": {
      "t": "米国 11月CPI",
      "p": "",
      "l": "米国 12/10(木) 08:30",
-     "c": ""
+     "c": "",
+     "r": "前月比−0.1%、前年比3.7%、コア前年比2.9%"
     }
    }
   },
@@ -604,24 +660,28 @@
    "source": "https://news.mtn.co.kr/article/2026111816262536506",
    "updated": "2026-12-11",
    "change": "거래소 11/18 확정 반영: 추정 → 확정",
+   "result": "",
    "i18n": {
     "en": {
      "t": "KOSPI 200 / KOSDAQ 150 periodic rebalancing effective",
      "p": "Confirmed by KRX on Nov 18: KOSPI 200 adds 11, drops 12 (incl. Hyosung, Daeduck Electronics, Seoul Guarantee Insurance in); KOSDAQ 150 swaps 16",
      "l": "",
-     "c": "Confirmed by KRX on Nov 18: estimated → confirmed"
+     "c": "Confirmed by KRX on Nov 18: estimated → confirmed",
+     "r": ""
     },
     "es": {
      "t": "Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150",
      "p": "Confirmado por KRX el 18 nov: KOSPI 200 incorpora 11 y excluye 12 (entran Hyosung, Daeduck Electronics, Seoul Guarantee Insurance, entre otras); KOSDAQ 150 cambia 16",
      "l": "",
-     "c": "Confirmado por KRX el 18 nov: estimado → confirmado"
+     "c": "Confirmado por KRX el 18 nov: estimado → confirmado",
+     "r": ""
     },
     "ja": {
      "t": "KOSPI200・KOSDAQ150 定期変更適用",
      "p": "韓国取引所が11/18確定:KOSPI200は11銘柄採用・12銘柄除外(暁星・大徳電子・ソウル保証保険など採用)、KOSDAQ150は16銘柄入替",
      "l": "",
-     "c": "韓国取引所11/18確定を反映:推定 → 確定"
+     "c": "韓国取引所11/18確定を反映:推定 → 確定",
+     "r": ""
     }
    }
   },
@@ -642,24 +702,28 @@
    "source": "https://mondovisione.com/media-and-resources/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-schedule-202691",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Russell December reconstitution effective (after the close)",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Entra en vigor la reconstitución de diciembre de Russell (tras el cierre)",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "ラッセル 12月銘柄入替 適用(引け後)",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -680,24 +744,28 @@
    "source": "https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US continuing resolution (CR) expires",
      "p": "Shutdown deadline",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Vence la resolución continua (CR) de EE. UU.",
      "p": "Fecha límite para el cierre del gobierno",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 つなぎ予算(CR)期限切れ",
      "p": "政府閉鎖の期限",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -718,24 +786,28 @@
    "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
    "updated": "2026-12-09",
    "change": "나스닥 12/3 공지로 확정: 추정 → 확정, 발표 12/11(미국) 장 마감 후 = 한국 12/12",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Nasdaq-100 annual reconstitution announcement (effective before the open Dec 21)",
      "p": "Anthropic already confirmed on Dec 3; other additions and removals",
      "l": "US Dec 11 (Fri) after close",
-     "c": "Confirmed by Nasdaq's Dec 3 notice: estimated → confirmed, announced after the US close on Dec 11 (Dec 12 KST)"
+     "c": "Confirmed by Nasdaq's Dec 3 notice: estimated → confirmed, announced after the US close on Dec 11 (Dec 12 KST)",
+     "r": ""
     },
     "es": {
      "t": "Anuncio de la reconstitución anual del Nasdaq-100 (vigente antes de la apertura del 21 dic)",
      "p": "Anthropic ya confirmada el 3 dic; demás altas y bajas",
      "l": "EE. UU. 11 dic (vie) tras el cierre",
-     "c": "Confirmado por el aviso de Nasdaq del 3 dic: estimado → confirmado, anuncio tras el cierre del 11 dic en EE. UU. (12 dic KST)"
+     "c": "Confirmado por el aviso de Nasdaq del 3 dic: estimado → confirmado, anuncio tras el cierre del 11 dic en EE. UU. (12 dic KST)",
+     "r": ""
     },
     "ja": {
      "t": "ナスダック100 年次銘柄入替発表(12/21寄り付き前適用)",
      "p": "アンソロピックは12/3に採用確定、その他の採用・除外",
      "l": "米国 12/11(金) 引け後",
-     "c": "ナスダック12/3発表で確定:推定 → 確定、米国12/11引け後発表(日本時間12/12)"
+     "c": "ナスダック12/3発表で確定:推定 → 確定、米国12/11引け後発表(日本時間12/12)",
+     "r": ""
     }
    }
   },
@@ -758,24 +830,28 @@
    "source": "https://fourweekmba.com/ai-up-to-1-6b-anthropic-shares-can-unlock-by-feb-2-the-dates/",
    "updated": "2026-12-09",
    "change": "신규: 앤트로픽 락업 해제 일정(보도)",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Anthropic's first dated lock-up release",
      "p": "Up to 303M shares (174M Class A + 129M Class N)",
      "l": "US local date",
-     "c": "New: Anthropic lock-up release dates (reported)"
+     "c": "New: Anthropic lock-up release dates (reported)",
+     "r": ""
     },
     "es": {
      "t": "Primera liberación fechada del lock-up de Anthropic",
      "p": "Hasta 303M acciones (174M Clase A + 129M Clase N)",
      "l": "fecha local de EE. UU.",
-     "c": "Nuevo: fechas de liberación del lock-up de Anthropic (según reportes)"
+     "c": "Nuevo: fechas de liberación del lock-up de Anthropic (según reportes)",
+     "r": ""
     },
     "ja": {
      "t": "アンソロピック 初の期日型ロックアップ解除",
      "p": "最大3.03億株(A 1.74億 + N 1.29億)",
      "l": "米国現地日付",
-     "c": "新規:アンソロピックのロックアップ解除日程(報道)"
+     "c": "新規:アンソロピックのロックアップ解除日程(報道)",
+     "r": ""
     }
    }
   },
@@ -798,24 +874,28 @@
    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
    "updated": "2026-12-11",
    "change": "회사 공지(12/7)로 확정, 12/14 장 마감 후 발표 → 12/15 06:05경",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Oracle FQ2 results",
      "p": "",
      "l": "US Dec 14 (Mon), after the close",
-     "c": "Confirmed by company notice (Dec 7): Dec 14 after the close → Dec 15 ~06:05 KST"
+     "c": "Confirmed by company notice (Dec 7): Dec 14 after the close → Dec 15 ~06:05 KST",
+     "r": ""
     },
     "es": {
      "t": "Resultados del FQ2 de Oracle",
      "p": "",
      "l": "EE. UU., 14 dic (lun), tras el cierre",
-     "c": "Confirmado por aviso de la empresa (7 dic): 14 dic tras el cierre → 15 dic ~06:05 KST"
+     "c": "Confirmado por aviso de la empresa (7 dic): 14 dic tras el cierre → 15 dic ~06:05 KST",
+     "r": ""
     },
     "ja": {
      "t": "オラクル FQ2決算",
      "p": "",
      "l": "米国 12/14(月) 引け後",
-     "c": "会社発表(12/7)で確定、12/14引け後発表 → 12/15 06:05頃"
+     "c": "会社発表(12/7)で確定、12/14引け後発表 → 12/15 06:05頃",
+     "r": ""
     }
    }
   },
@@ -836,24 +916,28 @@
    "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US November PPI",
      "p": "",
      "l": "US Dec 15 (Tue) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "IPP de EE. UU. de noviembre",
      "p": "",
      "l": "EE. UU., 15 dic (mar) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 11月PPI",
      "p": "",
      "l": "米国 12/15(火) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -876,24 +960,28 @@
    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "AVGO FY26 10-K filing expected",
      "p": "Check notes on guarantees, loan commitments and contingent liabilities",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Presentación prevista del 10-K FY26 de AVGO",
      "p": "Revisar notas sobre garantías, compromisos de préstamo y pasivos contingentes",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "AVGO FY26 10-K 提出予想",
      "p": "保証・融資コミットメント・偶発債務の注記を確認",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -914,24 +1002,28 @@
    "source": "https://www.nyse.com/trade/hours-calendars",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US quadruple witching + S&P quarterly rebalance effective",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Cuádruple hora bruja en EE. UU. + entra en vigor el rebalanceo trimestral de S&P",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 クアドルプル・ウィッチング + S&P四半期リバランス適用",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -954,24 +1046,28 @@
    "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
    "updated": "2026-12-04",
    "change": "회사 공지(11/19)로 확정, 12/24 06:05경 → 12/18 06:30",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Micron FQ1 results",
      "p": "",
      "l": "US Dec 17 (Thu), 4:30 p.m. ET (2:30 p.m. MT) conference call",
-     "c": "Confirmed by company notice (Nov 19): Dec 24 ~06:05 → Dec 18 06:30"
+     "c": "Confirmed by company notice (Nov 19): Dec 24 ~06:05 → Dec 18 06:30",
+     "r": ""
     },
     "es": {
      "t": "Resultados del FQ1 de Micron",
      "p": "",
      "l": "EE. UU., 17 dic (jue), 16:30 ET (14:30 MT), conferencia telefónica",
-     "c": "Confirmado por aviso de la empresa (19 nov): 24 dic ~06:05 → 18 dic 06:30"
+     "c": "Confirmado por aviso de la empresa (19 nov): 24 dic ~06:05 → 18 dic 06:30",
+     "r": ""
     },
     "ja": {
      "t": "マイクロン FQ1決算",
      "p": "",
      "l": "米国 12/17(木) 16:30 ET(14:30 MT) 電話会議",
-     "c": "会社発表(11/19)で確定、12/24 06:05頃 → 12/18 06:30"
+     "c": "会社発表(11/19)で確定、12/24 06:05頃 → 12/18 06:30",
+     "r": ""
     }
    }
   },
@@ -992,24 +1088,28 @@
    "source": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Bank of Japan policy decision",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Decisión de política monetaria del Banco de Japón",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "日本銀行 金融政策決定",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1032,24 +1132,28 @@
    "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
    "updated": "2026-12-09",
    "change": "신규: 나스닥 12/3 공지로 편입 확정",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Anthropic (ANT) joins the Nasdaq-100",
      "p": "Fast Entry, same day as the annual reconstitution",
      "l": "US Dec 21 (Mon) before the open",
-     "c": "New: inclusion confirmed by Nasdaq's Dec 3 notice"
+     "c": "New: inclusion confirmed by Nasdaq's Dec 3 notice",
+     "r": ""
     },
     "es": {
      "t": "Anthropic (ANT) entra al Nasdaq-100",
      "p": "Fast Entry, el mismo día de la reconstitución anual",
      "l": "EE. UU. 21 dic (lun) antes de la apertura",
-     "c": "Nuevo: inclusión confirmada por el aviso de Nasdaq del 3 dic"
+     "c": "Nuevo: inclusión confirmada por el aviso de Nasdaq del 3 dic",
+     "r": ""
     },
     "ja": {
      "t": "アンソロピック(ANT) ナスダック100採用適用",
      "p": "Fast Entry、年次入替と同日",
      "l": "米国 12/21(月) 寄り付き前",
-     "c": "新規:ナスダック12/3発表で採用確定"
+     "c": "新規:ナスダック12/3発表で採用確定",
+     "r": ""
     }
    }
   },
@@ -1070,24 +1174,28 @@
    "source": "https://www.bea.gov/news/schedule/full",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US Q3 GDP third estimate + November PCE",
      "p": "",
      "l": "US Dec 23 (Wed) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "PIB de EE. UU. del 3T (tercera estimación) + PCE de noviembre",
      "p": "",
      "l": "EE. UU., 23 dic (mié) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 第3四半期GDP確定値 + 11月PCE",
      "p": "",
      "l": "米国 12/23(水) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1108,24 +1216,28 @@
    "source": "https://www.krx.co.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Korea market holiday (Christmas)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Feriado bursátil en Corea (Navidad)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "韓国市場 休場(クリスマス)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1146,24 +1258,28 @@
    "source": "https://www.nyse.com/trade/hours-calendars",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US market holiday (Christmas); early close at 13:00 on Dec 24",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Feriado bursátil en EE. UU. (Navidad); cierre anticipado a las 13:00 el 24 dic",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国市場 休場(クリスマス)、12/24は13時に早期終了",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1184,24 +1300,28 @@
    "source": "https://www.krx.co.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Korea Exchange year-end holiday",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Feriado de fin de año de la Bolsa de Corea",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "韓国取引所 年末休場",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1222,24 +1342,28 @@
    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "FOMC minutes",
      "p": "",
      "l": "US Dec 30 (Wed) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Minutas del FOMC",
      "p": "",
      "l": "EE. UU., 30 dic (mié) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "FOMC議事要旨",
      "p": "",
      "l": "米国 12/30(水) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1260,24 +1384,28 @@
    "source": "https://www.krx.co.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Korea market holiday (New Year's Day)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Feriado bursátil en Corea (Año Nuevo)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "韓国市場 休場(元日)",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1298,24 +1426,28 @@
    "source": "https://www.nyse.com/trade/hours-calendars",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US market holiday (New Year's Day)",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Feriado bursátil en EE. UU. (Año Nuevo)",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国市場 休場(元日)",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1336,24 +1468,28 @@
    "source": "https://www.motie.go.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Korea December & full-year trade data",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Comercio exterior de Corea de diciembre y anual",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "韓国 12月・年間輸出入動向",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1374,24 +1510,28 @@
    "source": "https://bipartisanpolicy.org/article/the-2026-midterms-key-dates-and-events/",
    "updated": "2026-11-26",
    "change": "신규: 미국 제120대 의회 출범 1/4(월) 02:00",
+   "result": "",
    "i18n": {
     "en": {
      "t": "120th US Congress convenes",
      "p": "Speaker election and swearing-in",
      "l": "US Jan 3 (Sun), noon ET",
-     "c": "New: 120th US Congress convenes, Jan 4 (Mon) 02:00 KST"
+     "c": "New: 120th US Congress convenes, Jan 4 (Mon) 02:00 KST",
+     "r": ""
     },
     "es": {
      "t": "Inicio del 120.º Congreso de EE. UU.",
      "p": "Elección del presidente de la Cámara y juramento",
      "l": "EE. UU., 3 ene (dom), mediodía ET",
-     "c": "Nuevo: inicio del 120.º Congreso de EE. UU., 4 ene (lun) 02:00 KST"
+     "c": "Nuevo: inicio del 120.º Congreso de EE. UU., 4 ene (lun) 02:00 KST",
+     "r": ""
     },
     "ja": {
      "t": "米国 第120議会 開会",
      "p": "下院議長選出・議員宣誓",
      "l": "米国 1/3(日) 正午 ET",
-     "c": "新規:米国 第120議会 開会 1/4(月) 02:00"
+     "c": "新規:米国 第120議会 開会 1/4(月) 02:00",
+     "r": ""
     }
    }
   },
@@ -1412,24 +1552,28 @@
    "source": "https://www.ces.tech/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "CES 2027 (Las Vegas)",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "CES 2027 (Las Vegas)",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "CES 2027(ラスベガス)",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1452,24 +1596,28 @@
    "source": "https://investor.tsmc.com/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "TSMC December monthly revenue",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Ingresos mensuales de diciembre de TSMC",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "TSMC 12月月次売上高",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1490,24 +1638,28 @@
    "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US December jobs report",
      "p": "",
      "l": "US Jan 8 (Fri) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Informe de empleo de EE. UU. de diciembre",
      "p": "",
      "l": "EE. UU., 8 ene (vie) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 12月雇用統計",
      "p": "",
      "l": "米国 1/8(金) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1528,24 +1680,28 @@
    "source": "https://www.bcg.com/industries/health-care/jp-morgan-health-care-conference",
    "updated": "2026-11-26",
    "change": "신규: JP모건 헬스케어 콘퍼런스 1/11~14",
+   "result": "",
    "i18n": {
     "en": {
      "t": "J.P. Morgan Healthcare Conference (San Francisco)",
      "p": "",
      "l": "US local dates",
-     "c": "New: J.P. Morgan Healthcare Conference, Jan 11–14"
+     "c": "New: J.P. Morgan Healthcare Conference, Jan 11–14",
+     "r": ""
     },
     "es": {
      "t": "Conferencia de salud de J.P. Morgan (San Francisco)",
      "p": "",
      "l": "Fechas locales de EE. UU.",
-     "c": "Nuevo: conferencia de salud de J.P. Morgan, 11–14 ene"
+     "c": "Nuevo: conferencia de salud de J.P. Morgan, 11–14 ene",
+     "r": ""
     },
     "ja": {
      "t": "JPモルガン・ヘルスケア・カンファレンス(サンフランシスコ)",
      "p": "",
      "l": "米国現地日付",
-     "c": "新規:JPモルガン・ヘルスケア・カンファレンス 1/11〜14"
+     "c": "新規:JPモルガン・ヘルスケア・カンファレンス 1/11〜14",
+     "r": ""
     }
    }
   },
@@ -1566,24 +1722,28 @@
    "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US December CPI",
      "p": "",
      "l": "US Jan 13 (Wed) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "IPC de EE. UU. de diciembre",
      "p": "",
      "l": "EE. UU., 13 ene (mié) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 12月CPI",
      "p": "",
      "l": "米国 1/13(水) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1604,24 +1764,28 @@
    "source": "https://www.krx.co.kr/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "KOSPI 200 options expiration",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Vencimiento de opciones del KOSPI 200",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "KOSPI200 オプション満期",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1642,24 +1806,28 @@
    "source": "https://biz.sbs.co.kr/amp/article/20000343023",
    "updated": "2026-12-11",
    "change": "한국은행 2027년 정기회의 일정 의결(10/29) 보도로 1/14 확정",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Bank of Korea Monetary Policy Board meeting",
      "p": "",
      "l": "",
-     "c": "Confirmed Jan 14 per BOK 2027 meeting schedule (decided Oct 29)"
+     "c": "Confirmed Jan 14 per BOK 2027 meeting schedule (decided Oct 29)",
+     "r": ""
     },
     "es": {
      "t": "Reunión de la Junta de Política Monetaria del Banco de Corea",
      "p": "",
      "l": "",
-     "c": "Confirmado el 14 ene según el calendario 2027 del BOK (aprobado el 29 oct)"
+     "c": "Confirmado el 14 ene según el calendario 2027 del BOK (aprobado el 29 oct)",
+     "r": ""
     },
     "ja": {
      "t": "韓国銀行 金融通貨委員会",
      "p": "",
      "l": "",
-     "c": "韓国銀行の2027年会合日程(10/29議決)で1/14確定"
+     "c": "韓国銀行の2027年会合日程(10/29議決)で1/14確定",
+     "r": ""
     }
    }
   },
@@ -1682,24 +1850,28 @@
    "source": "https://days.to/tsmc-earnings/q4-2026",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "TSMC Q4 earnings call",
      "p": "",
      "l": "Taiwan Jan 14 (Thu) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Conferencia de resultados del 4T de TSMC",
      "p": "",
      "l": "Taiwán, 14 ene (jue) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "TSMC 第4四半期決算説明会",
      "p": "",
      "l": "台湾 1/14(木) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1720,24 +1892,28 @@
    "source": "https://www.nyse.com/trade/hours-calendars",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US monthly options expiration",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Vencimiento mensual de opciones en EE. UU.",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 月次オプション満期",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1758,24 +1934,28 @@
    "source": "https://www.nyse.com/trade/hours-calendars",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US market holiday (Martin Luther King Jr. Day)",
      "p": "",
      "l": "US local date",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Feriado bursátil en EE. UU. (Día de Martin Luther King Jr.)",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国市場 休場(キング牧師記念日)",
      "p": "",
      "l": "米国現地日付",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1796,24 +1976,28 @@
    "source": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "Bank of Japan policy decision",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Decisión de política monetaria del Banco de Japón",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "日本銀行 金融政策決定",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1836,24 +2020,28 @@
    "source": "https://uk.marketscreener.com/quote/stock/ASML-HOLDING-6268/calendar/",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "ASML Q4 results",
      "p": "",
      "l": "Europe Jan 27 (Wed) 07:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Resultados del 4T de ASML",
      "p": "",
      "l": "Europa, 27 ene (mié) 07:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "ASML 第4四半期決算",
      "p": "",
      "l": "欧州 1/27(水) 07:00",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1874,24 +2062,28 @@
    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "FOMC rate decision",
      "p": "",
      "l": "US Jan 27 (Wed) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "Decisión de tasas del FOMC",
      "p": "",
      "l": "EE. UU., 27 ene (mié) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "FOMC 政策金利決定",
      "p": "",
      "l": "米国 1/27(水) 14:00",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   },
@@ -1912,24 +2104,28 @@
    "source": "https://www.bea.gov/index.php/news/schedule/next-year",
    "updated": "2026-10-09",
    "change": "",
+   "result": "",
    "i18n": {
     "en": {
      "t": "US Q4 GDP advance estimate + December PCE",
      "p": "",
      "l": "US Jan 28 (Thu) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "es": {
      "t": "PIB de EE. UU. del 4T (estimación adelantada) + PCE de diciembre",
      "p": "",
      "l": "EE. UU., 28 ene (jue) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     },
     "ja": {
      "t": "米国 第4四半期GDP速報値 + 12月PCE",
      "p": "",
      "l": "米国 1/28(木) 08:30",
-     "c": ""
+     "c": "",
+     "r": ""
     }
    }
   }
