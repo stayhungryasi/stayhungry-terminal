@@ -2,8 +2,13 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "commit": "HEAD",
+      "message": "Earnings checklist series, #2 and #3: Oracle's Dec 15 FQ2 results (guidance of revenue +30–34%, cloud +65–71%, non-GAAP EPS $1.85–$1.93; why last year's Ampere gain makes EPS look lower; Q1 free cash flow −$5B and $664B of RPO) and Micron's Dec 18 FQ1 results (guidance of $61.5B ± $1.5B revenue, about 86.25% gross margin, which the company called the floor for fiscal 2027). Both link from the schedule. The Broadcom checklist now carries a results check: revenue $35.44B and AI semiconductors $22.3B, both above guidance. Not investment advice"
+    },
+    {
+      "date": "2026-12-09",
+      "commit": "4439da8",
       "message": "New in the research library: a full check of Elon Musk's Dec 8 remark that 'the slope of these curves will be much steeper,' made under a chart of 2029 AI compute power by company (SpaceX 22.5 GW). The chart is an edited image with no source for 2028-2029, yet its SpaceX line matches Musk's own guidance (13 GW or more by end-2027). Includes the unit math (about $50 per watt a year, payback under a year), the case against (90-day lease clauses, a funding gap) and three scenarios, with 10 cards in four languages. Not investment advice"
     },
     {
@@ -472,7 +477,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

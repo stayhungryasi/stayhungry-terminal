@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-09",
- "count": 33,
+ "updated": "2026-12-11",
+ "count": 35,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -46,6 +46,214 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-11",
+   "asof": "2026-12-10",
+   "category": "ai",
+   "title": {
+    "ko": "오라클 12/15 FQ2 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
+    "en": "Oracle's Dec 15 FQ2 results: a checklist built from the numbers the company already gave",
+    "es": "Resultados del FQ2 de Oracle del 15 de dic.: una lista con las cifras que la empresa ya dio",
+    "ja": "オラクル12/15 FQ2決算 — 会社が事前に示した数字で見るチェックリスト"
+   },
+   "dek": {
+    "ko": "기준선은 9월 가이던스(매출 +30~34%, 클라우드 +65~71%, 비GAAP EPS $1.85~$1.93)다. 더 큰 관전 포인트는 현금: 1분기 잉여현금흐름 −$50억, 수주잔고 $6,640억.",
+    "en": "The baseline is September's guidance (revenue +30–34%, cloud +65–71%, non-GAAP EPS $1.85–$1.93). The bigger thing to watch is cash: Q1 free cash flow was −$5B and RPO $664B.",
+    "es": "La referencia es la guía de septiembre (ingresos +30–34%, nube +65–71%, UPA no GAAP US$1.85–US$1.93). Lo más importante es el efectivo: flujo libre del 1T de −US$5 mil millones y RPO de US$664 mil millones.",
+    "ja": "基準線は9月のガイダンス(売上+30〜34%、クラウド+65〜71%、非GAAP EPS $1.85〜$1.93)。より大きな注目点は現金:第1四半期のフリーCF −50億ドル、受注残6,640億ドル。"
+   },
+   "key": {
+    "value": "$664B",
+    "label": {
+     "ko": "Q1 FY27 수주잔고(RPO), 1년 전보다 +$2,090억 — 1분기 잉여현금흐름 −$50억",
+     "en": "Q1 FY27 remaining performance obligations (RPO), up $209B YoY; Q1 free cash flow −$5B",
+     "es": "Obligaciones de desempeño pendientes (RPO) del 1T FY27, +US$209 mil millones anual; flujo libre del 1T −US$5 mil millones",
+     "ja": "Q1 FY27受注残(RPO)、前年比+2,090億ドル — 第1四半期フリーCF −50億ドル"
+    }
+   },
+   "points": {
+    "ko": [
+     "Q2 FY27 가이던스: 총매출 +30~34%(작년 $161억 기준 약 $209억~$216억, 계산), 클라우드 +65~71%(약 $132억~$137억), 비GAAP EPS $1.85~$1.93.",
+     "작년 FQ2 EPS $2.26에는 암페어 지분 매각 이익 $27억(세전)이 들어 있어, 가이던스가 전년 대비 '감소'로 보이는 착시가 있다.",
+     "1분기 영업현금흐름 $230억, 잉여현금흐름 −$50억 → 설비투자 약 $280억(계산). 한국 시간 12/15 06시경 발표."
+    ],
+    "en": [
+     "Q2 FY27 guidance: total revenue +30–34% (about $20.9B–$21.6B on last year's $16.1B, calc.), cloud +65–71% (about $13.2B–$13.7B), non-GAAP EPS $1.85–$1.93.",
+     "Last year's FQ2 EPS of $2.26 included a $2.7B pre-tax gain on the Ampere stake sale, so guidance looks like a year-over-year 'decline' that it is not.",
+     "Q1 operating cash flow $23B, free cash flow −$5B → capex about $28B (calc.). Results around 06:00 KST on Dec 15."
+    ],
+    "es": [
+     "Guía del 2T FY27: ingresos totales +30–34% (unos US$20.9–21.6 mil millones sobre US$16.1 mil millones del año pasado, cálc.), nube +65–71% (unos US$13.2–13.7 mil millones), UPA no GAAP US$1.85–US$1.93.",
+     "La UPA de US$2.26 del FQ2 del año pasado incluía una ganancia de US$2.7 mil millones antes de impuestos por la venta de Ampere, así que la guía parece una 'caída' anual que no es tal.",
+     "Flujo operativo del 1T de US$23 mil millones, flujo libre de −US$5 mil millones → inversión en capital de unos US$28 mil millones (cálc.). Resultados hacia las 06:00 KST del 15 de dic."
+    ],
+    "ja": [
+     "Q2 FY27ガイダンス:総売上+30〜34%(昨年161億ドル基準で約209億〜216億ドル、計算)、クラウド+65〜71%(約132億〜137億ドル)、非GAAP EPS $1.85〜$1.93。",
+     "昨年FQ2のEPS $2.26にはアンペア持分売却益27億ドル(税引前)が含まれ、ガイダンスが前年比「減少」に見える錯覚がある。",
+     "第1四半期の営業CF 230億ドル、フリーCF −50億ドル → 設備投資約280億ドル(計算)。日本時間12/15 6時ごろ発表。"
+    ]
+   },
+   "tickers": [
+    "ORCL"
+   ],
+   "tags": {
+    "ko": [
+     "오라클",
+     "실적",
+     "AI 인프라"
+    ],
+    "en": [
+     "Oracle",
+     "Earnings",
+     "AI infrastructure"
+    ],
+    "es": [
+     "Oracle",
+     "Resultados",
+     "Infraestructura de IA"
+    ],
+    "ja": [
+     "オラクル",
+     "決算",
+     "AIインフラ"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-15",
+     "text": {
+      "ko": "오라클 FQ2 실적(06:00 KST 무렵) — 매출 $209억~$216억·클라우드 $132억~$137억·잉여현금흐름 대조",
+      "en": "Oracle FQ2 results (around 06:00 KST): check revenue vs $20.9B–$21.6B, cloud vs $13.2B–$13.7B, and free cash flow",
+      "es": "Resultados del FQ2 de Oracle (hacia las 06:00 KST): ingresos frente a US$20.9–21.6 mil millones, nube frente a US$13.2–13.7 mil millones y flujo libre",
+      "ja": "オラクルFQ2決算(日本時間6時ごろ)— 売上209億〜216億ドル・クラウド132億〜137億ドル・フリーCFと照合"
+     }
+    }
+   ],
+   "events": [
+    "orcl-q"
+   ],
+   "slug": "oracle-fq2-fy27-checklist-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 5,
+   "url": "https://stayhungryasi.com/r/oracle-fq2-fy27-checklist-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/oracle-fq2-fy27-checklist-2026-12/",
+    "en": "https://stayhungryasi.com/r/oracle-fq2-fy27-checklist-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/oracle-fq2-fy27-checklist-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/oracle-fq2-fy27-checklist-2026-12/ja/"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "asof": "2026-12-11",
+   "category": "ai",
+   "title": {
+    "ko": "마이크론 12/18 FQ1 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
+    "en": "Micron's Dec 18 FQ1 results: a checklist built from the numbers the company already gave",
+    "es": "Resultados del FQ1 de Micron del 18 de dic.: una lista con las cifras que la empresa ya dio",
+    "ja": "マイクロン12/18 FQ1決算 — 会社が事前に示した数字で見るチェックリスト"
+   },
+   "dek": {
+    "ko": "기준선은 9월 가이던스(매출 $615억 ± $15억, 총이익률 약 86.25%, EPS $38.15 ± $1.00)다. 관전 포인트는 회사가 'FY27 총이익률의 바닥'이라고 한 FQ1 이익률이 버티는지.",
+    "en": "The baseline is September's guidance (revenue $61.5B ± $1.5B, gross margin about 86.25%, EPS $38.15 ± $1.00). Watch whether FQ1 margin, which the company called the floor for fiscal 2027, holds.",
+    "es": "La referencia es la guía de septiembre (ingresos de US$61.5 mil millones ± US$1.5 mil millones, margen bruto de cerca de 86.25%, UPA de US$38.15 ± US$1.00). Hay que ver si se sostiene el margen del FQ1, que la empresa llamó el piso de FY27.",
+    "ja": "基準線は9月のガイダンス(売上615億ドル±15億ドル、売上総利益率約86.25%、EPS $38.15±$1.00)。注目は会社が「FY27売上総利益率の底」としたFQ1の利益率が持ちこたえるか。"
+   },
+   "key": {
+    "value": "$61.5B",
+    "label": {
+     "ko": "FQ1 FY27 매출 가이던스(± $15억) — 작년 같은 분기 실제 $136.4억, 직전 분기 $542.3억",
+     "en": "FQ1 FY27 revenue guidance (± $1.5B); same quarter last year $13.64B, prior quarter $54.23B",
+     "es": "Guía de ingresos del FQ1 FY27 (± US$1.5 mil millones); mismo trimestre del año pasado US$13.64 mil millones, trimestre anterior US$54.23 mil millones",
+     "ja": "FQ1 FY27売上ガイダンス(±15億ドル)— 昨年同期実績136.4億ドル、前四半期542.3億ドル"
+    }
+   },
+   "points": {
+    "ko": [
+     "FQ1 FY27 가이던스: 매출 $615억 ± $15억, 비GAAP 총이익률 약 86.25%, EPS $38.15 ± $1.00. 작년 같은 분기 실제는 $136.4억·56.8%·$4.78.",
+     "직전 분기(FQ4) 매출 $542.3억·총이익률 87.0% → 가이던스 중간값 +13.4%(계산), 이익률 0.75%p 하락. 회사는 FQ1을 'FY27 총이익률의 바닥'이라 했다.",
+     "FQ4 D램 $398억(가격 10%대 후반 상승)·낸드 $141억(약 30% 상승). 콜은 한국 시간 12/18 06:30."
+    ],
+    "en": [
+     "FQ1 FY27 guidance: revenue $61.5B ± $1.5B, non-GAAP gross margin about 86.25%, EPS $38.15 ± $1.00. Same quarter last year: $13.64B, 56.8%, $4.78.",
+     "Prior quarter (FQ4) revenue $54.23B, gross margin 87.0% → guidance midpoint +13.4% (calc.), margin down 0.75 pts. The company called FQ1 the floor for fiscal 2027 gross margins.",
+     "FQ4 DRAM $39.8B (prices up high teens), NAND $14.1B (up about 30%). Call at 06:30 KST on Dec 18."
+    ],
+    "es": [
+     "Guía del FQ1 FY27: ingresos de US$61.5 mil millones ± US$1.5 mil millones, margen bruto no GAAP de cerca de 86.25%, UPA de US$38.15 ± US$1.00. Mismo trimestre del año pasado: US$13.64 mil millones, 56.8%, US$4.78.",
+     "Trimestre anterior (FQ4): ingresos de US$54.23 mil millones, margen bruto de 87.0% → punto medio de la guía +13.4% (cálc.), margen 0.75 pts menor. La empresa llamó al FQ1 el piso de los márgenes brutos de FY27.",
+     "FQ4: DRAM US$39.8 mil millones (alzas de precios de entre 15% y 19%), NAND US$14.1 mil millones (+30% aprox.). Llamada a las 06:30 KST del 18 de dic."
+    ],
+    "ja": [
+     "FQ1 FY27ガイダンス:売上615億ドル±15億ドル、非GAAP売上総利益率約86.25%、EPS $38.15±$1.00。昨年同期実績は136.4億ドル・56.8%・$4.78。",
+     "前四半期(FQ4)売上542.3億ドル・売上総利益率87.0% → ガイダンス中央値+13.4%(計算)、利益率0.75ポイント低下。会社はFQ1を「FY27売上総利益率の底」とした。",
+     "FQ4のDRAM 398億ドル(価格10%台後半上昇)・NAND 141億ドル(約30%上昇)。電話会議は日本時間12/18 6:30。"
+    ]
+   },
+   "tickers": [
+    "MU"
+   ],
+   "tags": {
+    "ko": [
+     "마이크론",
+     "실적",
+     "메모리"
+    ],
+    "en": [
+     "Micron",
+     "Earnings",
+     "Memory"
+    ],
+    "es": [
+     "Micron",
+     "Resultados",
+     "Memoria"
+    ],
+    "ja": [
+     "マイクロン",
+     "決算",
+     "メモリ"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-18",
+     "text": {
+      "ko": "마이크론 FQ1 실적(콜 06:30 KST) — 매출 $600억~$630억·총이익률 86.25%·FQ2 이익률 가이던스 대조",
+      "en": "Micron FQ1 results (call 06:30 KST): check revenue vs $60.0B–$63.0B, gross margin vs 86.25%, and FQ2 margin guidance",
+      "es": "Resultados del FQ1 de Micron (llamada 06:30 KST): ingresos frente a US$60.0–63.0 mil millones, margen bruto frente a 86.25% y guía de margen del FQ2",
+      "ja": "マイクロンFQ1決算(電話会議 日本時間6:30)— 売上600億〜630億ドル・売上総利益率86.25%・FQ2利益率ガイダンスと照合"
+     }
+    }
+   ],
+   "events": [
+    "mu-q"
+   ],
+   "slug": "micron-fq1-fy27-checklist-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 4,
+   "url": "https://stayhungryasi.com/r/micron-fq1-fy27-checklist-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/micron-fq1-fy27-checklist-2026-12/",
+    "en": "https://stayhungryasi.com/r/micron-fq1-fy27-checklist-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/micron-fq1-fy27-checklist-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/micron-fq1-fy27-checklist-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-09",
    "asof": "2026-12-09",
@@ -280,7 +488,7 @@
   },
   {
    "date": "2026-12-09",
-   "asof": "2026-12-08",
+   "asof": "2026-12-10",
    "category": "ai",
    "title": {
     "ko": "브로드컴 12/9 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
@@ -289,10 +497,10 @@
     "ja": "ブロードコム12/9決算 — 会社が事前に示した数字で見るチェックリスト"
    },
    "dek": {
-    "ko": "기준선은 시장 추정이 아니라 9월 가이던스(매출 약 $348억, AI 반도체 약 $217억)다. 관전 포인트는 매출총이익률 75% → 약 73% 하락 속도와 FY27 AI 매출 약 $1,150억 전망 유지 여부.",
-    "en": "The baseline is September's guidance (revenue about $34.8B, AI semiconductors about $21.7B), not the street estimate. Watch how fast gross margin slides from 75% to about 73%, and whether the FY27 AI revenue call of about $115B holds.",
-    "es": "La referencia es la guía de septiembre (ingresos de unos US$34.8 mil millones, IA unos US$21.7 mil millones), no la estimación del mercado. Hay que ver qué tan rápido baja el margen bruto de 75% a cerca de 73% y si se mantiene la previsión de unos US$115 mil millones en IA para FY27.",
-    "ja": "基準線は市場予想ではなく9月のガイダンス(売上約348億ドル、AI半導体約217億ドル)。注目は売上総利益率75%→約73%の低下スピードと、FY27のAI売上約1,150億ドル見通しの維持。"
+    "ko": "기준선은 시장 추정이 아니라 9월 가이던스(매출 약 $348억, AI 반도체 약 $217억)다. 관전 포인트는 매출총이익률 75% → 약 73% 하락 속도와 FY27 AI 매출 약 $1,150억 전망 유지 여부. 12/10 결과: 매출 $354.4억·AI 반도체 $223억으로 둘 다 가이던스 상회, 다음 분기 AI 가이던스 $260억.",
+    "en": "The baseline is September's guidance (revenue about $34.8B, AI semiconductors about $21.7B), not the street estimate. Watch how fast gross margin slides from 75% to about 73%, and whether the FY27 AI revenue call of about $115B holds. Dec 10 results: revenue $35.44B and AI semiconductors $22.3B, both above guidance; next-quarter AI guidance $26.0B.",
+    "es": "La referencia es la guía de septiembre (ingresos de unos US$34.8 mil millones, IA unos US$21.7 mil millones), no la estimación del mercado. Hay que ver qué tan rápido baja el margen bruto de 75% a cerca de 73% y si se mantiene la previsión de unos US$115 mil millones en IA para FY27. Resultados del 10 de dic.: ingresos de US$35.44 mil millones e IA de US$22.3 mil millones, ambos por encima de la guía; guía de IA del siguiente trimestre US$26.0 mil millones.",
+    "ja": "基準線は市場予想ではなく9月のガイダンス(売上約348億ドル、AI半導体約217億ドル)。注目は売上総利益率75%→約73%の低下スピードと、FY27のAI売上約1,150億ドル見通しの維持。 12/10の結果:売上354.4億ドル・AI半導体223億ドルでいずれもガイダンス超え、次四半期AIガイダンス260億ドル。"
    },
    "key": {
     "value": "$21.7B",
@@ -372,8 +580,8 @@
     "es",
     "ja"
    ],
-   "minutes": 3,
-   "sources": 5,
+   "minutes": 4,
+   "sources": 6,
    "url": "https://stayhungryasi.com/r/broadcom-q4-fy26-checklist-2026-12/",
    "urls": {
     "ko": "https://stayhungryasi.com/r/broadcom-q4-fy26-checklist-2026-12/",
@@ -4336,116 +4544,6 @@
  ],
  "upcoming_checkpoints": [
   {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "스페이스X 180일 락업 잔여분 해제 첫 거래일 — 결과로 표의 9번째 행을 채운다",
-    "en": "First trading day after SpaceX's day-180 unlock: the result fills row 9 of the table",
-    "es": "Primer día hábil tras la liberación del día 180 de SpaceX: el resultado llena la fila 9",
-    "ja": "スペースX180日ロックアップ残り解除の初日 — 結果で表の9行目を埋める"
-   },
-   "slug": "precedent-01-spcx-lockup-2026-12"
-  },
-  {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "FOMC 금리 결정(목표 범위 3.75~4.00%)",
-    "en": "FOMC rate decision (target range 3.75–4.00%)",
-    "es": "Decisión de tasas del FOMC (rango objetivo 3.75–4.00%)",
-    "ja": "FOMCの金利決定(目標レンジ3.75~4.00%)"
-   },
-   "slug": "ust-curve-efficiency-2026-11"
-  },
-  {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "FOMC 결정(12월 8~9일 회의): 인상 폭과 추가 인상 문구",
-    "en": "FOMC decision (Dec 8-9 meeting): size of the hike and wording on further hikes",
-    "es": "Decisión del FOMC (reunión del 8-9 de diciembre): tamaño del alza y lenguaje sobre más alzas",
-    "ja": "FOMCの決定(12月8~9日会合):利上げ幅と追加利上げの文言"
-   },
-   "slug": "sp500-2018-analog-check-2026-11"
-  },
-  {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "FOMC 결정과 점도표",
-    "en": "FOMC decision and dot plot",
-    "es": "Decisión de la Fed y gráfico de puntos",
-    "ja": "FOMC決定とドットチャート"
-   },
-   "slug": "ai-shock-fact-check"
-  },
-  {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "FOMC 결정",
-    "en": "FOMC decision",
-    "es": "Decisión de la Fed",
-    "ja": "FOMC決定"
-   },
-   "slug": "ai-deleveraging-2026-11"
-  },
-  {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "FOMC 결정 (12월 인상 여부)",
-    "en": "FOMC decision (December hike or not)",
-    "es": "Decisión de la Fed (alza en diciembre o no)",
-    "ja": "FOMC決定(12月利上げの有無)"
-   },
-   "slug": "us-midterms-2026-redteam"
-  },
-  {
-   "date": "2026-12-09",
-   "text": {
-    "ko": "브로드컴 FQ4 실적·FOMC: 고객 금융 노출 총액 공시",
-    "en": "Broadcom FQ4 results and FOMC: disclosure of total customer-financing exposure",
-    "es": "Resultados del 4T fiscal de Broadcom y FOMC: revelación de la exposición total al financiamiento de clientes",
-    "ja": "ブロードコムFQ4決算とFOMC:顧客向け金融エクスポージャー総額の開示"
-   },
-   "slug": "asi-bet-meta-googl"
-  },
-  {
-   "date": "2026-12-10",
-   "text": {
-    "ko": "브로드컴 4Q·FY26 실적(06:00 KST 무렵) — AI 매출 $217억·이익률 73% 대조",
-    "en": "Broadcom 4Q / FY26 results (around 06:00 KST): check AI revenue vs $21.7B and margin vs 73%",
-    "es": "Resultados 4T / FY26 de Broadcom (hacia las 06:00 KST): IA frente a US$21.7 mil millones y margen frente a 73%",
-    "ja": "ブロードコム4Q・FY26決算(日本時間6時ごろ)— AI売上217億ドル・利益率73%と照合"
-   },
-   "slug": "broadcom-q4-fy26-checklist-2026-12"
-  },
-  {
-   "date": "2026-12-10",
-   "text": {
-    "ko": "미국 11월 CPI(22:30 KST) — 결과로 표의 22번째 행을 채운다",
-    "en": "US November CPI (22:30 KST): the result fills row 22 of the table",
-    "es": "IPC de noviembre de EE. UU. (22:30 KST): el resultado llena la fila 22",
-    "ja": "米11月CPI(日本時間22:30) — 結果で表の22行目を埋める"
-   },
-   "slug": "precedent-03-us-cpi-2026-12"
-  },
-  {
-   "date": "2026-12-10",
-   "text": {
-    "ko": "FOMC 12월 결정(04:00 KST) — 결과로 표의 16번째 행을 채운다",
-    "en": "December FOMC decision (04:00 KST): the result fills row 16 of the table",
-    "es": "Decisión de la FOMC de diciembre (04:00 KST): el resultado llena la fila 16",
-    "ja": "12月FOMC決定(日本時間04:00) — 結果で表の16行目を埋める"
-   },
-   "slug": "precedent-02-fomc-2026-12"
-  },
-  {
-   "date": "2026-12-10",
-   "text": {
-    "ko": "FOMC 결과 발표 (한국시간 새벽, 연내 추가 인상 여부)",
-    "en": "FOMC decision (early morning KST): whether to hike again this year",
-    "es": "Decisión del FOMC (madrugada en Corea): si habrá otra subida este año",
-    "ja": "FOMC結果発表（韓国時間未明、年内追加利上げの有無）"
-   },
-   "slug": "usdkrw-outlook"
-  },
-  {
    "date": "2026-12-11",
    "text": {
     "ko": "나스닥100 연간 재구성 결과 발표(미국 장 마감 후) — 편출 종목·코어위브 대조",
@@ -4468,12 +4566,32 @@
   {
    "date": "2026-12-15",
    "text": {
+    "ko": "오라클 FQ2 실적(06:00 KST 무렵) — 매출 $209억~$216억·클라우드 $132억~$137억·잉여현금흐름 대조",
+    "en": "Oracle FQ2 results (around 06:00 KST): check revenue vs $20.9B–$21.6B, cloud vs $13.2B–$13.7B, and free cash flow",
+    "es": "Resultados del FQ2 de Oracle (hacia las 06:00 KST): ingresos frente a US$20.9–21.6 mil millones, nube frente a US$13.2–13.7 mil millones y flujo libre",
+    "ja": "オラクルFQ2決算(日本時間6時ごろ)— 売上209億〜216億ドル・クラウド132億〜137億ドル・フリーCFと照合"
+   },
+   "slug": "oracle-fq2-fy27-checklist-2026-12"
+  },
+  {
+   "date": "2026-12-15",
+   "text": {
     "ko": "앤트로픽 첫 기한형 락업 해제(최대 3.03억 주, 보도 기준)",
     "en": "Anthropic's first dated lock-up release (up to 303M shares, as reported)",
     "es": "Primera liberación fechada del lock-up de Anthropic (hasta 303 millones de acciones, según reportes)",
     "ja": "アンソロピック初の期日型ロックアップ解除(最大3.03億株、報道ベース)"
    },
    "slug": "nasdaq100-reconstitution-anthropic-2026-12"
+  },
+  {
+   "date": "2026-12-18",
+   "text": {
+    "ko": "마이크론 FQ1 실적(콜 06:30 KST) — 매출 $600억~$630억·총이익률 86.25%·FQ2 이익률 가이던스 대조",
+    "en": "Micron FQ1 results (call 06:30 KST): check revenue vs $60.0B–$63.0B, gross margin vs 86.25%, and FQ2 margin guidance",
+    "es": "Resultados del FQ1 de Micron (llamada 06:30 KST): ingresos frente a US$60.0–63.0 mil millones, margen bruto frente a 86.25% y guía de margen del FQ2",
+    "ja": "マイクロンFQ1決算(電話会議 日本時間6:30)— 売上600億〜630億ドル・売上総利益率86.25%・FQ2利益率ガイダンスと照合"
+   },
+   "slug": "micron-fq1-fy27-checklist-2026-12"
   },
   {
    "date": "2026-12-21",
