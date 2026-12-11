@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-11",
+      "commit": "HEAD",
+      "message": "Key dates now show what happened: a RESULTS · LAST 14 DAYS box lists each finished big date with its outcome in one line (Fed +0.25 pt to 4.00–4.25%, 12-0; US November CPI −0.1% m/m, 3.7% y/y, core 2.9%; Broadcom revenue and AI sales above guidance). Results come from the schedule bot's data (new result field in /data/schedule.json) and are checked against the Fed, BLS and company filings. The developer view lists them as X-SHA-RESULT lines"
+    },
+    {
+      "date": "2026-12-11",
       "commit": "ff308c5",
       "message": "Earnings checklist series, #2 and #3: Oracle's Dec 15 FQ2 results (guidance of revenue +30–34%, cloud +65–71%, non-GAAP EPS $1.85–$1.93; why last year's Ampere gain makes EPS look lower; Q1 free cash flow −$5B and $664B of RPO) and Micron's Dec 18 FQ1 results (guidance of $61.5B ± $1.5B revenue, about 86.25% gross margin, which the company called the floor for fiscal 2027). Both link from the schedule. The Broadcom checklist now carries a results check: revenue $35.44B and AI semiconductors $22.3B, both above guidance. Not investment advice"
     },
