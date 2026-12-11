@@ -1,53 +1,33 @@
 {
  "kind": "brief",
  "schema": 1,
- "date": "2026-12-10",
- "generated_kst": "2026-12-10 10:09",
+ "date": "2026-12-11",
+ "generated_kst": "2026-12-11 10:09",
  "editor": "Claude",
  "lines": [
   {
+   "href": "#library",
+   "ko": "<b>나스닥100 재구성, 오늘 밤 미국 장 마감 후 발표.</b> 한국시간 12/12 아침. 앤트로픽은 12/21 편입이 이미 확정, 추종 자금 매수 약 $127억(J.P. 모건 추정). <a href=\"#library\">리서치</a>",
+   "en": "<b>Nasdaq-100 reshuffle after tonight's US close</b> (Dec 12 AM KST). Anthropic joins Dec 21; index buying ≈$12.7B (JPM est.). <a href=\"#library\">Research</a>",
+   "es": "<b>Nasdaq-100: cambios tras el cierre de hoy</b> (12/12 AM KST). Anthropic entra el 21/12; compras ≈US$12,7 mil M (est. J.P. Morgan). <a href=\"#library\">Informe</a>",
+   "ja": "<b>ナスダック100入れ替え、今夜の米国引け後に発表。</b>日本時間12/12朝。アンソロピックは12/21採用が確定済み、連動資金の買いは約127億ドル(J.P.モルガン推計)。<a href=\"#library\">リサーチ</a>"
+  },
+  {
+   "href": "#spcxlock",
+   "ko": "<b>스페이스X, 해제 첫날 공모가 위를 지켰다.</b> 12/9 종가 $137.98(+2.11%, 공모가 $135 대비 +2.2%). 다음 해제는 2027-02-03 확장투자자 20%, D-55·3.519억 주. <a href=\"#spcxlock\">락업 레이더</a>",
+   "en": "<b>SpaceX held above its IPO price on unlock day.</b> Dec 9 close $137.98 (+2.11%, +2.2% vs $135). Next: 351.9M shares Feb 3, in 55 days. <a href=\"#spcxlock\">Radar</a>",
+   "es": "<b>SpaceX, sobre su OPV tras la liberación.</b> Cierre 9/12: US$137,98 (+2,11%; +2,2% vs. US$135). Próxima: 351,9 M acc. el 3/2, en 55 días. <a href=\"#spcxlock\">Radar</a>",
+   "ja": "<b>スペースX、解除初日も公開価格を上回った。</b>12/9終値137.98ドル(+2.11%、公開価格135ドル比+2.2%)。次の解除は2027-02-03、拡張投資家20%・3.519億株、あと55日。<a href=\"#spcxlock\">ロックアップレーダー</a>"
+  },
+  {
    "href": "#schedule",
-   "ko": "<b>오늘 밤 22:30 미국 11월 CPI.</b> 낮에는 선물옵션 동시만기. 선례 카드: 지난 21번 CPI 발표일 S&P 500은 10번 상승·11번 하락, 평균 변동폭 0.69%(전체일 0.72%). <a href=\"#schedule\">핵심 일정</a>",
-   "en": "<b>US Nov CPI tonight, 22:30 KST.</b> Quad witching today too. Last 21 CPI days: S&P 500 up 10, down 11, avg move 0.69% (0.72% all days). <a href=\"#schedule\">Key dates</a>",
-   "es": "<b>IPC de EE. UU. hoy, 22:30 KST.</b> Y cuádruple vencimiento. Últimos 21 días de IPC: S&P 500 10 alzas, 11 bajas, mov. medio 0,69% (0,72%). <a href=\"#schedule\">Fechas</a>",
-   "ja": "<b>今夜22:30、米11月CPI。</b>日中は先物・オプション同時満期。過去21回のCPI発表日、S&P 500は上昇10回・下落11回、平均変動幅0.69%(全営業日0.72%)。<a href=\"#schedule\">主要日程</a>"
-  },
-  {
-   "href": "#spcxlock",
-   "ko": "<b>스페이스X, 공모가 위에서 해제를 맞았다.</b> 해제 직전 12/8 종가 $135.13(+5.41%, 공모가 $135 대비 +0.1%). 해제 물량 반영 후 연말 유통 비율 39.5%. <a href=\"#spcxlock\">락업 레이더</a>",
-   "en": "<b>SpaceX met its unlock above the IPO price.</b> Dec 8 close $135.13 (+5.41%, +0.1% vs $135 IPO). Year-end float after the release: 39.5%. <a href=\"#spcxlock\">Radar</a>",
-   "es": "<b>SpaceX llegó al fin del lock-up sobre su OPV.</b> Cierre del 8/12: US$135,13 (+5,41%, +0,1% vs. US$135). Flotante a fin de año: 39,5%. <a href=\"#spcxlock\">Radar</a>",
-   "ja": "<b>スペースX、公開価格を上回って解除日へ。</b>解除前の12/8終値135.13ドル(+5.41%、公開価格135ドル比+0.1%)。解除反映後の年末流通比率39.5%。<a href=\"#spcxlock\">ロックアップレーダー</a>"
-  },
-  {
-   "href": "#spcxlock",
-   "ko": "<b>다음은 앤트로픽, 락업 해제 D-5.</b> 12/15 최대 3.03억 주(보도 기준), 1/5에 3.03억 주 더. 그 사이 12/12 나스닥100 재구성 발표, 12/21 편입 확정. <a href=\"#spcxlock\">락업 레이더</a>",
-   "en": "<b>Next: Anthropic lock-up in 5 days.</b> Up to 303M shares Dec 15 (reported), 303M more Jan 5. Nasdaq-100 list Dec 12 KST; ANT joins Dec 21. <a href=\"#spcxlock\">Radar</a>",
-   "es": "<b>Ahora Anthropic: lock-up en 5 días.</b> Hasta 303 M de acciones el 15/12 (prensa), 303 M más el 5/1. Nasdaq-100: lista 12/12, entra 21/12. <a href=\"#spcxlock\">Radar</a>",
-   "ja": "<b>次はアンソロピック、ロックアップ解除まで5日。</b>12/15に最大3.03億株(報道ベース)、1/5にさらに3.03億株。12/12ナスダック100入れ替え発表、12/21採用確定。<a href=\"#spcxlock\">ロックアップレーダー</a>"
+   "ko": "<b>다음 주, 앤트로픽 해제와 AI 실적 둘.</b> 12/15 앤트로픽 첫 락업 해제(보도, 최대 3.03억 주)·06:05 오라클 FQ2, 12/18 06:30 마이크론 FQ1(한국시간). <a href=\"#schedule\">핵심 일정</a>",
+   "en": "<b>Next week: Anthropic unlock, 2 AI earnings.</b> Dec 15: Anthropic (reported, ≤303M shares), Oracle 06:05. Dec 18: Micron 06:30 KST. <a href=\"#schedule\">Key dates</a>",
+   "es": "<b>Semana: Anthropic y dos resultados de IA.</b> 15/12 lock-up (prensa, hasta 303 M acc.) y Oracle 06:05; 18/12 Micron 06:30 (KST). <a href=\"#schedule\">Fechas</a>",
+   "ja": "<b>来週はアンソロピック解除とAI決算2本。</b>12/15アンソロピック初のロックアップ解除(報道、最大3.03億株)・06:05オラクルFQ2、12/18 06:30マイクロンFQ1(日本時間)。<a href=\"#schedule\">主要日程</a>"
   }
  ],
  "checkpoints": [
-  {
-   "d": {
-    "ko": "12/10(목) 22:30",
-    "en": "Thu 12/10 22:30",
-    "es": "jue 10/12 22:30",
-    "ja": "12/10(木) 22:30"
-   },
-   "x": {
-    "ko": "미국 11월 CPI",
-    "en": "US November CPI",
-    "es": "IPC de noviembre de EE. UU.",
-    "ja": "米11月CPI"
-   },
-   "y": {
-    "ko": "확정 · 동시만기 같은 날",
-    "en": "confirmed · quad witching same day",
-    "es": "confirmado · mismo día que el cuádruple vencimiento",
-    "ja": "確定・同時満期と同日"
-   }
-  },
   {
    "d": {
     "ko": "12/12(토)",
@@ -76,31 +56,53 @@
     "ja": "12/15(火)"
    },
    "x": {
-    "ko": "앤트로픽 첫 기한형 락업 해제",
-    "en": "Anthropic first dated lock-up release",
-    "es": "Primer lock-up con fecha de Anthropic",
-    "ja": "アンソロピック初の期日型ロックアップ解除"
+    "ko": "앤트로픽 첫 락업 해제 · 오라클 FQ2 06:05",
+    "en": "Anthropic first lock-up release · Oracle FQ2 06:05",
+    "es": "Primer lock-up de Anthropic · Oracle FQ2 06:05",
+    "ja": "アンソロピック初のロックアップ解除・オラクルFQ2 06:05"
    },
    "y": {
-    "ko": "최대 3.03억 주 · 보도 기준",
-    "en": "up to 303M shares · press reports",
-    "es": "hasta 303 M de acciones · según prensa",
-    "ja": "最大3.03億株・報道ベース"
+    "ko": "해제는 보도 기준 · 오라클 확정",
+    "en": "release per press reports · Oracle confirmed",
+    "es": "lock-up según prensa · Oracle confirmado",
+    "ja": "解除は報道ベース・オラクル確定"
+   }
+  },
+  {
+   "d": {
+    "ko": "12/18(금)",
+    "en": "Fri 12/18",
+    "es": "vie 18/12",
+    "ja": "12/18(金)"
+   },
+   "x": {
+    "ko": "마이크론 FQ1 06:30 · 일본은행 12:00 · 쿼드러플 위칭",
+    "en": "Micron FQ1 06:30 · BOJ 12:00 · quad witching",
+    "es": "Micron FQ1 06:30 · BOJ 12:00 · cuádruple vencimiento",
+    "ja": "マイクロンFQ1 06:30・日銀12:00・クアドルプル・ウィッチング"
+   },
+   "y": {
+    "ko": "확정 · S&P 분기 리밸런싱 적용 같은 날",
+    "en": "confirmed · S&P quarterly rebalance same day",
+    "es": "confirmado · mismo día que el rebalanceo trimestral del S&P",
+    "ja": "確定・S&P四半期リバランス適用と同日"
    }
   }
  ],
  "why": {
-  "ko": "오늘 실제로 일어나는 CPI·동시만기를 1순위로, 어제 해제된 스페이스X의 새 숫자(12/8 종가)를 2순위로, D-5로 다가온 앤트로픽 락업과 12/12 나스닥100 발표를 3순위로 골랐다. 새벽 FOMC·브로드컴 결과는 허브 피드에 아직 숫자가 없어 뺐고, 해제일 스페이스X 종가도 레이더 다음 갱신 전이라 쓰지 않았다. 위기 근접도(12/7 리포트, 오래됨)·빚투 지표(11/25 기준)·VIX·버핏지수는 새 변화가 없어 뺐다.",
-  "en": "Today's CPI and quad witching come first because they happen today; SpaceX's fresh number after yesterday's release (Dec 8 close) is second; Anthropic's lock-up, now 5 days out, with the Dec 12 Nasdaq-100 list, is third. Left out: overnight FOMC and Broadcom results, which have no numbers in the hub feeds yet, SpaceX's release-day close (radar not yet updated), crisis proximity (Dec 7 report, stale), the leverage gauge (Nov 25 data), and VIX and the Buffett Index with no new move.",
-  "es": "Primero, el IPC y el cuádruple vencimiento, porque ocurren hoy; segundo, el dato nuevo de SpaceX tras la liberación de ayer (cierre del 8/12); tercero, el lock-up de Anthropic, a 5 días, junto al anuncio del Nasdaq-100 del 12/12. Quedaron fuera los resultados de la Fed y de Broadcom de esta madrugada, que aún no tienen cifras en los datos del hub, el cierre de SpaceX del día de la liberación (radar sin actualizar), la proximidad de crisis (informe del 7/12, antiguo), el indicador de apalancamiento (datos del 25/11) y el VIX y el índice Buffett, sin cambios nuevos.",
-  "ja": "今日実際に起きるCPIと同時満期を1位、昨日解除されたスペースXの新しい数字(12/8終値)を2位、残り5日となったアンソロピックのロックアップと12/12のナスダック100発表を3位に選んだ。未明のFOMC・ブロードコム決算はハブのフィードにまだ数字がないため外し、解除当日のスペースX終値もレーダー更新前のため書いていない。危機接近度(12/7レポート、古い)・信用取引指標(11/25時点)・VIX・バフェット指数は新しい変化がなく外した。"
+  "ko": "오늘 밤(한국시간 내일 아침) 실제로 나오는 나스닥100 재구성 발표를 1순위로, 해제 첫날 스페이스X의 새 종가와 다음 해제 D-55를 2순위로, 다음 주로 다가온 앤트로픽 해제와 오라클·마이크론 실적을 3순위로 골랐다. 오늘 만료되는 미국 임시예산(CR)과 코스피200 정기변경 적용은 숫자가 없어 일정에만 두었고, 스타베이스 감면 협정은 레이더 판정 변화가 없어 뺐다. 위기 근접도(12/7 리포트, 오래됨)·빚투 지표(11/25 기준)·VIX 21.76·버핏지수는 새 변화가 작아 뺐다.",
+  "en": "First, the Nasdaq-100 reconstitution, which comes out tonight (tomorrow morning KST); second, SpaceX's new close on unlock day and its next release 55 days out; third, next week's Anthropic release with Oracle and Micron results. Today's US stopgap funding (CR) expiry and the KOSPI 200 rebalance carry no numbers, so they stay on Key dates; the Starbase tax deal did not change any radar call. Left out: crisis proximity (Dec 7 report, stale), the leverage gauge (Nov 25 data), VIX 21.76 and the Buffett Index, with little new movement.",
+  "es": "Primero, la reconstitución del Nasdaq-100, que se publica esta noche (mañana por la mañana en Corea); segundo, el nuevo cierre de SpaceX el día de la liberación y su próximo lock-up en 55 días; tercero, el lock-up de Anthropic y los resultados de Oracle y Micron de la próxima semana. El vencimiento hoy del presupuesto provisional (CR) de EE. UU. y el cambio del KOSPI 200 no traen cifras y quedan en Fechas; el acuerdo fiscal de Starbase no cambió ninguna señal del radar. Quedaron fuera la proximidad de crisis (informe del 7/12, antiguo), el apalancamiento (datos del 25/11), el VIX en 21,76 y el índice Buffett, con poco movimiento nuevo.",
+  "ja": "今夜(日本時間明朝)発表されるナスダック100入れ替えを1位、解除初日のスペースXの新しい終値と次の解除まで55日を2位、来週に迫ったアンソロピック解除とオラクル・マイクロン決算を3位に選んだ。本日期限の米つなぎ予算(CR)とKOSPI200定期入れ替え適用は数字がないため日程のみに残し、スターベースの減税協定はレーダー判定に変化がないため外した。危機近接度(12/7レポート、古い)・信用取引指標(11/25基準)・VIX 21.76・バフェット指数は新しい動きが小さく外した。"
  },
  "facts": [
-  "US Nov CPI 2026-12-10 22:30 KST, confirmed; quadruple witching 2026-12-10 confirmed (key dates bot, data 2026-12-09)",
-  "S&P 500 on last 21 CPI days: 10 up, 11 down, avg move 0.69% vs 0.72% all days (site changelog 2026-12-09, precedent card #3)",
-  "SPCX $135.13 2026-12-08 close, +5.41% d/d, +0.1% vs IPO $135; year-end float 39.5% (SpaceX lock-up radar, asof 2026-12-09)",
-  "Anthropic dated lock-up 2026-12-15 up to 303M shares, 2027-01-05 303M (data/anthropic-lock.json asof 2026-12-09, press summary of 424(b)(4)); key dates bot marks 12/15 as [report]",
-  "Nasdaq-100 reconstitution announcement 2026-12-12 KST confirmed; ANT inclusion effective 2026-12-21 (key dates bot; anthropic-lock.json)"
+  "Nasdaq-100 annual reconstitution announcement 2026-12-12 KST, confirmed, after US close 12/11 (Key dates bot)",
+  "Anthropic Nasdaq-100 inclusion 2026-12-21 confirmed; J.P. Morgan est. ~$12.7B (Research library 2026-12-09, Key dates bot)",
+  "SPCX $137.98 2026-12-09 close, +2.11% d/d, +2.2% vs IPO $135 (SpaceX lock-up radar asof 2026-12-10)",
+  "next SpaceX release 확장투자자 20% trade 2027-02-03, D-55, 351.9M shares (SpaceX lock-up radar)",
+  "Anthropic first dated lock-up release 2026-12-15 [report], up to 303M shares (Key dates bot; site changelog 2026-12-09)",
+  "Oracle FQ2 2026-12-15 06:05 KST, Micron FQ1 2026-12-18 06:30 KST, BOJ 2026-12-18 12:00 KST, quad witching + S&P rebalance 2026-12-18 (Key dates bot)",
+  "VIX 21.76 as of 2026-12-10 (Buffett x VIX bot)"
  ],
  "x": {
   "order": [
@@ -108,7 +110,7 @@
    1,
    3
   ],
-  "hook": "SpaceX met its 180-day unlock above the IPO price ($135.13 Dec 8 close). Tonight: US November CPI. Next: Anthropic's first lock-up release on Dec 15."
+  "hook": "SpaceX held above its $135 IPO price on unlock day ($137.98 Dec 9 close); the Nasdaq-100 reconstitution lands after tonight's US close."
  },
  "credit": "stayhungryasi.com",
  "note": "Picked from the hub's live feeds. Not investment advice.",
