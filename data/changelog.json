@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-11",
+      "commit": "HEAD",
+      "message": "New in the research library: a memory cycle dashboard that puts Micron, SK hynix and Samsung Electronics side by side in their own reported numbers and words, updated every quarter. Latest quarter: SK hynix operating margin 80%, Samsung DS about 72% (calc.), Micron non-GAAP gross margin 87.0%; Micron's guidance-vs-actual table, the only disclosed price figures (DRAM up in the high teens, NAND about 30%), and each company's supply-demand and long-term-contract statements. Next update with Micron's Dec 18 results. Not investment advice"
+    },
+    {
+      "date": "2026-12-11",
       "commit": "0b7cd4f",
       "message": "Key dates now show what happened: a RESULTS · LAST 14 DAYS box lists each finished big date with its outcome in one line (Fed +0.25 pt to 4.00–4.25%, 12-0; US November CPI −0.1% m/m, 3.7% y/y, core 2.9%; Broadcom revenue and AI sales above guidance). Results come from the schedule bot's data (new result field in /data/schedule.json) and are checked against the Fed, BLS and company filings. The developer view lists them as X-SHA-RESULT lines"
     },

@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-11",
+ "asof": "2026-12-11",
+ "category": "sector",
+ "title": {
+  "ko": "메모리 사이클 대시보드 — 마이크론·SK하이닉스·삼성전자, 회사가 낸 숫자와 말",
+  "en": "Memory cycle dashboard: Micron, SK hynix and Samsung in their own numbers and words",
+  "es": "Tablero del ciclo de memoria: Micron, SK hynix y Samsung en sus propias cifras y palabras",
+  "ja": "メモリサイクル・ダッシュボード — マイクロン・SKハイニックス・サムスン電子、会社が出した数字と発言"
+ },
+ "dek": {
+  "ko": "3사 모두 직전 분기 사상 최대 실적(SK하이닉스 영업이익률 80%, 삼성전자 DS 약 72%, 마이크론 총이익률 87.0%). 가격을 숫자로 밝힌 곳은 마이크론뿐이고, 마이크론은 FQ1을 'FY27 총이익률의 바닥'이라 했다. 분기마다 갱신.",
+  "en": "All three posted record results last quarter (SK hynix operating margin 80%, Samsung DS about 72%, Micron gross margin 87.0%). Only Micron put numbers on prices, and it called FQ1 the floor for fiscal 2027 gross margins. Updated every quarter.",
+  "es": "Las tres tuvieron resultados récord el último trimestre (margen operativo de SK hynix 80%, Samsung DS cerca de 72%, margen bruto de Micron 87.0%). Solo Micron puso cifras a los precios y llamó al FQ1 el piso de los márgenes brutos de FY27. Se actualiza cada trimestre.",
+  "ja": "3社とも直近四半期は過去最高の業績(SKハイニックス営業利益率80%、サムスン電子DS約72%、マイクロン売上総利益率87.0%)。価格を数字で示したのはマイクロンだけで、マイクロンはFQ1を「FY27売上総利益率の底」とした。四半期ごとに更新。"
+ },
+ "key": {
+  "value": "80%",
+  "label": {
+   "ko": "SK하이닉스 3Q26 영업이익률 — 삼성전자 DS 약 72%(계산), 마이크론 FQ4 비GAAP 총이익률 87.0%",
+   "en": "SK hynix 3Q26 operating margin; Samsung DS about 72% (calc.), Micron FQ4 non-GAAP gross margin 87.0%",
+   "es": "Margen operativo del 3T26 de SK hynix; Samsung DS cerca de 72% (cálc.), margen bruto no GAAP del FQ4 de Micron 87.0%",
+   "ja": "SKハイニックス3Q26営業利益率 — サムスン電子DS約72%(計算)、マイクロンFQ4非GAAP売上総利益率87.0%"
+  }
+ },
+ "points": {
+  "ko": [
+   "최근 분기: SK하이닉스 매출 104.6조 원·영업이익 83.3조 원(+38% QoQ), 삼성전자 DS 147.1조 원·106.5조 원, 마이크론 $542.3억·총이익률 87.0%.",
+   "가격: 마이크론 FQ4 D램 10%대 후반·낸드 약 30% 상승. SK하이닉스·삼성전자는 수치 없이 '가격 상승'·'HBM4 확대'만 밝혔다.",
+   "사이클 신호: 마이크론 'FQ1이 바닥, 가격 상승은 더 완만', SK하이닉스 '수요 초과 2030년까지', 장기 계약(SK 14곳, 마이크론 SCA 26건). 다음 갱신 12/18."
+  ],
+  "en": [
+   "Latest quarter: SK hynix revenue KRW 104.6 trillion, operating profit KRW 83.3 trillion (+38% QoQ); Samsung DS KRW 147.1 trillion and 106.5 trillion; Micron $54.23B at 87.0% gross margin.",
+   "Prices: Micron FQ4 DRAM up in the high teens, NAND up about 30%. SK hynix and Samsung only said prices rose and HBM4 grew, without figures.",
+   "Cycle signals: Micron 'FQ1 is the floor, more moderate price increases', SK hynix 'demand above supply through 2030', long-term agreements (SK 14 customers, Micron 26 SCAs). Next update Dec 18."
+  ],
+  "es": [
+   "Último trimestre: SK hynix, ingresos de 104.6 billones de wones y utilidad operativa de 83.3 billones (+38% trimestral); Samsung DS, 147.1 billones y 106.5 billones; Micron, US$54.23 mil millones con margen bruto de 87.0%.",
+   "Precios: en el FQ4 de Micron, DRAM con alza de entre 15% y 19% y NAND de cerca de 30%. SK hynix y Samsung solo dijeron que los precios subieron y que HBM4 creció, sin cifras.",
+   "Señales del ciclo: Micron 'el FQ1 es el piso, alzas de precios más moderadas', SK hynix 'demanda por encima de la oferta hasta 2030', acuerdos de largo plazo (SK con 14 clientes, Micron con 26 SCA). Próxima actualización el 18 dic."
+  ],
+  "ja": [
+   "直近四半期:SKハイニックス売上104.6兆ウォン・営業利益83.3兆ウォン(前四半期比+38%)、サムスン電子DS 147.1兆ウォン・106.5兆ウォン、マイクロン542.3億ドル・売上総利益率87.0%。",
+   "価格:マイクロンFQ4のDRAMは10%台後半、NANDは約30%上昇。SKハイニックス・サムスン電子は数値なしで「価格上昇」「HBM4拡大」のみ。",
+   "サイクルのシグナル:マイクロン「FQ1が底、価格上昇はより緩やか」、SKハイニックス「需要超過は2030年まで」、長期契約(SK 14社、マイクロンSCA 26件)。次回更新12/18。"
+  ]
+ },
+ "tickers": ["MU", "000660", "005930"],
+ "tags": {
+  "ko": ["메모리", "반도체", "SK하이닉스", "삼성전자"],
+  "en": ["Memory", "Semiconductors", "SK hynix", "Samsung Electronics"],
+  "es": ["Memoria", "Semiconductores", "SK hynix", "Samsung Electronics"],
+  "ja": ["メモリ", "半導体", "SKハイニックス", "サムスン電子"]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-18",
+   "text": {
+    "ko": "마이크론 FQ1 실제 반영 — 가이던스 대조와 FQ2 총이익률 가이던스('바닥' 확인)",
+    "en": "Add Micron FQ1 actuals: guidance check and FQ2 gross margin guidance (the 'floor' test)",
+    "es": "Añadir las cifras reales del FQ1 de Micron: comparación con la guía y guía de margen bruto del FQ2 (la prueba del 'piso')",
+    "ja": "マイクロンFQ1実績を反映 — ガイダンス照合とFQ2売上総利益率ガイダンス(「底」の確認)"
+   }
+  }
+ ],
+ "events": ["mu-q"]
+}
