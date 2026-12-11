@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-11",
+ "asof": "2026-12-10",
+ "category": "ai",
+ "title": {
+  "ko": "오라클 12/15 FQ2 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
+  "en": "Oracle's Dec 15 FQ2 results: a checklist built from the numbers the company already gave",
+  "es": "Resultados del FQ2 de Oracle del 15 de dic.: una lista con las cifras que la empresa ya dio",
+  "ja": "オラクル12/15 FQ2決算 — 会社が事前に示した数字で見るチェックリスト"
+ },
+ "dek": {
+  "ko": "기준선은 9월 가이던스(매출 +30~34%, 클라우드 +65~71%, 비GAAP EPS $1.85~$1.93)다. 더 큰 관전 포인트는 현금: 1분기 잉여현금흐름 −$50억, 수주잔고 $6,640억.",
+  "en": "The baseline is September's guidance (revenue +30–34%, cloud +65–71%, non-GAAP EPS $1.85–$1.93). The bigger thing to watch is cash: Q1 free cash flow was −$5B and RPO $664B.",
+  "es": "La referencia es la guía de septiembre (ingresos +30–34%, nube +65–71%, UPA no GAAP US$1.85–US$1.93). Lo más importante es el efectivo: flujo libre del 1T de −US$5 mil millones y RPO de US$664 mil millones.",
+  "ja": "基準線は9月のガイダンス(売上+30〜34%、クラウド+65〜71%、非GAAP EPS $1.85〜$1.93)。より大きな注目点は現金:第1四半期のフリーCF −50億ドル、受注残6,640億ドル。"
+ },
+ "key": {
+  "value": "$664B",
+  "label": {
+   "ko": "Q1 FY27 수주잔고(RPO), 1년 전보다 +$2,090억 — 1분기 잉여현금흐름 −$50억",
+   "en": "Q1 FY27 remaining performance obligations (RPO), up $209B YoY; Q1 free cash flow −$5B",
+   "es": "Obligaciones de desempeño pendientes (RPO) del 1T FY27, +US$209 mil millones anual; flujo libre del 1T −US$5 mil millones",
+   "ja": "Q1 FY27受注残(RPO)、前年比+2,090億ドル — 第1四半期フリーCF −50億ドル"
+  }
+ },
+ "points": {
+  "ko": [
+   "Q2 FY27 가이던스: 총매출 +30~34%(작년 $161억 기준 약 $209억~$216억, 계산), 클라우드 +65~71%(약 $132억~$137억), 비GAAP EPS $1.85~$1.93.",
+   "작년 FQ2 EPS $2.26에는 암페어 지분 매각 이익 $27억(세전)이 들어 있어, 가이던스가 전년 대비 '감소'로 보이는 착시가 있다.",
+   "1분기 영업현금흐름 $230억, 잉여현금흐름 −$50억 → 설비투자 약 $280억(계산). 한국 시간 12/15 06시경 발표."
+  ],
+  "en": [
+   "Q2 FY27 guidance: total revenue +30–34% (about $20.9B–$21.6B on last year's $16.1B, calc.), cloud +65–71% (about $13.2B–$13.7B), non-GAAP EPS $1.85–$1.93.",
+   "Last year's FQ2 EPS of $2.26 included a $2.7B pre-tax gain on the Ampere stake sale, so guidance looks like a year-over-year 'decline' that it is not.",
+   "Q1 operating cash flow $23B, free cash flow −$5B → capex about $28B (calc.). Results around 06:00 KST on Dec 15."
+  ],
+  "es": [
+   "Guía del 2T FY27: ingresos totales +30–34% (unos US$20.9–21.6 mil millones sobre US$16.1 mil millones del año pasado, cálc.), nube +65–71% (unos US$13.2–13.7 mil millones), UPA no GAAP US$1.85–US$1.93.",
+   "La UPA de US$2.26 del FQ2 del año pasado incluía una ganancia de US$2.7 mil millones antes de impuestos por la venta de Ampere, así que la guía parece una 'caída' anual que no es tal.",
+   "Flujo operativo del 1T de US$23 mil millones, flujo libre de −US$5 mil millones → inversión en capital de unos US$28 mil millones (cálc.). Resultados hacia las 06:00 KST del 15 de dic."
+  ],
+  "ja": [
+   "Q2 FY27ガイダンス:総売上+30〜34%(昨年161億ドル基準で約209億〜216億ドル、計算)、クラウド+65〜71%(約132億〜137億ドル)、非GAAP EPS $1.85〜$1.93。",
+   "昨年FQ2のEPS $2.26にはアンペア持分売却益27億ドル(税引前)が含まれ、ガイダンスが前年比「減少」に見える錯覚がある。",
+   "第1四半期の営業CF 230億ドル、フリーCF −50億ドル → 設備投資約280億ドル(計算)。日本時間12/15 6時ごろ発表。"
+  ]
+ },
+ "tickers": ["ORCL"],
+ "tags": {
+  "ko": ["오라클", "실적", "AI 인프라"],
+  "en": ["Oracle", "Earnings", "AI infrastructure"],
+  "es": ["Oracle", "Resultados", "Infraestructura de IA"],
+  "ja": ["オラクル", "決算", "AIインフラ"]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-15",
+   "text": {
+    "ko": "오라클 FQ2 실적(06:00 KST 무렵) — 매출 $209억~$216억·클라우드 $132억~$137억·잉여현금흐름 대조",
+    "en": "Oracle FQ2 results (around 06:00 KST): check revenue vs $20.9B–$21.6B, cloud vs $13.2B–$13.7B, and free cash flow",
+    "es": "Resultados del FQ2 de Oracle (hacia las 06:00 KST): ingresos frente a US$20.9–21.6 mil millones, nube frente a US$13.2–13.7 mil millones y flujo libre",
+    "ja": "オラクルFQ2決算(日本時間6時ごろ)— 売上209億〜216億ドル・クラウド132億〜137億ドル・フリーCFと照合"
+   }
+  }
+ ],
+ "events": ["orcl-q"]
+}

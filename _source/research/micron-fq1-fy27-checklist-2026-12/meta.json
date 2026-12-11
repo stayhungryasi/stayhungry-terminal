@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-11",
+ "asof": "2026-12-11",
+ "category": "ai",
+ "title": {
+  "ko": "마이크론 12/18 FQ1 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
+  "en": "Micron's Dec 18 FQ1 results: a checklist built from the numbers the company already gave",
+  "es": "Resultados del FQ1 de Micron del 18 de dic.: una lista con las cifras que la empresa ya dio",
+  "ja": "マイクロン12/18 FQ1決算 — 会社が事前に示した数字で見るチェックリスト"
+ },
+ "dek": {
+  "ko": "기준선은 9월 가이던스(매출 $615억 ± $15억, 총이익률 약 86.25%, EPS $38.15 ± $1.00)다. 관전 포인트는 회사가 'FY27 총이익률의 바닥'이라고 한 FQ1 이익률이 버티는지.",
+  "en": "The baseline is September's guidance (revenue $61.5B ± $1.5B, gross margin about 86.25%, EPS $38.15 ± $1.00). Watch whether FQ1 margin, which the company called the floor for fiscal 2027, holds.",
+  "es": "La referencia es la guía de septiembre (ingresos de US$61.5 mil millones ± US$1.5 mil millones, margen bruto de cerca de 86.25%, UPA de US$38.15 ± US$1.00). Hay que ver si se sostiene el margen del FQ1, que la empresa llamó el piso de FY27.",
+  "ja": "基準線は9月のガイダンス(売上615億ドル±15億ドル、売上総利益率約86.25%、EPS $38.15±$1.00)。注目は会社が「FY27売上総利益率の底」としたFQ1の利益率が持ちこたえるか。"
+ },
+ "key": {
+  "value": "$61.5B",
+  "label": {
+   "ko": "FQ1 FY27 매출 가이던스(± $15억) — 작년 같은 분기 실제 $136.4억, 직전 분기 $542.3억",
+   "en": "FQ1 FY27 revenue guidance (± $1.5B); same quarter last year $13.64B, prior quarter $54.23B",
+   "es": "Guía de ingresos del FQ1 FY27 (± US$1.5 mil millones); mismo trimestre del año pasado US$13.64 mil millones, trimestre anterior US$54.23 mil millones",
+   "ja": "FQ1 FY27売上ガイダンス(±15億ドル)— 昨年同期実績136.4億ドル、前四半期542.3億ドル"
+  }
+ },
+ "points": {
+  "ko": [
+   "FQ1 FY27 가이던스: 매출 $615억 ± $15억, 비GAAP 총이익률 약 86.25%, EPS $38.15 ± $1.00. 작년 같은 분기 실제는 $136.4억·56.8%·$4.78.",
+   "직전 분기(FQ4) 매출 $542.3억·총이익률 87.0% → 가이던스 중간값 +13.4%(계산), 이익률 0.75%p 하락. 회사는 FQ1을 'FY27 총이익률의 바닥'이라 했다.",
+   "FQ4 D램 $398억(가격 10%대 후반 상승)·낸드 $141억(약 30% 상승). 콜은 한국 시간 12/18 06:30."
+  ],
+  "en": [
+   "FQ1 FY27 guidance: revenue $61.5B ± $1.5B, non-GAAP gross margin about 86.25%, EPS $38.15 ± $1.00. Same quarter last year: $13.64B, 56.8%, $4.78.",
+   "Prior quarter (FQ4) revenue $54.23B, gross margin 87.0% → guidance midpoint +13.4% (calc.), margin down 0.75 pts. The company called FQ1 the floor for fiscal 2027 gross margins.",
+   "FQ4 DRAM $39.8B (prices up high teens), NAND $14.1B (up about 30%). Call at 06:30 KST on Dec 18."
+  ],
+  "es": [
+   "Guía del FQ1 FY27: ingresos de US$61.5 mil millones ± US$1.5 mil millones, margen bruto no GAAP de cerca de 86.25%, UPA de US$38.15 ± US$1.00. Mismo trimestre del año pasado: US$13.64 mil millones, 56.8%, US$4.78.",
+   "Trimestre anterior (FQ4): ingresos de US$54.23 mil millones, margen bruto de 87.0% → punto medio de la guía +13.4% (cálc.), margen 0.75 pts menor. La empresa llamó al FQ1 el piso de los márgenes brutos de FY27.",
+   "FQ4: DRAM US$39.8 mil millones (alzas de precios de entre 15% y 19%), NAND US$14.1 mil millones (+30% aprox.). Llamada a las 06:30 KST del 18 de dic."
+  ],
+  "ja": [
+   "FQ1 FY27ガイダンス:売上615億ドル±15億ドル、非GAAP売上総利益率約86.25%、EPS $38.15±$1.00。昨年同期実績は136.4億ドル・56.8%・$4.78。",
+   "前四半期(FQ4)売上542.3億ドル・売上総利益率87.0% → ガイダンス中央値+13.4%(計算)、利益率0.75ポイント低下。会社はFQ1を「FY27売上総利益率の底」とした。",
+   "FQ4のDRAM 398億ドル(価格10%台後半上昇)・NAND 141億ドル(約30%上昇)。電話会議は日本時間12/18 6:30。"
+  ]
+ },
+ "tickers": ["MU"],
+ "tags": {
+  "ko": ["마이크론", "실적", "메모리"],
+  "en": ["Micron", "Earnings", "Memory"],
+  "es": ["Micron", "Resultados", "Memoria"],
+  "ja": ["マイクロン", "決算", "メモリ"]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-18",
+   "text": {
+    "ko": "마이크론 FQ1 실적(콜 06:30 KST) — 매출 $600억~$630억·총이익률 86.25%·FQ2 이익률 가이던스 대조",
+    "en": "Micron FQ1 results (call 06:30 KST): check revenue vs $60.0B–$63.0B, gross margin vs 86.25%, and FQ2 margin guidance",
+    "es": "Resultados del FQ1 de Micron (llamada 06:30 KST): ingresos frente a US$60.0–63.0 mil millones, margen bruto frente a 86.25% y guía de margen del FQ2",
+    "ja": "マイクロンFQ1決算(電話会議 日本時間6:30)— 売上600億〜630億ドル・売上総利益率86.25%・FQ2利益率ガイダンスと照合"
+   }
+  }
+ ],
+ "events": ["mu-q"]
+}

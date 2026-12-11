@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "asof": "2026-12-08",
+ "asof": "2026-12-10",
  "category": "ai",
  "title": {
   "ko": "브로드컴 12/9 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
@@ -9,10 +9,10 @@
   "ja": "ブロードコム12/9決算 — 会社が事前に示した数字で見るチェックリスト"
  },
  "dek": {
-  "ko": "기준선은 시장 추정이 아니라 9월 가이던스(매출 약 $348억, AI 반도체 약 $217억)다. 관전 포인트는 매출총이익률 75% → 약 73% 하락 속도와 FY27 AI 매출 약 $1,150억 전망 유지 여부.",
-  "en": "The baseline is September's guidance (revenue about $34.8B, AI semiconductors about $21.7B), not the street estimate. Watch how fast gross margin slides from 75% to about 73%, and whether the FY27 AI revenue call of about $115B holds.",
-  "es": "La referencia es la guía de septiembre (ingresos de unos US$34.8 mil millones, IA unos US$21.7 mil millones), no la estimación del mercado. Hay que ver qué tan rápido baja el margen bruto de 75% a cerca de 73% y si se mantiene la previsión de unos US$115 mil millones en IA para FY27.",
-  "ja": "基準線は市場予想ではなく9月のガイダンス(売上約348億ドル、AI半導体約217億ドル)。注目は売上総利益率75%→約73%の低下スピードと、FY27のAI売上約1,150億ドル見通しの維持。"
+  "ko": "기준선은 시장 추정이 아니라 9월 가이던스(매출 약 $348억, AI 반도체 약 $217억)다. 관전 포인트는 매출총이익률 75% → 약 73% 하락 속도와 FY27 AI 매출 약 $1,150억 전망 유지 여부. 12/10 결과: 매출 $354.4억·AI 반도체 $223억으로 둘 다 가이던스 상회, 다음 분기 AI 가이던스 $260억.",
+  "en": "The baseline is September's guidance (revenue about $34.8B, AI semiconductors about $21.7B), not the street estimate. Watch how fast gross margin slides from 75% to about 73%, and whether the FY27 AI revenue call of about $115B holds. Dec 10 results: revenue $35.44B and AI semiconductors $22.3B, both above guidance; next-quarter AI guidance $26.0B.",
+  "es": "La referencia es la guía de septiembre (ingresos de unos US$34.8 mil millones, IA unos US$21.7 mil millones), no la estimación del mercado. Hay que ver qué tan rápido baja el margen bruto de 75% a cerca de 73% y si se mantiene la previsión de unos US$115 mil millones en IA para FY27. Resultados del 10 de dic.: ingresos de US$35.44 mil millones e IA de US$22.3 mil millones, ambos por encima de la guía; guía de IA del siguiente trimestre US$26.0 mil millones.",
+  "ja": "基準線は市場予想ではなく9月のガイダンス(売上約348億ドル、AI半導体約217億ドル)。注目は売上総利益率75%→約73%の低下スピードと、FY27のAI売上約1,150億ドル見通しの維持。 12/10の結果:売上354.4億ドル・AI半導体223億ドルでいずれもガイダンス超え、次四半期AIガイダンス260億ドル。"
  },
  "key": {
   "value": "$21.7B",
