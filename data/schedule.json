@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-09 09:19",
- "data_updated": "2026-12-09",
- "last_sent_kst": "2026-12-08 09:22",
- "next_send": "2026-12-11",
+ "generated_kst": "2026-12-11 09:22",
+ "data_updated": "2026-12-11",
+ "last_sent_kst": "2026-12-11 09:22",
+ "next_send": "2026-12-15",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -37,162 +37,8 @@
    "HD현대중공업"
   ]
  },
- "count": 53,
+ "count": 49,
  "events": [
-  {
-   "id": "dell-q",
-   "date": "2026-11-25",
-   "time": "06:05",
-   "approx": true,
-   "end": null,
-   "local": "미국 11/24(화) 장 마감 후",
-   "title": "델 FQ3 실적",
-   "point": "AI 서버 수주",
-   "cat": "실적",
-   "tickers": [
-    "DELL"
-   ],
-   "imp": 1,
-   "status": "estimated",
-   "country": "us",
-   "source": "https://nextearningsdate.com/dell-technologies.html",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "Dell FQ3 results",
-     "p": "AI server orders",
-     "l": "US Nov 24 (Tue), after the close",
-     "c": ""
-    },
-    "es": {
-     "t": "Resultados del FQ3 de Dell",
-     "p": "Pedidos de servidores de IA",
-     "l": "EE. UU., 24 nov (mar), tras el cierre",
-     "c": ""
-    },
-    "ja": {
-     "t": "デル FQ3決算",
-     "p": "AIサーバー受注",
-     "l": "米国 11/24(火) 引け後",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "us-gdp-q3b",
-   "date": "2026-11-25",
-   "time": "22:30",
-   "approx": false,
-   "end": null,
-   "local": "미국 11/25(수) 08:30",
-   "title": "미국 3분기 GDP 잠정치 + 10월 PCE",
-   "point": "",
-   "cat": "미국 매크로",
-   "tickers": [],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.bea.gov/news/schedule/full",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "US Q3 GDP second estimate + October PCE",
-     "p": "",
-     "l": "US Nov 25 (Wed) 08:30",
-     "c": ""
-    },
-    "es": {
-     "t": "PIB de EE. UU. del 3T (segunda estimación) + PCE de octubre",
-     "p": "",
-     "l": "EE. UU., 25 nov (mié) 08:30",
-     "c": ""
-    },
-    "ja": {
-     "t": "米国 第3四半期GDP改定値 + 10月PCE",
-     "p": "",
-     "l": "米国 11/25(水) 08:30",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "us-hol-tg",
-   "date": "2026-11-26",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "미국 증시 휴장(추수감사절), 11/27 13시 조기 폐장",
-   "point": "",
-   "cat": "시장",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.nyse.com/trade/hours-calendars",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "US market holiday (Thanksgiving); early close at 13:00 on Nov 27",
-     "p": "",
-     "l": "US local date",
-     "c": ""
-    },
-    "es": {
-     "t": "Feriado bursátil en EE. UU. (Día de Acción de Gracias); cierre anticipado a las 13:00 el 27 nov",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": ""
-    },
-    "ja": {
-     "t": "米国市場 休場(感謝祭)、11/27は13時に早期終了",
-     "p": "",
-     "l": "米国現地日付",
-     "c": ""
-    }
-   }
-  },
-  {
-   "id": "bok-nov",
-   "date": "2026-11-26",
-   "time": "10:00",
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "한국은행 금통위 기준금리 결정(올해 마지막)",
-   "point": "",
-   "cat": "한국 매크로",
-   "tickers": [],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "kr",
-   "source": "https://www.bok.or.kr/",
-   "updated": "2026-10-09",
-   "change": "",
-   "i18n": {
-    "en": {
-     "t": "Bank of Korea rate decision (last of the year)",
-     "p": "",
-     "l": "",
-     "c": ""
-    },
-    "es": {
-     "t": "Decisión de tasas del Banco de Corea (última del año)",
-     "p": "",
-     "l": "",
-     "c": ""
-    },
-    "ja": {
-     "t": "韓国銀行 金融通貨委員会 政策金利決定(年内最後)",
-     "p": "",
-     "l": "",
-     "c": ""
-    }
-   }
-  },
   {
    "id": "reinvent",
    "date": "2026-11-30",
@@ -947,29 +793,29 @@
     "ORCL"
    ],
    "imp": 2,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "us",
-   "source": "https://news.ifyouspent.com/en/news/oracle-earnings-what-to-watch-december-2026",
-   "updated": "2026-12-08",
-   "change": "Q1 실적 콜 경영진 언급(12/14) 반영, 12/10 → 12/15 (공식 공지 전, 추정 유지)",
+   "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
+   "updated": "2026-12-11",
+   "change": "회사 공지(12/7)로 확정, 12/14 장 마감 후 발표 → 12/15 06:05경",
    "i18n": {
     "en": {
      "t": "Oracle FQ2 results",
      "p": "",
      "l": "US Dec 14 (Mon), after the close",
-     "c": "Moved Dec 10 → Dec 15 per management remark on the Q1 call (Dec 14); not yet formally announced"
+     "c": "Confirmed by company notice (Dec 7): Dec 14 after the close → Dec 15 ~06:05 KST"
     },
     "es": {
      "t": "Resultados del FQ2 de Oracle",
      "p": "",
      "l": "EE. UU., 14 dic (lun), tras el cierre",
-     "c": "Se mueve del 10 al 15 dic según comentario de la dirección en la llamada del 1T (14 dic); sin anuncio formal aún"
+     "c": "Confirmado por aviso de la empresa (7 dic): 14 dic tras el cierre → 15 dic ~06:05 KST"
     },
     "ja": {
      "t": "オラクル FQ2決算",
      "p": "",
      "l": "米国 12/14(月) 引け後",
-     "c": "1Q決算説明会での経営陣発言(12/14)を反映し12/10 → 12/15に変更(正式発表前)"
+     "c": "会社発表(12/7)で確定、12/14引け後発表 → 12/15 06:05頃"
     }
    }
   },
@@ -1786,34 +1632,34 @@
    "approx": false,
    "end": null,
    "local": "",
-   "title": "한국은행 금통위",
+   "title": "한국은행 금통위(통화정책방향 결정)",
    "point": "",
    "cat": "한국 매크로",
    "tickers": [],
    "imp": 2,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "kr",
-   "source": "https://www.bok.or.kr/",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://biz.sbs.co.kr/amp/article/20000343023",
+   "updated": "2026-12-11",
+   "change": "한국은행 2027년 정기회의 일정 의결(10/29) 보도로 1/14 확정",
    "i18n": {
     "en": {
      "t": "Bank of Korea Monetary Policy Board meeting",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "Confirmed Jan 14 per BOK 2027 meeting schedule (decided Oct 29)"
     },
     "es": {
      "t": "Reunión de la Junta de Política Monetaria del Banco de Corea",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "Confirmado el 14 ene según el calendario 2027 del BOK (aprobado el 29 oct)"
     },
     "ja": {
      "t": "韓国銀行 金融通貨委員会",
      "p": "",
      "l": "",
-     "c": ""
+     "c": "韓国銀行の2027年会合日程(10/29議決)で1/14確定"
     }
    }
   },
@@ -2097,6 +1943,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
