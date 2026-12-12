@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-13",
+ "asof": "2026-12-13",
+ "category": "ai",
+ "title": {
+  "ko": "앤트로픽 12/15 첫 기한형 락업 해제 — 3.03억 주는 얼마나 큰가",
+  "en": "Anthropic's first dated lock-up release on Dec 15: how big is 303M shares?",
+  "es": "Primera liberación fechada del lock-up de Anthropic el 15 de dic.: ¿qué tan grandes son 303 millones de acciones?",
+  "ja": "アンソロピック12/15初の期日型ロックアップ解除 — 3.03億株はどれほど大きいか"
+ },
+ "dek": {
+  "ko": "전체의 2.3%지만 지금 거래 가능한 물량(추정)의 약 17%. 스페이스X 해제일 9번은 상승 4 · 하락 5로 방향이 갈렸고, 이번 주는 오라클 실적·나스닥100 편입이 겹친다. 12/15 물량은 보도 2곳 기준(원문 표 미확인).",
+  "en": "2.3% of all shares, but about 17% of what can trade today (estimated). SpaceX's nine release days split 4 up, 5 down, and this week also has Oracle's results and the Nasdaq-100 inclusion. The Dec 15 amount is from two press reports (original table unconfirmed).",
+  "es": "El 2.3% del total, pero cerca del 17% de lo que hoy puede negociarse (estimado). Los nueve días de liberación de SpaceX se dividieron 4 al alza y 5 a la baja, y esta semana coinciden los resultados de Oracle y la entrada al Nasdaq-100. El volumen del 15 de dic. proviene de dos reportes de prensa (tabla original sin confirmar).",
+  "ja": "全体の2.3%だが、いま取引可能な株数(推定)の約17%。スペースXの解除日9回は上昇4・下落5と方向が分かれ、今週はオラクル決算・ナスダック100採用が重なる。12/15の株数は報道2件ベース(原文の表は未確認)。"
+ },
+ "key": {
+  "value": "303M",
+  "label": {
+   "ko": "12/15 해제 최대 주식 수(A 1.74억 + N 1.29억) — 12/11 종가 $121.64 기준 약 $369억, 보도 기준·원문 표 미확인",
+   "en": "Maximum shares released Dec 15 (174M Class A + 129M Class N), about $36.9B at the Dec 11 close of $121.64; per press reports, original table unconfirmed",
+   "es": "Máximo de acciones liberadas el 15 de dic. (174 M Clase A + 129 M Clase N), unos US$36,900 millones al cierre del 11 de dic. de US$121.64; según la prensa, tabla original sin confirmar",
+   "ja": "12/15解除の最大株数(A 1.74億 + N 1.29億)— 12/11終値$121.64で約369億ドル、報道ベース・原文の表は未確認"
+  }
+ },
+ "points": {
+  "ko": [
+   "12/15 최대 3.03억 주는 상장 주식 132.2억 주의 약 2.3%, 유통 추정 17.55억 주(공모 9.80억 + 그린슈 1.47억 + 사모 클래스 N 3.13억 + 상장일 해제 3.15억, 계산)의 약 17%. 최근 하루 거래량의 약 3배.",
+   "공모가 $83 → 11/24 $81.91 → 12/11 $121.64(공모가 대비 +46.6%). 날짜형 해제는 1/5 3.03억, 1/19 3.53억, 2/2(보도에 따라 2/26) 3.53억으로 이어진다.",
+   "스페이스X 해제일 9번: 당일 상승 4 · 하락 5, 평균 −0.86%(실적 연동 2번 제외 시 −0.68%). 범위 +6.14%~−9.14%로 편차가 평균보다 훨씬 크다."
+  ],
+  "en": [
+   "Up to 303M shares on Dec 15 are about 2.3% of the 13.22B shares outstanding, and about 17% of an estimated 1.755B-share float (IPO 980M + greenshoe 147M + private Class N 313M + IPO-day release 315M, calc.). About three times recent daily volume.",
+   "IPO price $83 → Nov 24 $81.91 → Dec 11 $121.64 (+46.6% vs the IPO price). Dated releases continue: Jan 5 303M, Jan 19 353M, Feb 2 (Feb 26 in one report) 353M.",
+   "SpaceX's nine release days: 4 up · 5 down on the day, average −0.86% (−0.68% without the two earnings-linked days). The range, +6.14% to −9.14%, is much wider than the average."
+  ],
+  "es": [
+   "Las hasta 303 millones de acciones del 15 de dic. son cerca del 2.3% de las 13,220 millones en circulación y cerca del 17% de un flotante estimado de 1,755 millones (OPI 980 M + greenshoe 147 M + Clase N privada 313 M + liberación del día de la OPI 315 M, cálc.). Unas tres veces el volumen diario reciente.",
+   "Precio de OPI US$83 → 24 de nov. US$81.91 → 11 de dic. US$121.64 (+46.6% frente a la OPI). Siguen las liberaciones fechadas: 5 de ene. 303 M, 19 de ene. 353 M, 2 de feb. (26 de feb. en un reporte) 353 M.",
+   "Nueve días de liberación de SpaceX: 4 al alza · 5 a la baja en el día, promedio −0.86% (−0.68% sin los dos días ligados a resultados). El rango, de +6.14% a −9.14%, es mucho más amplio que el promedio."
+  ],
+  "ja": [
+   "12/15の最大3.03億株は発行済み132.2億株の約2.3%、推定流通株数17.55億株(公募9.80億 + グリーンシュー1.47億 + 私募クラスN 3.13億 + 上場日解除3.15億、計算)の約17%。最近の1日出来高の約3倍。",
+   "公開価格$83 → 11/24 $81.91 → 12/11 $121.64(公開価格比+46.6%)。期日型解除は1/5 3.03億、1/19 3.53億、2/2(報道により2/26)3.53億と続く。",
+   "スペースXの解除日9回:当日上昇4・下落5、平均−0.86%(決算連動2回を除くと−0.68%)。範囲は+6.14%〜−9.14%で、ばらつきは平均よりはるかに大きい。"
+  ]
+ },
+ "tickers": ["ANT"],
+ "tags": {
+  "ko": ["앤트로픽", "락업 해제", "IPO"],
+  "en": ["Anthropic", "Lock-up expiry", "IPO"],
+  "es": ["Anthropic", "Fin del lock-up", "OPI"],
+  "ja": ["アンソロピック", "ロックアップ解除", "IPO"]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-15",
+   "text": {
+    "ko": "앤트로픽 날짜형 해제 2번째(최대 3.03억 주) — 당일 등락을 스페이스X 9번 평균(−0.86%)과 대조",
+    "en": "Anthropic's second dated release (up to 303M shares): compare the day's move with SpaceX's nine-day average (−0.86%)",
+    "es": "Segunda liberación fechada de Anthropic (hasta 303 millones de acciones): comparar el movimiento del día con el promedio de SpaceX en nueve días (−0.86%)",
+    "ja": "アンソロピック期日型解除2回目(最大3.03億株)— 当日騰落をスペースX9回の平均(−0.86%)と照合"
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "text": {
+    "ko": "나스닥100 편입 적용(장 전)",
+    "en": "Nasdaq-100 inclusion takes effect (before the open)",
+    "es": "Entra en vigor la inclusión en el Nasdaq-100 (antes de la apertura)",
+    "ja": "ナスダック100採用の適用(寄り付き前)"
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "text": {
+    "ko": "날짜형 해제 3번째(최대 3.03억 주)",
+    "en": "Third dated release (up to 303M shares)",
+    "es": "Tercera liberación fechada (hasta 303 millones de acciones)",
+    "ja": "期日型解除3回目(最大3.03億株)"
+   }
+  }
+ ],
+ "events": ["anth-lock1"]
+}
