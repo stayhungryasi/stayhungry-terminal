@@ -1,7 +1,7 @@
 {
-  "note": "Anthropic (ANT) lock-up ladder shown on the lock-up page next to SpaceX: dated releases and earnings-linked releases, maximum shares eligible to sell (up to), not actual sales. Press summary of Anthropic's 424(b)(4) final prospectus (Nov 2026). All share counts are maximums (up to); the original filing was not checked.",
+  "note": "Anthropic (ANT) lock-up ladder shown on the lock-up page next to SpaceX: dated releases and earnings-linked releases, maximum shares eligible to sell (up to), not actual sales. Anthropic's 424(b)(4) final prospectus (Nov 18, 2026): summary section checked (about 15.5B shares under lock-up, about 3.7B eligible before day 180). Per-date share counts are from press reports quoting the prospectus table (two outlets agree on Dec 15); the per-date table itself was not read. The fourth dated release is Feb 2 in one report and Feb 26 in another. All share counts are maximums (up to).",
   "ticker": "ANT",
-  "asof": "2026-12-09",
+  "asof": "2026-12-13",
   "ipo": {
     "first_trade": "2026-11-19",
     "price_usd": 83
@@ -31,7 +31,8 @@
     },
     {
       "date": "2027-02-02",
-      "shares_m": 353
+      "shares_m": 353,
+      "note": "Feb 26 in another report"
     }
   ],
   "dated_total_m": 1627,
@@ -66,9 +67,9 @@
       "then": null
     }
   ],
-  "source": "https://fourweekmba.com/ai-up-to-1-6b-anthropic-shares-can-unlock-by-feb-2-the-dates/",
-  "basis": "Press summary of Anthropic's 424(b)(4) final prospectus (Nov 2026). All share counts are maximums (up to); the original filing was not checked.",
-  "updated": "2026-12-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+  "basis": "Anthropic's 424(b)(4) final prospectus (Nov 18, 2026): summary section checked (about 15.5B shares under lock-up, about 3.7B eligible before day 180). Per-date share counts are from press reports quoting the prospectus table (two outlets agree on Dec 15); the per-date table itself was not read. The fourth dated release is Feb 2 in one report and Feb 26 in another. All share counts are maximums (up to).",
+  "updated": "2026-12-12",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
