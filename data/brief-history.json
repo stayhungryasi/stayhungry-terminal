@@ -1566,5 +1566,37 @@
    "es": "Es sábado: ordené lo que de verdad ocurre la próxima semana. Lunes, Oracle y Anthropic; viernes, Micron, el BoJ y el vencimiento; luego SpaceX con un nuevo cierre. El resultado del Nasdaq-100 aún no está en los datos del bot de fechas, así que queda fuera; la puntuación de crisis (34,4, sin cambio), el VIX 21,76 y el índice Buffett no se movieron. Los datos de apalancamiento son del 25/11 y no se usan.",
    "ja": "土曜日なので来週実際に起きる順に選んだ。月曜のオラクル・アンソロピック、金曜のマイクロン・日銀・ウィッチング、そして新しい終値が出たスペースX。ナスダック100入れ替えの結果はまだ日程ボットのデータにないため外し、危機スコア(34.4、変化なし)・VIX 21.76・バフェット指数は動きがないため外した。信用取引データは11/25時点なので使っていない。"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "lines": [
+   {
+    "href": "#library",
+    "ko": "<b>앤트로픽 12/15 해제, 유통 물량으로 보면 크다.</b> 최대 3.03억 주(보도)는 전체의 약 2.3%지만 추정 유통 주식의 약 17%. 스페이스X 해제일 9번은 4번 상승·5번 하락, 평균 −0.86%. <a href=\"#library\">리서치</a>",
+    "en": "<b>Anthropic Dec 15: big vs float.</b> ≤303M shares (reported): ~2.3% of all, ~17% of est. float. SpaceX unlocks: 4 up, 5 down, avg −0.86%. <a href=\"#library\">Report</a>",
+    "es": "<b>Anthropic 15/12: grande vs. float.</b> ≤303 M acc. (prensa): ~2,3% del total, ~17% del float est. SpaceX, 9 aperturas: 4↑ 5↓, media −0,86%. <a href=\"#library\">Ver</a>",
+    "ja": "<b>アンソロピック12/15解除、浮動株比では大きい。</b>最大3.03億株(報道)は全体の約2.3%だが推定浮動株の約17%。スペースXの解除日9回は上昇4・下落5、平均−0.86%。<a href=\"#library\">リサーチ</a>"
+   },
+   {
+    "href": "#library",
+    "ko": "<b>12/18 일본은행, 로이터 조사 70명 전원 1.50% 예상.</b> 인상 자체보다 1.75%까지의 속도, 반대표, 엔화, 연준과의 금리차가 볼거리. 같은 날 06:30 마이크론 FQ1. <a href=\"#library\">체크리스트</a>",
+    "en": "<b>BoJ Dec 18: all 70 in Reuters poll see 1.50%.</b> Watch pace to 1.75%, dissents, the yen, the Fed gap. Micron FQ1 same day, 06:30 KST. <a href=\"#library\">Checklist</a>",
+    "es": "<b>BoJ 18/12: los 70 del sondeo Reuters ven 1,50%.</b> Claves: ritmo a 1,75%, disidentes, yen, brecha con la Fed. Micron FQ1 06:30 KST. <a href=\"#library\">Guía</a>",
+    "ja": "<b>12/18日銀、ロイター調査70人全員が1.50%予想。</b>利上げ自体より1.75%へのペース、反対票、円、FRBとの金利差が焦点。同日06:30マイクロンFQ1。<a href=\"#library\">チェックリスト</a>"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<b>스페이스X, 공모가 +7.2%로 한 주를 마쳤다.</b> 12/11 종가 $144.76(+3.98%). 다음 변수는 12/17 FCC 상호주의 NPRM 표결(에이전트), 다음 락업 해제는 2027-02-03, D-53. <a href=\"#spcxlock\">락업 레이더</a>",
+    "en": "<b>SpaceX ends the week 7.2% above IPO.</b> Dec 11 close $144.76 (+3.98%). Next: FCC reciprocity vote Dec 17; next unlock Feb 3, 2027 (D-53). <a href=\"#spcxlock\">Radar</a>",
+    "es": "<b>SpaceX cierra la semana +7,2% sobre la OPV.</b> Cierre 11/12: US$144,76 (+3,98%). Voto FCC de reciprocidad 17/12; lock-up 3/2/2027 (D-53). <a href=\"#spcxlock\">Radar</a>",
+    "ja": "<b>スペースX、公開価格+7.2%で週を終えた。</b>12/11終値144.76ドル(+3.98%)。次の材料は12/17 FCC相互主義NPRM採決(エージェント)、次のロックアップ解除は2027/2/3、あと53日。<a href=\"#spcxlock\">ロックアップ</a>"
+   }
+  ],
+  "why": {
+   "ko": "일요일이라 이번 주 실제로 일어나는 일 중 어제와 다른 새 숫자가 있는 것만 골랐다. 앤트로픽 해제와 일본은행은 어제 일정만 썼고, 오늘은 새 리서치 두 편의 숫자(유통 주식 대비 약 17%, 70명 전원 1.50%)로 다시 썼다. 스페이스X는 새 종가(12/11 $144.76)가 나와 셋째로 뒀다. 오라클 가이던스는 어제 썼고, 나스닥100 재구성 결과는 이미 일정의 지난 결과에 올라가 뺐다. 위기 점수 34.4(변화 없음)·VIX 23.25·버핏지수는 배경 지표라 뺐고, 빚투 데이터는 12/09 기준이라 쓰지 않았다.",
+   "en": "It's Sunday, so I kept only this week's real events that have a new number since yesterday. Yesterday gave just the dates for Anthropic's unlock and the BoJ; today two new reports add numbers (~17% of est. float; all 70 economists at 1.50%). SpaceX has a new close (Dec 11, $144.76). Oracle's guidance ran yesterday, and the Nasdaq-100 result is already in the schedule's past results. Crisis score 34.4 (unchanged), VIX 23.25 and the Buffett index are background; leverage data is as of Dec 9, so not used.",
+   "es": "Es domingo: solo eventos reales de esta semana con un número nuevo desde ayer. Ayer solo dimos las fechas del lock-up de Anthropic y del BoJ; hoy dos informes nuevos aportan cifras (~17% del float estimado; los 70 economistas en 1,50%). SpaceX tiene nuevo cierre (11/12, US$144,76). La guía de Oracle salió ayer y el resultado del Nasdaq-100 ya figura en los resultados pasados. Crisis 34,4 (sin cambio), VIX 23,25 e índice Buffett son fondo; el apalancamiento es del 9/12 y no se usa.",
+   "ja": "日曜日なので、今週実際に起きることのうち昨日から新しい数字があるものだけを選んだ。アンソロピック解除と日銀は昨日は日程だけだったが、今日は新しいリサーチ2本の数字(推定浮動株の約17%、70人全員が1.50%)で書き直した。スペースXは新しい終値(12/11 144.76ドル)が出たため3番目に。オラクルの会社予想は昨日書き、ナスダック100入れ替え結果は日程の過去結果に載っているため外した。危機スコア34.4(変化なし)・VIX 23.25・バフェット指数は背景指標、信用取引データは12/09時点なので使っていない。"
+  }
  }
 ]
