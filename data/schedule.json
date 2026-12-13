@@ -1,8 +1,8 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-13 07:22",
- "data_updated": "2026-12-13",
+ "generated_kst": "2026-12-14 07:22",
+ "data_updated": "2026-12-14",
  "last_sent_kst": "2026-12-11 09:22",
  "next_send": "2026-12-15",
  "schedule": "Tue & Fri 10:00 KST",
@@ -269,33 +269,33 @@
    "cat": "지수",
    "tickers": [],
    "imp": 1,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "us",
-   "source": "https://www.spglobal.com/spdji/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
+   "source": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
+   "updated": "2026-12-14",
+   "change": "S&P 12/4 보도자료로 확정: 추정 → 확정, 결과 추가",
+   "result": "S&P 500 편입 LNG(체니에르)·ROIV(로이반트), 편출 ARE·MOS — 12/21(월) 장 전 적용",
    "i18n": {
     "en": {
      "t": "S&P quarterly rebalance announcement (after the close)",
      "p": "",
      "l": "US local date",
-     "c": "",
-     "r": ""
+     "c": "Confirmed by S&P's Dec 4 press release: estimated → confirmed, result added",
+     "r": "S&P 500 adds LNG (Cheniere) and ROIV (Roivant), removes ARE and MOS; effective before the open Mon Dec 21"
     },
     "es": {
      "t": "Anuncio del rebalanceo trimestral de S&P (tras el cierre)",
      "p": "",
      "l": "fecha local de EE. UU.",
-     "c": "",
-     "r": ""
+     "c": "Confirmado por el comunicado de S&P del 4 dic: estimado → confirmado, resultado añadido",
+     "r": "S&P 500: altas LNG (Cheniere) y ROIV (Roivant); bajas ARE y MOS; vigente antes de la apertura del lun 21 dic"
     },
     "ja": {
      "t": "S&P 四半期リバランス発表(引け後)",
      "p": "",
      "l": "米国現地日付",
-     "c": "",
-     "r": ""
+     "c": "S&P 12/4発表で確定:推定 → 確定、結果を追加",
+     "r": "S&P500 採用 LNG(シェニエール)・ROIV(ロイバント)、除外 ARE・MOS(12/21(月)寄り付き前適用)"
     }
    }
   },
@@ -1000,29 +1000,29 @@
    "status": "confirmed",
    "country": "us",
    "source": "https://www.nyse.com/trade/hours-calendars",
-   "updated": "2026-10-09",
-   "change": "",
+   "updated": "2026-12-14",
+   "change": "보충: S&P 분기 변경 적용 시점 12/21 장 전(S&P 12/4 보도자료)",
    "result": "",
    "i18n": {
     "en": {
      "t": "US quadruple witching + S&P quarterly rebalance effective",
-     "p": "",
+     "p": "S&P December changes (add LNG, ROIV; remove ARE, MOS) trade at this close and take effect before the open Dec 21",
      "l": "US local date",
-     "c": "",
+     "c": "Added: S&P changes take effect before the open Dec 21 (S&P Dec 4 release)",
      "r": ""
     },
     "es": {
      "t": "Cuádruple hora bruja en EE. UU. + entra en vigor el rebalanceo trimestral de S&P",
-     "p": "",
+     "p": "Cambios de S&P de diciembre (altas LNG, ROIV; bajas ARE, MOS) se negocian a este cierre y rigen antes de la apertura del 21 dic",
      "l": "fecha local de EE. UU.",
-     "c": "",
+     "c": "Añadido: los cambios de S&P rigen antes de la apertura del 21 dic (comunicado de S&P del 4 dic)",
      "r": ""
     },
     "ja": {
      "t": "米国 クアドルプル・ウィッチング + S&P四半期リバランス適用",
-     "p": "",
+     "p": "S&P 12月の入替(採用 LNG・ROIV、除外 ARE・MOS)はこの日の終値で売買され、12/21寄り付き前に適用",
      "l": "米国現地日付",
-     "c": "",
+     "c": "補足:S&Pの入替は12/21寄り付き前に適用(S&P 12/4発表)",
      "r": ""
     }
    }
@@ -2139,6 +2139,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
