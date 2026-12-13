@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-12",
- "count": 38,
+ "updated": "2026-12-13",
+ "count": 39,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -46,6 +46,146 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-14",
+   "asof": "2026-12-14",
+   "category": "ai",
+   "title": {
+    "ko": "스페이스X·앤트로픽은 왜 S&P 500에 없나 — '상장 12개월'과 'GAAP 흑자' 두 관문",
+    "en": "Why SpaceX and Anthropic are not in the S&P 500: two gates, 12 months after listing and GAAP profit",
+    "es": "Por qué SpaceX y Anthropic no están en el S&P 500: dos puertas, 12 meses desde la cotización y utilidad GAAP",
+    "ja": "スペースX・アンソロピックはなぜS&P500にないのか — 「上場12カ月」と「GAAP黒字」の2つの関門"
+   },
+   "dek": {
+    "ko": "12/21 S&P 500 편입은 체니에르·로이반트 2곳뿐. 나스닥100은 Fast Entry로 두 회사를 바로 넣었지만 S&P는 6월 메가캡 특례를 거절했다. 대기 기간은 2027-06-12·2027-11-19에 끝나고, 흑자 관문은 스페이스X 아슬아슬·앤트로픽 멀다. 실적 숫자는 보도 기준.",
+    "en": "Only Cheniere and Roivant join the S&P 500 on Dec 21. The Nasdaq-100 took both companies in right away through Fast Entry, but S&P turned down a mega-cap exception in June. The waiting period ends on 2027-06-12 and 2027-11-19; the profit gate is borderline for SpaceX and far off for Anthropic. Results per press reports.",
+    "es": "Solo Cheniere y Roivant entran al S&P 500 el 21 de dic. El Nasdaq-100 incorporó de inmediato a ambas empresas mediante Fast Entry, pero S&P rechazó en junio una excepción para megacaps. La espera termina el 2027-06-12 y el 2027-11-19; la puerta de la utilidad está al límite para SpaceX y lejos para Anthropic. Resultados según la prensa.",
+    "ja": "12/21にS&P500に入るのはシェニエール・ロイバントの2社だけ。ナスダック100はFast Entryで両社をすぐ採用したが、S&Pは6月にメガキャップ特例を退けた。待機期間は2027-06-12・2027-11-19に終わり、黒字の関門はスペースXはぎりぎり・アンソロピックは遠い。決算数字は報道ベース。"
+   },
+   "key": {
+    "value": "2027-06-12",
+    "label": {
+     "ko": "스페이스X S&P 500 대기 기간(상장 후 12개월)이 끝나는 날(계산) — 앤트로픽은 2027-11-19. 자동 편입 아님",
+     "en": "The day SpaceX's S&P 500 waiting period (12 months after listing) ends (calc.); Anthropic's ends 2027-11-19. Inclusion is not automatic",
+     "es": "Día en que termina la espera de SpaceX para el S&P 500 (12 meses desde la cotización) (cálc.); la de Anthropic termina el 2027-11-19. La inclusión no es automática",
+     "ja": "スペースXのS&P500待機期間(上場後12カ月)が終わる日(計算)— アンソロピックは2027-11-19。自動採用ではない"
+    }
+   },
+   "points": {
+    "ko": [
+     "12/4 S&P 발표: S&P 500 편입 LNG·ROIV, 편출 ARE·MOS, 12/21(월) 장 전 적용. 같은 날 나스닥100 재구성(앤트로픽 포함 편입 5·편출 5)도 적용된다.",
+     "S&P 6/4 의견 수렴 결과: 대기 12→6개월 단축·IWF 면제·흑자 예외 모두 S&P 500·400·600은 '변경 없음'. 넓은 지수(TMI·컴플리션)만 IWF 규칙 완화.",
+     "흑자 관문(최근 분기 + 4개 분기 합 GAAP 순이익 플러스): 스페이스X 3분기 +$44.04억·1~9월 −$4.13억, 앤트로픽 3분기 −$232.91억·1~9월 −$1,040.39억(보도 기준)."
+    ],
+    "en": [
+     "S&P on Dec 4: the S&P 500 adds LNG and ROIV and removes ARE and MOS, effective before the open on Monday, Dec 21. The Nasdaq-100 reconstitution (5 in, 5 out, Anthropic included) takes effect the same day.",
+     "S&P's Jun 4 consultation results: cutting the wait from 12 to 6 months, waiving the IWF minimum and a profit exception all got \"no change\" for the S&P 500, 400 and 600. Only broader indexes (TMI, Completion) got a looser IWF rule.",
+     "Profit gate (positive GAAP net income in the latest quarter and the four-quarter sum): SpaceX Q3 +$4.404B, Jan–Sep −$413M; Anthropic Q3 −$23.291B, Jan–Sep −$104.039B (per press reports)."
+    ],
+    "es": [
+     "S&P el 4 de dic.: el S&P 500 incorpora LNG y ROIV y retira ARE y MOS, vigente antes de la apertura del lunes 21 de dic. La reconstitución del Nasdaq-100 (5 altas y 5 bajas, Anthropic incluida) rige el mismo día.",
+     "Resultados de la consulta de S&P del 4 de jun.: reducir la espera de 12 a 6 meses, eximir el IWF mínimo y una excepción a la utilidad recibieron \"sin cambios\" para el S&P 500, 400 y 600. Solo índices más amplios (TMI, Completion) flexibilizaron el IWF.",
+     "Puerta de la utilidad (utilidad neta GAAP positiva en el último trimestre y en la suma de cuatro): SpaceX 3T +US$4,404 M, ene–sep −US$413 M; Anthropic 3T −US$23,291 M, ene–sep −US$104,039 M (según la prensa)."
+    ],
+    "ja": [
+     "12/4のS&P発表:S&P500は採用 LNG・ROIV、除外 ARE・MOS、12/21(月)寄り付き前に適用。同じ日にナスダック100年次入替(アンソロピックを含む採用5・除外5)も適用される。",
+     "S&Pの6/4意見募集の結果:待機12→6カ月短縮・IWF免除・黒字例外はいずれもS&P500・400・600で「変更なし」。広い指数(TMI・コンプリーション)だけIWF規則を緩和。",
+     "黒字の関門(直近四半期と4四半期合計のGAAP純利益がプラス):スペースX 第3四半期 +44.04億ドル・1〜9月 −4.13億ドル、アンソロピック 第3四半期 −232.91億ドル・1〜9月 −1,040.39億ドル(報道ベース)。"
+    ]
+   },
+   "tickers": [
+    "SPCX",
+    "ANT",
+    "LNG",
+    "ROIV"
+   ],
+   "tags": {
+    "ko": [
+     "S&P 500",
+     "지수 편입",
+     "스페이스X",
+     "앤트로픽"
+    ],
+    "en": [
+     "S&P 500",
+     "Index inclusion",
+     "SpaceX",
+     "Anthropic"
+    ],
+    "es": [
+     "S&P 500",
+     "Inclusión en índices",
+     "SpaceX",
+     "Anthropic"
+    ],
+    "ja": [
+     "S&P500",
+     "指数採用",
+     "スペースX",
+     "アンソロピック"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-18",
+     "text": {
+      "ko": "쿼드러플 위칭 — S&P 분기 변경·나스닥100 재구성이 이날 종가로 거래",
+      "en": "Quadruple witching: the S&P quarterly changes and the Nasdaq-100 reconstitution trade at this close",
+      "es": "Cuádruple vencimiento: los cambios trimestrales de S&P y la reconstitución del Nasdaq-100 se negocian a este cierre",
+      "ja": "クアドルプル・ウィッチング — S&P四半期入替・ナスダック100入替がこの日の終値で売買"
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "text": {
+      "ko": "S&P 500(LNG·ROIV 편입)·나스닥100(ANT 등 편입) 변경 적용(장 전)",
+      "en": "S&P 500 (adds LNG, ROIV) and Nasdaq-100 (adds ANT and others) changes take effect (before the open)",
+      "es": "Entran en vigor los cambios del S&P 500 (altas LNG, ROIV) y del Nasdaq-100 (altas ANT y otras) (antes de la apertura)",
+      "ja": "S&P500(LNG・ROIV採用)・ナスダック100(ANTなど採用)の入替適用(寄り付き前)"
+     }
+    },
+    {
+     "date": "2027-06-12",
+     "text": {
+      "ko": "스페이스X 상장 12개월 — S&P 500 대기 기간 끝(계산, 자동 편입 아님)",
+      "en": "SpaceX reaches 12 months since listing: S&P 500 waiting period ends (calc., not automatic inclusion)",
+      "es": "SpaceX cumple 12 meses en bolsa: termina la espera para el S&P 500 (cálc., sin inclusión automática)",
+      "ja": "スペースX上場12カ月 — S&P500待機期間終了(計算、自動採用ではない)"
+     }
+    },
+    {
+     "date": "2027-11-19",
+     "text": {
+      "ko": "앤트로픽 상장 12개월 — S&P 500 대기 기간 끝(계산, 자동 편입 아님)",
+      "en": "Anthropic reaches 12 months since listing: S&P 500 waiting period ends (calc., not automatic inclusion)",
+      "es": "Anthropic cumple 12 meses en bolsa: termina la espera para el S&P 500 (cálc., sin inclusión automática)",
+      "ja": "アンソロピック上場12カ月 — S&P500待機期間終了(計算、自動採用ではない)"
+     }
+    }
+   ],
+   "events": [
+    "sp-rebal-ann",
+    "us-quad",
+    "anth-ndx"
+   ],
+   "slug": "sp500-entry-gates-spacex-anthropic-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 9,
+   "url": "https://stayhungryasi.com/r/sp500-entry-gates-spacex-anthropic-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/sp500-entry-gates-spacex-anthropic-2026-12/",
+    "en": "https://stayhungryasi.com/r/sp500-entry-gates-spacex-anthropic-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/sp500-entry-gates-spacex-anthropic-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/sp500-entry-gates-spacex-anthropic-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-13",
    "asof": "2026-12-13",
@@ -4910,6 +5050,16 @@
   {
    "date": "2026-12-18",
    "text": {
+    "ko": "쿼드러플 위칭 — S&P 분기 변경·나스닥100 재구성이 이날 종가로 거래",
+    "en": "Quadruple witching: the S&P quarterly changes and the Nasdaq-100 reconstitution trade at this close",
+    "es": "Cuádruple vencimiento: los cambios trimestrales de S&P y la reconstitución del Nasdaq-100 se negocian a este cierre",
+    "ja": "クアドルプル・ウィッチング — S&P四半期入替・ナスダック100入替がこの日の終値で売買"
+   },
+   "slug": "sp500-entry-gates-spacex-anthropic-2026-12"
+  },
+  {
+   "date": "2026-12-18",
+   "text": {
     "ko": "일본은행 금리 결정(한국 시간 낮, 시각 미정) — 인상 폭·반대표·다음 인상 속도 표현 대조",
     "en": "Bank of Japan rate decision (midday KST, no fixed time): check the size of the move, dissents and the wording on the next hike's pace",
     "es": "Decisión de tasas del Banco de Japón (mediodía KST, sin hora fija): revisar el tamaño del movimiento, los votos en contra y el lenguaje sobre el ritmo de la próxima alza",
@@ -4936,6 +5086,16 @@
     "ja": "マイクロンFQ1実績を反映 — ガイダンス照合とFQ2売上総利益率ガイダンス(「底」の確認)"
    },
    "slug": "memory-cycle-dashboard-2026-12"
+  },
+  {
+   "date": "2026-12-21",
+   "text": {
+    "ko": "S&P 500(LNG·ROIV 편입)·나스닥100(ANT 등 편입) 변경 적용(장 전)",
+    "en": "S&P 500 (adds LNG, ROIV) and Nasdaq-100 (adds ANT and others) changes take effect (before the open)",
+    "es": "Entran en vigor los cambios del S&P 500 (altas LNG, ROIV) y del Nasdaq-100 (altas ANT y otras) (antes de la apertura)",
+    "ja": "S&P500(LNG・ROIV採用)・ナスダック100(ANTなど採用)の入替適用(寄り付き前)"
+   },
+   "slug": "sp500-entry-gates-spacex-anthropic-2026-12"
   },
   {
    "date": "2026-12-21",
@@ -5046,6 +5206,26 @@
     "ja": "メタのクラスCをめぐるデラウェア州での審理開始(4月23日まで)"
    },
    "slug": "dual-class-fact-check-2026-11"
+  },
+  {
+   "date": "2027-06-12",
+   "text": {
+    "ko": "스페이스X 상장 12개월 — S&P 500 대기 기간 끝(계산, 자동 편입 아님)",
+    "en": "SpaceX reaches 12 months since listing: S&P 500 waiting period ends (calc., not automatic inclusion)",
+    "es": "SpaceX cumple 12 meses en bolsa: termina la espera para el S&P 500 (cálc., sin inclusión automática)",
+    "ja": "スペースX上場12カ月 — S&P500待機期間終了(計算、自動採用ではない)"
+   },
+   "slug": "sp500-entry-gates-spacex-anthropic-2026-12"
+  },
+  {
+   "date": "2027-11-19",
+   "text": {
+    "ko": "앤트로픽 상장 12개월 — S&P 500 대기 기간 끝(계산, 자동 편입 아님)",
+    "en": "Anthropic reaches 12 months since listing: S&P 500 waiting period ends (calc., not automatic inclusion)",
+    "es": "Anthropic cumple 12 meses en bolsa: termina la espera para el S&P 500 (cálc., sin inclusión automática)",
+    "ja": "アンソロピック上場12カ月 — S&P500待機期間終了(計算、自動採用ではない)"
+   },
+   "slug": "sp500-entry-gates-spacex-anthropic-2026-12"
   }
  ]
 }

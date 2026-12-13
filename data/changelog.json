@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-14",
+      "commit": "aa8869f",
+      "message": "New research, linked from the schedule: why SpaceX and Anthropic are not in the S&P 500. Only Cheniere (LNG) and Roivant (ROIV) join on Dec 21 (ARE and MOS leave); in June S&P kept its 12-months-after-listing and GAAP-profit rules for the S&P 500, so SpaceX's wait ends 2027-06-12 and Anthropic's 2027-11-19, and the profit gate is borderline for SpaceX (Q3 +$4.404B, Jan–Sep −$413M) and far off for Anthropic (Q3 −$23.291B). The schedule's past results now include S&P's Dec 4 changes. The UNIVERTRIX map's fixed counts are refreshed to Dec 13 (129 dissections, 119 observation logs). Not investment advice"
+    },
+    {
       "date": "2026-12-13",
       "commit": "044b0c3",
       "message": "Two new research reports, both linked from the schedule: Anthropic's first dated lock-up release on Dec 15 (up to 303M shares: about 2.3% of all shares but about 17% of the estimated float; SpaceX's nine release days split 4 up, 5 down, average −0.86%; the Dec 15 count is from two press reports, the prospectus table is unconfirmed) and a Bank of Japan Dec 18 checklist (all 70 economists in the Reuters poll expect 1.50%; what to watch: pace toward 1.75%, dissents, the yen, the gap with the Fed). The Anthropic lock-up box now cites the 424(b)(4) and links the report. The schedule's past results now include the Nasdaq-100 reconstitution (added ANT, GM, HLT, KMB, MDLN; removed ALNY, CRWV, DXCM, MCHP, ODFL). Not investment advice"
@@ -492,7 +497,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
