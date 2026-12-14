@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-13",
- "count": 39,
+ "updated": "2026-12-14",
+ "count": 40,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -46,6 +46,114 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-15",
+   "asof": "2026-12-15",
+   "category": "ai",
+   "title": {
+    "ko": "브로드컴 10-K(12/18 예상)에서 볼 것 — 칩을 팔면서 서 주는 AI 랙 보증 2건, 최대 약 $720억",
+    "en": "What to watch in Broadcom's 10-K (expected Dec 18): two AI-rack guarantees it gives while selling chips, up to about $72B",
+    "es": "Qué mirar en el 10-K de Broadcom (previsto el 18 de dic.): dos garantías de racks de IA, hasta unos US$72 mil millones",
+    "ja": "ブロードコム10-K(12/18予想)で見るもの — チップを売りながら付けるAIラック保証2件、最大約720億ドル"
+   },
+   "dek": {
+    "ko": "6월(10-Q) 최대 약 $290억, 10/26(8-K) 최대 약 $430억. 둘이 별개인지는 미확인이라 합계 $720억은 최대 가정. 실제 노출은 11/1 $15억, 회사 설명으로 FY27 말 약 $500억(보도 기준). 10-K에서 확인할 다섯 가지.",
+    "en": "Up to about $29B in June (10-Q) and up to about $43B on Oct 26 (8-K). Whether the two are separate is unconfirmed, so the $72B total is a maximum assumption. Actual exposure was $1.5B on Nov 1, about $50B by end of FY27 per the company (press reports). Five things to check in the 10-K.",
+    "es": "Hasta unos US$29 mil millones en junio (10-Q) y hasta unos US$43 mil millones el 26 de oct. (8-K). No se confirma si son independientes, así que el total de US$72 mil millones es un supuesto máximo. Exposición real de US$1.5 mil millones al 1 de nov., unos US$50 mil millones al cierre del FY27 según la empresa (prensa). Cinco cosas a revisar en el 10-K.",
+    "ja": "6月(10-Q)最大約290億ドル、10/26(8-K)最大約430億ドル。2件が別個かは未確認のため合計720億ドルは最大仮定。実際のエクスポージャーは11/1に15億ドル、会社の説明でFY27末に約500億ドル(報道ベース)。10-Kで確認する5つのこと。"
+   },
+   "key": {
+    "value": "$72B",
+    "label": {
+     "ko": "AI 랙 백스톱 2건의 공시 최대치 합계(약, $290억 + $430억) — 둘이 별개일 때만 성립(미확인), 11/1 현금 $286억의 약 2.5배",
+     "en": "Sum of the disclosed maximums of the two AI-rack backstops (about, $29B + $43B); holds only if they are separate (unconfirmed), about 2.5x the $28.6B of cash at Nov 1",
+     "es": "Suma de los máximos divulgados de los dos respaldos de racks de IA (aprox., US$29 mil millones + US$43 mil millones); vale solo si son independientes (sin confirmar), cerca de 2.5 veces el efectivo de US$28.6 mil millones al 1 de nov.",
+     "ja": "AIラック・バックストップ2件の開示上の最大値の合計(約、290億ドル+430億ドル)— 別個の場合のみ成立(未確認)、11/1の現金286億ドルの約2.5倍"
+    }
+   },
+   "points": {
+    "ko": [
+     "1차 백스톱(6월, 10-Q): $350억 'AI XPV 플랫폼' 첫 묶음, 최대 약 $290억, 손실 = 남은 리스 채권의 85% − 랙 매각가. 8/2 기준 지급 0. 같은 고객의 브로드컴 앞 전환사채 한도 $420억(발행 0).",
+     "2차 백스톱(10/26, 8-K Item 2.03): 새 SPV에 잔존가치 지원, 최대 약 $430억, 손실 = 남은 리스 채권의 72.5% − 랙 매각가. 1차와 겹치는지는 공시에 없다.",
+     "실제 노출은 11/1 $15억(현금의 약 5%), 회사 설명으로 FY27 말 약 $500억(콜 발언, 보도 기준). 10-K 체크: 보증 합계·중복, 장부상 보증부채, 전환사채 발행, 구매 약정(8/2 $1,268억), 오픈AI용 새 보증."
+    ],
+    "en": [
+     "First backstop (June, 10-Q): the first $35B tranche of the \"AI XPV platform\", up to about $29B; loss = 85% of the lease balance owed − rack sale price. Paid as of Aug 2: 0. The same customer's convertible note cap to Broadcom is $42B (none issued).",
+     "Second backstop (Oct 26, 8-K Item 2.03): residual value support for a new SPV, up to about $43B; loss = 72.5% of the lease balance owed − rack sale price. The filing does not say whether it overlaps the first.",
+     "Actual exposure was $1.5B on Nov 1 (about 5% of cash), about $50B by end of FY27 per the company (call remarks, per press). 10-K checks: guarantee total and overlap, booked guarantee liability, convertible notes issued, purchase commitments ($126.8B on Aug 2), new guarantees for OpenAI."
+    ],
+    "es": [
+     "Primer respaldo (junio, 10-Q): primer tramo de US$35 mil millones de la \"plataforma AI XPV\", hasta unos US$29 mil millones; pérdida = 85% del saldo pendiente − precio de venta de los racks. Pagado al 2 de ago.: 0. Tope de notas convertibles del mismo cliente hacia Broadcom: US$42 mil millones (ninguna emitida).",
+     "Segundo respaldo (26 de oct., 8-K Item 2.03): soporte de valor residual para un nuevo SPV, hasta unos US$43 mil millones; pérdida = 72.5% del saldo pendiente − precio de venta de los racks. El documento no dice si se superpone con el primero.",
+     "Exposición real de US$1.5 mil millones al 1 de nov. (cerca del 5% del efectivo), unos US$50 mil millones al cierre del FY27 según la empresa (llamada, según la prensa). A revisar en el 10-K: total y superposición de garantías, pasivo registrado, notas convertibles emitidas, compromisos de compra (US$126.8 mil millones al 2 de ago.), nuevas garantías para OpenAI."
+    ],
+    "ja": [
+     "1件目のバックストップ(6月、10-Q):350億ドルの「AI XPVプラットフォーム」最初の枠、最大約290億ドル、損失=残りのリース債権の85% − ラック売却価格。8/2時点の支払い0。同じ顧客のブロードコム向け転換社債の上限420億ドル(発行0)。",
+     "2件目のバックストップ(10/26、8-K Item 2.03):新SPVへの残存価値支援、最大約430億ドル、損失=残りのリース債権の72.5% − ラック売却価格。1件目と重なるかは開示にない。",
+     "実際のエクスポージャーは11/1に15億ドル(現金の約5%)、会社の説明でFY27末に約500億ドル(説明会発言、報道ベース)。10-Kのチェック:保証合計・重複、計上済み保証債務、転換社債の発行、購入約定(8/2に1,268億ドル)、オープンAI向けの新たな保証。"
+    ]
+   },
+   "tickers": [
+    "AVGO"
+   ],
+   "tags": {
+    "ko": [
+     "브로드컴",
+     "AI 인프라",
+     "보증·우발부채",
+     "10-K"
+    ],
+    "en": [
+     "Broadcom",
+     "AI infrastructure",
+     "Guarantees",
+     "10-K"
+    ],
+    "es": [
+     "Broadcom",
+     "Infraestructura de IA",
+     "Garantías",
+     "10-K"
+    ],
+    "ja": [
+     "ブロードコム",
+     "AIインフラ",
+     "保証・偶発債務",
+     "10-K"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-18",
+     "text": {
+      "ko": "브로드컴 FY26 10-K 제출 예상(작년 2025-12-18 기준 추정) — 보증 주석 확인",
+      "en": "Broadcom FY26 10-K filing expected (estimate from last year's 2025-12-18): check the guarantee note",
+      "es": "Presentación prevista del 10-K FY26 de Broadcom (estimación según el 2025-12-18 del año pasado): revisar la nota de garantías",
+      "ja": "ブロードコムFY26 10-K提出予想(昨年2025-12-18基準の推定)— 保証注記を確認"
+     }
+    }
+   ],
+   "events": [
+    "avgo-10k"
+   ],
+   "slug": "broadcom-10k-ai-rack-backstops-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 9,
+   "url": "https://stayhungryasi.com/r/broadcom-10k-ai-rack-backstops-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/broadcom-10k-ai-rack-backstops-2026-12/",
+    "en": "https://stayhungryasi.com/r/broadcom-10k-ai-rack-backstops-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/broadcom-10k-ai-rack-backstops-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/broadcom-10k-ai-rack-backstops-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-14",
    "asof": "2026-12-14",
@@ -5046,6 +5154,16 @@
     "ja": "アンソロピック初の期日型ロックアップ解除(最大3.03億株、報道ベース)"
    },
    "slug": "nasdaq100-reconstitution-anthropic-2026-12"
+  },
+  {
+   "date": "2026-12-18",
+   "text": {
+    "ko": "브로드컴 FY26 10-K 제출 예상(작년 2025-12-18 기준 추정) — 보증 주석 확인",
+    "en": "Broadcom FY26 10-K filing expected (estimate from last year's 2025-12-18): check the guarantee note",
+    "es": "Presentación prevista del 10-K FY26 de Broadcom (estimación según el 2025-12-18 del año pasado): revisar la nota de garantías",
+    "ja": "ブロードコムFY26 10-K提出予想(昨年2025-12-18基準の推定)— 保証注記を確認"
+   },
+   "slug": "broadcom-10k-ai-rack-backstops-2026-12"
   },
   {
    "date": "2026-12-18",
