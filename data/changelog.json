@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-15",
+      "commit": "0dc53d4",
+      "message": "New research, linked from the schedule: what to watch in Broadcom's 10-K (expected Dec 18). Broadcom backs two AI-rack leases with residual value guarantees, up to about $29B (June, 10-Q) and about $43B (Oct 26, 8-K); whether they overlap is unconfirmed, so the ~$72B total is a maximum assumption. Actual exposure was $1.5B on Nov 1, about $50B by end of FY27 per the company (press reports). The schedule's Broadcom 10-K entry now names both backstops; the Anthropic lock-up box settles the fourth release on Feb 2. Not investment advice"
+    },
+    {
       "date": "2026-12-14",
       "commit": "aa8869f",
       "message": "New research, linked from the schedule: why SpaceX and Anthropic are not in the S&P 500. Only Cheniere (LNG) and Roivant (ROIV) join on Dec 21 (ARE and MOS leave); in June S&P kept its 12-months-after-listing and GAAP-profit rules for the S&P 500, so SpaceX's wait ends 2027-06-12 and Anthropic's 2027-11-19, and the profit gate is borderline for SpaceX (Q3 +$4.404B, Jan–Sep −$413M) and far off for Anthropic (Q3 −$23.291B). The schedule's past results now include S&P's Dec 4 changes. The UNIVERTRIX map's fixed counts are refreshed to Dec 13 (129 dissections, 119 observation logs). Not investment advice"
@@ -497,7 +502,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
