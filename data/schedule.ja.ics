@@ -313,13 +313,14 @@ DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:★ AVGO FY26 10-K 提出予想 (推定)
-DESCRIPTION:保証・融資コミットメント・偶発債務の注記を
- 確認\nhttps://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=000
- 1730168\n日程情報であり、投資助言ではありません。\nsta
- yhungryasi.com
+DESCRIPTION:AIラック・バックストップ2件(最大約290億ドル
+ ・約430億ドル、重複は未確認)と、上限420億ドルの転換
+ 社債の発行有無を確認\nhttps://www.sec.gov/Archives/edgar/data/00
+ 01730168/000119312526434271/d148323d8k.htm\n日程情報であり、投資
+ 助言ではありません。\nstayhungryasi.com
 CATEGORIES:공시
-URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00017301
- 68
+URL:https://www.sec.gov/Archives/edgar/data/0001730168/000119312526434271/d
+ 148323d8k.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

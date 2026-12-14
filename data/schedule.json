@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-14 07:22",
+ "generated_kst": "2026-12-15 07:22",
  "data_updated": "2026-12-14",
  "last_sent_kst": "2026-12-11 09:22",
- "next_send": "2026-12-15",
+ "next_send": "2026-12-18",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -828,29 +828,29 @@
    "status": "report",
    "country": "us",
    "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
-   "updated": "2026-12-13",
-   "change": "424(b)(4) 요약부 확인, 날짜별 물량은 여전히 보도 기준(D-038)",
+   "updated": "2026-12-15",
+   "change": "4번째 해제일 2/2로 정리(보도 3곳 일치, D-050)",
    "result": "",
    "i18n": {
     "en": {
      "t": "Anthropic's first dated lock-up release",
      "p": "Up to 303M shares (174M Class A + 129M Class N)",
      "l": "US local date",
-     "c": "Checked the 424(b)(4) summary; per-date share counts still from press reports (D-038)",
+     "c": "Fourth release set to Feb 2 (three reports agree, D-050)",
      "r": ""
     },
     "es": {
      "t": "Primera liberación fechada del lock-up de Anthropic",
      "p": "Hasta 303M acciones (174M Clase A + 129M Clase N)",
      "l": "fecha local de EE. UU.",
-     "c": "Resumen del 424(b)(4) revisado; las cifras por fecha siguen siendo de reportes de prensa (D-038)",
+     "c": "Cuarta liberación fijada el 2 de feb. (tres reportes coinciden, D-050)",
      "r": ""
     },
     "ja": {
      "t": "アンソロピック 初の期日型ロックアップ解除",
      "p": "最大3.03億株(A 1.74億 + N 1.29億)",
      "l": "米国現地日付",
-     "c": "424(b)(4)要約部を確認、日付別の株数は引き続き報道ベース(D-038)",
+     "c": "4回目の解除日を2/2に整理(報道3件一致、D-050)",
      "r": ""
     }
    }
@@ -949,7 +949,7 @@
    "end": null,
    "local": "",
    "title": "AVGO FY26 10-K 제출 예상",
-   "point": "보증·대출 약정·우발채무 주석 확인",
+   "point": "AI 랙 백스톱 2건·전환사채 한도 $420억 확인",
    "cat": "공시",
    "tickers": [
     "AVGO"
@@ -957,30 +957,30 @@
    "imp": 3,
    "status": "estimated",
    "country": "us",
-   "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://www.sec.gov/Archives/edgar/data/0001730168/000119312526434271/d148323d8k.htm",
+   "updated": "2026-12-15",
+   "change": "포인트 보강: 백스톱 2건·전환사채 한도(D-051)",
    "result": "",
    "i18n": {
     "en": {
      "t": "AVGO FY26 10-K filing expected",
-     "p": "Check notes on guarantees, loan commitments and contingent liabilities",
+     "p": "Check the two AI-rack backstops (up to ~$29B and ~$43B; overlap unconfirmed) and whether any of the up-to-$42B convertible notes were issued",
      "l": "",
-     "c": "",
+     "c": "Point expanded: two backstops and the convertible note cap (D-051)",
      "r": ""
     },
     "es": {
      "t": "Presentación prevista del 10-K FY26 de AVGO",
-     "p": "Revisar notas sobre garantías, compromisos de préstamo y pasivos contingentes",
+     "p": "Revisar los dos respaldos de racks de IA (hasta ~US$29 mil millones y ~US$43 mil millones; superposición sin confirmar) y si se emitió alguna de las notas convertibles de hasta US$42 mil millones",
      "l": "",
-     "c": "",
+     "c": "Punto ampliado: dos respaldos y el tope de notas convertibles (D-051)",
      "r": ""
     },
     "ja": {
      "t": "AVGO FY26 10-K 提出予想",
-     "p": "保証・融資コミットメント・偶発債務の注記を確認",
+     "p": "AIラック・バックストップ2件(最大約290億ドル・約430億ドル、重複は未確認)と、上限420億ドルの転換社債の発行有無を確認",
      "l": "",
-     "c": "",
+     "c": "ポイント補強:バックストップ2件・転換社債上限(D-051)",
      "r": ""
     }
    }
@@ -2139,6 +2139,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
