@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-15",
-      "commit": "HEAD",
+      "commit": "ff0495a",
       "message": "Key dates now flag the busiest day of the coming week: when one day holds 4 or more dates, a line names it with its count and how many link to research, and its column is outlined (this week: Dec 18). Computed live from the schedule feed; the developer view shows it as X-SHA-BUSIEST-DAY"
     },
     {
