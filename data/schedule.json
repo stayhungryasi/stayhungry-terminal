@@ -1,9 +1,9 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-15 07:22",
- "data_updated": "2026-12-14",
- "last_sent_kst": "2026-12-11 09:22",
+ "generated_kst": "2026-12-15 09:22",
+ "data_updated": "2026-12-15",
+ "last_sent_kst": "2026-12-15 09:21",
  "next_send": "2026-12-18",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
@@ -1633,32 +1633,32 @@
    "cat": "미국 매크로",
    "tickers": [],
    "imp": 3,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "us",
-   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://www.bls.gov/schedule/2027/01_sched.htm",
+   "updated": "2026-12-15",
+   "change": "BLS 2027년 1월 일정표로 확정(날짜·시각 변동 없음)",
    "result": "",
    "i18n": {
     "en": {
      "t": "US December jobs report",
      "p": "",
      "l": "US Jan 8 (Fri) 08:30",
-     "c": "",
+     "c": "Confirmed by BLS January 2027 schedule (date and time unchanged)",
      "r": ""
     },
     "es": {
      "t": "Informe de empleo de EE. UU. de diciembre",
      "p": "",
      "l": "EE. UU., 8 ene (vie) 08:30",
-     "c": "",
+     "c": "Confirmado por el calendario de BLS de enero de 2027 (sin cambio de fecha ni hora)",
      "r": ""
     },
     "ja": {
      "t": "米国 12月雇用統計",
      "p": "",
      "l": "米国 1/8(金) 08:30",
-     "c": "",
+     "c": "BLS 2027年1月の公表日程で確定(日時変更なし)",
      "r": ""
     }
    }
@@ -1717,32 +1717,32 @@
    "cat": "미국 매크로",
    "tickers": [],
    "imp": 3,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "us",
-   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://www.bls.gov/schedule/2027/01_sched.htm",
+   "updated": "2026-12-15",
+   "change": "BLS 2027년 1월 일정표로 확정(날짜·시각 변동 없음)",
    "result": "",
    "i18n": {
     "en": {
      "t": "US December CPI",
      "p": "",
      "l": "US Jan 13 (Wed) 08:30",
-     "c": "",
+     "c": "Confirmed by BLS January 2027 schedule (date and time unchanged)",
      "r": ""
     },
     "es": {
      "t": "IPC de EE. UU. de diciembre",
      "p": "",
      "l": "EE. UU., 13 ene (mié) 08:30",
-     "c": "",
+     "c": "Confirmado por el calendario de BLS de enero de 2027 (sin cambio de fecha ni hora)",
      "r": ""
     },
     "ja": {
      "t": "米国 12月CPI",
      "p": "",
      "l": "米国 1/13(水) 08:30",
-     "c": "",
+     "c": "BLS 2027年1月の公表日程で確定(日時変更なし)",
      "r": ""
     }
    }
