@@ -1630,5 +1630,37 @@
    "es": "La línea 1 junta lo que pasa mañana de madrugada (KST): resultados de Oracle y el lock-up de Anthropic (D-1). La 2 es la investigación nueva de hoy (filtros de entrada al S&P 500); la 3, una noticia de SpaceX aún no publicada aquí (premio del Pentágono, 11/12). Micron y el BoJ del 18/12 salieron dos días seguidos, así que quedan como punto de control. El índice de crisis 34,4 no cambió y el VIX 23,25 (11/12) es contexto: fuera. El dato de apalancamiento es del 9/12: no se usa.",
    "ja": "1行目は明日未明に実際に起きるオラクル決算とアンソロピック解除(D-1)。2行目は本日の新リサーチ(S&P 500採用の関門)、3行目はまだ載せていないスペースXの新ニュース(12/11国防総省試作コンペ勝者)。12/18のマイクロン・日銀は2日続けて書いたのでチェックポイントのみ。危機スコア34.4は横ばい、VIX 23.25(12/11時点)は背景なので外した。信用取引指標は12/09時点のため使わない。"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<b>오늘(12/15) 앤트로픽 첫 기한형 락업 해제.</b> 최대 3.03억 주(A 1.74억+N 1.29억, 보도), 4번째 해제일은 2/2로 정리(보도 3곳 일치). 12/21 장 전 나스닥100 편입. <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>Today: Anthropic's first dated unlock.</b> Up to 303M shares (reported); 4th release set to Feb 2. Joins the Nasdaq-100 on 12/21. <a href=\"#schedule\">Dates</a>",
+    "es": "<b>Hoy: primer lock-up fechado de Anthropic.</b> Hasta 303M acciones (prensa); 4.ª liberación el 2/2. Nasdaq-100 el 21/12. <a href=\"#schedule\">Fechas</a>",
+    "ja": "<b>本日(12/15)、アンソロピック初の期日型ロックアップ解除。</b>最大3.03億株(A 1.74億+N 1.29億、報道)、4回目は2/2に整理。12/21寄り前にナスダック100採用。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#library",
+    "ko": "<b>12/18(금), 이번 주 가장 붐비는 날.</b> 06:30 마이크론, 12:00 일본은행, 쿼드러플 위칭, 브로드컴 10-K(추정). 10-K에선 AI 랙 보증 2건, 최대 약 $720억(최대 가정)을 본다. <a href=\"#library\">리서치</a>",
+    "en": "<b>Fri 12/18, the busiest day.</b> Micron, BoJ, quad witching, Broadcom 10-K (est.): two AI-rack guarantees, up to ~$72B (max case). <a href=\"#library\">Research</a>",
+    "es": "<b>Vie 18/12, el día más cargado.</b> Micron, BoJ, cuádruple vencimiento, 10-K de Broadcom (est.): garantías hasta ~US$72 mil M. <a href=\"#library\">Informe</a>",
+    "ja": "<b>12/18(金)は今週いちばん忙しい日。</b>06:30マイクロン、12:00日銀、クアドルプル・ウィッチング、ブロードコム10-K(推定)。AIラック保証2件、最大約720億ドル(最大想定)に注目。<a href=\"#library\">リサーチ</a>"
+   },
+   {
+    "href": "#agent",
+    "ko": "<b>스페이스X 데이터센터(Colossus 3), 애리조나 카운티 위원회 7-2 승인.</b> 신청서상 전력 6GW·사업비 $500억(12/9, 보도 3곳). 에이전트 판단: 첫 단계일 뿐, 중심 $68 불변. <a href=\"#agent\">에이전트</a>",
+    "en": "<b>SpaceX's Colossus 3 wins a 7-2 Arizona county vote.</b> Filing: 6GW, $50B (12/9). Agent: first step only, center $68 unchanged. <a href=\"#agent\">Agent</a>",
+    "es": "<b>Colossus 3 de SpaceX: condado de Arizona aprueba 7-2.</b> Solicitud: 6 GW, US$50 mil M (9/12). Agente: primer paso; centro US$68 igual. <a href=\"#agent\">Agente</a>",
+    "ja": "<b>スペースXのデータセンター(Colossus 3)、アリゾナ郡委員会が7-2で承認。</b>申請書上6GW・事業費500億ドル(12/9、報道3件)。エージェント判断:第一段階、中心68ドル据え置き。<a href=\"#agent\">エージェント</a>"
+   }
+  ],
+  "why": {
+   "ko": "오늘 실제로 일어나는 앤트로픽 해제를 1순위로 두고, 오늘 정리된 4번째 해제일(2/2)을 더했다. 둘째는 4건이 몰린 12/18과 오늘 나온 브로드컴 10-K 리서치(10-K 날짜는 추정), 셋째는 아직 3줄에 안 쓴 스페이스X 새 소식(Colossus 3 카운티 승인)이다. 오라클 FQ2 결과는 허브 피드에 아직 없어 쓰지 않았다. 위기 점수 36.9(+2.5)는 5점 미만 변화, VIX 23.25(12/11 기준)는 배경이라 뺐고, 빚투 지표는 12/10 기준이라 쓰지 않았다.",
+   "en": "Line 1 is what actually happens today: Anthropic's unlock, plus the fourth release date settled today (Feb 2). Line 2 is Dec 18, with four dates, and today's new Broadcom 10-K research (the 10-K date is estimated); line 3 is SpaceX news not yet in the brief (Colossus 3 county approval). Oracle's FQ2 results are not in the hub feeds yet, so they are left out. Crisis score 36.9 (+2.5) moved less than 5 points and VIX 23.25 (Dec 11) is background, so both were left out; the leverage feed is as of Dec 10, so not used.",
+   "es": "La línea 1 es lo que pasa hoy: el lock-up de Anthropic, más la cuarta liberación fijada hoy (2/2). La 2 es el 18/12, con cuatro citas, y la nueva investigación sobre el 10-K de Broadcom (fecha estimada); la 3, una noticia de SpaceX aún no publicada aquí (aprobación del condado para Colossus 3). Los resultados FQ2 de Oracle aún no están en los datos del hub: fuera. El índice de crisis 36,9 (+2,5) se movió menos de 5 puntos y el VIX 23,25 (11/12) es contexto: fuera. El apalancamiento es del 10/12: no se usa.",
+   "ja": "1行目は本日実際に起きるアンソロピックの解除で、本日整理された4回目の解除日(2/2)を加えた。2行目は4件が重なる12/18と本日の新リサーチ(ブロードコム10-K、日付は推定)、3行目はまだ載せていないスペースXの新ニュース(Colossus 3の郡承認)。オラクルFQ2の結果はハブのデータにまだないため書いていない。危機スコア36.9(+2.5)は5ポイント未満の変化、VIX 23.25(12/11時点)は背景なので外し、信用取引指標は12/10時点のため使わない。"
+  }
  }
 ]
