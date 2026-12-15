@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-15 09:22",
+ "generated_kst": "2026-12-15 10:42",
  "data_updated": "2026-12-15",
  "last_sent_kst": "2026-12-15 09:21",
  "next_send": "2026-12-18",
@@ -1075,40 +1075,40 @@
    "id": "boj-dec",
    "date": "2026-12-18",
    "time": "12:00",
-   "approx": false,
+   "approx": true,
    "end": null,
-   "local": "",
+   "local": "회의 종료 후 발표(시각 미공지, 보통 낮)",
    "title": "일본은행 금융정책 결정",
-   "point": "",
+   "point": "시장 예상 1.25%→1.50% 인상",
    "cat": "글로벌 매크로",
    "tickers": [],
    "imp": 2,
    "status": "confirmed",
    "country": "jp",
    "source": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
-   "updated": "2026-10-09",
-   "change": "",
+   "updated": "2026-12-15",
+   "change": "발표 시각 '정확'→'경'(일본은행은 시각 미공지), 시장 예상 추가(D-037)",
    "result": "",
    "i18n": {
     "en": {
      "t": "Bank of Japan policy decision",
-     "p": "",
-     "l": "",
-     "c": "",
+     "p": "Consensus: hike from 1.25% to 1.50% (all 70 in Reuters poll)",
+     "l": "Announced when the meeting ends (time not pre-announced, usually midday)",
+     "c": "Time changed from exact to approximate (BOJ does not pre-announce it); consensus added",
      "r": ""
     },
     "es": {
      "t": "Decisión de política monetaria del Banco de Japón",
-     "p": "",
-     "l": "",
-     "c": "",
+     "p": "Consenso: alza de 1.25% a 1.50% (los 70 del sondeo de Reuters)",
+     "l": "Se anuncia al terminar la reunión (hora no anunciada, normalmente a mediodía)",
+     "c": "Hora cambiada de exacta a aproximada (el BOJ no la anuncia); consenso añadido",
      "r": ""
     },
     "ja": {
      "t": "日本銀行 金融政策決定",
-     "p": "",
-     "l": "",
-     "c": "",
+     "p": "市場予想:1.25%→1.50%への利上げ(ロイター調査70人全員)",
+     "l": "会合終了後に発表(時刻は事前公表なし、通常は昼ごろ)",
+     "c": "発表時刻を「正確」→「頃」に(日銀は時刻を事前公表しない)、市場予想を追加",
      "r": ""
     }
    }
