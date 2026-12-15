@@ -22,18 +22,6 @@ URL:https://aws.amazon.com/events/reinvent/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:kr-exp-nov@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T000000Z
-DTEND:20261201T003000Z
-SUMMARY:Comercio exterior de Corea de noviembre (estimado)
-DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\nInformación de calendario
- \, no es asesoría de inversión.\nstayhungryasi.com
-CATEGORIES:한국 매크로
-URL:https://www.motie.go.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:gtcdc@stayhungryasi.com
 DTSTAMP:20261215T000000Z
 DTSTART:20261201T190000Z

@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-15 10:42",
+ "generated_kst": "2026-12-16 07:17",
  "data_updated": "2026-12-15",
  "last_sent_kst": "2026-12-15 09:21",
  "next_send": "2026-12-18",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 49,
+ "count": 48,
  "events": [
   {
    "id": "reinvent",
@@ -78,48 +78,6 @@
      "t": "AWS re:Invent(ラスベガス)",
      "p": "Trainium",
      "l": "米国現地日付",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "kr-exp-nov",
-   "date": "2026-12-01",
-   "time": "09:00",
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "한국 11월 수출입동향",
-   "point": "",
-   "cat": "한국 매크로",
-   "tickers": [],
-   "imp": 2,
-   "status": "estimated",
-   "country": "kr",
-   "source": "https://www.motie.go.kr/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Korea November trade data",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "Comercio exterior de Corea de noviembre",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "韓国 11月輸出入動向",
-     "p": "",
-     "l": "",
      "c": "",
      "r": ""
     }
@@ -744,28 +702,28 @@
    "source": "https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/",
    "updated": "2026-10-09",
    "change": "",
-   "result": "",
+   "result": "임시예산 연장 통과(하원 344대 74·상원 82대 14) — 3/19까지, 셧다운 없음",
    "i18n": {
     "en": {
      "t": "US continuing resolution (CR) expires",
      "p": "Shutdown deadline",
      "l": "US local date",
      "c": "",
-     "r": ""
+     "r": "Stopgap extension passed (House 344–74, Senate 82–14) — through Mar 19, no shutdown"
     },
     "es": {
      "t": "Vence la resolución continua (CR) de EE. UU.",
      "p": "Fecha límite para el cierre del gobierno",
      "l": "fecha local de EE. UU.",
      "c": "",
-     "r": ""
+     "r": "Prórroga presupuestaria aprobada (Cámara 344–74, Senado 82–14) — hasta el 19 mar, sin cierre"
     },
     "ja": {
      "t": "米国 つなぎ予算(CR)期限切れ",
      "p": "政府閉鎖の期限",
      "l": "米国現地日付",
      "c": "",
-     "r": ""
+     "r": "つなぎ予算延長が可決(下院344対74・上院82対14)— 3/19まで、政府閉鎖なし"
     }
    }
   },
@@ -874,28 +832,28 @@
    "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
    "updated": "2026-12-11",
    "change": "회사 공지(12/7)로 확정, 12/14 장 마감 후 발표 → 12/15 06:05경",
-   "result": "",
+   "result": "매출 $221억(+38%, 가이던스 +30~34%) 상회·클라우드 $143억(+80%)·RPO $6,380억(1분기 $6,640억)",
    "i18n": {
     "en": {
      "t": "Oracle FQ2 results",
      "p": "",
      "l": "US Dec 14 (Mon), after the close",
      "c": "Confirmed by company notice (Dec 7): Dec 14 after the close → Dec 15 ~06:05 KST",
-     "r": ""
+     "r": "Revenue $22.1B (+38%, guide +30–34%), above; cloud $14.3B (+80%); RPO $638B (Q1: $664B)"
     },
     "es": {
      "t": "Resultados del FQ2 de Oracle",
      "p": "",
      "l": "EE. UU., 14 dic (lun), tras el cierre",
      "c": "Confirmado por aviso de la empresa (7 dic): 14 dic tras el cierre → 15 dic ~06:05 KST",
-     "r": ""
+     "r": "Ingresos US$22.1 mil millones (+38%, guía +30–34%), por encima; nube US$14.3 mil millones (+80%); RPO US$638 mil millones (1T: US$664 mil millones)"
     },
     "ja": {
      "t": "オラクル FQ2決算",
      "p": "",
      "l": "米国 12/14(月) 引け後",
      "c": "会社発表(12/7)で確定、12/14引け後発表 → 12/15 06:05頃",
-     "r": ""
+     "r": "売上221億ドル(+38%、ガイダンス+30~34%)上回る・クラウド143億ドル(+80%)・RPO 6,380億ドル(第1四半期6,640億ドル)"
     }
    }
   },
@@ -916,28 +874,28 @@
    "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
    "updated": "2026-10-09",
    "change": "",
-   "result": "",
+   "result": "전월 대비 −0.1%, 전년 대비 5.7%, 근원(식품·에너지·유통 제외) 전월 +0.4%·전년 4.9%",
    "i18n": {
     "en": {
      "t": "US November PPI",
      "p": "",
      "l": "US Dec 15 (Tue) 08:30",
      "c": "",
-     "r": ""
+     "r": "−0.1% m/m, 5.7% y/y; core (ex food, energy, trade) +0.4% m/m, 4.9% y/y"
     },
     "es": {
      "t": "IPP de EE. UU. de noviembre",
      "p": "",
      "l": "EE. UU., 15 dic (mar) 08:30",
      "c": "",
-     "r": ""
+     "r": "−0.1% mensual, 5.7% anual; subyacente (sin alimentos, energía ni comercio) +0.4% mensual, 4.9% anual"
     },
     "ja": {
      "t": "米国 11月PPI",
      "p": "",
      "l": "米国 12/15(火) 08:30",
      "c": "",
-     "r": ""
+     "r": "前月比−0.1%、前年比5.7%、コア(食品・エネルギー・流通除く)前月比+0.4%・前年比4.9%"
     }
    }
   },
@@ -2139,6 +2097,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }

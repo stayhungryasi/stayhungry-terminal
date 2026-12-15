@@ -22,18 +22,6 @@ URL:https://aws.amazon.com/events/reinvent/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:kr-exp-nov@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T000000Z
-DTEND:20261201T003000Z
-SUMMARY:한국 11월 수출입동향 (추정)
-DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\n한국시간 기준 일정
-  정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:한국 매크로
-URL:https://www.motie.go.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:gtcdc@stayhungryasi.com
 DTSTAMP:20261215T000000Z
 DTSTART:20261201T190000Z
