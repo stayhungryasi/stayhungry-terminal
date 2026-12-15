@@ -26,6 +26,7 @@ from pathlib import Path
 
 KST = timezone(timedelta(hours=9))
 LANGS = ("ko", "en", "es", "ja")
+EXCLUDE = {"2222.SR"}   # Saudi Aramco
 KEEP_PAST_DAYS = 45
 
 
@@ -113,6 +114,14 @@ def main():
         days = odays + days
     for tk in [t for t in rank if not any(v is not None for v in rank[t])]:   # e.g. glued tickers from an older run
         rank.pop(tk); mc.pop(tk); name.pop(tk, None)
+    # companies left out of the hub ranking on purpose (2026-12-15, Shafer: Saudi Aramco is not
+    # relevant here). They are dropped from every day, old history included, and the others move up.
+    for tk in EXCLUDE:
+        rank.pop(tk, None); mc.pop(tk, None); name.pop(tk, None)
+    for i in range(len(days)):
+        on = sorted((rank[tk][i], tk) for tk in rank if rank[tk][i] is not None)
+        for n, (_, tk) in enumerate(on, 1):
+            rank[tk][i] = n
 
     def names_for(tk, nm):
         n = names_i18n.get(tk) or {}
