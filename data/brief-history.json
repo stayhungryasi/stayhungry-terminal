@@ -1662,5 +1662,37 @@
    "es": "La línea 1 es lo que pasa hoy: el lock-up de Anthropic, más la cuarta liberación fijada hoy (2/2). La 2 es el 18/12, con cuatro citas, y la nueva investigación sobre el 10-K de Broadcom (fecha estimada); la 3, una noticia de SpaceX aún no publicada aquí (aprobación del condado para Colossus 3). Los resultados FQ2 de Oracle aún no están en los datos del hub: fuera. El índice de crisis 36,9 (+2,5) se movió menos de 5 puntos y el VIX 23,25 (11/12) es contexto: fuera. El apalancamiento es del 10/12: no se usa.",
    "ja": "1行目は本日実際に起きるアンソロピックの解除で、本日整理された4回目の解除日(2/2)を加えた。2行目は4件が重なる12/18と本日の新リサーチ(ブロードコム10-K、日付は推定)、3行目はまだ載せていないスペースXの新ニュース(Colossus 3の郡承認)。オラクルFQ2の結果はハブのデータにまだないため書いていない。危機スコア36.9(+2.5)は5ポイント未満の変化、VIX 23.25(12/11時点)は背景なので外し、信用取引指標は12/10時点のため使わない。"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "lines": [
+   {
+    "href": "#agent",
+    "ko": "<b>내일(12/17, 미국) FCC 표결, 스페이스X 다음 변수.</b> 위성 시장 접근 상호주의 NPRM(26-48) 공개회의. SPCX $146.95(12/14 종가, 공모가 +8.9%), 에이전트 중심 $68 불변. <a href=\"#agent\">에이전트</a>",
+    "en": "<b>Tomorrow (12/17, US): FCC vote, SpaceX's next variable.</b> Reciprocity NPRM. SPCX $146.95 (12/14, +8.9% vs IPO); agent center $68. <a href=\"#agent\">Agent</a>",
+    "es": "<b>Mañana (17/12, EE. UU.): votación FCC, próxima variable de SpaceX.</b> NPRM de reciprocidad. SPCX US$146.95 (+8.9% vs OPV). <a href=\"#agent\">Agente</a>",
+    "ja": "<b>明日(12/17、米国)FCC採決、スペースXの次の変数。</b>衛星市場アクセス相互主義NPRM(26-48)。SPCX 146.95ドル(12/14終値、公開価格比+8.9%)、中心68ドル据え置き。<a href=\"#agent\">エージェント</a>"
+   },
+   {
+    "href": "#radar",
+    "ko": "<b>VIX 25.13, 한 달 새 +5.83.</b> 12/15 기준 '주의' 구간, 위기 근접도 36.9(전회 34.4). 12/18 마이크론·일본은행·쿼드러플 위칭을 앞두고 변동성이 먼저 올랐다. <a href=\"#radar\">레이더</a>",
+    "en": "<b>VIX 25.13, up 5.83 in a month.</b> 'Watch' zone (12/15); crisis score 36.9 (was 34.4), ahead of Micron, BoJ, quad witching. <a href=\"#radar\">Radar</a>",
+    "es": "<b>VIX en 25.13, +5.83 en un mes.</b> Vigilancia (15/12); índice de crisis 36.9 (antes 34.4), antes de Micron y BoJ. <a href=\"#radar\">Radar</a>",
+    "ja": "<b>VIX 25.13、1か月で+5.83。</b>12/15時点で「注意」圏、危機接近度36.9(前回34.4)。12/18のマイクロン・日銀・クアドルプル・ウィッチングを前にボラティリティが先に上昇。<a href=\"#radar\">レーダー</a>"
+   },
+   {
+    "href": "#news",
+    "ko": "<b>AI 모델 12월 갱신, 30개 모델 85개 조합.</b> GPT-6.3 Astra가 64점으로 2위, 1위 Claude Fable 5.2 Max와 1점 차이에 과제당 비용은 23%. 새 모델·버전 11개. <a href=\"#news\">변경 기록</a>",
+    "en": "<b>AI models refreshed: 30 models.</b> GPT-6.3 Astra is No. 2 at 64, one point behind Claude Fable 5.2 Max, at 23% of the cost. <a href=\"#news\">Changelog</a>",
+    "es": "<b>Modelos de IA: 30 modelos.</b> GPT-6.3 Astra, n.º 2 con 64, a un punto de Claude Fable 5.2 Max, al 23% del costo. <a href=\"#news\">Cambios</a>",
+    "ja": "<b>AIモデル12月更新、30モデル・85通り。</b>GPT-6.3 Astraが64点で2位、首位Claude Fable 5.2 Maxと1点差でタスク当たりコストは23%。新モデル・版11件。<a href=\"#news\">更新履歴</a>"
+   }
+  ],
+  "why": {
+   "ko": "내일 실제로 열리는 FCC 표결(스페이스X 에이전트가 꼽은 다음 변수)을 1순위로, 둘째는 새로 바뀐 숫자인 VIX 25.13(12/15 기준, 어제는 12/11 기준 23.25라 뺐던 것)과 위기 근접도, 셋째는 오늘 갱신된 AI 모델 순위다. 12/18 일정과 앤트로픽 해제는 어제 3줄에 썼으므로 체크포인트로만 남겼다. 위기 점수 변화 +2.5는 5점 미만이고, 빚투 지표는 12/11 기준이라 쓰지 않았다.",
+   "en": "Line 1 is what happens tomorrow: the FCC vote the SpaceX agent names as its next variable. Line 2 is a changed number, VIX 25.13 as of 12/15 (yesterday's 23.25 was dated 12/11), with the crisis score. Line 3 is today's AI model refresh. Dec 18 and the Anthropic unlock ran yesterday, so they stay as checkpoints only. The crisis score moved +2.5 (under 5), and K-leverage data is as of 12/11, so both are left out.",
+   "es": "La línea 1 es lo que ocurre mañana: la votación de la FCC, próxima variable según el agente de SpaceX. La 2 es un número nuevo, VIX 25.13 al 15/12, con el índice de crisis. La 3 es la actualización de modelos de IA de hoy. El 18/12 y el lock-up de Anthropic salieron ayer y quedan como fechas clave. El índice de crisis subió +2.5 (menos de 5) y los datos de apalancamiento coreano son del 11/12, así que no se usan.",
+   "ja": "1行目は明日実際に行われるFCC採決(スペースXエージェントが挙げる次の変数)。2行目は新しく変わった数字、12/15時点のVIX 25.13(昨日は12/11時点の23.25で見送り)と危機接近度。3行目は本日更新のAIモデル順位。12/18の日程とアンソロピック解除は昨日書いたためチェックポイントのみ。危機スコアの変化+2.5は5点未満、信用取引データは12/11時点のため使わなかった。"
+  }
  }
 ]
