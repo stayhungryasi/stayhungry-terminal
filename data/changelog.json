@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-16",
-      "commit": "HEAD",
+      "commit": "deb80f9",
       "message": "AI models December refresh: 30 models × effort levels = 85 combinations on the Artificial Analysis index v5.0.2 (Terminal-Bench 4.1, FrontierCode 2.0 regraded). GPT-6.3 Astra (Dec 11) is No. 2 at 64, one point behind Claude Fable 5.2 Max, at 23% of the cost per task, and takes the all-vendor picks for the three coding tasks; 11 new models and versions incl. Gemini 4 Neon and Hydrogen, GPT-6.2 Sol, MiniMax-M4, Qwen4 Max, GLM-5.4"
     },
     {
