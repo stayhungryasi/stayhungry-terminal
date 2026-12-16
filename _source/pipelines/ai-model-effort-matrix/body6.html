@@ -25,9 +25,9 @@
     </a>
     <div class="titleblock">
       <h1>AI 모델·노력 매트릭스</h1>
-      <p class="sub" id="subline">실무 5대 업무 기준 · 현존 주요 모델 전체 × 노력 단계 · 한 잣대(AA 지수 v5.0.1)</p>
+      <p class="sub" id="subline">실무 5대 업무 기준 · 현존 주요 모델 전체 × 노력 단계 · 한 잣대(AA 지수 v5.0.2)</p>
       <div class="metaline">
-        <span>기준일 2026-11-11 (전면 재구축)</span>
+        <span>기준일 2026-12-16 (월간 갱신)</span>
         <span><span class="bdg v">검증</span> 출처 수치 그대로</span>
         <span><span class="bdg e">추정</span> 벤치→업무 매핑</span>
         <span><span class="bdg u">미확인</span> 데이터 없음</span>
@@ -105,7 +105,7 @@
         <div class="tscroll" id="lineup"></div>
       </div>
       <div class="sec">
-        <h2>10/24 이후 새로 나온 모델</h2>
+        <h2>최근 새로 나온 모델</h2>
         <div class="tscroll" id="newRel"></div>
       </div>
     </section>
@@ -161,7 +161,7 @@
       </div>
       <div class="grid2">
         <div class="sec min0"><h3>Opus 5 → Opus 5.5 (최대)</h3><div class="card" id="genOpus"></div></div>
-        <div class="sec min0"><h3>Haiku 5.5 vs Muse Ember (경량급, 최대)</h3><div class="card" id="genLite"></div></div>
+        <div class="sec min0"><h3>Haiku 5.5 vs Muse Ember 1.1 (경량급, 최대)</h3><div class="card" id="genLite"></div></div>
       </div>
       <div class="sec"><h3>구버전을 쓸 이유가 있는가</h3><div class="tscroll" id="verdicts"></div></div>
     </section>
@@ -235,16 +235,16 @@
       </div>
       <div class="sec"><h2>점수 산출식</h2><ol class="steps" id="formula"></ol></div>
       <div class="sec">
-        <h2>원자료 전체 (AA v5.0.1) <span class="bdg v">검증</span></h2>
+        <h2>원자료 전체 (AA v5.0.2) <span class="bdg v">검증</span></h2>
         <p class="lede">Elo는 원래 단위, 나머지는 %(AA-Omniscience는 순점수). 시간·속도는 AA 실시간 값이라 같은 날에도 페이지마다 조금씩 다릅니다.</p>
         <div class="tscroll" id="rawFull"></div>
       </div>
       <div class="sec"><h2>Claude 노력 단계 지원·기본값 <span class="bdg v">검증</span></h2><div class="tscroll" id="support"></div></div>
-      <div class="sec"><h2>출처 (확인일 2026-11-11)</h2><div class="tscroll" id="sources"></div></div>
+      <div class="sec"><h2>출처 (확인일 2026-12-16)</h2><div class="tscroll" id="sources"></div></div>
     </section>
   </main>
 
-  <footer class="foot"><span id="credit">stayhungryasi.com · 정보 제공 목적.</span><span>모든 수치는 공급사·평가기관 발표값이며 재현하지 않았습니다. 시간·속도는 AA 실시간 값(2026-11-11)입니다.</span></footer>
+  <footer class="foot"><span id="credit">stayhungryasi.com · 정보 제공 목적.</span><span>모든 수치는 공급사·평가기관 발표값이며 재현하지 않았습니다. 시간·속도는 AA 실시간 값(2026-12-16)입니다.</span></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
@@ -488,7 +488,7 @@ function renderGen(){
   const l = S.genLv;
   $("#genFable").innerHTML = D.rows.fable51 && D.rows.fable52 ? deltaRows(D.rows.fable51[l], D.rows.fable52[l]) + `<p class="chartnote">${esc(X.genNote)}</p>` : "";
   $("#genOpus").innerHTML = D.rows.opus5 ? deltaRows(D.rows.opus5.max, D.rows.opus55.max) : "";
-  $("#genLite").innerHTML = D.rows.ember ? deltaRows(D.rows.haiku55.max, D.rows.ember.max) + `<p class="chartnote">왼쪽 = Haiku 5.5 최대, 오른쪽 = Muse Ember 최대. 오른쪽이 높으면 초록.</p>` : "";
+  $("#genLite").innerHTML = D.rows.ember11 ? deltaRows(D.rows.haiku55.max, D.rows.ember11.max) + `<p class="chartnote">왼쪽 = Haiku 5.5 최대, 오른쪽 = Muse Ember 1.1 최대. 오른쪽이 높으면 초록.</p>` : "";
   $("#verdicts").innerHTML = `<table><thead><tr><th>구버전</th><th>쓸 이유</th><th>근거</th></tr></thead><tbody>${X.verdicts.map(([n, r, w]) => `<tr><td><b>${esc(n)}</b></td><td>${esc(r)}</td><td class="muted">${esc(w)}</td></tr>`).join("")}</tbody></table>`;
 }
 

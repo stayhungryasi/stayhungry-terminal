@@ -1,4 +1,4 @@
-"""v6 (2026-11-11): one yardstick for every model = Artificial Analysis Intelligence Index v5.0.1.
+"""v6 (2026-12-16): one yardstick for every model = Artificial Analysis Intelligence Index v5.0.2.
 Every scored combo is an AA measurement of that exact model+effort variant. Task scores = weighted mapping [추정]."""
 import json, sys
 sys.path.insert(0, ".")
@@ -9,7 +9,7 @@ try:
 except ImportError:
     pass
 
-ASOF = "2026-11-11"
+ASOF = "2026-12-16"
 LV = ["low", "medium", "high", "xhigh", "max"]
 
 # id, label, vendor, group, price[in,out], open, release, app default effort (None = n/a), note
@@ -18,28 +18,31 @@ META = [
  ("opus55", "Claude Opus 5.5", "Anthropic", "claude", [4, 20], False, "2026-09-22", "medium", "API 기본 중간"),
  ("sonnet55", "Claude Sonnet 5.5", "Anthropic", "claude", [2, 10], False, "2026-09-28", "medium", "앱 기본 중간, API 기본 높음"),
  ("haiku55", "Claude Haiku 5.5", "Anthropic", "claude", [0.1, 0.5], False, "2026-10-07", "medium", "API 기본 중간, 10만 토큰 이하 단가"),
- ("fable51", "Claude Fable 5.1", "Anthropic", "claudeold", [10, 50], False, "2026-09", "medium", "현재 설정(엑스트라)"),
- ("opus5", "Claude Opus 5", "Anthropic", "claudeold", [5, 25], False, "2026", None, "v5 지수는 최대만 측정"),
- ("astra", "GPT-6 Astra", "OpenAI", "openai", [10, 50], False, "2026-09-03", None, "GPT-6.1 Astra는 출시 취소(보도)"),
- ("sol61", "GPT-6.1 Sol", "OpenAI", "openai", [2, 10], False, "2026-09-29", "medium", "API 기본 중간, ChatGPT는 Work·Codex만"),
+ ("fable51", "Claude Fable 5.1", "Anthropic", "claudeold", [10, 50], False, "2026-09", "medium", "현재 설정(엑스트라). AA 순위표에선 빠짐(5.2로 대체)"),
+ ("opus5", "Claude Opus 5", "Anthropic", "claudeold", [5, 25], False, "2026-07", None, "최대만 측정. AA 순위표에선 빠짐(5.5로 대체)"),
+ ("astra63", "GPT-6.3 Astra", "OpenAI", "openai", [8, 40], False, "2026-12-11", "medium", "API 기본 중간(AA). GPT-6 Astra 후속"),
+ ("sol62", "GPT-6.2 Sol", "OpenAI", "openai", [2, 10], False, "2026-11-17", "medium", "API 기본 중간(AA). GPT-6.1 Sol 후속"),
  ("terra61", "GPT-6.1 Terra", "OpenAI", "openai", [1, 5], False, "2026-10-26", "medium", "API 기본 중간, ChatGPT는 Work·Codex만"),
- ("sol6", "GPT-6 Sol", "OpenAI", "openai", [2, 10], False, "2026-09-22", None, "10/7부터 ChatGPT 일반 Chat"),
  ("luna", "GPT-6 Luna", "OpenAI", "openai", [0.1, 0.5], False, "2026-09-22", None, "ChatGPT 무료 기본 모델"),
- ("carbon", "Gemini 4 Carbon", "Google", "google", [4, 20], False, "2026-10-28", None, "출시 기념가 $2/$10, 제한 공개"),
- ("argon", "Gemini 4 Argon", "Google", "google", [4, 20], False, "2026-09", None, ""),
- ("flash38", "Gemini 3.8 Flash", "Google", "google", [0.75, 3.75], False, "2026-09", None, ""),
+ ("neon", "Gemini 4 Neon", "Google", "google", [3, 15], False, "2026-11-18", None, "API 기본 높음(AA)"),
+ ("carbon", "Gemini 4 Carbon", "Google", "google", [4, 20], False, "2026-10-28", None, "제한 공개"),
+ ("hydrogen", "Gemini 4 Hydrogen", "Google", "google", [1.5, 7.5], False, "2026-11-12", None, "API 기본 높음(AA)"),
+ ("argon", "Gemini 4 Argon", "Google", "google", [4, 20], False, "2026-09-30", None, ""),
  ("musefull", "Muse Wonder Full", "Meta", "meta", None, False, "2026-10-12", None, "공개 API 없음"),
- ("muse", "Muse Wonder", "Meta", "meta", [4, 20], False, "2026-10", None, ""),
- ("ember", "Muse Ember", "Meta", "meta", [0.1, 0.5], False, "2026-11-09", None, ""),
+ ("muse", "Muse Wonder", "Meta", "meta", [4, 20], False, "2026-10-12", None, ""),
+ ("ember11", "Muse Ember 1.1", "Meta", "meta", [0.07, 0.35], False, "2026-12-08", None, "Muse Ember 후속"),
  ("kimi", "Kimi K3.1 Pro", "Moonshot", "other", [2, 10], True, "2026-10-23", None, "오픈 웨이트 1위"),
- ("grok", "Grok 4.7", "xAI", "other", [2, 6], False, "2026-09", None, ""),
- ("hy4", "Tencent Hy4", "Tencent", "other", [0.83, 2.5], False, "2026-11-03", None, "웨이트 공개 예정"),
- ("qwen", "Qwen3.8 Max", "Alibaba", "other", [2, 6], False, "2026-09", None, ""),
- ("deepseek", "DeepSeek V4.1 Flash", "DeepSeek", "other", [0.3, 1.2], True, "2026-10", None, "1017 버전"),
- ("glm", "GLM-5.3", "Z AI", "other", [1.4, 4.4], True, "2026-08", None, ""),
+ ("minimax4", "MiniMax-M4", "MiniMax", "other", [0.8, 3.1], False, "2026-12-03", None, ""),
+ ("qwen4", "Qwen4 Max", "Alibaba", "other", [1.5, 4.5], False, "2026-11-16", None, "Qwen3.8 Max 후속"),
+ ("glm54", "GLM-5.4", "Z AI", "other", [1.4, 4.4], False, "2026-12-02", None, "GLM-5.3 후속"),
+ ("deepseek", "DeepSeek V4.1 Flash", "DeepSeek", "other", [0.3, 1.2], True, "2026-12-14", None, "1214 버전"),
+ ("step5", "Step 5", "StepFun", "other", [1, 2.7], False, "2026-11-30", None, ""),
+ ("ergo", "Amazon Ergo", "Amazon", "other", [1, 3], True, "2026-12-01", None, ""),
+ ("grok", "Grok 4.7", "xAI", "other", [2, 6], False, "2026-09-21", None, "AA 표기 SpaceXAI"),
+ ("hy4", "Tencent Hy4", "Tencent", "other", [0.83, 2.5], True, "2026-11-03", None, ""),
+ ("inkling", "Inkling 2 Small", "Thinking Machines", "other", [0.3, 1.0], True, "2026-11-05", None, ""),
  ("mimo", "MiMo-V2.6-Pro", "Xiaomi", "other", [0.43, 0.87], True, "2026-09-21", None, ""),
- ("minimax", "MiniMax-M3.1-Flash", "MiniMax", "other", [0.15, 0.6], True, "2026-10", None, ""),
- ("inkling", "Inkling 2 Small", "Thinking Machines", "other", [0.3, 1.0], False, "2026-11-05", None, "웨이트 공개 예정"),
+ ("minimax", "MiniMax-M3.1-Flash", "MiniMax", "other", [0.15, 0.6], True, "2026-10-19", None, ""),
  ("mistral", "Mistral Large 4", "Mistral", "other", [0.7, 2.1], True, "2026-10-29", None, ""),
 ]
 META = [m for m in META if m[0] in ROWS]
@@ -52,12 +55,12 @@ TASKS = [
  ("t4", "게임 개발",      {"fc": .45, "tb4": .35, "tbsci": .20}),
  ("t5", "프로그램 개발",  {"fc": .40, "tb4": .40, "auto": .20}),
 ]
-BENCH = [  # key, name, unit, why, AA weight in index v5.0.1
+BENCH = [  # key, name, unit, why, AA weight in index v5.0.2
  ("brief", "AA-Briefcase (Elo)", "Elo", "실제 지식업무 산출물(보고서·분석) 블라인드 비교", 15),
  ("auto", "AutomationBench-AA", "%", "여러 앱을 잇는 업무 자동화", 5),
  ("gdppdf", "GDP.pdf", "%", "긴 전문 문서(PDF) 읽고 답하기", 5),
  ("fc", "FrontierCode 2.0", "%", "범위 밖 수정 없이 병합 가능한 코드", 15),
- ("tb4", "Terminal-Bench 4.0", "%", "장시간 터미널 에이전트 작업 완수", 10),
+ ("tb4", "Terminal-Bench 4.1", "%", "장시간 터미널 에이전트 작업 완수", 10),
  ("tbsci", "Terminal-Bench-Science 0.1", "%", "과학 계산·시뮬레이션 에이전트", 15),
  ("crit", "CritPt v2 (Hard)", "%", "연구 수준 물리 추론", 10),
  ("omni", "AA-Omniscience v1.1", "점", "모르면 모른다고 하는 정도(환각 억제, 순점수)", 15),

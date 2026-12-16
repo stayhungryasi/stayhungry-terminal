@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-16",
+      "commit": "HEAD",
+      "message": "AI models December refresh: 30 models × effort levels = 85 combinations on the Artificial Analysis index v5.0.2 (Terminal-Bench 4.1, FrontierCode 2.0 regraded). GPT-6.3 Astra (Dec 11) is No. 2 at 64, one point behind Claude Fable 5.2 Max, at 23% of the cost per task, and takes the all-vendor picks for the three coding tasks; 11 new models and versions incl. Gemini 4 Neon and Hydrogen, GPT-6.2 Sol, MiniMax-M4, Qwen4 Max, GLM-5.4"
+    },
+    {
       "date": "2026-12-15",
       "commit": "ff0495a",
       "message": "Key dates now flag the busiest day of the coming week: when one day holds 4 or more dates, a line names it with its count and how many link to research, and its column is outlined (this week: Dec 18). Computed live from the schedule feed; the developer view shows it as X-SHA-BUSIEST-DAY"
@@ -507,7 +512,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

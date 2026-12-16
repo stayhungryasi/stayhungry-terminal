@@ -1,6 +1,6 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "count": 40,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
@@ -5125,36 +5125,6 @@
   }
  ],
  "upcoming_checkpoints": [
-  {
-   "date": "2026-12-15",
-   "text": {
-    "ko": "앤트로픽 날짜형 해제 2번째(최대 3.03억 주) — 당일 등락을 스페이스X 9번 평균(−0.86%)과 대조",
-    "en": "Anthropic's second dated release (up to 303M shares): compare the day's move with SpaceX's nine-day average (−0.86%)",
-    "es": "Segunda liberación fechada de Anthropic (hasta 303 millones de acciones): comparar el movimiento del día con el promedio de SpaceX en nueve días (−0.86%)",
-    "ja": "アンソロピック期日型解除2回目(最大3.03億株)— 当日騰落をスペースX9回の平均(−0.86%)と照合"
-   },
-   "slug": "anthropic-first-lockup-dec15-2026-12"
-  },
-  {
-   "date": "2026-12-15",
-   "text": {
-    "ko": "오라클 FQ2 실적(06:00 KST 무렵) — 매출 $209억~$216억·클라우드 $132억~$137억·잉여현금흐름 대조",
-    "en": "Oracle FQ2 results (around 06:00 KST): check revenue vs $20.9B–$21.6B, cloud vs $13.2B–$13.7B, and free cash flow",
-    "es": "Resultados del FQ2 de Oracle (hacia las 06:00 KST): ingresos frente a US$20.9–21.6 mil millones, nube frente a US$13.2–13.7 mil millones y flujo libre",
-    "ja": "オラクルFQ2決算(日本時間6時ごろ)— 売上209億〜216億ドル・クラウド132億〜137億ドル・フリーCFと照合"
-   },
-   "slug": "oracle-fq2-fy27-checklist-2026-12"
-  },
-  {
-   "date": "2026-12-15",
-   "text": {
-    "ko": "앤트로픽 첫 기한형 락업 해제(최대 3.03억 주, 보도 기준)",
-    "en": "Anthropic's first dated lock-up release (up to 303M shares, as reported)",
-    "es": "Primera liberación fechada del lock-up de Anthropic (hasta 303 millones de acciones, según reportes)",
-    "ja": "アンソロピック初の期日型ロックアップ解除(最大3.03億株、報道ベース)"
-   },
-   "slug": "nasdaq100-reconstitution-anthropic-2026-12"
-  },
   {
    "date": "2026-12-18",
    "text": {

@@ -31,7 +31,7 @@ def rel(m):
     except ValueError: return None
 new = sorted((m for m in M if rel(m) and (asof - rel(m)).days <= 45), key=lambda m: rel(m), reverse=True)
 out = {
- "asof": d["asof"], "ruler": "Artificial Analysis Intelligence Index v5.0.1", "update": "monthly",
+ "asof": d["asof"], "ruler": "Artificial Analysis Intelligence Index v5.0.2", "update": "monthly",
  "page": "https://stayhungryasi.com/p/ai-models/",
  "n_models": len(M), "n_combos": sum(len(v) for v in C.values()),
  "leader": combo(*lead),

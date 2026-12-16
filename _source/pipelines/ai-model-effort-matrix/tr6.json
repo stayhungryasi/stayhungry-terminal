@@ -2003,5 +2003,440 @@
 "en": "Copied",
 "es": "Copiado",
 "ja": "コピーしました"
+},
+"현존 주요 AI 모델 30종 × 노력 단계 = 조합 85개를 Artificial Analysis 지수 v5.0.2 한 잣대로 실무 5대 업무에 매핑한 대시보드. 기준일 2026-12-16, 매월 갱신.": {
+"en": "Dashboard mapping 30 current major AI models × effort levels = 85 combinations onto five work areas, all on one yardstick, the Artificial Analysis index v5.0.2. As of 2026-12-16, updated monthly.",
+"es": "Panel que aplica 30 modelos de IA actuales × niveles de esfuerzo = 85 combinaciones a cinco áreas de trabajo con una sola vara, el índice de Artificial Analysis v5.0.2. Al 2026-12-16, se actualiza cada mes.",
+"ja": "現行の主要AIモデル30種 × 思考量 = 85通りを、Artificial Analysis指数 v5.0.2という一つの物差しで5つの業務に当てはめたダッシュボード。基準日 2026-12-16、毎月更新。"
+},
+"실무 5대 업무 기준 · 현존 주요 모델 전체 × 노력 단계 · 한 잣대(AA 지수 v5.0.2)": {
+"en": "Based on five real work areas · all current major models × effort levels · one yardstick (AA index v5.0.2)",
+"es": "Según cinco áreas de trabajo reales · todos los modelos principales actuales × niveles de esfuerzo · una sola vara (índice AA v5.0.2)",
+"ja": "実務5業務基準 · 現行の主要モデル全体 × 思考量 · 一つの物差し（AA指数 v5.0.2）"
+},
+"최근 새로 나온 모델": {
+"en": "Recently released models",
+"es": "Modelos lanzados recientemente",
+"ja": "最近出たモデル"
+},
+"Haiku 5.5 vs Muse Ember 1.1 (경량급, 최대)": {
+"en": "Haiku 5.5 vs Muse Ember 1.1 (lightweight, Max)",
+"es": "Haiku 5.5 vs Muse Ember 1.1 (ligeros, máximo)",
+"ja": "Haiku 5.5 vs Muse Ember 1.1（軽量級、最大）"
+},
+"원자료 전체 (AA v5.0.2)": {
+"en": "All raw data (AA v5.0.2)",
+"es": "Todos los datos brutos (AA v5.0.2)",
+"ja": "元データ全体（AA v5.0.2）"
+},
+"현재 설정(엑스트라). AA 순위표에선 빠짐(5.2로 대체)": {
+"en": "Current setting (Extra). Dropped from the AA leaderboard (replaced by 5.2)",
+"es": "Configuración actual (extra alto). Retirado del ranking de AA (sustituido por 5.2)",
+"ja": "現在の設定（エクストラ）。AAランキングからは外れた（5.2に置き換え）"
+},
+"최대만 측정. AA 순위표에선 빠짐(5.5로 대체)": {
+"en": "Max only measured. Dropped from the AA leaderboard (replaced by 5.5)",
+"es": "Solo se midió máximo. Retirado del ranking de AA (sustituido por 5.5)",
+"ja": "最大のみ測定。AAランキングからは外れた（5.5に置き換え）"
+},
+"API 기본 중간(AA). GPT-6 Astra 후속": {
+"en": "API default Medium (AA). Successor to GPT-6 Astra",
+"es": "API por defecto medio (AA). Sucesor de GPT-6 Astra",
+"ja": "APIの既定は中（AA）。GPT-6 Astraの後継"
+},
+"API 기본 중간(AA). GPT-6.1 Sol 후속": {
+"en": "API default Medium (AA). Successor to GPT-6.1 Sol",
+"es": "API por defecto medio (AA). Sucesor de GPT-6.1 Sol",
+"ja": "APIの既定は中（AA）。GPT-6.1 Solの後継"
+},
+"API 기본 높음(AA)": {
+"en": "API default High (AA)",
+"es": "API por defecto alto (AA)",
+"ja": "APIの既定は高（AA）"
+},
+"제한 공개": {
+"en": "Limited release",
+"es": "Lanzamiento limitado",
+"ja": "限定公開"
+},
+"Muse Ember 후속": {
+"en": "Successor to Muse Ember",
+"es": "Sucesor de Muse Ember",
+"ja": "Muse Emberの後継"
+},
+"Qwen3.8 Max 후속": {
+"en": "Successor to Qwen3.8 Max",
+"es": "Sucesor de Qwen3.8 Max",
+"ja": "Qwen3.8 Maxの後継"
+},
+"GLM-5.3 후속": {
+"en": "Successor to GLM-5.3",
+"es": "Sucesor de GLM-5.3",
+"ja": "GLM-5.3の後継"
+},
+"1214 버전": {
+"en": "1214 version",
+"es": "Versión 1214",
+"ja": "1214版"
+},
+"AA 표기 SpaceXAI": {
+"en": "Listed by AA as SpaceXAI",
+"es": "AA lo lista como SpaceXAI",
+"ja": "AA表記はSpaceXAI"
+},
+"<span><b>11/11 이후 바뀐 것 세 가지.</b> ① 12월 11일 나온 <b>GPT-6.3 Astra</b>가 AA 지수 64로 Fable 5.2 최대(65)에 1점 차 2위입니다. 과제당 비용은 $6.13로 Fable 5.2 최대($26.54)의 23%이고, 엑스트라(62, $2.74)만으로 Fable 5.2 높음(62, $9.08)과 지수가 같습니다. 그래서 ‘전 벤더’ 추천에서 코딩 3개 업무(시스템 고도화·게임·프로그램)의 최고품질·가성비가 Astra로 바뀌었습니다. Claude만 놓고 본 추천은 11/11판과 같습니다. ② Gemini 4 Neon·Hydrogen, GPT-6.2 Sol, MiniMax-M4, Qwen4 Max, GLM-5.4 등 새 모델·새 버전 11종이 들어왔습니다. ③ Artificial Analysis 지수가 v5.0.1 → v5.0.2로 바뀌었습니다. 벤치 9개와 가중치는 그대로이고, Terminal-Bench 4.0이 4.1(같은 66개 과제, 채점기 교체, 기존 결과 재채점)로 바뀌고 FrontierCode 2.0이 전 모델 재채점됐습니다. 그래서 같은 모델도 두 벤치 값이 조금 달라졌습니다(예: Fable 5.2 최대 Terminal-Bench 59.6% → 61.6%).</span>": {
+"en": "<span><b>Three things changed since Nov 11.</b> ① <b>GPT-6.3 Astra</b>, released Dec 11, is second with an AA index of 64, one point behind Fable 5.2 Max (65). It costs $6.13 per task, 23% of Fable 5.2 Max ($26.54), and Extra alone (62, $2.74) matches the index of Fable 5.2 High (62, $9.08). So in the ‘all vendors’ picks, the best-quality and value picks for the three coding areas (system upgrades, games, programs) moved to Astra. The Claude-only picks are the same as in the Nov 11 edition. ② 11 new models and versions arrived, including Gemini 4 Neon and Hydrogen, GPT-6.2 Sol, MiniMax-M4, Qwen4 Max and GLM-5.4. ③ The Artificial Analysis index moved from v5.0.1 to v5.0.2. The 9 benchmarks and their weights are unchanged; Terminal-Bench 4.0 became 4.1 (same 66 tasks, new graders, earlier results rescored) and FrontierCode 2.0 was regraded for every model. So the same model now shows slightly different values on these two benchmarks (e.g. Fable 5.2 Max on Terminal-Bench 59.6% → 61.6%).</span>",
+"es": "<span><b>Tres cambios desde el 11 nov.</b> ① <b>GPT-6.3 Astra</b>, lanzado el 11 dic, es segundo con un índice AA de 64, a un punto de Fable 5.2 máximo (65). Cuesta $6.13 por tarea, el 23% de Fable 5.2 máximo ($26.54), y solo en extra alto (62, $2.74) iguala el índice de Fable 5.2 alto (62, $9.08). Por eso, en las recomendaciones de ‘todos los proveedores’, la mejor calidad y el mejor valor de las tres áreas de programación (mejora de sistemas, juegos, programas) pasaron a Astra. Las recomendaciones solo de Claude son las mismas que en la edición del 11 nov. ② Llegaron 11 modelos y versiones nuevos, entre ellos Gemini 4 Neon y Hydrogen, GPT-6.2 Sol, MiniMax-M4, Qwen4 Max y GLM-5.4. ③ El índice de Artificial Analysis pasó de v5.0.1 a v5.0.2. Las 9 pruebas y sus pesos no cambian; Terminal-Bench 4.0 pasó a 4.1 (mismas 66 tareas, nuevos evaluadores, resultados anteriores recalificados) y FrontierCode 2.0 se recalificó para todos los modelos. Por eso el mismo modelo muestra valores algo distintos en esas dos pruebas (p. ej. Fable 5.2 máximo en Terminal-Bench 59.6% → 61.6%).</span>",
+"ja": "<span><b>11/11以降に変わったことは3つ。</b> ① 12月11日に出た<b>GPT-6.3 Astra</b>がAA指数64で、Fable 5.2 最大（65）に1点差の2位です。タスク当たり$6.13でFable 5.2 最大（$26.54）の23%、エクストラ（62、$2.74）だけでFable 5.2 高（62、$9.08）と指数が並びます。そのため「全ベンダー」推奨では、コーディング3業務（システム高度化・ゲーム・プログラム）の最高品質・コスパがAstraに替わりました。Claudeだけの推奨は11/11版と同じです。② Gemini 4 Neon・Hydrogen、GPT-6.2 Sol、MiniMax-M4、Qwen4 Max、GLM-5.4など新モデル・新バージョン11種が加わりました。③ Artificial Analysisの指数がv5.0.1 → v5.0.2になりました。ベンチ9つと重みはそのままで、Terminal-Bench 4.0が4.1（同じ66課題、採点器を交換、既存結果を再採点）に替わり、FrontierCode 2.0が全モデル再採点されました。そのため同じモデルでもこの2つのベンチの値が少し変わっています（例：Fable 5.2 最大のTerminal-Bench 59.6% → 61.6%）。</span>"
+},
+"최고점(Fable 5.2 최대, 9.6)의 98%를 과제당 $9.08로. Fable 5.2는 높음에서 FrontierCode 2.0 49.1%·Terminal-Bench 4.1 60.1%로 크게 뛰고, 그 위 단계는 비용만 늘어납니다.": {
+"en": "98% of the best score (Fable 5.2 Max, 9.6) at $9.08 per task. Fable 5.2 jumps at High to 49.1% on FrontierCode 2.0 and 60.1% on Terminal-Bench 4.1; levels above that only add cost.",
+"es": "98% de la mejor puntuación (Fable 5.2 máximo, 9.6) a $9.08 por tarea. En alto, Fable 5.2 salta a 49.1% en FrontierCode 2.0 y 60.1% en Terminal-Bench 4.1; los niveles superiores solo suman costo.",
+"ja": "最高点（Fable 5.2 最大、9.6）の98%をタスク当たり$9.08で。Fable 5.2は高でFrontierCode 2.0 49.1%・Terminal-Bench 4.1 60.1%へ大きく伸び、その上の段階はコストが増えるだけです。"
+},
+"최고점의 86%를 과제당 5.5분에.": {
+"en": "86% of the best score in 5.5 minutes per task.",
+"es": "86% de la mejor puntuación en 5.5 minutos por tarea.",
+"ja": "最高点の86%をタスク当たり5.5分で。"
+},
+"최고점(Fable 5.2 최대, 9.6)의 91%를 과제당 $1.01로. GPT-6.3 Astra 중간: 과제당 $1.01·2.2분. Terminal-Bench-Science 73.3%로 Fable 5.2 최대(73.3%)와 같습니다.": {
+"en": "91% of the best score (Fable 5.2 Max, 9.6) at $1.01 per task. GPT-6.3 Astra Medium: $1.01 and 2.2 minutes per task. Terminal-Bench-Science of 73.3% equals Fable 5.2 Max (73.3%).",
+"es": "91% de la mejor puntuación (Fable 5.2 máximo, 9.6) a $1.01 por tarea. GPT-6.3 Astra medio: $1.01 y 2.2 minutos por tarea. Su 73.3% en Terminal-Bench-Science iguala a Fable 5.2 máximo (73.3%).",
+"ja": "最高点（Fable 5.2 最大、9.6）の91%をタスク当たり$1.01で。GPT-6.3 Astra 中：タスク当たり$1.01・2.2分。Terminal-Bench-Science 73.3%でFable 5.2 最大（73.3%）と同じです。"
+},
+"업무 점수 1위(9.3). 과제당 $26.54, 42분. 환각 억제(AA-Omniscience) 67로 측정 모델 중 최고. 단 GDP.pdf(긴 전문 문서)는 24.2%로 GPT-6.3 Astra(31.6–33.4%)·Gemini 4 Neon(28.0–33.4%)보다 낮습니다.": {
+"en": "No. 1 work score (9.3). $26.54 and 42 minutes per task. Hallucination control (AA-Omniscience) of 67 is the best of any measured model. But GDP.pdf (long professional documents) is 24.2%, below GPT-6.3 Astra (31.6–33.4%) and Gemini 4 Neon (28.0–33.4%).",
+"es": "N.º 1 en puntuación por área (9.3). $26.54 y 42 minutos por tarea. Su control de alucinaciones (AA-Omniscience) de 67 es el mejor de los modelos medidos. Pero en GDP.pdf (documentos profesionales largos) logra 24.2%, menos que GPT-6.3 Astra (31.6–33.4%) y Gemini 4 Neon (28.0–33.4%).",
+"ja": "業務スコア1位（9.3）。タスク当たり$26.54、42分。ハルシネーション抑制（AA-Omniscience）67は測定モデルで最高。ただしGDP.pdf（長い専門文書）は24.2%で、GPT-6.3 Astra（31.6–33.4%）・Gemini 4 Neon（28.0–33.4%）より低い。"
+},
+"최고점(Fable 5.2 최대, 9.3)의 91%를 과제당 $3.80로. 앱 기본값(중간) 그대로. 환각 억제 64로 Opus 5.5 최대(48)보다 높습니다.": {
+"en": "91% of the best score (Fable 5.2 Max, 9.3) at $3.80 per task. This is the app default (Medium) as is. Hallucination control of 64 is higher than Opus 5.5 Max (48).",
+"es": "91% de la mejor puntuación (Fable 5.2 máximo, 9.3) a $3.80 por tarea. Es el valor por defecto de la app (medio) tal cual. Su control de alucinaciones de 64 supera a Opus 5.5 máximo (48).",
+"ja": "最高点（Fable 5.2 最大、9.3）の91%をタスク当たり$3.80で。アプリの既定値（中）のまま。ハルシネーション抑制64はOpus 5.5 最大（48）より高い。"
+},
+"최고점의 90%를 과제당 5.5분에.": {
+"en": "90% of the best score in 5.5 minutes per task.",
+"es": "90% de la mejor puntuación en 5.5 minutos por tarea.",
+"ja": "最高点の90%をタスク当たり5.5分で。"
+},
+"최고점(Fable 5.2 최대, 9.3)의 92%를 과제당 $2.74로. GPT-6.3 Astra 엑스트라: Fable 5.2 중간($3.80)보다 싸고 업무 점수도 비슷합니다. 다만 환각 억제는 45로 Fable 5.2보다 낮습니다.": {
+"en": "92% of the best score (Fable 5.2 Max, 9.3) at $2.74 per task. GPT-6.3 Astra Extra: cheaper than Fable 5.2 Medium ($3.80) with a similar work score. But its hallucination control is 45, lower than Fable 5.2.",
+"es": "92% de la mejor puntuación (Fable 5.2 máximo, 9.3) a $2.74 por tarea. GPT-6.3 Astra extra alto: más barato que Fable 5.2 medio ($3.80) con una puntuación por área parecida. Pero su control de alucinaciones es 45, menor que el de Fable 5.2.",
+"ja": "最高点（Fable 5.2 最大、9.3）の92%をタスク当たり$2.74で。GPT-6.3 Astra エクストラ：Fable 5.2 中（$3.80）より安く、業務スコアもほぼ同じ。ただしハルシネーション抑制は45でFable 5.2より低い。"
+},
+"업무 점수 1위(9.7). 과제당 $26.54, 42분. HLE-Diamond 80.2%, CritPt v2 76.5%로 리서치 지표는 최대까지 계속 오릅니다.": {
+"en": "No. 1 work score (9.7). $26.54 and 42 minutes per task. With HLE-Diamond at 80.2% and CritPt v2 at 76.5%, research metrics keep rising all the way to Max.",
+"es": "N.º 1 en puntuación por área (9.7). $26.54 y 42 minutos por tarea. Con HLE-Diamond en 80.2% y CritPt v2 en 76.5%, los indicadores de investigación siguen subiendo hasta máximo.",
+"ja": "業務スコア1位（9.7）。タスク当たり$26.54、42分。HLE-Diamond 80.2%、CritPt v2 76.5%と、リサーチ指標は最大まで上がり続けます。"
+},
+"최고점(Fable 5.2 최대, 9.4)의 99%를 과제당 $9.08로. 직접 대응 벤치가 없어 근거가 가장 약한 업무입니다(FrontierCode 비중 45%).": {
+"en": "99% of the best score (Fable 5.2 Max, 9.4) at $9.08 per task. This is the work area with the weakest evidence because no benchmark matches it directly (FrontierCode carries 45% of the weight).",
+"es": "99% de la mejor puntuación (Fable 5.2 máximo, 9.4) a $9.08 por tarea. Es el área con la base más débil porque ninguna prueba le corresponde directamente (FrontierCode pesa un 45%).",
+"ja": "最高点（Fable 5.2 最大、9.4）の99%をタスク当たり$9.08で。直接対応するベンチがなく、根拠が最も弱い業務です（FrontierCodeの比重45%）。"
+},
+"최고점(Fable 5.2 최대, 9.4)의 91%를 과제당 $6.05로. Fable 5.2 중간은 최고점의 86%로 기준선 아래. 엑스트라 Opus가 Fable 5.2 높음보다 33% 쌉니다.": {
+"en": "91% of the best score (Fable 5.2 Max, 9.4) at $6.05 per task. Fable 5.2 Medium is at 86% of the best score, below the threshold. Opus at Extra is 33% cheaper than Fable 5.2 High.",
+"es": "91% de la mejor puntuación (Fable 5.2 máximo, 9.4) a $6.05 por tarea. Fable 5.2 medio queda en el 86% de la mejor puntuación, por debajo del umbral. Opus en extra alto es un 33% más barato que Fable 5.2 alto.",
+"ja": "最高点（Fable 5.2 最大、9.4）の91%をタスク当たり$6.05で。Fable 5.2 中は最高点の86%で基準線の下。エクストラのOpusはFable 5.2 高より33%安い。"
+},
+"최고점의 81%를 과제당 5.5분에.": {
+"en": "81% of the best score in 5.5 minutes per task.",
+"es": "81% de la mejor puntuación en 5.5 minutos por tarea.",
+"ja": "最高点の81%をタスク当たり5.5分で。"
+},
+"최고점(GPT-6.3 Astra 최대, 9.8)의 91%를 과제당 $1.01로. 전 벤더 1위는 GPT-6.3 Astra 최대입니다. Terminal-Bench-Science가 82.9%로 측정 모델 중 가장 높기 때문입니다.": {
+"en": "91% of the best score (GPT-6.3 Astra Max, 9.8) at $1.01 per task. The all-vendor No. 1 is GPT-6.3 Astra Max, because its Terminal-Bench-Science of 82.9% is the highest of any measured model.",
+"es": "91% de la mejor puntuación (GPT-6.3 Astra máximo, 9.8) a $1.01 por tarea. El n.º 1 entre todos los proveedores es GPT-6.3 Astra máximo, porque su 82.9% en Terminal-Bench-Science es el más alto de los modelos medidos.",
+"ja": "最高点（GPT-6.3 Astra 最大、9.8）の91%をタスク当たり$1.01で。全ベンダー1位はGPT-6.3 Astra 最大です。Terminal-Bench-Scienceが82.9%で測定モデル中最も高いためです。"
+},
+"최고점(Fable 5.2 최대, 9.5)의 98%를 과제당 $9.08로. 높음 이후로는 점수가 거의 안 오릅니다(높음 9.3 → 최대 9.5, 비용 ×2.9).": {
+"en": "98% of the best score (Fable 5.2 Max, 9.5) at $9.08 per task. Past High the score barely rises (High 9.3 → Max 9.5, cost ×2.9).",
+"es": "98% de la mejor puntuación (Fable 5.2 máximo, 9.5) a $9.08 por tarea. Después de alto la puntuación casi no sube (alto 9.3 → máximo 9.5, costo ×2.9).",
+"ja": "最高点（Fable 5.2 最大、9.5）の98%をタスク当たり$9.08で。高より上ではスコアがほとんど上がりません（高 9.3 → 最大 9.5、コスト ×2.9）。"
+},
+"최고점(Fable 5.2 최대, 9.5)의 92%를 과제당 $6.05로. Fable 5.2 중간은 최고점의 87%로 기준선에 못 미칩니다.": {
+"en": "92% of the best score (Fable 5.2 Max, 9.5) at $6.05 per task. Fable 5.2 Medium is at 87% of the best score, short of the threshold.",
+"es": "92% de la mejor puntuación (Fable 5.2 máximo, 9.5) a $6.05 por tarea. Fable 5.2 medio queda en el 87% de la mejor puntuación, por debajo del umbral.",
+"ja": "最高点（Fable 5.2 最大、9.5）の92%をタスク当たり$6.05で。Fable 5.2 中は最高点の87%で、基準線に届きません。"
+},
+"최고점의 84%를 과제당 5.5분에.": {
+"en": "84% of the best score in 5.5 minutes per task.",
+"es": "84% de la mejor puntuación en 5.5 minutos por tarea.",
+"ja": "最高点の84%をタスク当たり5.5分で。"
+},
+"최고점(GPT-6.3 Astra 최대, 9.8)의 93%를 과제당 $1.01로. GPT-6.3 Astra 중간: Claude 가성비 조합(Opus 5.5 엑스트라 $6.05)보다 83% 쌉니다. API·ChatGPT를 쓸 수 있으면 대안.": {
+"en": "93% of the best score (GPT-6.3 Astra Max, 9.8) at $1.01 per task. GPT-6.3 Astra Medium: 83% cheaper than the Claude value pick (Opus 5.5 Extra, $6.05). An alternative if you can use the API or ChatGPT.",
+"es": "93% de la mejor puntuación (GPT-6.3 Astra máximo, 9.8) a $1.01 por tarea. GPT-6.3 Astra medio: un 83% más barato que la opción de valor de Claude (Opus 5.5 extra alto, $6.05). Una alternativa si puedes usar la API o ChatGPT.",
+"ja": "最高点（GPT-6.3 Astra 最大、9.8）の93%をタスク当たり$1.01で。GPT-6.3 Astra 中：Claudeのコスパの組み合わせ（Opus 5.5 エクストラ $6.05）より83%安い。APIやChatGPTを使えるなら代替になります。"
+},
+"GPT-6.3 Astra(12/11): 토큰 단가 $8/$40(Fable 5.2와 같음), 5단계 지원, API 기본 중간. AA 지수 43 → 57 → 61 → 62 → 64, 과제당 $0.39 → $1.01 → $1.95 → $2.74 → $6.13. 같은 지수대에서 Fable 5.2보다 3–4배 싸고, 과제당 시간도 최대 기준 12분 vs 42분입니다.": {
+"en": "GPT-6.3 Astra (Dec 11): token price $8/$40 (same as Fable 5.2), all 5 levels, API default Medium. AA index 43 → 57 → 61 → 62 → 64, per task $0.39 → $1.01 → $1.95 → $2.74 → $6.13. At the same index it is 3–4× cheaper than Fable 5.2, and time per task at Max is 12 minutes vs 42.",
+"es": "GPT-6.3 Astra (11 dic): precio por token $8/$40 (igual que Fable 5.2), los 5 niveles, API por defecto medio. Índice AA 43 → 57 → 61 → 62 → 64, por tarea $0.39 → $1.01 → $1.95 → $2.74 → $6.13. Con el mismo índice es 3–4 veces más barato que Fable 5.2, y el tiempo por tarea en máximo es 12 minutos frente a 42.",
+"ja": "GPT-6.3 Astra（12/11）：トークン単価$8/$40（Fable 5.2と同じ）、5段階すべて対応、APIの既定は中。AA指数 43 → 57 → 61 → 62 → 64、タスク当たり $0.39 → $1.01 → $1.95 → $2.74 → $6.13。同じ指数帯でFable 5.2より3–4倍安く、タスク当たり時間も最大で12分対42分です。"
+},
+"Astra와 Fable 5.2는 강점이 갈립니다(둘 다 최대). Fable 5.2가 앞서는 곳: 환각 억제 67 vs 43, HLE-Diamond 80.2% vs 73.9%, CritPt v2 76.5% vs 72.0%, AA-Briefcase 1776 vs 1752. Astra가 앞서는 곳: Terminal-Bench 4.1 66.2% vs 61.6%, Terminal-Bench-Science 82.9% vs 73.3%, GDP.pdf 31.6% vs 24.2%. 그래서 코딩 업무는 Astra, 기업분석·리서치는 Fable 5.2가 1위입니다.": {
+"en": "Astra and Fable 5.2 have different strengths (both at Max). Fable 5.2 leads on hallucination control 67 vs 43, HLE-Diamond 80.2% vs 73.9%, CritPt v2 76.5% vs 72.0%, AA-Briefcase 1776 vs 1752. Astra leads on Terminal-Bench 4.1 66.2% vs 61.6%, Terminal-Bench-Science 82.9% vs 73.3%, GDP.pdf 31.6% vs 24.2%. So Astra is No. 1 for coding work, Fable 5.2 for company analysis and research.",
+"es": "Astra y Fable 5.2 tienen fortalezas distintas (ambos en máximo). Fable 5.2 gana en control de alucinaciones 67 vs 43, HLE-Diamond 80.2% vs 73.9%, CritPt v2 76.5% vs 72.0%, AA-Briefcase 1776 vs 1752. Astra gana en Terminal-Bench 4.1 66.2% vs 61.6%, Terminal-Bench-Science 82.9% vs 73.3%, GDP.pdf 31.6% vs 24.2%. Por eso Astra es n.º 1 en programación y Fable 5.2 en análisis de empresas e investigación.",
+"ja": "AstraとFable 5.2は強みが分かれます（どちらも最大）。Fable 5.2が上回る点：ハルシネーション抑制 67対43、HLE-Diamond 80.2%対73.9%、CritPt v2 76.5%対72.0%、AA-Briefcase 1776対1752。Astraが上回る点：Terminal-Bench 4.1 66.2%対61.6%、Terminal-Bench-Science 82.9%対73.3%、GDP.pdf 31.6%対24.2%。そのためコーディング業務はAstra、企業分析・リサーチはFable 5.2が1位です。"
+},
+"가장 큰 격차는 여전히 환각 억제(AA-Omniscience v1.1): Fable 5.2 63–67 vs Gemini 4 Neon 48–55, Opus 5.5 39–48, GPT-6.3 Astra 38–45. 숫자를 다루는 기업분석·리서치에서 Fable 5.2가 앞서는 주된 이유입니다.": {
+"en": "The biggest gap is still hallucination control (AA-Omniscience v1.1): Fable 5.2 63–67 vs Gemini 4 Neon 48–55, Opus 5.5 39–48, GPT-6.3 Astra 38–45. This is the main reason Fable 5.2 leads in number-heavy company analysis and research.",
+"es": "La mayor brecha sigue siendo el control de alucinaciones (AA-Omniscience v1.1): Fable 5.2 63–67 vs Gemini 4 Neon 48–55, Opus 5.5 39–48, GPT-6.3 Astra 38–45. Es la razón principal por la que Fable 5.2 lidera en análisis de empresas e investigación con muchas cifras.",
+"ja": "最大の差は今もハルシネーション抑制（AA-Omniscience v1.1）：Fable 5.2 63–67 対 Gemini 4 Neon 48–55、Opus 5.5 39–48、GPT-6.3 Astra 38–45。数字を扱う企業分析・リサーチでFable 5.2が上回る主な理由です。"
+},
+"Fable 5.2의 약점: 긴 전문 문서(GDP.pdf)는 노력을 올릴수록 26.8% → 21.4%로 떨어지고(최대 24.2%), Terminal-Bench 4.1도 최대 61.6%로 Kimi K3.1 Pro 68.2%·GPT-6.3 Astra 엑스트라 66.7%·Gemini 4 Carbon 높음 66.2%·Sonnet 5.5 최대 65.2%보다 낮습니다.": {
+"en": "Fable 5.2's weak spots: on long professional documents (GDP.pdf) it falls as effort rises, 26.8% → 21.4% (24.2% at Max), and on Terminal-Bench 4.1 its Max of 61.6% is below Kimi K3.1 Pro 68.2%, GPT-6.3 Astra Extra 66.7%, Gemini 4 Carbon High 66.2% and Sonnet 5.5 Max 65.2%.",
+"es": "Puntos débiles de Fable 5.2: en documentos profesionales largos (GDP.pdf) baja al subir el esfuerzo, 26.8% → 21.4% (24.2% en máximo), y en Terminal-Bench 4.1 su máximo de 61.6% queda por debajo de Kimi K3.1 Pro 68.2%, GPT-6.3 Astra extra alto 66.7%, Gemini 4 Carbon alto 66.2% y Sonnet 5.5 máximo 65.2%.",
+"ja": "Fable 5.2の弱点：長い専門文書（GDP.pdf）は思考量を上げるほど26.8% → 21.4%と下がり（最大は24.2%）、Terminal-Bench 4.1も最大61.6%で、Kimi K3.1 Pro 68.2%・GPT-6.3 Astra エクストラ 66.7%・Gemini 4 Carbon 高 66.2%・Sonnet 5.5 最大 65.2%より低い。"
+},
+"Google Gemini 4 Neon(11/18, $3/$15): 엑스트라 지수 62·과제당 $6.44로 Carbon 높음(60, $7.76)보다 높고 쌉니다. AutomationBench 79.3%는 측정 모델 중 최고. Gemini 4 Hydrogen(11/12, $1.50/$7.50)은 엑스트라 54·$3.16.": {
+"en": "Google Gemini 4 Neon (Nov 18, $3/$15): Extra has an index of 62 at $6.44 per task, higher and cheaper than Carbon High (60, $7.76). Its AutomationBench of 79.3% is the best of any measured model. Gemini 4 Hydrogen (Nov 12, $1.50/$7.50) reaches 54 at Extra for $3.16.",
+"es": "Google Gemini 4 Neon (18 nov, $3/$15): en extra alto tiene índice 62 a $6.44 por tarea, más alto y más barato que Carbon alto (60, $7.76). Su 79.3% en AutomationBench es el mejor de los modelos medidos. Gemini 4 Hydrogen (12 nov, $1.50/$7.50) llega a 54 en extra alto por $3.16.",
+"ja": "Google Gemini 4 Neon（11/18、$3/$15）：エクストラで指数62・タスク当たり$6.44と、Carbon 高（60、$7.76）より高くて安い。AutomationBench 79.3%は測定モデル中最高。Gemini 4 Hydrogen（11/12、$1.50/$7.50）はエクストラで54・$3.16。"
+},
+"OpenAI 가성비: GPT-6.2 Sol 최대(11/17, 지수 57, $1.01)가 Opus 5.5 중간(48, $2.45)보다 5개 업무 중 5개에서 높고 비용은 41%입니다. GPT-6.1 Terra 최대는 51·$0.96.": {
+"en": "OpenAI value: GPT-6.2 Sol Max (Nov 17, index 57, $1.01) beats Opus 5.5 Medium (48, $2.45) in 5 of 5 work areas at 41% of the cost. GPT-6.1 Terra Max is 51 at $0.96.",
+"es": "Valor de OpenAI: GPT-6.2 Sol máximo (17 nov, índice 57, $1.01) supera a Opus 5.5 medio (48, $2.45) en 5 de 5 áreas con el 41% del costo. GPT-6.1 Terra máximo es 51 a $0.96.",
+"ja": "OpenAIのコスパ：GPT-6.2 Sol 最大（11/17、指数57、$1.01）がOpus 5.5 中（48、$2.45）より5業務中5つで高く、コストは41%です。GPT-6.1 Terra 最大は51・$0.96。"
+},
+"경량급: Meta Muse Ember 1.1(12/8, $0.07/$0.35)이 지수 41·과제당 $0.08로 Claude Haiku 5.5 최대(37, $1.87)보다 지수가 높고 비용은 4%입니다. 업무 점수는 4개 우위·1개 동급·0개 열위.": {
+"en": "Lightweight class: Meta Muse Ember 1.1 (Dec 8, $0.07/$0.35) has an index of 41 at $0.08 per task, above Claude Haiku 5.5 Max (37, $1.87) at 4% of the cost. On work scores it is ahead in 4, on par in 1 and behind in 0.",
+"es": "Clase ligera: Meta Muse Ember 1.1 (8 dic, $0.07/$0.35) tiene índice 41 a $0.08 por tarea, por encima de Claude Haiku 5.5 máximo (37, $1.87) con el 4% del costo. En puntuación por área gana en 4, empata en 1 y pierde en 0.",
+"ja": "軽量級：Meta Muse Ember 1.1（12/8、$0.07/$0.35）は指数41・タスク当たり$0.08で、Claude Haiku 5.5 最大（37、$1.87）より指数が高く、コストは4%。業務スコアは4つで優位・1つで同等・0で劣位。"
+},
+"오픈 웨이트 1위는 여전히 Kimi K3.1 Pro(지수 47, $3.68). Terminal-Bench 4.1 68.2%는 전체 측정 모델 중 최고지만 과제당 39분이 걸려 가장 느린 축입니다. DeepSeek V4.1 Flash는 1214 버전(12/14)으로 바뀌며 지수 33 → 41로 올랐습니다(같은 이름의 새 버전).": {
+"en": "The No. 1 open-weights model is still Kimi K3.1 Pro (index 47, $3.68). Its Terminal-Bench 4.1 of 68.2% is the highest of any measured model, but at 39 minutes per task it is among the slowest. DeepSeek V4.1 Flash moved to the 1214 version (Dec 14) and its index rose from 33 to 41 (a new version under the same name).",
+"es": "El n.º 1 de pesos abiertos sigue siendo Kimi K3.1 Pro (índice 47, $3.68). Su 68.2% en Terminal-Bench 4.1 es el más alto de todos los modelos medidos, pero con 39 minutos por tarea está entre los más lentos. DeepSeek V4.1 Flash pasó a la versión 1214 (14 dic) y su índice subió de 33 a 41 (una versión nueva con el mismo nombre).",
+"ja": "オープンウェイト1位は引き続きKimi K3.1 Pro（指数47、$3.68）。Terminal-Bench 4.1 68.2%は全測定モデル中最高ですが、タスク当たり39分かかり最も遅い部類です。DeepSeek V4.1 Flashは1214版（12/14）に替わり、指数が33 → 41に上がりました（同じ名前の新バージョン）。"
+},
+"Sonnet 5.5는 곡선이 가장 가파릅니다: 지수 26 → 31 → 41 → 50 → 55. 최대는 과제당 $10.02로 Opus 5.5 최대($10.04)와 비슷한데 점수는 낮습니다.": {
+"en": "Sonnet 5.5 has the steepest curve: index 26 → 31 → 41 → 50 → 55. Max costs $10.02 per task, about the same as Opus 5.5 Max ($10.04), with a lower score.",
+"es": "Sonnet 5.5 tiene la curva más empinada: índice 26 → 31 → 41 → 50 → 55. Máximo cuesta $10.02 por tarea, parecido a Opus 5.5 máximo ($10.04), con menor puntuación.",
+"ja": "Sonnet 5.5は曲線が最も急です：指数 26 → 31 → 41 → 50 → 55。最大はタスク当たり$10.02でOpus 5.5 最大（$10.04）とほぼ同じなのに、スコアは低い。"
+},
+"11/11판의 전 벤더 가성비 1위(시스템 고도화: Gemini 4 Carbon 높음, 프로그램 개발: GPT-6 Astra 엑스트라)는 이제 GPT-6.3 Astra 중간($1.01)입니다. 게임·프로그램 개발의 전 벤더 1위도 Fable 5.2 최대에서 GPT-6.3 Astra 최대로 바뀌었습니다.": {
+"en": "The Nov 11 edition's all-vendor value picks (system upgrades: Gemini 4 Carbon High; program development: GPT-6 Astra Extra) are now GPT-6.3 Astra Medium ($1.01). The all-vendor No. 1 for game and program development also moved from Fable 5.2 Max to GPT-6.3 Astra Max.",
+"es": "Las opciones de valor de todos los proveedores de la edición del 11 nov (mejora de sistemas: Gemini 4 Carbon alto; desarrollo de programas: GPT-6 Astra extra alto) ahora son GPT-6.3 Astra medio ($1.01). El n.º 1 de todos los proveedores en desarrollo de juegos y programas también pasó de Fable 5.2 máximo a GPT-6.3 Astra máximo.",
+"ja": "11/11版の全ベンダーのコスパ1位（システム高度化：Gemini 4 Carbon 高、プログラム開発：GPT-6 Astra エクストラ）は、今はGPT-6.3 Astra 中（$1.01）です。ゲーム・プログラム開発の全ベンダー1位もFable 5.2 最大からGPT-6.3 Astra 最大に替わりました。"
+},
+"v5.0.2 재채점으로 같은 모델의 Terminal-Bench 값이 바뀌었습니다(Fable 5.2 최대 59.6 → 61.6%, Sonnet 5.5 최대 63.6 → 65.2%, Kimi K3.1 Pro 67.2 → 68.2%). 모델이 바뀐 게 아니라 채점기가 바뀐 것입니다. Claude Haiku 5.5는 과제당 비용이 다시 측정돼 최대 $0.41 → $1.87로 올랐습니다(토큰 단가는 그대로).": {
+"en": "The v5.0.2 rescoring changed Terminal-Bench values for the same models (Fable 5.2 Max 59.6 → 61.6%, Sonnet 5.5 Max 63.6 → 65.2%, Kimi K3.1 Pro 67.2 → 68.2%). The models did not change; the graders did. Claude Haiku 5.5's cost per task was remeasured and rose at Max from $0.41 to $1.87 (token price unchanged).",
+"es": "La recalificación de v5.0.2 cambió los valores de Terminal-Bench de los mismos modelos (Fable 5.2 máximo 59.6 → 61.6%, Sonnet 5.5 máximo 63.6 → 65.2%, Kimi K3.1 Pro 67.2 → 68.2%). No cambiaron los modelos, sino los evaluadores. El costo por tarea de Claude Haiku 5.5 se volvió a medir y en máximo subió de $0.41 a $1.87 (precio por token sin cambios).",
+"ja": "v5.0.2の再採点で、同じモデルのTerminal-Benchの値が変わりました（Fable 5.2 最大 59.6 → 61.6%、Sonnet 5.5 最大 63.6 → 65.2%、Kimi K3.1 Pro 67.2 → 68.2%）。モデルが変わったのではなく採点器が変わったものです。Claude Haiku 5.5はタスク当たりコストが測り直され、最大で$0.41 → $1.87に上がりました（トークン単価はそのまま）。"
+},
+"기업분석·리서치 가중치의 25–30%가 AA-Omniscience이고, 여기서 Fable 5.2(63–67)와 GPT-6.3 Astra(38–45)의 차이가 가장 큽니다. 코딩 3개 업무는 이미 Astra가 앞섭니다. ‘모르면 모른다고 하는 성향’이 실제 업무에서 얼마나 중요한지가 결론을 좌우합니다.": {
+"en": "25–30% of the company-analysis and research weights is AA-Omniscience, and that is where the gap between Fable 5.2 (63–67) and GPT-6.3 Astra (38–45) is largest. Astra already leads the three coding areas. How much ‘saying I don't know when it doesn't know’ matters in real work decides the conclusion.",
+"es": "Entre el 25 y el 30% del peso de análisis de empresas e investigación es AA-Omniscience, y ahí la brecha entre Fable 5.2 (63–67) y GPT-6.3 Astra (38–45) es la mayor. Astra ya lidera las tres áreas de programación. Cuánto importe en el trabajo real ‘decir no sé cuando no sabe’ decide la conclusión.",
+"ja": "企業分析・リサーチの重みの25–30%がAA-Omniscienceで、ここでFable 5.2（63–67）とGPT-6.3 Astra（38–45）の差が最も大きい。コーディング3業務はすでにAstraが上回っています。「知らないときに知らないと言う傾向」が実務でどれほど重要かが結論を左右します。"
+},
+"과제당 비용은 AA가 API로 잰 값입니다. 앱에서 쓰면 구독 주간 한도로 소모되고, 그 소모 속도는 API 비용과 비례한다는 보장이 없습니다.": {
+"en": "Cost per task is what AA measured through the API. In the app, use counts against the weekly subscription limit, and there is no guarantee that it drains in proportion to API cost.",
+"es": "El costo por tarea es lo que AA midió por la API. En la app, el uso cuenta contra el límite semanal de la suscripción, y no hay garantía de que se consuma en proporción al costo de la API.",
+"ja": "タスク当たりコストはAAがAPIで測った値です。アプリで使うとサブスクリプションの週間上限から消費され、その消費ペースがAPIコストに比例する保証はありません。"
+},
+"새 모델은 측정 초기입니다": {
+"en": "New models are early measurements",
+"es": "Los modelos nuevos son mediciones tempranas",
+"ja": "新モデルは測定初期です"
+},
+"GPT-6.3 Astra(12/11)·DeepSeek V4.1 Flash 1214(12/14)는 출시 직후 측정값입니다. Astra의 ‘Persistent’ 모드(지수 63, 과제당 $18.53)는 노력 단계가 아니라서 뺐습니다. Haiku 5.5 비용이 크게 오른 이유는 AA 페이지에서 확인하지 못했습니다.": {
+"en": "GPT-6.3 Astra (Dec 11) and DeepSeek V4.1 Flash 1214 (Dec 14) were measured right after release. Astra's ‘Persistent’ mode (index 63, $18.53 per task) is not an effort level, so it was left out. The AA pages did not show why Haiku 5.5's cost rose so much.",
+"es": "GPT-6.3 Astra (11 dic) y DeepSeek V4.1 Flash 1214 (14 dic) se midieron justo tras su lanzamiento. El modo ‘Persistent’ de Astra (índice 63, $18.53 por tarea) no es un nivel de esfuerzo, así que se dejó fuera. Las páginas de AA no explican por qué subió tanto el costo de Haiku 5.5.",
+"ja": "GPT-6.3 Astra（12/11）・DeepSeek V4.1 Flash 1214（12/14）は出た直後の測定値です。Astraの「Persistent」モード（指数63、タスク当たり$18.53）は思考量の段階ではないため外しました。Haiku 5.5のコストが大きく上がった理由はAAのページでは確認できませんでした。"
+},
+"GPT 1위 vs Claude 1위": {
+"en": "GPT No. 1 vs Claude No. 1",
+"es": "N.º 1 de GPT vs n.º 1 de Claude",
+"ja": "GPT 1位 vs Claude 1位"
+},
+"2개 우위·1개 동급·2개 열위, 비용 0.23배 → 업무별로 갈림": {
+"en": "Ahead in 2, on par in 1, behind in 2, cost ×0.23 → depends on the work area",
+"es": "Gana en 2, empata en 1, pierde en 2, costo ×0.23 → depende del área",
+"ja": "2つで優位・1つで同等・2つで劣位、コスト0.23倍 → 業務によって分かれる"
+},
+"기본값 대 기본값: Astra vs Fable 5.2": {
+"en": "Default vs default: Astra vs Fable 5.2",
+"es": "Por defecto vs por defecto: Astra vs Fable 5.2",
+"ja": "既定値対既定値：Astra vs Fable 5.2"
+},
+"3개 우위·0개 동급·2개 열위, 비용 0.27배 → 업무별로 갈림": {
+"en": "Ahead in 3, on par in 0, behind in 2, cost ×0.27 → depends on the work area",
+"es": "Gana en 3, empata en 0, pierde en 2, costo ×0.27 → depende del área",
+"ja": "3つで優位・0で同等・2つで劣位、コスト0.27倍 → 業務によって分かれる"
+},
+"구글 신작 vs Fable 5.2 높음": {
+"en": "Google's newest vs Fable 5.2 High",
+"es": "Lo más nuevo de Google vs Fable 5.2 alto",
+"ja": "Googleの新作 vs Fable 5.2 高"
+},
+"오른쪽이 같거나 높음(1개 우위·4개 동급), 비용 비 0.71 → 왼쪽이 싸면 절약용": {
+"en": "Right is equal or higher (ahead in 1, on par in 4), cost ratio 0.71 → left is the saver if cheaper",
+"es": "La derecha iguala o supera (gana en 1, empata en 4), relación de costo 0.71 → la izquierda sirve para ahorrar si es más barata",
+"ja": "右が同等以上（1つで優位・4つで同等）、コスト比0.71 → 左が安ければ節約用"
+},
+"왼쪽이 같거나 높음(5개 우위·0개 동급), 비용 0.41배 → 대체 가능": {
+"en": "Left is equal or higher (ahead in 5, on par in 0), cost ×0.41 → can replace",
+"es": "La izquierda iguala o supera (gana en 5, empata en 0), costo ×0.41 → puede sustituir",
+"ja": "左が同等以上（5つで優位・0で同等）、コスト0.41倍 → 置き換え可能"
+},
+"3개 우위·0개 동급·2개 열위, 비용 0.33배 → 업무별로 갈림": {
+"en": "Ahead in 3, on par in 0, behind in 2, cost ×0.33 → depends on the work area",
+"es": "Gana en 3, empata en 0, pierde en 2, costo ×0.33 → depende del área",
+"ja": "3つで優位・0で同等・2つで劣位、コスト0.33倍 → 業務によって分かれる"
+},
+"왼쪽이 같거나 높음(4개 우위·1개 동급), 비용 0.04배 → 대체 가능": {
+"en": "Left is equal or higher (ahead in 4, on par in 1), cost ×0.04 → can replace",
+"es": "La izquierda iguala o supera (gana en 4, empata en 1), costo ×0.04 → puede sustituir",
+"ja": "左が同等以上（4つで優位・1つで同等）、コスト0.04倍 → 置き換え可能"
+},
+"엑스트라에서 지수 +6(비용 ×1.7). Terminal-Bench 4.1은 엑스트라 59.6%에서 멈춥니다.": {
+"en": "At Extra the index rises +6 (cost ×1.7). Terminal-Bench 4.1 stops at 59.6% at Extra.",
+"es": "En extra alto el índice sube +6 (costo ×1.7). Terminal-Bench 4.1 se detiene en 59.6% en extra alto.",
+"ja": "エクストラで指数 +6（コスト ×1.7）。Terminal-Bench 4.1はエクストラの59.6%で止まります。"
+},
+"최대에서도 Terminal-Bench 4.1 33.3%라 코딩 에이전트 주력으로는 부족합니다.": {
+"en": "Even at Max, Terminal-Bench 4.1 is 33.3%, not enough to be a main coding agent.",
+"es": "Incluso en máximo, Terminal-Bench 4.1 es 33.3%, insuficiente como agente principal de programación.",
+"ja": "最大でもTerminal-Bench 4.1は33.3%で、コーディングエージェントの主力には足りません。"
+},
+"낮음→중간 구간에서 지수가 14점 올라 가장 크게 뛰고, 최대는 엑스트라보다 비용 ×2.2에 지수 +2뿐입니다.": {
+"en": "The biggest jump is Low → Medium, where the index rises 14 points; Max costs ×2.2 Extra for only +2 on the index.",
+"es": "El mayor salto es de bajo → medio, donde el índice sube 14 puntos; máximo cuesta ×2.2 frente a extra alto por solo +2 de índice.",
+"ja": "低→中で指数が14点上がり最も大きく伸び、最大はエクストラよりコスト ×2.2で指数は +2だけです。"
+},
+"최대(과제당 $1.01)까지 올려도 Claude Opus 5.5 중간($2.45)보다 쌉니다.": {
+"en": "Even at Max ($1.01 per task) it is cheaper than Claude Opus 5.5 Medium ($2.45).",
+"es": "Incluso en máximo ($1.01 por tarea) es más barato que Claude Opus 5.5 medio ($2.45).",
+"ja": "最大（タスク当たり$1.01）まで上げてもClaude Opus 5.5 中（$2.45）より安い。"
+},
+"높음→엑스트라는 지수 +2에 비용 ×1.7입니다. 높음이 가성비 지점.": {
+"en": "High → Extra adds +2 on the index at ×1.7 the cost. High is the value point.",
+"es": "De alto → extra alto suma +2 de índice con costo ×1.7. Alto es el punto de valor.",
+"ja": "高→エクストラは指数 +2でコスト ×1.7。高がコスパの地点です。"
+},
+"중간→높음 구간에서 지수가 10점 올라 가장 크게 뜁니다.": {
+"en": "The biggest jump is Medium → High, where the index rises 10 points.",
+"es": "El mayor salto es de medio → alto, donde el índice sube 10 puntos.",
+"ja": "中→高で指数が10点上がり、最も大きく伸びます。"
+},
+"낮음~엑스트라는 지수 40–42로 거의 같고 최대에서만 47입니다.": {
+"en": "Low through Extra are nearly the same at index 40–42; only Max reaches 47.",
+"es": "De bajo a extra alto el índice es casi igual, 40–42; solo máximo llega a 47.",
+"ja": "低～エクストラは指数40–42でほぼ同じで、最大だけ47です。"
+},
+"DeepSeek V4.1 Flash 1214 (오픈 웨이트)": {
+"en": "DeepSeek V4.1 Flash 1214 (open weights)",
+"es": "DeepSeek V4.1 Flash 1214 (pesos abiertos)",
+"ja": "DeepSeek V4.1 Flash 1214（オープンウェイト）"
+},
+"$0.30/$1.20, AA 41(1017판 33)": {
+"en": "$0.30/$1.20, AA 41 (1017 version: 33)",
+"es": "$0.30/$1.20, AA 41 (versión 1017: 33)",
+"ja": "$0.30/$1.20、AA 41（1017版は33）"
+},
+"$8/$40, AA 최대 64 · $6.13, 전체 2위": {
+"en": "$8/$40, AA Max 64 · $6.13, No. 2 overall",
+"es": "$8/$40, AA máximo 64 · $6.13, n.º 2 en total",
+"ja": "$8/$40、AA 最大 64 · $6.13、全体2位"
+},
+"$0.07/$0.35, AA 41 · 과제당 $0.08": {
+"en": "$0.07/$0.35, AA 41 · $0.08 per task",
+"es": "$0.07/$0.35, AA 41 · $0.08 por tarea",
+"ja": "$0.07/$0.35、AA 41 · タスク当たり$0.08"
+},
+"$0.80/$3.10, AA 최대 47": {
+"en": "$0.80/$3.10, AA Max 47",
+"es": "$0.80/$3.10, AA máximo 47",
+"ja": "$0.80/$3.10、AA 最大 47"
+},
+"$1.40/$4.40, AA 최대 42": {
+"en": "$1.40/$4.40, AA Max 42",
+"es": "$1.40/$4.40, AA máximo 42",
+"ja": "$1.40/$4.40、AA 最大 42"
+},
+"Amazon Ergo (오픈 웨이트)": {
+"en": "Amazon Ergo (open weights)",
+"es": "Amazon Ergo (pesos abiertos)",
+"ja": "Amazon Ergo（オープンウェイト）"
+},
+"$3/$15, AA 엑스트라 62 · $6.44": {
+"en": "$3/$15, AA Extra 62 · $6.44",
+"es": "$3/$15, AA extra alto 62 · $6.44",
+"ja": "$3/$15、AA エクストラ 62 · $6.44"
+},
+"$2/$10, AA 최대 57 · $1.01": {
+"en": "$2/$10, AA Max 57 · $1.01",
+"es": "$2/$10, AA máximo 57 · $1.01",
+"ja": "$2/$10、AA 最大 57 · $1.01"
+},
+"$1.50/$7.50, AA 엑스트라 54 · $3.16": {
+"en": "$1.50/$7.50, AA Extra 54 · $3.16",
+"es": "$1.50/$7.50, AA extra alto 54 · $3.16",
+"ja": "$1.50/$7.50、AA エクストラ 54 · $3.16"
+},
+"모든 점수는 AA Intelligence Index v5.0.2가 그 모델·노력 조합을 직접 잰 값에서만 나옵니다. 다른 모델 곡선을 빌리거나 보간한 값은 없습니다(10/24판과 다른 점).": {
+"en": "Every score comes only from values AA Intelligence Index v5.0.2 measured directly for that model and effort combination. No values are borrowed from other models' curves or interpolated (unlike the Oct 24 edition).",
+"es": "Cada puntuación sale solo de valores que el AA Intelligence Index v5.0.2 midió directamente para esa combinación de modelo y esfuerzo. No hay valores tomados de curvas de otros modelos ni interpolados (a diferencia de la edición del 24 oct).",
+"ja": "すべてのスコアは、AA Intelligence Index v5.0.2がそのモデル・思考量の組み合わせを直接測った値だけから出ています。他モデルの曲線を借りたり補間した値はありません（10/24版と違う点）。"
+},
+"GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Fable 5.1·Opus 5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.0.2 값이 있어 그대로 실었습니다.": {
+"en": "GPT-6.3 Astra's Persistent mode is not an effort level, so it was left out. Claude Fable 5.1 and Opus 5 dropped off the AA leaderboard (replaced by successors), but their model pages still carry v5.0.2 values, so they are kept.",
+"es": "El modo Persistent de GPT-6.3 Astra no es un nivel de esfuerzo, así que se dejó fuera. Claude Fable 5.1 y Opus 5 salieron del ranking de AA (sustituidos por sus sucesores), pero sus páginas de modelo aún muestran valores v5.0.2, así que se mantienen.",
+"ja": "GPT-6.3 AstraのPersistentモードは思考量の段階ではないため外しました。Claude Fable 5.1・Opus 5はAAランキングから外れました（後継モデルに置き換え）が、モデルページにv5.0.2の値があるのでそのまま載せています。"
+},
+"<span><b>왜 10/24판과 숫자가 다른가.</b> Artificial Analysis가 10월 27일 지수를 v5로 바꿨습니다(현재 v5.0.2). 빠진 벤치: GDPval-AA·SciCode·AA-LCR·HLE. 새로 들어온 벤치: FrontierCode 2.0·Terminal-Bench-Science 0.1·HLE-Diamond. 바뀐 벤치: CritPt → CritPt v2(Hard), AA-Omniscience → v1.1, Terminal-Bench 4.0 → 4.1(v5.0.2, 12월; 기존 결과 재채점, FrontierCode 2.0도 재채점). 과제 구성이 달라 같은 모델도 지수와 과제당 비용이 바뀌었습니다. 이 대시보드는 v5 벤치만으로 업무 매핑을 새로 짰습니다. 또 v5에선 CursorBench·FrontierCode 1.1 같은 공급사 자체 측정값을 쓰지 않습니다. FrontierCode 2.0을 AA가 직접 재기 때문입니다.</span>": {
+"en": "<span><b>Why the numbers differ from the Oct 24 edition.</b> On Oct 27 Artificial Analysis moved its index to v5 (now v5.0.2). Dropped: GDPval-AA, SciCode, AA-LCR, HLE. Added: FrontierCode 2.0, Terminal-Bench-Science 0.1, HLE-Diamond. Changed: CritPt → CritPt v2 (Hard), AA-Omniscience → v1.1, Terminal-Bench 4.0 → 4.1 (v5.0.2, December; earlier results rescored, FrontierCode 2.0 also regraded). Because the task set differs, the same model's index and cost per task changed. This dashboard rebuilt its work mapping from v5 benchmarks only. Also, v5 no longer uses vendor-reported numbers such as CursorBench or FrontierCode 1.1, because AA measures FrontierCode 2.0 itself.</span>",
+"es": "<span><b>Por qué las cifras difieren de la edición del 24 oct.</b> El 27 oct Artificial Analysis pasó su índice a v5 (ahora v5.0.2). Salieron: GDPval-AA, SciCode, AA-LCR, HLE. Entraron: FrontierCode 2.0, Terminal-Bench-Science 0.1, HLE-Diamond. Cambiaron: CritPt → CritPt v2 (Hard), AA-Omniscience → v1.1, Terminal-Bench 4.0 → 4.1 (v5.0.2, diciembre; resultados anteriores recalificados, FrontierCode 2.0 también). Como el conjunto de tareas es distinto, el índice y el costo por tarea del mismo modelo cambiaron. Este panel rehízo la asignación a áreas solo con pruebas de v5. Además, v5 ya no usa cifras reportadas por los proveedores como CursorBench o FrontierCode 1.1, porque AA mide FrontierCode 2.0 por su cuenta.</span>",
+"ja": "<span><b>なぜ10/24版と数字が違うのか。</b> Artificial Analysisが10月27日に指数をv5に替えました（現在v5.0.2）。外れたベンチ：GDPval-AA・SciCode・AA-LCR・HLE。新たに入ったベンチ：FrontierCode 2.0・Terminal-Bench-Science 0.1・HLE-Diamond。変わったベンチ：CritPt → CritPt v2（Hard）、AA-Omniscience → v1.1、Terminal-Bench 4.0 → 4.1（v5.0.2、12月。既存結果を再採点、FrontierCode 2.0も再採点）。課題構成が違うため、同じモデルでも指数とタスク当たりコストが変わりました。このダッシュボードはv5のベンチだけで業務の対応付けを作り直しました。またv5では、CursorBench・FrontierCode 1.1のような提供元の自社測定値を使いません。FrontierCode 2.0をAAが直接測るためです。</span>"
+},
+"방법론 — v5.0.2 벤치·가중치": {
+"en": "Methodology — v5.0.2 benchmarks and weights",
+"es": "Metodología — pruebas y pesos de v5.0.2",
+"ja": "方法論 — v5.0.2のベンチと重み"
+},
+"GPT-6.3 Astra 모델 페이지 (노력별)": {
+"en": "GPT-6.3 Astra model page (by effort)",
+"es": "Página del modelo GPT-6.3 Astra (por esfuerzo)",
+"ja": "GPT-6.3 Astra モデルページ（思考量別）"
+},
+"GPT-6.2 Sol 모델 페이지 (노력별)": {
+"en": "GPT-6.2 Sol model page (by effort)",
+"es": "Página del modelo GPT-6.2 Sol (por esfuerzo)",
+"ja": "GPT-6.2 Sol モデルページ（思考量別）"
+},
+"Gemini 4 Neon · Hydrogen 모델 페이지": {
+"en": "Gemini 4 Neon · Hydrogen model pages",
+"es": "Páginas de modelo de Gemini 4 Neon · Hydrogen",
+"ja": "Gemini 4 Neon · Hydrogen モデルページ"
+},
+"Muse Ember 1.1 모델 페이지": {
+"en": "Muse Ember 1.1 model page",
+"es": "Página del modelo Muse Ember 1.1",
+"ja": "Muse Ember 1.1 モデルページ"
+},
+"실무 5대 업무 기준 · 현존 주요 모델 30종 × 노력 단계 = 조합 85개 · 한 잣대(AA 지수 v5.0.2)": {
+"en": "Based on five real work areas · 30 current major models × effort levels = 85 combinations · one yardstick (AA index v5.0.2)",
+"es": "Según cinco áreas de trabajo reales · 30 modelos principales actuales × niveles de esfuerzo = 85 combinaciones · una sola vara (índice AA v5.0.2)",
+"ja": "実務5業務基準 · 現行の主要モデル30種 × 思考量 = 85通り · 一つの物差し（AA指数 v5.0.2）"
+},
+"왼쪽 = Haiku 5.5 최대, 오른쪽 = Muse Ember 1.1 최대. 오른쪽이 높으면 초록.": {
+"en": "Left = Haiku 5.5 Max, right = Muse Ember 1.1 Max. Green when the right side is higher.",
+"es": "Izquierda = Haiku 5.5 máximo, derecha = Muse Ember 1.1 máximo. Verde cuando la derecha es mayor.",
+"ja": "左 = Haiku 5.5 最大、右 = Muse Ember 1.1 最大。右が高ければ緑。"
+},
+"기준일 2026-12-16 (월간 갱신)": {
+"en": "As of 2026-12-16 (monthly refresh)",
+"es": "Al 2026-12-16 (actualización mensual)",
+"ja": "基準日 2026-12-16（月次更新）"
+},
+"출처 (확인일 2026-12-16)": {
+"en": "Sources (checked 2026-12-16)",
+"es": "Fuentes (consultadas el 2026-12-16)",
+"ja": "出典（確認日 2026-12-16）"
+},
+"모든 수치는 공급사·평가기관 발표값이며 재현하지 않았습니다. 시간·속도는 AA 실시간 값(2026-12-16)입니다.": {
+"en": "All figures are as published by vendors and evaluators and were not reproduced. Time and speed are live AA values (2026-12-16).",
+"es": "Todas las cifras son las publicadas por proveedores y evaluadores y no se reprodujeron. Tiempo y velocidad son valores en vivo de AA (2026-12-16).",
+"ja": "数値はすべて提供元・評価機関の発表値で、再現はしていません。時間・速度はAAのリアルタイム値（2026-12-16）です。"
 }
 }

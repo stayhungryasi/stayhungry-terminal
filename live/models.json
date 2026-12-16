@@ -1,10 +1,10 @@
 {
- "asof": "2026-11-11",
- "ruler": "Artificial Analysis Intelligence Index v5.0.1",
+ "asof": "2026-12-16",
+ "ruler": "Artificial Analysis Intelligence Index v5.0.2",
  "update": "monthly",
  "page": "https://stayhungryasi.com/p/ai-models/",
- "n_models": 27,
- "n_combos": 62,
+ "n_models": 30,
+ "n_combos": 85,
  "leader": {
   "id": "fable52",
   "model": "Claude Fable 5.2",
@@ -12,7 +12,7 @@
   "level": "max",
   "index": 65,
   "cost_usd": 26.54,
-  "minutes": 44.4
+  "minutes": 42.4
  },
  "switch": {
   "from": {
@@ -22,7 +22,7 @@
    "level": "xhigh",
    "index": 50,
    "cost_usd": 10.85,
-   "minutes": 19.4
+   "minutes": 18.2
   },
   "to": {
    "id": "fable52",
@@ -31,37 +31,37 @@
    "level": "low",
    "index": 54,
    "cost_usd": 3.1,
-   "minutes": 6.5
+   "minutes": 5.5
   },
   "cost_pct": 29,
   "higher_on_all_tasks": true
  },
  "outside_anthropic": {
-  "id": "carbon",
-  "model": "Gemini 4 Carbon",
-  "vendor": "Google",
-  "level": "high",
-  "index": 60,
-  "cost_usd": 7.76,
-  "minutes": 24.9
- },
- "cheapest_index_55": {
-  "id": "sol61",
-  "model": "GPT-6.1 Sol",
+  "id": "astra63",
+  "model": "GPT-6.3 Astra",
   "vendor": "OpenAI",
   "level": "max",
+  "index": 64,
+  "cost_usd": 6.13,
+  "minutes": 12.1
+ },
+ "cheapest_index_55": {
+  "id": "sol62",
+  "model": "GPT-6.2 Sol",
+  "vendor": "OpenAI",
+  "level": "high",
   "index": 55,
-  "cost_usd": 1.27,
-  "minutes": 20.1
+  "cost_usd": 0.56,
+  "minutes": 5.1
  },
  "open_weights": {
   "id": "kimi",
   "model": "Kimi K3.1 Pro",
   "vendor": "Moonshot",
   "level": "max",
-  "index": 46,
+  "index": 47,
   "cost_usd": 3.68,
-  "minutes": 37.1
+  "minutes": 39.0
  },
  "top": [
   {
@@ -71,7 +71,25 @@
    "level": "max",
    "index": 65,
    "cost_usd": 26.54,
-   "minutes": 44.4
+   "minutes": 42.4
+  },
+  {
+   "id": "astra63",
+   "model": "GPT-6.3 Astra",
+   "vendor": "OpenAI",
+   "level": "max",
+   "index": 64,
+   "cost_usd": 6.13,
+   "minutes": 12.1
+  },
+  {
+   "id": "neon",
+   "model": "Gemini 4 Neon",
+   "vendor": "Google",
+   "level": "xhigh",
+   "index": 62,
+   "cost_usd": 6.44,
+   "minutes": 21.0
   },
   {
    "id": "carbon",
@@ -80,7 +98,7 @@
    "level": "high",
    "index": 60,
    "cost_usd": 7.76,
-   "minutes": 24.9
+   "minutes": 26.7
   },
   {
    "id": "opus55",
@@ -89,16 +107,16 @@
    "level": "max",
    "index": 59,
    "cost_usd": 10.04,
-   "minutes": 25.1
+   "minutes": 25.8
   },
   {
-   "id": "astra",
-   "model": "GPT-6 Astra",
+   "id": "sol62",
+   "model": "GPT-6.2 Sol",
    "vendor": "OpenAI",
    "level": "max",
    "index": 57,
-   "cost_usd": 6.24,
-   "minutes": 23.0
+   "cost_usd": 1.01,
+   "minutes": 10.0
   },
   {
    "id": "sonnet55",
@@ -107,16 +125,25 @@
    "level": "max",
    "index": 55,
    "cost_usd": 10.02,
-   "minutes": 31.4
+   "minutes": 31.9
   },
   {
-   "id": "sol61",
-   "model": "GPT-6.1 Sol",
-   "vendor": "OpenAI",
-   "level": "max",
-   "index": 55,
-   "cost_usd": 1.27,
-   "minutes": 20.1
+   "id": "hydrogen",
+   "model": "Gemini 4 Hydrogen",
+   "vendor": "Google",
+   "level": "xhigh",
+   "index": 54,
+   "cost_usd": 3.16,
+   "minutes": 12.9
+  },
+  {
+   "id": "argon",
+   "model": "Gemini 4 Argon",
+   "vendor": "Google",
+   "level": "high",
+   "index": 51,
+   "cost_usd": 7.06,
+   "minutes": 28.4
   },
   {
    "id": "terra61",
@@ -125,34 +152,7 @@
    "level": "max",
    "index": 51,
    "cost_usd": 0.96,
-   "minutes": 13.5
-  },
-  {
-   "id": "fable51",
-   "model": "Claude Fable 5.1",
-   "vendor": "Anthropic",
-   "level": "xhigh",
-   "index": 50,
-   "cost_usd": 10.85,
-   "minutes": 19.4
-  },
-  {
-   "id": "argon",
-   "model": "Gemini 4 Argon",
-   "vendor": "Google",
-   "level": "high",
-   "index": 50,
-   "cost_usd": 9.95,
-   "minutes": 28.6
-  },
-  {
-   "id": "musefull",
-   "model": "Muse Wonder Full",
-   "vendor": "Meta",
-   "level": "max",
-   "index": 50,
-   "cost_usd": null,
-   "minutes": null
+   "minutes": 15.2
   }
  ],
  "tasks": [
@@ -172,17 +172,17 @@
     "level": "max",
     "index": 65,
     "cost_usd": 26.54,
-    "minutes": 44.4,
-    "score": 9.55
+    "minutes": 42.4,
+    "score": 9.57
    },
    "value_all": {
-    "id": "carbon",
-    "model": "Gemini 4 Carbon",
-    "vendor": "Google",
-    "level": "high",
-    "index": 60,
-    "cost_usd": 7.76,
-    "minutes": 24.9
+    "id": "astra63",
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "level": "medium",
+    "index": 57,
+    "cost_usd": 1.01,
+    "minutes": 2.2
    },
    "value_claude": {
     "id": "fable52",
@@ -191,7 +191,7 @@
     "level": "high",
     "index": 62,
     "cost_usd": 9.08,
-    "minutes": 17.9
+    "minutes": 15.5
    }
   },
   {
@@ -211,17 +211,17 @@
     "level": "max",
     "index": 65,
     "cost_usd": 26.54,
-    "minutes": 44.4,
-    "score": 9.4
+    "minutes": 42.4,
+    "score": 9.35
    },
    "value_all": {
-    "id": "fable52",
-    "model": "Claude Fable 5.2",
-    "vendor": "Anthropic",
-    "level": "medium",
-    "index": 56,
-    "cost_usd": 3.8,
-    "minutes": 8.3
+    "id": "astra63",
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "level": "xhigh",
+    "index": 62,
+    "cost_usd": 2.74,
+    "minutes": 5.5
    },
    "value_claude": {
     "id": "fable52",
@@ -230,7 +230,7 @@
     "level": "medium",
     "index": 56,
     "cost_usd": 3.8,
-    "minutes": 8.3
+    "minutes": 6.7
    }
   },
   {
@@ -250,8 +250,8 @@
     "level": "max",
     "index": 65,
     "cost_usd": 26.54,
-    "minutes": 44.4,
-    "score": 9.71
+    "minutes": 42.4,
+    "score": 9.69
    },
    "value_all": {
     "id": "fable52",
@@ -260,7 +260,7 @@
     "level": "high",
     "index": 62,
     "cost_usd": 9.08,
-    "minutes": 17.9
+    "minutes": 15.5
    },
    "value_claude": {
     "id": "fable52",
@@ -269,7 +269,7 @@
     "level": "high",
     "index": 62,
     "cost_usd": 9.08,
-    "minutes": 17.9
+    "minutes": 15.5
    }
   },
   {
@@ -281,32 +281,32 @@
     "tbsci": 0.2
    },
    "top": {
-    "id": "fable52",
-    "model": "Claude Fable 5.2",
-    "vendor": "Anthropic",
+    "id": "astra63",
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
     "level": "max",
-    "index": 65,
-    "cost_usd": 26.54,
-    "minutes": 44.4,
-    "score": 9.58
+    "index": 64,
+    "cost_usd": 6.13,
+    "minutes": 12.1,
+    "score": 9.83
    },
    "value_all": {
-    "id": "opus55",
-    "model": "Claude Opus 5.5",
-    "vendor": "Anthropic",
-    "level": "xhigh",
+    "id": "astra63",
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "level": "medium",
     "index": 57,
-    "cost_usd": 6.05,
-    "minutes": 16.4
+    "cost_usd": 1.01,
+    "minutes": 2.2
    },
    "value_claude": {
     "id": "opus55",
     "model": "Claude Opus 5.5",
     "vendor": "Anthropic",
     "level": "xhigh",
-    "index": 57,
+    "index": 58,
     "cost_usd": 6.05,
-    "minutes": 16.4
+    "minutes": 15.4
    }
   },
   {
@@ -318,46 +318,106 @@
     "auto": 0.2
    },
    "top": {
-    "id": "fable52",
-    "model": "Claude Fable 5.2",
-    "vendor": "Anthropic",
+    "id": "astra63",
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
     "level": "max",
-    "index": 65,
-    "cost_usd": 26.54,
-    "minutes": 44.4,
-    "score": 9.49
+    "index": 64,
+    "cost_usd": 6.13,
+    "minutes": 12.1,
+    "score": 9.75
    },
    "value_all": {
-    "id": "astra",
-    "model": "GPT-6 Astra",
+    "id": "astra63",
+    "model": "GPT-6.3 Astra",
     "vendor": "OpenAI",
-    "level": "xhigh",
-    "index": 55,
-    "cost_usd": 3.66,
-    "minutes": 11.4
+    "level": "medium",
+    "index": 57,
+    "cost_usd": 1.01,
+    "minutes": 2.2
    },
    "value_claude": {
     "id": "opus55",
     "model": "Claude Opus 5.5",
     "vendor": "Anthropic",
     "level": "xhigh",
-    "index": 57,
+    "index": 58,
     "cost_usd": 6.05,
-    "minutes": 16.4
+    "minutes": 15.4
    }
   }
  ],
  "new": [
   {
+   "id": "deepseek",
+   "model": "DeepSeek V4.1 Flash",
+   "vendor": "DeepSeek",
+   "release": "2026-12-14"
+  },
+  {
+   "id": "astra63",
+   "model": "GPT-6.3 Astra",
+   "vendor": "OpenAI",
+   "release": "2026-12-11"
+  },
+  {
+   "id": "ember11",
+   "model": "Muse Ember 1.1",
+   "vendor": "Meta",
+   "release": "2026-12-08"
+  },
+  {
+   "id": "minimax4",
+   "model": "MiniMax-M4",
+   "vendor": "MiniMax",
+   "release": "2026-12-03"
+  },
+  {
+   "id": "glm54",
+   "model": "GLM-5.4",
+   "vendor": "Z AI",
+   "release": "2026-12-02"
+  },
+  {
+   "id": "ergo",
+   "model": "Amazon Ergo",
+   "vendor": "Amazon",
+   "release": "2026-12-01"
+  },
+  {
+   "id": "step5",
+   "model": "Step 5",
+   "vendor": "StepFun",
+   "release": "2026-11-30"
+  },
+  {
+   "id": "neon",
+   "model": "Gemini 4 Neon",
+   "vendor": "Google",
+   "release": "2026-11-18"
+  },
+  {
+   "id": "sol62",
+   "model": "GPT-6.2 Sol",
+   "vendor": "OpenAI",
+   "release": "2026-11-17"
+  },
+  {
+   "id": "qwen4",
+   "model": "Qwen4 Max",
+   "vendor": "Alibaba",
+   "release": "2026-11-16"
+  },
+  {
+   "id": "hydrogen",
+   "model": "Gemini 4 Hydrogen",
+   "vendor": "Google",
+   "release": "2026-11-12"
+  },
+  {
    "id": "fable52",
    "model": "Claude Fable 5.2",
    "vendor": "Anthropic",
-   "release": "2026-11-09"
-  },
-  {
-   "id": "ember",
-   "model": "Muse Ember",
-   "vendor": "Meta",
    "release": "2026-11-09"
   },
   {
@@ -371,54 +431,6 @@
    "model": "Tencent Hy4",
    "vendor": "Tencent",
    "release": "2026-11-03"
-  },
-  {
-   "id": "mistral",
-   "model": "Mistral Large 4",
-   "vendor": "Mistral",
-   "release": "2026-10-29"
-  },
-  {
-   "id": "carbon",
-   "model": "Gemini 4 Carbon",
-   "vendor": "Google",
-   "release": "2026-10-28"
-  },
-  {
-   "id": "terra61",
-   "model": "GPT-6.1 Terra",
-   "vendor": "OpenAI",
-   "release": "2026-10-26"
-  },
-  {
-   "id": "kimi",
-   "model": "Kimi K3.1 Pro",
-   "vendor": "Moonshot",
-   "release": "2026-10-23"
-  },
-  {
-   "id": "musefull",
-   "model": "Muse Wonder Full",
-   "vendor": "Meta",
-   "release": "2026-10-12"
-  },
-  {
-   "id": "haiku55",
-   "model": "Claude Haiku 5.5",
-   "vendor": "Anthropic",
-   "release": "2026-10-07"
-  },
-  {
-   "id": "sol61",
-   "model": "GPT-6.1 Sol",
-   "vendor": "OpenAI",
-   "release": "2026-09-29"
-  },
-  {
-   "id": "sonnet55",
-   "model": "Claude Sonnet 5.5",
-   "vendor": "Anthropic",
-   "release": "2026-09-28"
   }
  ],
  "notes": {
