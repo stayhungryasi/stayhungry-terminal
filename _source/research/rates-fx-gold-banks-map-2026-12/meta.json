@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-16",
+ "asof": "2026-12-16",
+ "category": "macro",
+ "title": {
+  "ko": "연준 인상 한 번에 다섯 자산이 움직인 구조: 금리·환율·금·금융주 한 장 인과지도",
+  "en": "One Fed Hike, Five Moves: A One-Page Map of Korean Rates, the Won, Gold and Financials",
+  "es": "Una subida de la Fed, cinco movimientos: mapa de una página de tasas coreanas, won, oro y financieras",
+  "ja": "FRB利上げ1回で5つの資産が動いた構造:金利・為替・金・金融株の1枚因果マップ"
+ },
+ "dek": {
+  "ko": "금융주는 내리고, 국고채 금리도 내리고, 미국은 금리를 올리고, 금은 내리고, 환율은 오른다. 서로 어긋나 보이는 다섯 움직임을 하나의 출발점(연준 12/9 인상)과 두 갈래 돈의 이동으로 정리한 A4 한 장짜리 인과지도다.",
+  "en": "Korean financials fall, Korean government bond yields fall, the Fed hikes, gold falls and the dollar rises against the won. This one-page map traces five moves that look contradictory to one starting point, the Fed's Dec 9 hike, and two paths of money.",
+  "es": "Las financieras coreanas caen, los rendimientos de los bonos del Gobierno coreano bajan, la Fed sube tasas, el oro cae y el dólar sube frente al won. Este mapa de una página reduce cinco movimientos que parecen contradictorios a un punto de partida, la subida de la Fed del 9 de dic., y dos caminos del dinero.",
+  "ja": "金融株は下がり、韓国国債金利も下がり、米国は利上げし、金は下がり、ウォン安ドル高が進む。食い違って見える5つの動きを、一つの出発点(FRBの12/9利上げ)と二つのお金の流れで整理したA4一枚の因果マップ。"
+ },
+ "key": {
+  "value": "1,344.4",
+  "label": {
+   "ko": "12/15 원/달러 환율 종가(22원 이상 상승). 같은 날 외국인은 약 2조 8천억원을 순매도했고 국고채 10년물은 3.588%로 10개월 만의 최저",
+   "en": "USD/KRW close on Dec 15, up more than 22 won. Foreign investors sold a net 2.8 trillion won of Korean stocks that day, and the 10-year Korean government bond yield fell to 3.588%, a 10-month low",
+   "es": "Cierre del USD/KRW el 15 de dic., más de 22 wones arriba. Ese día los extranjeros vendieron en neto unos 2.8 billones de wones en acciones coreanas, y el bono coreano a 10 años bajó a 3.588%, mínimo de 10 meses",
+   "ja": "12/15のウォン・ドル相場終値(22ウォン超の上昇)。同日、外国人は約2兆8千億ウォンを売り越し、韓国国債10年物は3.588%と10カ月ぶりの低水準"
+  }
+ },
+ "points": {
+  "ko": [
+   "출발점: 연준이 12/9 기준금리 상단을 4.00%에서 4.25%로 올렸다. 한국은행 3.25%와 격차는 100bp. 달러가 강해지자 외국인이 8거래일 연속 한국 주식을 팔았고, 판 돈이 달러로 바뀌어 나가며 환율이 1,344.4원까지 올랐다.",
+   "주식과 채권은 같은 뉴스를 다르게 읽는다: 주식은 긴축의 고통(지수·금융주 약세), 채권은 긴축의 끝(10년물 3.588%, 2년물 3.651%보다 낮아 6.4bp 역전). 외국인은 주식을 팔면서 국채선물은 샀다.",
+   "금은 이자가 없어 금리가 오르면 불리하다: KRX 금 1g 15만 6,960원으로 올해 24%, 연중 고점 대비 44% 하락. 바뀌는 신호는 외국인 순매도 중단, 12/18 일본은행 결정, 국고채 2년-10년 역전 폭이다."
+  ],
+  "en": [
+   "Starting point: the Fed raised the top of its target range from 4.00% to 4.25% on Dec 9, 100bp above the Bank of Korea's 3.25%. As the dollar strengthened, foreign investors sold Korean stocks for 8 straight sessions, and converting the proceeds to dollars pushed USD/KRW to 1,344.4.",
+   "Stocks and bonds read the same news differently: stocks trade the pain of tightening (index and financials down), bonds trade its end (10-year at 3.588%, 6.4bp below the 2-year's 3.651%). Foreign investors sold stocks while buying bond futures.",
+   "Gold pays no interest, so higher rates hurt it: KRX gold at 156,960 won per gram is down 24% this year and 44% from its high. Signals that would change the picture: an end to foreign selling, the Bank of Japan decision on Dec 18, and the 2-10 year inversion."
+  ],
+  "es": [
+   "Punto de partida: la Fed subió el techo de su rango de 4.00% a 4.25% el 9 de dic., 100pb por encima del 3.25% del Banco de Corea. Con el dólar más fuerte, los extranjeros vendieron acciones coreanas 8 sesiones seguidas, y al pasar lo vendido a dólares el USD/KRW subió a 1,344.4.",
+   "Acciones y bonos leen la misma noticia de forma distinta: las acciones operan el dolor del endurecimiento (índice y financieras a la baja), los bonos operan su final (10 años en 3.588%, 6.4pb por debajo del 3.651% a 2 años). Los extranjeros vendieron acciones y compraron futuros de bonos.",
+   "El oro no paga intereses, así que tasas más altas lo perjudican: el oro KRX a 156,960 wones por gramo baja 24% en el año y 44% desde su máximo. Señales que cambiarían el cuadro: fin de las ventas extranjeras, la decisión del Banco de Japón del 18 de dic. y la inversión 2-10 años."
+  ],
+  "ja": [
+   "出発点:FRBは12/9に政策金利の上限を4.00%から4.25%に引き上げた。韓国銀行の3.25%との差は100bp。ドル高で外国人は8営業日連続で韓国株を売り、売却代金をドルに替えて流出したためウォン・ドル相場は1,344.4ウォンまで上昇した。",
+   "株と債券は同じニュースを違って読む:株は引き締めの痛み(指数・金融株安)、債券は引き締めの終わり(10年物3.588%、2年物3.651%より低く6.4bpの逆転)。外国人は株を売りつつ国債先物を買った。",
+   "金は利息がないため金利上昇に弱い:KRX金1gは15万6,960ウォンで年初比24%、年内高値比44%下落。構図が変わるシグナルは外国人売り越しの停止、12/18の日本銀行決定、国債2年-10年の逆転幅。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "금리",
+   "환율",
+   "금",
+   "금융주"
+  ],
+  "en": [
+   "Rates",
+   "Won",
+   "Gold",
+   "Financials"
+  ],
+  "es": [
+   "Tasas",
+   "Won",
+   "Oro",
+   "Financieras"
+  ],
+  "ja": [
+   "金利",
+   "為替",
+   "金",
+   "金融株"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-18",
+   "text": {
+    "ko": "일본은행 금리 결정: 엔화 강세로 달러 강세가 누그러지는지",
+    "en": "Bank of Japan rate decision: whether a stronger yen eases dollar strength",
+    "es": "Decisión de tasas del Banco de Japón: si un yen más fuerte modera la fortaleza del dólar",
+    "ja": "日本銀行の金融政策決定:円高でドル高が和らぐか"
+   }
+  }
+ ]
+}
