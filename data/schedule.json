@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-16 07:17",
+ "generated_kst": "2026-12-17 07:17",
  "data_updated": "2026-12-15",
  "last_sent_kst": "2026-12-15 09:21",
  "next_send": "2026-12-18",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 48,
+ "count": 45,
  "events": [
   {
    "id": "reinvent",
@@ -79,138 +79,6 @@
      "p": "Trainium",
      "l": "米国現地日付",
      "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "gtcdc",
-   "date": "2026-12-02",
-   "time": "04:00",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/1(화) 14:00",
-   "title": "엔비디아 GTC DC 젠슨 황 기조연설",
-   "point": "",
-   "cat": "AI·산업",
-   "tickers": [
-    "NVDA"
-   ],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.nvidia.com/en-us/gtc-dc/attend/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "NVIDIA GTC DC: Jensen Huang keynote",
-     "p": "",
-     "l": "US Dec 1 (Tue) 14:00",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "NVIDIA GTC DC: conferencia magistral de Jensen Huang",
-     "p": "",
-     "l": "EE. UU., 1 dic (mar) 14:00",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "エヌビディア GTC DC ジェンスン・フアン基調講演",
-     "p": "",
-     "l": "米国 12/1(火) 14:00",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "crdo-q",
-   "date": "2026-12-02",
-   "time": "06:05",
-   "approx": true,
-   "end": null,
-   "local": "미국 12/1(화) 장 마감 후",
-   "title": "크레도 FQ2 실적",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "CRDO"
-   ],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf",
-   "updated": "2026-11-20",
-   "change": "회사 공지(11/11)로 확정, 12/2 06:05경 유지",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Credo FQ2 results",
-     "p": "",
-     "l": "US Dec 1 (Tue), after the close",
-     "c": "Confirmed by company notice (Nov 11); Dec 2 ~06:05 unchanged",
-     "r": ""
-    },
-    "es": {
-     "t": "Resultados del FQ2 de Credo",
-     "p": "",
-     "l": "EE. UU., 1 dic (mar), tras el cierre",
-     "c": "Confirmado por aviso de la empresa (11 nov); 2 dic ~06:05 sin cambios",
-     "r": ""
-    },
-    "ja": {
-     "t": "クレド FQ2決算",
-     "p": "",
-     "l": "米国 12/1(火) 引け後",
-     "c": "会社発表(11/11)で確定、12/2 06:05頃 変更なし",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "mrvl-q",
-   "date": "2026-12-02",
-   "time": "06:30",
-   "approx": true,
-   "end": null,
-   "local": "미국 12/1(화) 장 마감 후, 콜 13:30 PT",
-   "title": "마벨 FQ3 실적",
-   "point": "커스텀 실리콘",
-   "cat": "실적",
-   "tickers": [
-    "MRVL"
-   ],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
-   "updated": "2026-11-13",
-   "change": "회사 공지(11/6)로 확정, 12/2 06:05경 → 12/2 06:30(콜 시각)",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Marvell FQ3 results",
-     "p": "Custom silicon",
-     "l": "US Dec 1 (Tue), after the close; call 1:30 p.m. PT",
-     "c": "Confirmed by company notice (Nov 6); Dec 2 ~06:05 → Dec 2 06:30 (call time)",
-     "r": ""
-    },
-    "es": {
-     "t": "Resultados del FQ3 de Marvell",
-     "p": "Silicio personalizado",
-     "l": "EE. UU., 1 dic (mar), tras el cierre; llamada 13:30 PT",
-     "c": "Confirmado por aviso de la empresa (6 nov); 2 dic ~06:05 → 2 dic 06:30 (hora de la llamada)",
-     "r": ""
-    },
-    "ja": {
-     "t": "マーベル FQ3決算",
-     "p": "カスタムシリコン",
-     "l": "米国 12/1(火) 引け後、電話会議 13:30 PT",
-     "c": "会社発表(11/6)で確定、12/2 06:05頃 → 12/2 06:30(電話会議時刻)",
      "r": ""
     }
    }
@@ -448,28 +316,28 @@
    "source": "https://investor.tsmc.com/",
    "updated": "2026-10-09",
    "change": "",
-   "result": "",
+   "result": "매출 NT$5,619.1억 — 전월 대비 −4.3%, 전년 대비 +63.5% · 1~11월 누적 NT$5조 475억(+45.3%)",
    "i18n": {
     "en": {
      "t": "TSMC November monthly revenue",
      "p": "",
      "l": "",
      "c": "",
-     "r": ""
+     "r": "Revenue NT$561.91B, −4.3% m/m, +63.5% y/y; Jan–Nov NT$5,047.52B (+45.3%)"
     },
     "es": {
      "t": "Ingresos mensuales de noviembre de TSMC",
      "p": "",
      "l": "",
      "c": "",
-     "r": ""
+     "r": "Ingresos NT$561.910 millones, −4.3% mensual, +63.5% anual; ene–nov NT$5.047.520 millones (+45.3%)"
     },
     "ja": {
      "t": "TSMC 11月月次売上高",
      "p": "",
      "l": "",
      "c": "",
-     "r": ""
+     "r": "売上高5,619.1億台湾ドル、前月比−4.3%、前年比+63.5%・1~11月累計5兆475億台湾ドル(+45.3%)"
     }
    }
   },
@@ -2097,6 +1965,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }

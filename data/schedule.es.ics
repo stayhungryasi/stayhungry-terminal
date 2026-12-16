@@ -22,51 +22,6 @@ URL:https://aws.amazon.com/events/reinvent/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gtcdc@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T190000Z
-DTEND:20261201T193000Z
-SUMMARY:NVIDIA GTC DC: conferencia magistral de Jensen Huang
-DESCRIPTION:EE. UU.\, 1 dic (mar) 14:00\n04:00 KST\nhttps://www.nvidia.com/
- en-us/gtc-dc/attend/\nInformación de calendario\, no es asesoría de inve
- rsión.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://www.nvidia.com/en-us/gtc-dc/attend/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:crdo-q@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T210500Z
-DTEND:20261201T213500Z
-SUMMARY:★ Resultados del FQ2 de Credo
-DESCRIPTION:EE. UU.\, 1 dic (mar)\, tras el cierre\n≈ 06:05 KST\nhttps://
- s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fis
- cal-Year-2027-Financial-Results-Conference-Call-2026.pdf\nInformación de 
- calendario\, no es asesoría de inversión.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-
- Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mrvl-q@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T213000Z
-DTEND:20261201T220000Z
-SUMMARY:Resultados del FQ3 de Marvell
-DESCRIPTION:Silicio personalizado\nEE. UU.\, 1 dic (mar)\, tras el cierre\;
-  llamada 13:30 PT\n≈ 06:30 KST\nhttps://investor.marvell.com/news-events
- /press-releases/detail/1041/marvell-technology-inc-announces-conference-ca
- ll-to-review-third-quarter-of-fiscal-year-2027-financial-results\nInformac
- ión de calendario\, no es asesoría de inversión.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://investor.marvell.com/news-events/press-releases/detail/1041/mar
- vell-technology-inc-announces-conference-call-to-review-third-quarter-of-f
- iscal-year-2027-financial-results
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:sp-rebal-ann@stayhungryasi.com
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261204

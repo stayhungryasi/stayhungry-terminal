@@ -22,51 +22,6 @@ URL:https://aws.amazon.com/events/reinvent/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gtcdc@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T190000Z
-DTEND:20261201T193000Z
-SUMMARY:엔비디아 GTC DC 젠슨 황 기조연설
-DESCRIPTION:미국 12/1(화) 14:00\n04:00 KST\nhttps://www.nvidia.com/en-us
- /gtc-dc/attend/\n한국시간 기준 일정 정보이며 투자 권유가 
- 아닙니다.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://www.nvidia.com/en-us/gtc-dc/attend/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:crdo-q@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T210500Z
-DTEND:20261201T213500Z
-SUMMARY:★ 크레도 FQ2 실적
-DESCRIPTION:미국 12/1(화) 장 마감 후\n≈ 06:05 KST\nhttps://s205.q4
- cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fiscal-Yea
- r-2027-Financial-Results-Conference-Call-2026.pdf\n한국시간 기준 일
- 정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-
- Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mrvl-q@stayhungryasi.com
-DTSTAMP:20261215T000000Z
-DTSTART:20261201T213000Z
-DTEND:20261201T220000Z
-SUMMARY:마벨 FQ3 실적
-DESCRIPTION:커스텀 실리콘\n미국 12/1(화) 장 마감 후\, 콜 13:3
- 0 PT\n≈ 06:30 KST\nhttps://investor.marvell.com/news-events/press-releas
- es/detail/1041/marvell-technology-inc-announces-conference-call-to-review-
- third-quarter-of-fiscal-year-2027-financial-results\n한국시간 기준 
- 일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://investor.marvell.com/news-events/press-releases/detail/1041/mar
- vell-technology-inc-announces-conference-call-to-review-third-quarter-of-f
- iscal-year-2027-financial-results
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:sp-rebal-ann@stayhungryasi.com
 DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261204
