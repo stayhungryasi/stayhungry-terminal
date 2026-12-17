@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-17",
+      "commit": "HEAD",
+      "message": "Two new research reports, linked from the schedule: Oracle's backlog fell $26B in one quarter ($664B → $638B) while quarterly free cash flow went to −$24.4B, and TSMC's November revenue fell 4.3% but December needs only NT$514.3B–577.9B to meet Q4 guidance. The UNIVERTRIX dev log is refreshed to Dec 16: 1,334 commits in six months, runs at 08:10 · 12:10 · 18:10 KST on an outside clock, 668 self-tests, legend 3 · 4 · 5 · 22, 27 landmines, and November and December on the timeline. Not investment advice"
+    },
+    {
       "date": "2026-12-16",
       "commit": "d74acb1",
       "message": "New research: a one-page map of why Korean financials, Korean bond yields and gold fell while the Fed hiked and the won weakened. One starting point (Fed to 4.25% on Dec 9) and two paths of money: foreign selling of Korean stocks (8 sessions, about 2.8 trillion won on Dec 15) pushed USD/KRW to 1,344.4, and money leaving stocks went into bonds (10-year 3.588%, a 10-month low). Includes an A4 PDF. Not investment advice"
@@ -517,7 +522,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-17",
+ "asof": "2026-12-17",
+ "category": "ai",
+ "title": {
+  "ko": "TSMC 11월 매출 −4.3% — 4분기 가이던스까지 12월에 NT$5,143억~5,779억이면 된다",
+  "en": "TSMC's November revenue fell 4.3%: December needs only NT$514.3B–577.9B to meet Q4 guidance",
+  "es": "Los ingresos de TSMC bajaron 4.3% en noviembre: a diciembre le bastan NT$514.340–577.940 millones para cumplir la guía del 4T",
+  "ja": "TSMC 11月売上−4.3% — 第4四半期ガイダンスまで12月は5,143億~5,779億台湾ドルでよい"
+ },
+ "dek": {
+  "ko": "11월 NT$5,619.1억(전년 +63.5%). 10~11월 합계 NT$1조 1,488억으로 4분기 가이던스(US$523억~543억, 환율 31.8)의 67~69%. 12월은 11월보다 8.5% 줄어도 하단에 닿는다. 회사 숫자끼리의 산수와 환율 한계.",
+  "en": "November NT$561.91B (+63.5% y/y). October–November NT$1,148.80B is 67–69% of Q4 guidance (US$52.3B–54.3B at 31.8). December can be 8.5% below November and still hit the low end. Arithmetic on company numbers, with the currency caveat.",
+  "es": "Noviembre NT$561.910 millones (+63.5% anual). Octubre–noviembre NT$1.148.800 millones son el 67–69% de la guía del 4T (US$52.300–54.300 millones a 31.8). Diciembre puede quedar 8.5% por debajo de noviembre y aun así llegar al extremo bajo. Aritmética con cifras de la empresa, con la salvedad cambiaria.",
+  "ja": "11月5,619.1億台湾ドル(前年比+63.5%)。10~11月合計1兆1,488億で第4四半期ガイダンス(523億~543億米ドル、レート31.8)の67~69%。12月は11月より8.5%減っても下限に届く。会社の数字同士の算数と為替の限界。"
+ },
+ "key": {
+  "value": "NT$514.3–577.9B",
+  "label": {
+   "ko": "4분기 가이던스(US$523억~543억 × 31.8)를 채우는 데 필요한 12월 매출 — 11월 대비 −8.5%~+2.8%",
+   "en": "December revenue needed to meet Q4 guidance (US$52.3B–54.3B × 31.8); −8.5% to +2.8% vs November",
+   "es": "Ingresos de diciembre necesarios para cumplir la guía del 4T (US$52.300–54.300 millones × 31.8); −8.5% a +2.8% frente a noviembre",
+   "ja": "第4四半期ガイダンス(523億~543億米ドル × 31.8)を満たすのに必要な12月売上 — 11月比−8.5%~+2.8%"
+  }
+ },
+ "points": {
+  "ko": [
+   "11월 NT$5,619.1억: 전월 −4.3%, 전년 +63.5%. 1~11월 NT$5조 475억(+45.3%).",
+   "10~11월 NT$1조 1,488억 = 4분기 가이던스 환산(NT$1조 6,631억~1조 7,267억)의 67~69%, 3분기 전체의 77%.",
+   "12월 필요액 NT$5,143억~5,779억(11월 대비 −8.5%~+2.8%). 한계: 가이던스는 달러, 실제 환율에 따라 필요액이 달라진다."
+  ],
+  "en": [
+   "November NT$561.91B: −4.3% m/m, +63.5% y/y. January–November NT$5,047.52B (+45.3%).",
+   "October–November NT$1,148.80B = 67–69% of Q4 guidance converted (NT$1,663.1B–1,726.7B), 77% of all of Q3.",
+   "December needs NT$514.3B–577.9B (−8.5% to +2.8% vs November). Limit: guidance is in dollars, so the amount moves with the actual exchange rate."
+  ],
+  "es": [
+   "Noviembre NT$561.910 millones: −4.3% mensual, +63.5% anual. Enero–noviembre NT$5.047.520 millones (+45.3%).",
+   "Octubre–noviembre NT$1.148.800 millones = 67–69% de la guía del 4T convertida (NT$1.663.140–1.726.740 millones), 77% de todo el 3T.",
+   "Diciembre necesita NT$514.340–577.940 millones (−8.5% a +2.8% frente a noviembre). Límite: la guía está en dólares, así que la cifra se mueve con el tipo de cambio real."
+  ],
+  "ja": [
+   "11月5,619.1億台湾ドル: 前月比−4.3%、前年比+63.5%。1~11月5兆475億(+45.3%)。",
+   "10~11月1兆1,488億 = 第4四半期ガイダンス換算(1兆6,631億~1兆7,267億)の67~69%、第3四半期全体の77%。",
+   "12月の必要額5,143億~5,779億(11月比−8.5%~+2.8%)。限界: ガイダンスはドル建てで、実際の為替レートで必要額が変わる。"
+  ]
+ },
+ "tickers": [
+  "TSM"
+ ],
+ "tags": {
+  "ko": [
+   "TSMC",
+   "AI 반도체",
+   "월매출",
+   "가이던스"
+  ],
+  "en": [
+   "TSMC",
+   "AI chips",
+   "Monthly revenue",
+   "Guidance"
+  ],
+  "es": [
+   "TSMC",
+   "Chips de IA",
+   "Ingresos mensuales",
+   "Guía"
+  ],
+  "ja": [
+   "TSMC",
+   "AI半導体",
+   "月次売上",
+   "ガイダンス"
+  ]
+ },
+ "checkpoints": [],
+ "events": [
+  "tsmc-rev-nov"
+ ]
+}
