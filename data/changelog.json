@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-17",
-      "commit": "HEAD",
+      "commit": "e188b50",
       "message": "Two new research reports, linked from the schedule: Oracle's backlog fell $26B in one quarter ($664B → $638B) while quarterly free cash flow went to −$24.4B, and TSMC's November revenue fell 4.3% but December needs only NT$514.3B–577.9B to meet Q4 guidance. The UNIVERTRIX dev log is refreshed to Dec 16: 1,334 commits in six months, runs at 08:10 · 12:10 · 18:10 KST on an outside clock, 668 self-tests, legend 3 · 4 · 5 · 22, 27 landmines, and November and December on the timeline. Not investment advice"
     },
     {
