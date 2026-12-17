@@ -1694,5 +1694,37 @@
    "es": "La línea 1 es lo que ocurre mañana: la votación de la FCC, próxima variable según el agente de SpaceX. La 2 es un número nuevo, VIX 25.13 al 15/12, con el índice de crisis. La 3 es la actualización de modelos de IA de hoy. El 18/12 y el lock-up de Anthropic salieron ayer y quedan como fechas clave. El índice de crisis subió +2.5 (menos de 5) y los datos de apalancamiento coreano son del 11/12, así que no se usan.",
    "ja": "1行目は明日実際に行われるFCC採決(スペースXエージェントが挙げる次の変数)。2行目は新しく変わった数字、12/15時点のVIX 25.13(昨日は12/11時点の23.25で見送り)と危機接近度。3行目は本日更新のAIモデル順位。12/18の日程とアンソロピック解除は昨日書いたためチェックポイントのみ。危機スコアの変化+2.5は5点未満、信用取引データは12/11時点のため使わなかった。"
   }
+ },
+ {
+  "date": "2026-12-17",
+  "lines": [
+   {
+    "href": "#earnings",
+    "ko": "<b>내일(12/18) 06:30 마이크론 FQ1 실적.</b> 시총 $844B, 세계 15위. 같은 날 12:00 일본은행 결정과 미국 쿼드러플 위칭이 겹친다. <a href=\"#earnings\">실적</a>",
+    "en": "<b>Micron FQ1 tomorrow, 06:30 KST (12/18).</b> $844B market cap, No. 15 globally. BoJ decision at 12:00 and US quad witching the same day. <a href=\"#earnings\">Earnings</a>",
+    "es": "<b>Micron FQ1 mañana, 06:30 KST (18/12).</b> US$844 mil M, n.º 15 mundial. Mismo día: BoJ a las 12:00 y cuádruple vencimiento. <a href=\"#earnings\">Resultados</a>",
+    "ja": "<b>明日(12/18)06:30、マイクロンFQ1決算。</b>時価総額8,440億ドルで世界15位。同日12:00に日銀決定、米クアドルプル・ウィッチングも重なる。<a href=\"#earnings\">決算</a>"
+   },
+   {
+    "href": "#agent",
+    "ko": "<b>스타베이스 시험장 화재, Flight 16은 그대로.</b> 12/15(현지) 소규모 화재, 부상 없음(회사 성명). Flight 16은 12/20 21:00 UTC 'Go for Launch' 유지, 에이전트 중심 $68 불변. <a href=\"#agent\">에이전트</a>",
+    "en": "<b>Starbase test-site fire; Flight 16 unchanged.</b> Small fire 12/15, no injuries (SpaceX). Flight 16 still 'Go' for 12/20 21:00 UTC. <a href=\"#agent\">Agent</a>",
+    "es": "<b>Incendio en Starbase; el vuelo 16 sigue.</b> Fuego menor el 15/12 (local), sin heridos. Vuelo 16 en 'Go' para el 20/12 21:00 UTC. <a href=\"#agent\">Agente</a>",
+    "ja": "<b>スターベース試験場で火災、Flight 16は予定通り。</b>12/15(現地)に小規模火災、負傷者なし(会社声明)。Flight 16は12/20 21:00 UTCの「Go」維持、中心68ドル据え置き。<a href=\"#agent\">エージェント</a>"
+   },
+   {
+    "href": "#library",
+    "ko": "<b>오라클 수주잔고, 한 분기 만에 $260억 감소.</b> $664B → $638B. 매출은 가이던스 상회였지만 분기 잉여현금흐름은 −$244억. <a href=\"#library\">리서치</a>",
+    "en": "<b>Oracle's backlog fell $26B in one quarter.</b> $664B → $638B. Revenue beat guidance, but quarterly free cash flow was −$24.4B. <a href=\"#library\">Research</a>",
+    "es": "<b>Cartera de Oracle: −US$26 mil M en un trimestre.</b> US$664 mil M → US$638 mil M; flujo de caja libre de −US$24,4 mil M. <a href=\"#library\">Análisis</a>",
+    "ja": "<b>オラクルの受注残、1四半期で260億ドル減少。</b>6,640億ドル→6,380億ドル。売上はガイダンス上回りも、四半期フリーキャッシュフローは−244億ドル。<a href=\"#library\">リサーチ</a>"
+   }
+  ],
+  "why": {
+   "ko": "내일 새벽 실제로 나오는 마이크론 실적을 1순위로(어제까지는 일정 묶음으로만 썼고 오늘 D-1), 둘째는 새로 들어온 스타베이스 화재와 Flight 16 일정 유지(에이전트 12/16 이벤트 실행), 셋째는 오늘 올라온 오라클 리서치다. FCC 표결은 어제 1줄에 썼고 결과가 아직 없어 체크포인트로만 남겼다. VIX 25.13은 어제 썼고, 위기 근접도(12/15 보고)와 빚투 지표(12/14 기준)는 2일이 넘어 뺐다. TSMC 11월 매출 리서치와 앤트로픽 시총 7위(+3)는 자리가 없어 뺐다.",
+   "en": "Line 1 is Micron's report early tomorrow KST (yesterday it was only part of the 12/18 bundle; now D-1). Line 2 is new: the Starbase test-site fire, with Flight 16 still on schedule (agent event run, 12/16). Line 3 is today's Oracle research. The FCC vote ran yesterday and has no result yet, so it stays a checkpoint. VIX 25.13 ran yesterday; the crisis score (12/15 report) and K-leverage data (as of 12/14) are over two days old. TSMC's November revenue note and Anthropic's rise to No. 7 (+3) did not fit.",
+   "es": "La línea 1 son los resultados de Micron mañana temprano en KST (ayer solo iban dentro del 18/12; hoy es D-1). La 2 es nueva: el incendio en Starbase, con el vuelo 16 en fecha (ejecución del agente, 16/12). La 3 es el análisis de Oracle de hoy. La votación de la FCC salió ayer y aún no tiene resultado: queda como fecha clave. El VIX 25.13 salió ayer; el índice de crisis (informe del 15/12) y el apalancamiento coreano (al 14/12) tienen más de dos días. El análisis de TSMC y el ascenso de Anthropic al n.º 7 (+3) no cupieron.",
+   "ja": "1行目は明日早朝(KST)に出るマイクロン決算(昨日までは12/18の日程まとめのみ、今日はD-1)。2行目は新たに入ったスターベース火災とFlight 16の予定維持(エージェント12/16イベント実行)。3行目は本日公開のオラクルリサーチ。FCC採決は昨日1行目に書き、結果がまだないためチェックポイントのみ。VIX 25.13は昨日使用、危機接近度(12/15報告)と信用取引データ(12/14時点)は2日超のため見送り。TSMC 11月売上リサーチとアンソロピック時価総額7位(+3)は枠がなく見送り。"
+  }
  }
 ]
