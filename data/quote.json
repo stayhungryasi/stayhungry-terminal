@@ -1,10 +1,48 @@
 {
  "kind": "quote",
  "schema": 1,
- "generated_kst": "2026-12-18 08:00",
+ "generated_kst": "2026-12-18 08:59",
  "anchor": "2026-10-19",
  "send_kst": "08:00",
- "rule": "Weekday picks the theme (0 = Monday). Inside a theme the card moves to the next quote each week: index = floor((date - anchor) / 7 days) mod pool size. Same rule as quote_card.py pick().",
+ "rule": "Weekday picks the theme (0 = Monday). From fresh.from on, a quote is never sent twice: each weekday moves one quote forward per week from fresh.start, and new quotes are only appended. Before that date: index = floor((date - anchor) / 7 days) mod fresh.start. calendar lists the quote id for each day (last 7 days to next 14); use it rather than recomputing. Same rule as quote_card.py slot().",
+ "fresh": {
+  "from": "2026-12-18",
+  "start": {
+   "0": 6,
+   "1": 5,
+   "2": 6,
+   "3": 6,
+   "4": 5,
+   "5": 5,
+   "6": 6
+  },
+  "note": "From this date a quote is never sent twice. Each weekday starts at index start[wd] and moves one quote forward per week. Only append new quotes at the end of a weekday list; never reorder or delete."
+ },
+ "calendar": {
+  "2026-12-11": "4-2",
+  "2026-12-12": "5-2",
+  "2026-12-13": "6-1",
+  "2026-12-14": "0-2",
+  "2026-12-15": "1-3",
+  "2026-12-16": "2-2",
+  "2026-12-17": "3-2",
+  "2026-12-18": "4-5",
+  "2026-12-19": "5-5",
+  "2026-12-20": "6-6",
+  "2026-12-21": "0-6",
+  "2026-12-22": "1-5",
+  "2026-12-23": "2-6",
+  "2026-12-24": "3-6",
+  "2026-12-25": "4-6",
+  "2026-12-26": "5-6",
+  "2026-12-27": "6-7",
+  "2026-12-28": "0-7",
+  "2026-12-29": "1-6",
+  "2026-12-30": "2-7",
+  "2026-12-31": "3-7",
+  "2027-01-01": "4-0"
+ },
+ "runway_days": 14,
  "themes": {
   "0": {
    "tag": "MONDAY · WAR ROOM",
@@ -322,6 +360,78 @@
       "order": "今日は評価する側ではなく走る側でいてください。他人の結果を論評する時間を自分の仕事に使ってください。"
      }
     }
+   },
+   {
+    "id": "0-6",
+    "ko": "우리는 이번 10년 안에 달에 가기로 했습니다. 쉬워서가 아니라 어렵기 때문입니다.",
+    "hl": "어렵기 때문입니다",
+    "en": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.",
+    "who": "존 F. 케네디",
+    "ctx": "1962년 9월 12일 미국 라이스대학교 연설",
+    "story": "연설 당시 미국의 유인 우주비행은 몇 차례의 짧은 비행이 전부였습니다. 7년 뒤인 1969년 7월, 아폴로 11호가 달에 내렸습니다.",
+    "order": "이번 주 쉬워서 고른 일 하나를, 어려워서 해야 할 일 하나로 바꾸십시오.",
+    "i18n": {
+     "en": {
+      "text": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.",
+      "hl": "because they are hard",
+      "who": "John F. Kennedy",
+      "ctx": "Rice University speech, Houston, September 12, 1962",
+      "story": "When he spoke, America's human spaceflight record was a handful of short flights. Seven years later, in July 1969, Apollo 11 landed on the Moon.",
+      "order": "This week, swap one task you picked because it was easy for one you must do because it is hard."
+     },
+     "es": {
+      "text": "Elegimos ir a la Luna en esta década y hacer las otras cosas, no porque sean fáciles, sino porque son difíciles.",
+      "hl": "porque son difíciles",
+      "who": "John F. Kennedy",
+      "ctx": "Discurso en la Universidad Rice, Houston, 12 de septiembre de 1962",
+      "story": "Cuando habló, la experiencia de EE. UU. en vuelos tripulados eran unos pocos vuelos cortos. Siete años después, en julio de 1969, el Apolo 11 se posó en la Luna.",
+      "order": "Esta semana cambia una tarea que elegiste por fácil por otra que debes hacer porque es difícil."
+     },
+     "ja": {
+      "text": "我々はこの10年のうちに月へ行くことを選ぶ。それが容易だからではなく、困難だからだ。",
+      "hl": "困難だからだ",
+      "who": "ジョン・F・ケネディ",
+      "ctx": "1962年9月12日 ライス大学での演説",
+      "story": "演説の時点で、米国の有人宇宙飛行はわずかな短い飛行だけでした。7年後の1969年7月、アポロ11号が月に降り立ちました。",
+      "order": "今週、簡単だから選んだ仕事を一つ、難しいからこそやるべき仕事に入れ替えてください。"
+     }
+    }
+   },
+   {
+    "id": "0-7",
+    "ko": "겁쟁이는 시작하지 않았고, 약한 자는 도중에 죽었다. 남은 건 우리다.",
+    "hl": "남은 건 우리다",
+    "en": "The cowards never started and the weak died along the way. That leaves us.",
+    "who": "필 나이트",
+    "ctx": "『슈독(Shoe Dog)』(2016) · 나이키 공동창업자 회고록",
+    "story": "1964년 나이트는 대학 시절 육상 코치 빌 바우어만과 각자 500달러를 내 나이키의 전신 블루리본스포츠를 세웠습니다. 일본 오니츠카 운동화를 차 트렁크에 싣고 팔며 시작했습니다.",
+    "order": "그만두고 싶은 일 하나를 골라, 오늘 딱 한 걸음만 더 밀어붙이십시오.",
+    "i18n": {
+     "en": {
+      "text": "The cowards never started and the weak died along the way. That leaves us.",
+      "hl": "That leaves us.",
+      "who": "Phil Knight",
+      "ctx": "Shoe Dog (2016), memoir of Nike's co-founder",
+      "story": "In 1964 Knight and his college track coach Bill Bowerman each put in $500 to start Blue Ribbon Sports, the company that became Nike. He began by selling Onitsuka shoes from the trunk of his car.",
+      "order": "Pick one thing you want to quit and push it one more step today."
+     },
+     "es": {
+      "text": "Los cobardes nunca empezaron y los débiles murieron por el camino. Quedamos nosotros.",
+      "hl": "Quedamos nosotros.",
+      "who": "Phil Knight",
+      "ctx": "Shoe Dog (2016), memorias del cofundador de Nike",
+      "story": "En 1964 Knight y su entrenador universitario de atletismo, Bill Bowerman, pusieron 500 dólares cada uno para fundar Blue Ribbon Sports, la empresa que se convirtió en Nike. Empezó vendiendo zapatillas Onitsuka desde el maletero de su coche.",
+      "order": "Elige algo que quieras dejar y empújalo un paso más hoy."
+     },
+     "ja": {
+      "text": "臆病者は始めもしなかった。弱い者は途中で死んだ。残ったのは我々だ。",
+      "hl": "残ったのは我々だ",
+      "who": "フィル・ナイト",
+      "ctx": "『SHOE DOG』(2016)ナイキ共同創業者の回顧録",
+      "story": "1964年、ナイトは大学陸上部のコーチ、ビル・バウワーマンと500ドルずつ出し合い、ナイキの前身ブルーリボン・スポーツを設立しました。オニツカの靴を車のトランクに積んで売ることから始めました。",
+      "order": "やめたいことを一つ選び、今日あと一歩だけ押し進めてください。"
+     }
+    }
    }
   ],
   "1": [
@@ -502,6 +612,78 @@
       "ctx": "『自省録』第2巻5節",
       "story": "ローマ皇帝はゲルマン人との戦争中の陣営で、自分のためだけにこの覚え書きを書いた。出版するつもりもなかった文章が、1800年以上読み継がれている。",
       "order": "通知をすべて切り、90分間一つのことだけに取り組んでください。相場の確認はその後に。"
+     }
+    }
+   },
+   {
+    "id": "1-5",
+    "ko": "우리 삶은 자잘한 일에 흩어져 사라진다. 단순하게, 단순하게.",
+    "hl": "단순하게, 단순하게.",
+    "en": "Our life is frittered away by detail. … Simplify, simplify.",
+    "who": "헨리 데이비드 소로",
+    "ctx": "『월든』(1854) 「어디서 어떻게 살았는가」",
+    "story": "소로는 1845년 7월 4일 월든 호숫가 오두막에 들어가 2년 2개월 2일을 살았습니다. 그가 기록한 오두막 건축비는 28달러 12.5센트였습니다.",
+    "order": "오늘 할 일 목록에서 세 개를 지우십시오. 남은 일에만 오늘을 쓰십시오.",
+    "i18n": {
+     "en": {
+      "text": "Our life is frittered away by detail. … Simplify, simplify.",
+      "hl": "Simplify, simplify.",
+      "who": "Henry David Thoreau",
+      "ctx": "Walden (1854), \"Where I Lived, and What I Lived For\"",
+      "story": "On July 4, 1845 Thoreau moved into a cabin by Walden Pond and stayed two years, two months and two days. He recorded the cabin's cost as $28.12½.",
+      "order": "Cross three items off today's list. Spend the day only on what remains."
+     },
+     "es": {
+      "text": "Nuestra vida se desperdicia en detalles. … Simplifica, simplifica.",
+      "hl": "Simplifica, simplifica.",
+      "who": "Henry David Thoreau",
+      "ctx": "Walden (1854), «Dónde viví y para qué viví»",
+      "story": "El 4 de julio de 1845 Thoreau se instaló en una cabaña junto al lago Walden y vivió allí dos años, dos meses y dos días. Anotó que la cabaña le costó 28,125 dólares.",
+      "order": "Tacha tres cosas de la lista de hoy. Dedica el día solo a lo que quede."
+     },
+     "ja": {
+      "text": "我々の人生は細事に浪費されている。簡素に、簡素に。",
+      "hl": "簡素に、簡素に。",
+      "who": "ヘンリー・デイヴィッド・ソロー",
+      "ctx": "『ウォールデン 森の生活』(1854)「どこで、何のために生きたか」",
+      "story": "ソローは1845年7月4日にウォールデン湖畔の小屋に移り、2年2か月2日暮らしました。小屋の建築費は28ドル12.5セントと記録しています。",
+      "order": "今日のやることリストから三つ消してください。残ったことだけに今日を使ってください。"
+     }
+    }
+   },
+   {
+    "id": "1-6",
+    "ko": "모든 곳에 있는 사람은 아무 데도 없다.",
+    "hl": "아무 데도 없다.",
+    "en": "Nusquam est qui ubique est.",
+    "who": "세네카",
+    "ctx": "『루킬리우스에게 보내는 편지』 2번",
+    "story": "세네카는 이 편지에서 책을 이것저것 옮겨 다니지 말고 몇몇 저자를 깊이 읽으라고 권합니다. 여행만 다니는 사람은 손님은 많아도 친구는 없다는 비유가 이어집니다.",
+    "order": "오늘 열려 있는 탭과 앱을 하나만 남기고 모두 닫으십시오.",
+    "i18n": {
+     "en": {
+      "text": "Everywhere means nowhere.",
+      "hl": "nowhere",
+      "who": "Seneca",
+      "ctx": "Letters to Lucilius, Letter 2",
+      "story": "In this letter Seneca tells Lucilius to stop hopping between books and to read a few authors deeply. He adds that a person who is always travelling has many hosts but no friends.",
+      "order": "Close every tab and app but one today."
+     },
+     "es": {
+      "text": "Quien está en todas partes no está en ninguna.",
+      "hl": "no está en ninguna",
+      "who": "Séneca",
+      "ctx": "Cartas a Lucilio, carta 2",
+      "story": "En esta carta Séneca le aconseja a Lucilio dejar de saltar de libro en libro y leer a fondo a unos pocos autores. Añade que quien siempre viaja tiene muchos anfitriones, pero ningún amigo.",
+      "order": "Cierra hoy todas las pestañas y aplicaciones menos una."
+     },
+     "ja": {
+      "text": "どこにでもいる者は、どこにもいない。",
+      "hl": "どこにもいない",
+      "who": "セネカ",
+      "ctx": "『ルキリウスへの手紙』第2書簡",
+      "story": "セネカはこの手紙で、本から本へ渡り歩かず、少数の著者を深く読めと勧めます。旅ばかりする者は宿の主人は多くても友はいない、という比喩が続きます。",
+      "order": "今日は開いているタブとアプリを一つだけ残してすべて閉じてください。"
      }
     }
    }
@@ -722,6 +904,78 @@
       "order": "今つらいことがあるなら、やめる理由ではなく正しく進んでいるサインと読んでください。今日も一歩進んでください。"
      }
     }
+   },
+   {
+    "id": "2-6",
+    "ko": "그렇게 바닥은, 내가 삶을 다시 세운 단단한 토대가 되었습니다.",
+    "hl": "단단한 토대",
+    "en": "And so rock bottom became the solid foundation on which I rebuilt my life.",
+    "who": "J.K. 롤링",
+    "ctx": "2008년 6월 5일 하버드대 졸업식 축사 「실패의 부수적 이익」",
+    "story": "롤링은 졸업 7년 뒤 결혼은 깨졌고 직업도 없는 홀어머니였다고 이 축사에서 밝혔습니다. 그 시절 쓰던 『해리 포터』 1권은 1997년에 나왔습니다.",
+    "order": "지금 바닥이라고 느끼는 영역 하나를 적고, 오늘 그 위에 올릴 벽돌 하나를 정하십시오.",
+    "i18n": {
+     "en": {
+      "text": "And so rock bottom became the solid foundation on which I rebuilt my life.",
+      "hl": "solid foundation",
+      "who": "J.K. Rowling",
+      "ctx": "Harvard Commencement, June 5, 2008, \"The Fringe Benefits of Failure\"",
+      "story": "In the speech Rowling said that seven years after graduating her marriage had ended and she was a jobless single mother. The first Harry Potter book, which she was writing then, came out in 1997.",
+      "order": "Name one area where you feel at rock bottom, and choose one brick to lay on it today."
+     },
+     "es": {
+      "text": "Y así el fondo se convirtió en la base sólida sobre la que reconstruí mi vida.",
+      "hl": "base sólida",
+      "who": "J.K. Rowling",
+      "ctx": "Graduación de Harvard, 5 de junio de 2008, «Los beneficios secundarios del fracaso»",
+      "story": "En el discurso Rowling contó que siete años después de graduarse su matrimonio había terminado y era madre soltera sin empleo. El primer libro de Harry Potter, que escribía entonces, salió en 1997.",
+      "order": "Escribe un área donde sientas que tocaste fondo y elige un ladrillo que pondrás hoy sobre ella."
+     },
+     "ja": {
+      "text": "こうしてどん底は、私が人生を建て直す固い土台になったのです。",
+      "hl": "固い土台",
+      "who": "J.K.ローリング",
+      "ctx": "2008年6月5日 ハーバード大学卒業式スピーチ「失敗の思わぬ恩恵」",
+      "story": "ローリングはこのスピーチで、卒業7年後には結婚が破綻し、職のないシングルマザーだったと語りました。その頃書いていた『ハリー・ポッター』第1巻は1997年に出版されました。",
+      "order": "今どん底だと感じる分野を一つ書き出し、今日その上に置くレンガを一つ決めてください。"
+     }
+    }
+   },
+   {
+    "id": "2-7",
+    "ko": "행동을 가로막는 것이 행동을 앞으로 나아가게 한다. 길을 막는 것이 길이 된다.",
+    "hl": "길을 막는 것이 길이 된다.",
+    "en": "The impediment to action advances action. What stands in the way becomes the way.",
+    "who": "마르쿠스 아우렐리우스",
+    "ctx": "『명상록』 5권 20절",
+    "story": "로마 황제 아우렐리우스는 170년대 도나우강 전선에서 마르코만니족과 싸우던 시기에 『명상록』의 상당 부분을 썼습니다. 남에게 보이려는 글이 아니라 자신에게 쓴 메모였습니다.",
+    "order": "오늘 막혀 있는 일 하나를 골라, 그 장애물 자체를 다음 할 일로 적으십시오.",
+    "i18n": {
+     "en": {
+      "text": "The impediment to action advances action. What stands in the way becomes the way.",
+      "hl": "What stands in the way becomes the way.",
+      "who": "Marcus Aurelius",
+      "ctx": "Meditations, Book 5.20 (tr. Gregory Hays)",
+      "story": "The emperor wrote much of the Meditations in the 170s on the Danube front, fighting the Marcomanni. They were notes to himself, not meant for readers.",
+      "order": "Pick one blocked task today and write the obstacle itself down as your next step."
+     },
+     "es": {
+      "text": "Lo que impide la acción hace avanzar la acción. Lo que se interpone en el camino se convierte en el camino.",
+      "hl": "se convierte en el camino",
+      "who": "Marco Aurelio",
+      "ctx": "Meditaciones, libro 5, 20",
+      "story": "El emperador escribió buena parte de las Meditaciones en la década de 170, en el frente del Danubio, luchando contra los marcomanos. Eran notas para sí mismo, no para lectores.",
+      "order": "Elige hoy una tarea bloqueada y escribe el obstáculo mismo como tu siguiente paso."
+     },
+     "ja": {
+      "text": "行動を妨げるものが、行動を前に進める。道をふさぐものが道になる。",
+      "hl": "道をふさぐものが道になる",
+      "who": "マルクス・アウレリウス",
+      "ctx": "『自省録』第5巻20節",
+      "story": "皇帝アウレリウスは170年代、ドナウ川の前線でマルコマンニ族と戦っていた時期に『自省録』の多くを書きました。人に見せるためではなく、自分に宛てたメモでした。",
+      "order": "今日、行き詰まっている仕事を一つ選び、その障害そのものを次の一手として書き出してください。"
+     }
+    }
    }
   ],
   "3": [
@@ -940,6 +1194,78 @@
       "order": "今夜寝る前に、今日新しく学んだことを一行書いてください。知識も複利で積み上がります。"
      }
     }
+   },
+   {
+    "id": "3-6",
+    "ko": "투자자의 가장 큰 문제, 심지어 최악의 적은 바로 자기 자신일 가능성이 크다.",
+    "hl": "자기 자신",
+    "en": "The investor's chief problem—and even his worst enemy—is likely to be himself.",
+    "who": "벤저민 그레이엄",
+    "ctx": "『현명한 투자자(The Intelligent Investor)』(1949)",
+    "story": "워런 버핏은 열아홉 살에 이 책을 읽었고, 훗날 개정판 서문에서 투자에 관해 쓰인 책 중 단연 최고라고 했습니다. 그레이엄은 컬럼비아대에서 버핏을 가르친 스승입니다.",
+    "order": "오늘 매매 버튼을 누르기 전에, 그 이유를 한 문장으로 적어 두십시오.",
+    "i18n": {
+     "en": {
+      "text": "The investor's chief problem—and even his worst enemy—is likely to be himself.",
+      "hl": "his worst enemy",
+      "who": "Benjamin Graham",
+      "ctx": "The Intelligent Investor (1949)",
+      "story": "Warren Buffett read the book at 19 and later wrote in a preface that it was by far the best book about investing ever written. Graham taught Buffett at Columbia.",
+      "order": "Before you press buy or sell today, write the reason down in one sentence."
+     },
+     "es": {
+      "text": "El principal problema del inversor, e incluso su peor enemigo, probablemente sea él mismo.",
+      "hl": "su peor enemigo",
+      "who": "Benjamin Graham",
+      "ctx": "El inversor inteligente (1949)",
+      "story": "Warren Buffett leyó el libro a los 19 años y luego escribió en un prólogo que era, con mucho, el mejor libro sobre inversión jamás escrito. Graham fue su profesor en Columbia.",
+      "order": "Antes de pulsar comprar o vender hoy, escribe el motivo en una frase."
+     },
+     "ja": {
+      "text": "投資家にとって最大の問題、さらには最悪の敵は、おそらく自分自身である。",
+      "hl": "自分自身",
+      "who": "ベンジャミン・グレアム",
+      "ctx": "『賢明なる投資家』(1949)",
+      "story": "ウォーレン・バフェットは19歳でこの本を読み、後に序文で投資について書かれた本の中で断然最高だと記しました。グレアムはコロンビア大学でバフェットを教えた師です。",
+      "order": "今日売買ボタンを押す前に、その理由を一文で書き留めてください。"
+     }
+    }
+   },
+   {
+    "id": "3-7",
+    "ko": "예측할 수는 없다. 대비할 수는 있다.",
+    "hl": "대비할 수는 있다.",
+    "en": "You can't predict. You can prepare.",
+    "who": "하워드 막스",
+    "ctx": "2001년 11월 20일 오크트리 고객 메모 제목",
+    "story": "막스는 이 제목을 당시 생명보험 TV 광고 문구에서 빌려 왔다고 밝혔습니다. 그는 1995년 오크트리캐피털을 공동 창업했고, 그의 메모는 버핏이 우편함에서 가장 먼저 열어 본다고 한 글입니다.",
+    "order": "보유 종목 하나를 골라 '30% 떨어지면 무엇을 할지'를 오늘 미리 적어 두십시오.",
+    "i18n": {
+     "en": {
+      "text": "You can't predict. You can prepare.",
+      "hl": "You can prepare.",
+      "who": "Howard Marks",
+      "ctx": "Title of his Oaktree memo, November 20, 2001",
+      "story": "Marks said he borrowed the title from a life-insurance TV ad of the time. He co-founded Oaktree Capital in 1995, and Buffett has said Marks's memos are the first thing he opens in his mail.",
+      "order": "Pick one holding and write down today what you will do if it falls 30%."
+     },
+     "es": {
+      "text": "No puedes predecir. Puedes prepararte.",
+      "hl": "Puedes prepararte.",
+      "who": "Howard Marks",
+      "ctx": "Título de su memo de Oaktree, 20 de noviembre de 2001",
+      "story": "Marks contó que tomó el título de un anuncio de televisión de seguros de vida de la época. Cofundó Oaktree Capital en 1995, y Buffett ha dicho que sus memos son lo primero que abre en su correo.",
+      "order": "Elige una posición y escribe hoy qué harás si cae un 30%."
+     },
+     "ja": {
+      "text": "予測はできない。備えることはできる。",
+      "hl": "備えることはできる",
+      "who": "ハワード・マークス",
+      "ctx": "2001年11月20日 オークツリー顧客向けメモの題名",
+      "story": "マークスはこの題名を当時の生命保険のテレビCMから借りたと語っています。1995年にオークツリー・キャピタルを共同創業し、バフェットは郵便物の中で彼のメモを真っ先に開くと述べています。",
+      "order": "保有銘柄を一つ選び、30%下がったら何をするかを今日のうちに書いておいてください。"
+     }
+    }
    }
   ],
   "4": [
@@ -1122,6 +1448,78 @@
       "order": "今朝、ジョブズの問いをそのまま自分に投げかけてください。答えが「ノー」なら、今日一つ変えてください。"
      }
     }
+   },
+   {
+    "id": "4-5",
+    "ko": "하루를 어떻게 보내느냐가, 물론, 인생을 어떻게 보내느냐다.",
+    "hl": "인생을 어떻게 보내느냐다.",
+    "en": "How we spend our days is, of course, how we spend our lives.",
+    "who": "애니 딜러드",
+    "ctx": "『작가살이(The Writing Life)』(1989)",
+    "story": "딜러드는 『팅커 크리크의 순례자』로 1975년 퓰리처상을 받은 작가입니다. 이 문장 뒤에서 그는 일과표를 '하루를 붙잡는 그물'이라고 불렀습니다.",
+    "order": "내일 일과표에서 가장 중요한 한 시간을 먼저 정해 달력에 막아 두십시오.",
+    "i18n": {
+     "en": {
+      "text": "How we spend our days is, of course, how we spend our lives.",
+      "hl": "how we spend our lives",
+      "who": "Annie Dillard",
+      "ctx": "The Writing Life (1989)",
+      "story": "Dillard won the 1975 Pulitzer Prize for Pilgrim at Tinker Creek. A few lines later she calls a schedule a net for catching days.",
+      "order": "Pick the most important hour of tomorrow and block it on your calendar first."
+     },
+     "es": {
+      "text": "Cómo pasamos nuestros días es, por supuesto, cómo pasamos nuestras vidas.",
+      "hl": "cómo pasamos nuestras vidas",
+      "who": "Annie Dillard",
+      "ctx": "The Writing Life (1989)",
+      "story": "Dillard ganó el Premio Pulitzer de 1975 por Pilgrim at Tinker Creek. Unas líneas después llama al horario una red para atrapar los días.",
+      "order": "Elige la hora más importante de mañana y resérvala primero en tu calendario."
+     },
+     "ja": {
+      "text": "日々をどう過ごすかは、もちろん、人生をどう過ごすかである。",
+      "hl": "人生をどう過ごすか",
+      "who": "アニー・ディラード",
+      "ctx": "『The Writing Life』(1989)",
+      "story": "ディラードは『ティンカー・クリークのほとりで』で1975年にピュリッツァー賞を受けた作家です。この後で彼女は、日課表を「日々を捕まえる網」と呼んでいます。",
+      "order": "明日の最も重要な1時間を先に決め、カレンダーに押さえてください。"
+     }
+    }
+   },
+   {
+    "id": "4-6",
+    "ko": "쓸데없는 것을 가차 없이 쳐내고, 중요한 일을 미루지 말고, 남은 시간을 음미하라.",
+    "hl": "중요한 일을 미루지 말고",
+    "en": "Relentlessly prune bullshit, don't wait to do things that matter, and savor the time you have.",
+    "who": "폴 그레이엄",
+    "ctx": "2016년 1월 에세이 「인생은 짧다(Life is Short)」",
+    "story": "2005년 와이콤비네이터를 공동 창업한 그레이엄은 아이를 키우며 시간을 '남은 주말 수'처럼 셀 수 있는 단위로 바꿔 보게 됐다고 썼습니다. 이 문장은 그 에세이의 결론입니다.",
+    "order": "이번 주 일정에서 나중에 기억도 안 날 일 하나를 지우고, 그 자리에 미뤄 둔 중요한 일을 넣으십시오.",
+    "i18n": {
+     "en": {
+      "text": "Relentlessly prune bullshit, don't wait to do things that matter, and savor the time you have.",
+      "hl": "don't wait to do things that matter",
+      "who": "Paul Graham",
+      "ctx": "Essay \"Life is Short\", January 2016",
+      "story": "Graham, who co-founded Y Combinator in 2005, wrote that having kids made him turn time into countable units, like the number of weekends left. This line is the essay's conclusion.",
+      "order": "Delete one thing from this week that you won't remember later, and put a postponed important thing in its place."
+     },
+     "es": {
+      "text": "Poda sin piedad lo inútil, no esperes para hacer lo que importa y saborea el tiempo que tienes.",
+      "hl": "no esperes para hacer lo que importa",
+      "who": "Paul Graham",
+      "ctx": "Ensayo «Life is Short», enero de 2016",
+      "story": "Graham, cofundador de Y Combinator en 2005, escribió que tener hijos le hizo convertir el tiempo en unidades contables, como los fines de semana que quedan. Esta frase es la conclusión del ensayo.",
+      "order": "Borra de esta semana algo que no recordarás después y pon en su lugar algo importante que venías posponiendo."
+     },
+     "ja": {
+      "text": "くだらないことは容赦なく切り捨て、大事なことを先延ばしにせず、残された時間を味わえ。",
+      "hl": "大事なことを先延ばしにせず",
+      "who": "ポール・グレアム",
+      "ctx": "2016年1月のエッセイ「Life is Short」",
+      "story": "2005年にYコンビネーターを共同創業したグレアムは、子育てを通じて時間を「残りの週末の数」のように数えられる単位に置き換えるようになったと書いています。この一文はそのエッセイの結論です。",
+      "order": "今週の予定から後で思い出しもしないことを一つ消し、先延ばしにしてきた大事なことを入れてください。"
+     }
+    }
    }
   ],
   "5": [
@@ -1302,6 +1700,78 @@
       "ctx": "2024年3月 スタンフォード経済政策研究所(SIEPR)対談",
       "story": "彼は、スタンフォードの学生はむしろそのせいで不利になりうると語った。成功は頭の良さではなく、挫折にどれだけ耐えられるかから生まれるという意味だ。",
       "order": "今日の仕事が計画通りにいかなければ、落ち込む前に「で、次は?」と問いかけてください。"
+     }
+    }
+   },
+   {
+    "id": "5-5",
+    "ko": "내가 더 멀리 보았다면, 그것은 거인들의 어깨 위에 서 있었기 때문입니다.",
+    "hl": "거인들의 어깨 위에",
+    "en": "If I have seen further it is by standing on the shoulders of Giants.",
+    "who": "아이작 뉴턴",
+    "ctx": "1676년 2월 5일 로버트 훅에게 보낸 편지",
+    "story": "광학 이론을 두고 훅과 날을 세우던 시기에 쓴 편지입니다. 이 비유는 뉴턴이 처음 만든 것이 아니라, 12세기 샤르트르의 베르나르가 썼다고 전해지는 '거인의 어깨 위 난쟁이'에서 왔습니다.",
+    "order": "오늘 내 분야 거인의 원전 한 편을 골라 20분만 읽으십시오.",
+    "i18n": {
+     "en": {
+      "text": "If I have seen further it is by standing on the shoulders of Giants.",
+      "hl": "the shoulders of Giants",
+      "who": "Isaac Newton",
+      "ctx": "Letter to Robert Hooke, February 5, 1676",
+      "story": "Newton wrote it while sparring with Hooke over optics. The image was not his own: it goes back to the 12th-century \"dwarfs on the shoulders of giants\" attributed to Bernard of Chartres.",
+      "order": "Pick one original work by a giant of your field and read it for 20 minutes today."
+     },
+     "es": {
+      "text": "Si he visto más lejos, es porque estaba sobre los hombros de gigantes.",
+      "hl": "los hombros de gigantes",
+      "who": "Isaac Newton",
+      "ctx": "Carta a Robert Hooke, 5 de febrero de 1676",
+      "story": "Newton la escribió en plena disputa con Hooke sobre óptica. La imagen no era suya: viene de los «enanos a hombros de gigantes» del siglo XII, atribuidos a Bernardo de Chartres.",
+      "order": "Elige hoy una obra original de un gigante de tu campo y léela durante 20 minutos."
+     },
+     "ja": {
+      "text": "私が遠くを見渡せたとすれば、それは巨人たちの肩の上に立っていたからです。",
+      "hl": "巨人たちの肩の上",
+      "who": "アイザック・ニュートン",
+      "ctx": "1676年2月5日 ロバート・フックへの手紙",
+      "story": "光学理論をめぐってフックと対立していた時期の手紙です。この比喩はニュートンの創作ではなく、12世紀のシャルトルのベルナールのものとされる「巨人の肩の上の小人」に由来します。",
+      "order": "今日、自分の分野の巨人の原典を一つ選び、20分だけ読んでください。"
+     }
+    }
+   },
+   {
+    "id": "5-6",
+    "ko": "첫 번째 원칙은 자신을 속이지 않는 것이다. 그리고 가장 속이기 쉬운 사람이 바로 자신이다.",
+    "hl": "자신을 속이지 않는 것",
+    "en": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+    "who": "리처드 파인만",
+    "ctx": "1974년 칼텍 졸업식 축사 「화물 숭배 과학」",
+    "story": "1965년 노벨 물리학상을 받은 파인만은 이 축사에서, 활주로를 닦고 나무로 헤드폰을 깎아 쓴 채 비행기를 기다리던 남태평양 섬사람들의 '화물 숭배'에 빗대어 형식만 갖춘 과학을 비판했습니다.",
+    "order": "오늘 내가 가장 믿고 싶은 가설 하나를 골라, 그 반대 증거를 하나 찾아보십시오.",
+    "i18n": {
+     "en": {
+      "text": "The first principle is that you must not fool yourself—and you are the easiest person to fool.",
+      "hl": "you must not fool yourself",
+      "who": "Richard Feynman",
+      "ctx": "Caltech commencement, 1974, \"Cargo Cult Science\"",
+      "story": "Feynman, a 1965 Nobel laureate in physics, used this speech to mock science that keeps the form but not the substance, like South Sea islanders who cleared runways, carved wooden headphones and waited for planes.",
+      "order": "Pick the hypothesis you most want to be true and find one piece of evidence against it today."
+     },
+     "es": {
+      "text": "El primer principio es que no debes engañarte a ti mismo, y tú eres la persona más fácil de engañar.",
+      "hl": "no debes engañarte a ti mismo",
+      "who": "Richard Feynman",
+      "ctx": "Graduación de Caltech, 1974, «La ciencia del culto cargo»",
+      "story": "Feynman, Nobel de Física en 1965, criticó en este discurso la ciencia que guarda la forma pero no el fondo, como los isleños del Pacífico Sur que abrían pistas, tallaban auriculares de madera y esperaban aviones.",
+      "order": "Elige la hipótesis que más quieres que sea cierta y busca hoy una prueba en su contra."
+     },
+     "ja": {
+      "text": "第一の原則は、自分を欺いてはならないということだ。そして最も欺きやすいのは自分自身だ。",
+      "hl": "自分を欺いてはならない",
+      "who": "リチャード・ファインマン",
+      "ctx": "1974年 カリフォルニア工科大学卒業式スピーチ「カーゴ・カルト・サイエンス」",
+      "story": "1965年にノーベル物理学賞を受けたファインマンは、滑走路を整え、木で作ったヘッドホンをつけて飛行機を待った南太平洋の島民の「カーゴ・カルト」にたとえ、形だけの科学を批判しました。",
+      "order": "今日、自分が一番信じたい仮説を一つ選び、それに反する証拠を一つ探してください。"
      }
     }
    }
@@ -1522,13 +1992,85 @@
       "order": "今日、本を一冊開いて30ページだけ読んでください。線を引いた一文を来週の武器にしてください。"
      }
     }
+   },
+   {
+    "id": "6-6",
+    "ko": "성찰하지 않는 삶은 살 가치가 없다.",
+    "hl": "살 가치가 없다.",
+    "en": "The unexamined life is not worth living.",
+    "who": "소크라테스",
+    "ctx": "플라톤 『소크라테스의 변론』 38a · 기원전 399년 재판",
+    "story": "일흔의 소크라테스는 아테네 법정에서 철학을 그만두면 풀어 주겠다는 길 대신 이 말을 남겼고, 사형 판결을 받아 독배를 마셨습니다.",
+    "order": "오늘 밤 이번 주에 내린 결정 하나를 적고, '왜 그렇게 했나'에 세 줄로 답하십시오.",
+    "i18n": {
+     "en": {
+      "text": "The unexamined life is not worth living.",
+      "hl": "not worth living",
+      "who": "Socrates",
+      "ctx": "Plato, Apology 38a, trial of 399 BC",
+      "story": "At seventy, on trial in Athens, Socrates refused to buy his freedom by giving up philosophy and said this instead. He was sentenced to death and drank hemlock.",
+      "order": "Tonight, write down one decision you made this week and answer in three lines: why did I do it?"
+     },
+     "es": {
+      "text": "Una vida sin examen no merece ser vivida.",
+      "hl": "no merece ser vivida",
+      "who": "Sócrates",
+      "ctx": "Platón, Apología 38a, juicio del 399 a. C.",
+      "story": "A los setenta años, juzgado en Atenas, Sócrates se negó a comprar su libertad renunciando a la filosofía y dijo esto. Fue condenado a muerte y bebió la cicuta.",
+      "order": "Esta noche escribe una decisión que tomaste esta semana y responde en tres líneas: ¿por qué lo hice?"
+     },
+     "ja": {
+      "text": "吟味されない生は、生きるに値しない。",
+      "hl": "生きるに値しない",
+      "who": "ソクラテス",
+      "ctx": "プラトン『ソクラテスの弁明』38a・紀元前399年の裁判",
+      "story": "70歳のソクラテスはアテネの法廷で、哲学をやめれば釈放するという道を選ばずこの言葉を残し、死刑判決を受けて毒杯を飲みました。",
+      "order": "今夜、今週下した決断を一つ書き出し、「なぜそうしたか」に三行で答えてください。"
+     }
+    }
+   },
+   {
+    "id": "6-7",
+    "ko": "남을 아는 자는 지혜롭고 자신을 아는 자는 밝다. 남을 이기는 자는 힘이 있고, 자신을 이기는 자는 강하다.",
+    "hl": "자신을 이기는 자는 강하다.",
+    "en": "知人者智 自知者明 勝人者有力 自勝者強",
+    "who": "노자",
+    "ctx": "『도덕경』 33장",
+    "story": "『도덕경』은 5천여 자, 81장으로 된 짧은 책입니다. 33장은 남을 이기는 힘(力)과 자신을 이기는 강함(強)을 일부러 다른 글자로 나눠 씁니다.",
+    "order": "이번 주 나 자신을 이긴 순간 하나와 진 순간 하나를 적으십시오. 다음 주에 바꿀 것은 진 쪽입니다.",
+    "i18n": {
+     "en": {
+      "text": "Knowing others is wisdom; knowing yourself is enlightenment. Mastering others is strength; mastering yourself is true power.",
+      "hl": "mastering yourself is true power",
+      "who": "Laozi",
+      "ctx": "Tao Te Ching, chapter 33",
+      "story": "The Tao Te Ching is a short book of about 5,000 characters in 81 chapters. Chapter 33 deliberately uses two different words: force (力) for beating others, strength (強) for beating yourself.",
+      "order": "Write down one moment this week when you beat yourself and one when you lost. Next week, change the one you lost."
+     },
+     "es": {
+      "text": "Conocer a los demás es sabiduría; conocerse a uno mismo es lucidez. Vencer a los demás es fuerza; vencerse a uno mismo es verdadero poder.",
+      "hl": "vencerse a uno mismo es verdadero poder",
+      "who": "Lao Tse",
+      "ctx": "Tao Te Ching, capítulo 33",
+      "story": "El Tao Te Ching es un libro breve de unos 5.000 caracteres en 81 capítulos. El capítulo 33 usa a propósito dos palabras distintas: fuerza (力) para vencer a otros y fortaleza (強) para vencerse a uno mismo.",
+      "order": "Escribe un momento de esta semana en que te venciste y otro en que perdiste. La próxima semana, cambia el que perdiste."
+     },
+     "ja": {
+      "text": "人を知る者は智、自らを知る者は明なり。人に勝つ者は力あり、自らに勝つ者は強し。",
+      "hl": "自らに勝つ者は強し",
+      "who": "老子",
+      "ctx": "『老子道徳経』第33章",
+      "story": "『道徳経』は約5千字・81章の短い書物です。第33章は、他人に勝つ「力」と自分に勝つ「強」をわざと別の字で書き分けています。",
+      "order": "今週、自分に勝った瞬間と負けた瞬間を一つずつ書いてください。来週変えるのは負けた方です。"
+     }
+    }
    }
   ]
  },
- "count": 39,
+ "count": 53,
  "today": {
   "date": "2026-12-18",
-  "id": "4-3"
+  "id": "4-5"
  },
  "last_run": {
   "sent_date": "2026-12-18",
