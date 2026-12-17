@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-17",
+ "asof": "2026-12-15",
+ "category": "ai",
+ "title": {
+  "ko": "오라클 수주잔고, 한 분기 만에 $260억 줄었다 — 매출은 '상회', 분기 잉여현금은 −$244억",
+  "en": "Oracle's backlog shrank $26B in one quarter: revenue beat, quarterly free cash flow −$24.4B",
+  "es": "La cartera de Oracle bajó US$26 mil millones en un trimestre: ingresos por encima, flujo libre trimestral de −US$24.4 mil millones",
+  "ja": "オラクルの受注残、1四半期で260億ドル減少 — 売上は「上回る」、四半期フリーCFは−244億ドル"
+ },
+ "dek": {
+  "ko": "12/10 체크리스트의 결과편. RPO $6,640억 → $6,380억(1년 전보다는 +$1,150억), 영업현금 $230억 → $64억, 잉여현금 −$50억 → −$244억. 빈 돈은 2분기 주식 $100억 + 회사채 $100억으로 메웠다.",
+  "en": "The follow-up to the Dec 10 checklist. RPO $664B → $638B (still +$115B YoY), operating cash $23.0B → $6.4B, free cash flow −$5.0B → −$24.4B. The gap was filled in Q2 with $10B of stock and $10B of bonds.",
+  "es": "La continuación de la lista del 10 de dic. RPO US$664 → US$638 mil millones (aún +US$115 mil millones anual), flujo operativo US$23.0 → US$6.4 mil millones, flujo libre −US$5.0 → −US$24.4 mil millones. El hueco se cubrió en el 2T con US$10 mil millones en acciones y US$10 mil millones en bonos.",
+  "ja": "12/10チェックリストの結果編。RPO 6,640億ドル → 6,380億ドル(1年前比では+1,150億ドル)、営業CF 230億ドル → 64億ドル、フリーCF −50億ドル → −244億ドル。不足分は第2四半期の株式100億ドル+社債100億ドルで埋めた。"
+ },
+ "key": {
+  "value": "−$24.4B",
+  "label": {
+   "ko": "2분기 FY27 잉여현금흐름(1분기 −$50억) — 같은 분기 수주잔고 −$260억",
+   "en": "Q2 FY27 free cash flow (Q1: −$5.0B); backlog −$26B in the same quarter",
+   "es": "Flujo de caja libre del 2T FY27 (1T: −US$5.0 mil millones); cartera −US$26 mil millones en el mismo trimestre",
+   "ja": "第2四半期FY27のフリーCF(第1四半期 −50億ドル)— 同四半期の受注残 −260億ドル"
+  }
+ },
+ "points": {
+  "ko": [
+   "수주잔고(RPO) $6,640억 → $6,380억, −$260억. 새 OCI 계약 $420억에도 감소. 이유는 발표문에 없고, 보도는 수출 규제 계약 제외를 든다.",
+   "영업현금 $230억 → $64억, 잉여현금 −$50억 → −$244억. 설비투자(계산) 약 $280억 → 약 $308억.",
+   "매출 $221억(+38%)으로 가이던스(+30~34%) 상회. 2분기 주식 $100억 + 회사채 $100억 발행, FY27 설비투자 $900억~$950억 재확인."
+  ],
+  "en": [
+   "RPO $664B → $638B, −$26B, despite $42B of new OCI contracts. The release gives no reason; press reports cite contracts removed under export controls.",
+   "Operating cash $23.0B → $6.4B, free cash flow −$5.0B → −$24.4B. Capex (derived) about $28.0B → about $30.8B.",
+   "Revenue $22.1B (+38%), above the +30–34% guide. $10B of stock + $10B of bonds sold in Q2; FY27 capex of $90B–$95B reaffirmed."
+  ],
+  "es": [
+   "RPO US$664 → US$638 mil millones, −US$26 mil millones, pese a US$42 mil millones en nuevos contratos OCI. El comunicado no da motivo; la prensa cita contratos retirados por controles de exportación.",
+   "Flujo operativo US$23.0 → US$6.4 mil millones, flujo libre −US$5.0 → −US$24.4 mil millones. Capex (calculado) de unos US$28.0 a unos US$30.8 mil millones.",
+   "Ingresos US$22.1 mil millones (+38%), por encima de la guía de +30–34%. US$10 mil millones en acciones + US$10 mil millones en bonos en el 2T; capex de FY27 de US$90–95 mil millones reiterado."
+  ],
+  "ja": [
+   "受注残(RPO)6,640億ドル → 6,380億ドル、−260億ドル。新規OCI契約420億ドルがあっても減少。理由は発表文になく、報道は輸出規制契約の除外を挙げる。",
+   "営業CF 230億ドル → 64億ドル、フリーCF −50億ドル → −244億ドル。設備投資(計算)約280億ドル → 約308億ドル。",
+   "売上221億ドル(+38%)でガイダンス(+30~34%)を上回る。第2四半期に株式100億ドル+社債100億ドルを発行、FY27設備投資900億~950億ドルを再確認。"
+  ]
+ },
+ "tickers": [
+  "ORCL"
+ ],
+ "tags": {
+  "ko": [
+   "오라클",
+   "AI 인프라",
+   "수주잔고",
+   "현금흐름"
+  ],
+  "en": [
+   "Oracle",
+   "AI infrastructure",
+   "Backlog",
+   "Cash flow"
+  ],
+  "es": [
+   "Oracle",
+   "Infraestructura de IA",
+   "Cartera",
+   "Flujo de caja"
+  ],
+  "ja": [
+   "オラクル",
+   "AIインフラ",
+   "受注残",
+   "キャッシュフロー"
+  ]
+ },
+ "checkpoints": [],
+ "events": [
+  "orcl-q"
+ ]
+}

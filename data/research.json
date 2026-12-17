@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-16",
- "count": 41,
+ "updated": "2026-12-17",
+ "count": 43,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -46,6 +46,202 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-17",
+   "asof": "2026-12-17",
+   "category": "ai",
+   "title": {
+    "ko": "TSMC 11월 매출 −4.3% — 4분기 가이던스까지 12월에 NT$5,143억~5,779억이면 된다",
+    "en": "TSMC's November revenue fell 4.3%: December needs only NT$514.3B–577.9B to meet Q4 guidance",
+    "es": "Los ingresos de TSMC bajaron 4.3% en noviembre: a diciembre le bastan NT$514.340–577.940 millones para cumplir la guía del 4T",
+    "ja": "TSMC 11月売上−4.3% — 第4四半期ガイダンスまで12月は5,143億~5,779億台湾ドルでよい"
+   },
+   "dek": {
+    "ko": "11월 NT$5,619.1억(전년 +63.5%). 10~11월 합계 NT$1조 1,488억으로 4분기 가이던스(US$523억~543억, 환율 31.8)의 67~69%. 12월은 11월보다 8.5% 줄어도 하단에 닿는다. 회사 숫자끼리의 산수와 환율 한계.",
+    "en": "November NT$561.91B (+63.5% y/y). October–November NT$1,148.80B is 67–69% of Q4 guidance (US$52.3B–54.3B at 31.8). December can be 8.5% below November and still hit the low end. Arithmetic on company numbers, with the currency caveat.",
+    "es": "Noviembre NT$561.910 millones (+63.5% anual). Octubre–noviembre NT$1.148.800 millones son el 67–69% de la guía del 4T (US$52.300–54.300 millones a 31.8). Diciembre puede quedar 8.5% por debajo de noviembre y aun así llegar al extremo bajo. Aritmética con cifras de la empresa, con la salvedad cambiaria.",
+    "ja": "11月5,619.1億台湾ドル(前年比+63.5%)。10~11月合計1兆1,488億で第4四半期ガイダンス(523億~543億米ドル、レート31.8)の67~69%。12月は11月より8.5%減っても下限に届く。会社の数字同士の算数と為替の限界。"
+   },
+   "key": {
+    "value": "NT$514.3–577.9B",
+    "label": {
+     "ko": "4분기 가이던스(US$523억~543억 × 31.8)를 채우는 데 필요한 12월 매출 — 11월 대비 −8.5%~+2.8%",
+     "en": "December revenue needed to meet Q4 guidance (US$52.3B–54.3B × 31.8); −8.5% to +2.8% vs November",
+     "es": "Ingresos de diciembre necesarios para cumplir la guía del 4T (US$52.300–54.300 millones × 31.8); −8.5% a +2.8% frente a noviembre",
+     "ja": "第4四半期ガイダンス(523億~543億米ドル × 31.8)を満たすのに必要な12月売上 — 11月比−8.5%~+2.8%"
+    }
+   },
+   "points": {
+    "ko": [
+     "11월 NT$5,619.1억: 전월 −4.3%, 전년 +63.5%. 1~11월 NT$5조 475억(+45.3%).",
+     "10~11월 NT$1조 1,488억 = 4분기 가이던스 환산(NT$1조 6,631억~1조 7,267억)의 67~69%, 3분기 전체의 77%.",
+     "12월 필요액 NT$5,143억~5,779억(11월 대비 −8.5%~+2.8%). 한계: 가이던스는 달러, 실제 환율에 따라 필요액이 달라진다."
+    ],
+    "en": [
+     "November NT$561.91B: −4.3% m/m, +63.5% y/y. January–November NT$5,047.52B (+45.3%).",
+     "October–November NT$1,148.80B = 67–69% of Q4 guidance converted (NT$1,663.1B–1,726.7B), 77% of all of Q3.",
+     "December needs NT$514.3B–577.9B (−8.5% to +2.8% vs November). Limit: guidance is in dollars, so the amount moves with the actual exchange rate."
+    ],
+    "es": [
+     "Noviembre NT$561.910 millones: −4.3% mensual, +63.5% anual. Enero–noviembre NT$5.047.520 millones (+45.3%).",
+     "Octubre–noviembre NT$1.148.800 millones = 67–69% de la guía del 4T convertida (NT$1.663.140–1.726.740 millones), 77% de todo el 3T.",
+     "Diciembre necesita NT$514.340–577.940 millones (−8.5% a +2.8% frente a noviembre). Límite: la guía está en dólares, así que la cifra se mueve con el tipo de cambio real."
+    ],
+    "ja": [
+     "11月5,619.1億台湾ドル: 前月比−4.3%、前年比+63.5%。1~11月5兆475億(+45.3%)。",
+     "10~11月1兆1,488億 = 第4四半期ガイダンス換算(1兆6,631億~1兆7,267億)の67~69%、第3四半期全体の77%。",
+     "12月の必要額5,143億~5,779億(11月比−8.5%~+2.8%)。限界: ガイダンスはドル建てで、実際の為替レートで必要額が変わる。"
+    ]
+   },
+   "tickers": [
+    "TSM"
+   ],
+   "tags": {
+    "ko": [
+     "TSMC",
+     "AI 반도체",
+     "월매출",
+     "가이던스"
+    ],
+    "en": [
+     "TSMC",
+     "AI chips",
+     "Monthly revenue",
+     "Guidance"
+    ],
+    "es": [
+     "TSMC",
+     "Chips de IA",
+     "Ingresos mensuales",
+     "Guía"
+    ],
+    "ja": [
+     "TSMC",
+     "AI半導体",
+     "月次売上",
+     "ガイダンス"
+    ]
+   },
+   "checkpoints": [],
+   "events": [
+    "tsmc-rev-nov"
+   ],
+   "slug": "tsmc-nov-revenue-q4-guide-math-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 4,
+   "url": "https://stayhungryasi.com/r/tsmc-nov-revenue-q4-guide-math-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/tsmc-nov-revenue-q4-guide-math-2026-12/",
+    "en": "https://stayhungryasi.com/r/tsmc-nov-revenue-q4-guide-math-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/tsmc-nov-revenue-q4-guide-math-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/tsmc-nov-revenue-q4-guide-math-2026-12/ja/"
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "asof": "2026-12-15",
+   "category": "ai",
+   "title": {
+    "ko": "오라클 수주잔고, 한 분기 만에 $260억 줄었다 — 매출은 '상회', 분기 잉여현금은 −$244억",
+    "en": "Oracle's backlog shrank $26B in one quarter: revenue beat, quarterly free cash flow −$24.4B",
+    "es": "La cartera de Oracle bajó US$26 mil millones en un trimestre: ingresos por encima, flujo libre trimestral de −US$24.4 mil millones",
+    "ja": "オラクルの受注残、1四半期で260億ドル減少 — 売上は「上回る」、四半期フリーCFは−244億ドル"
+   },
+   "dek": {
+    "ko": "12/10 체크리스트의 결과편. RPO $6,640억 → $6,380억(1년 전보다는 +$1,150억), 영업현금 $230억 → $64억, 잉여현금 −$50억 → −$244억. 빈 돈은 2분기 주식 $100억 + 회사채 $100억으로 메웠다.",
+    "en": "The follow-up to the Dec 10 checklist. RPO $664B → $638B (still +$115B YoY), operating cash $23.0B → $6.4B, free cash flow −$5.0B → −$24.4B. The gap was filled in Q2 with $10B of stock and $10B of bonds.",
+    "es": "La continuación de la lista del 10 de dic. RPO US$664 → US$638 mil millones (aún +US$115 mil millones anual), flujo operativo US$23.0 → US$6.4 mil millones, flujo libre −US$5.0 → −US$24.4 mil millones. El hueco se cubrió en el 2T con US$10 mil millones en acciones y US$10 mil millones en bonos.",
+    "ja": "12/10チェックリストの結果編。RPO 6,640億ドル → 6,380億ドル(1年前比では+1,150億ドル)、営業CF 230億ドル → 64億ドル、フリーCF −50億ドル → −244億ドル。不足分は第2四半期の株式100億ドル+社債100億ドルで埋めた。"
+   },
+   "key": {
+    "value": "−$24.4B",
+    "label": {
+     "ko": "2분기 FY27 잉여현금흐름(1분기 −$50억) — 같은 분기 수주잔고 −$260억",
+     "en": "Q2 FY27 free cash flow (Q1: −$5.0B); backlog −$26B in the same quarter",
+     "es": "Flujo de caja libre del 2T FY27 (1T: −US$5.0 mil millones); cartera −US$26 mil millones en el mismo trimestre",
+     "ja": "第2四半期FY27のフリーCF(第1四半期 −50億ドル)— 同四半期の受注残 −260億ドル"
+    }
+   },
+   "points": {
+    "ko": [
+     "수주잔고(RPO) $6,640억 → $6,380억, −$260억. 새 OCI 계약 $420억에도 감소. 이유는 발표문에 없고, 보도는 수출 규제 계약 제외를 든다.",
+     "영업현금 $230억 → $64억, 잉여현금 −$50억 → −$244억. 설비투자(계산) 약 $280억 → 약 $308억.",
+     "매출 $221억(+38%)으로 가이던스(+30~34%) 상회. 2분기 주식 $100억 + 회사채 $100억 발행, FY27 설비투자 $900억~$950억 재확인."
+    ],
+    "en": [
+     "RPO $664B → $638B, −$26B, despite $42B of new OCI contracts. The release gives no reason; press reports cite contracts removed under export controls.",
+     "Operating cash $23.0B → $6.4B, free cash flow −$5.0B → −$24.4B. Capex (derived) about $28.0B → about $30.8B.",
+     "Revenue $22.1B (+38%), above the +30–34% guide. $10B of stock + $10B of bonds sold in Q2; FY27 capex of $90B–$95B reaffirmed."
+    ],
+    "es": [
+     "RPO US$664 → US$638 mil millones, −US$26 mil millones, pese a US$42 mil millones en nuevos contratos OCI. El comunicado no da motivo; la prensa cita contratos retirados por controles de exportación.",
+     "Flujo operativo US$23.0 → US$6.4 mil millones, flujo libre −US$5.0 → −US$24.4 mil millones. Capex (calculado) de unos US$28.0 a unos US$30.8 mil millones.",
+     "Ingresos US$22.1 mil millones (+38%), por encima de la guía de +30–34%. US$10 mil millones en acciones + US$10 mil millones en bonos en el 2T; capex de FY27 de US$90–95 mil millones reiterado."
+    ],
+    "ja": [
+     "受注残(RPO)6,640億ドル → 6,380億ドル、−260億ドル。新規OCI契約420億ドルがあっても減少。理由は発表文になく、報道は輸出規制契約の除外を挙げる。",
+     "営業CF 230億ドル → 64億ドル、フリーCF −50億ドル → −244億ドル。設備投資(計算)約280億ドル → 約308億ドル。",
+     "売上221億ドル(+38%)でガイダンス(+30~34%)を上回る。第2四半期に株式100億ドル+社債100億ドルを発行、FY27設備投資900億~950億ドルを再確認。"
+    ]
+   },
+   "tickers": [
+    "ORCL"
+   ],
+   "tags": {
+    "ko": [
+     "오라클",
+     "AI 인프라",
+     "수주잔고",
+     "현금흐름"
+    ],
+    "en": [
+     "Oracle",
+     "AI infrastructure",
+     "Backlog",
+     "Cash flow"
+    ],
+    "es": [
+     "Oracle",
+     "Infraestructura de IA",
+     "Cartera",
+     "Flujo de caja"
+    ],
+    "ja": [
+     "オラクル",
+     "AIインフラ",
+     "受注残",
+     "キャッシュフロー"
+    ]
+   },
+   "checkpoints": [],
+   "events": [
+    "orcl-q"
+   ],
+   "slug": "oracle-rpo-drop-cash-burn-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 4,
+   "url": "https://stayhungryasi.com/r/oracle-rpo-drop-cash-burn-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/oracle-rpo-drop-cash-burn-2026-12/",
+    "en": "https://stayhungryasi.com/r/oracle-rpo-drop-cash-burn-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/oracle-rpo-drop-cash-burn-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/oracle-rpo-drop-cash-burn-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-16",
    "asof": "2026-12-16",

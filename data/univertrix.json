@@ -1,13 +1,13 @@
 {
   "source": "github.com/stayhungryasi/universe-dominator commit history and univertrix.com data",
-  "as_of": "2026-10-22",
+  "as_of": "2026-12-16",
   "site": "https://univertrix.com",
   "repo": "https://github.com/stayhungryasi/universe-dominator",
   "since": "2026-06-06",
   "commits": {
-    "total": 862,
-    "build": 360,
-    "pipeline_updates": 502
+    "total": 1334,
+    "build": 463,
+    "pipeline_updates": 871
   },
   "commits_by_month": [
     {
@@ -28,34 +28,42 @@
     },
     {
       "month": "2026-10",
-      "build_commits": 0
+      "build_commits": 62
+    },
+    {
+      "month": "2026-11",
+      "build_commits": 38
+    },
+    {
+      "month": "2026-12",
+      "build_commits": 3
     }
   ],
   "pipeline": {
     "runs_per_day": 3,
     "run_times_kst": [
-      "08:17",
-      "12:17",
-      "18:17"
+      "08:10",
+      "12:10",
+      "18:10"
     ]
   },
   "pages": 13,
-  "scripts": 32,
-  "self_tests_passing": 494,
-  "landmines_mapped": 14,
+  "scripts": 84,
+  "self_tests_passing": 668,
+  "landmines_mapped": 27,
   "legend_benchmark": {
     "tickers": 34,
     "zones": {
-      "pass": 2,
-      "prove_growth": 5,
-      "below_bonds": 3,
-      "untested": 24
+      "pass": 3,
+      "prove_growth": 4,
+      "below_bonds": 5,
+      "untested": 22
     },
     "note": "Buffett yardstick applied to public filings: 10-year cost coupon vs 3x the 10-year Treasury. Arithmetic, not a recommendation."
   },
   "published": {
-    "columns": 77,
-    "essays": 41
+    "columns": 121,
+    "essays": 54
   },
   "menus": [
     {
@@ -201,7 +209,7 @@
     "https://univertrix.com/data/gurus.json",
     "https://univertrix.com/data/pioneers.json"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
