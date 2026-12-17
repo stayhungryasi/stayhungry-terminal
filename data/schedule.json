@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-17 07:17",
+ "generated_kst": "2026-12-18 07:17",
  "data_updated": "2026-12-15",
  "last_sent_kst": "2026-12-15 09:21",
- "next_send": "2026-12-18",
+ "next_send": "2026-12-22",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -872,28 +872,28 @@
    "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
    "updated": "2026-12-04",
    "change": "회사 공지(11/19)로 확정, 12/24 06:05경 → 12/18 06:30",
-   "result": "",
+   "result": "매출 $636.1억(가이던스 $600억~$630억) 상회·비GAAP EPS $39.93(가이던스 $37.15~$39.15) 상회·다음 분기 매출 가이던스 $680억",
    "i18n": {
     "en": {
      "t": "Micron FQ1 results",
      "p": "",
      "l": "US Dec 17 (Thu), 4:30 p.m. ET (2:30 p.m. MT) conference call",
      "c": "Confirmed by company notice (Nov 19): Dec 24 ~06:05 → Dec 18 06:30",
-     "r": ""
+     "r": "Revenue $63.61B (guide $60.0–63.0B), above; non-GAAP EPS $39.93 (guide $37.15–39.15), above; next-quarter revenue guide $68.0B"
     },
     "es": {
      "t": "Resultados del FQ1 de Micron",
      "p": "",
      "l": "EE. UU., 17 dic (jue), 16:30 ET (14:30 MT), conferencia telefónica",
      "c": "Confirmado por aviso de la empresa (19 nov): 24 dic ~06:05 → 18 dic 06:30",
-     "r": ""
+     "r": "Ingresos US$63.610 millones (guía US$60.000–63.000 millones), por encima; BPA no GAAP US$39.93 (guía US$37.15–39.15), por encima; guía de ingresos del próximo trimestre US$68.000 millones"
     },
     "ja": {
      "t": "マイクロン FQ1決算",
      "p": "",
      "l": "米国 12/17(木) 16:30 ET(14:30 MT) 電話会議",
      "c": "会社発表(11/19)で確定、12/24 06:05頃 → 12/18 06:30",
-     "r": ""
+     "r": "売上636.1億ドル(ガイダンス600億~630億ドル)上回る・非GAAP EPS 39.93ドル(ガイダンス37.15~39.15ドル)上回る・次四半期売上ガイダンス680億ドル"
     }
    }
   },
@@ -1965,6 +1965,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
