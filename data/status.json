@@ -1,0 +1,92 @@
+{
+  "note": "Feed freshness rules behind the hub page status board (D-062): every live feed, the file, how many days old it may get before it counts as late, and which field holds its time (first one present; \"YYYY-MM-DD HH:MM\" is KST). The board reads each live file in the browser and compares that time with now, so this file holds the rules, not a stored result.",
+  "time_fields": [
+    "generated_kst",
+    "meta.generated_at",
+    "run_kst",
+    "report_kst",
+    "calendar_generated",
+    "asof",
+    "date"
+  ],
+  "feeds": [
+    {
+      "feed": "brief",
+      "live": "https://stayhungryasi.com/live/brief.json",
+      "max_age_days": 2
+    },
+    {
+      "feed": "quote",
+      "live": "https://stayhungryasi.com/live/quote.json",
+      "max_age_days": 2
+    },
+    {
+      "feed": "schedule",
+      "live": "https://stayhungryasi.com/live/schedule.json",
+      "max_age_days": 5
+    },
+    {
+      "feed": "earnings",
+      "live": "https://stayhungryasi.com/live/earnings.json",
+      "max_age_days": 3
+    },
+    {
+      "feed": "rank",
+      "live": "https://stayhungryasi.com/live/rank.json",
+      "max_age_days": 3
+    },
+    {
+      "feed": "agent",
+      "live": "https://stayhungryasi.com/live/agent-ko.json",
+      "max_age_days": 2
+    },
+    {
+      "feed": "brk",
+      "live": "https://stayhungryasi.com/live/brk-ko.json",
+      "max_age_days": 4
+    },
+    {
+      "feed": "spcx-lock",
+      "live": "https://stayhungryasi.com/live/spcx-lock.json",
+      "max_age_days": 4
+    },
+    {
+      "feed": "crisis",
+      "live": "https://stayhungryasi.com/live/crisis.json",
+      "max_age_days": 5
+    },
+    {
+      "feed": "crisis-history",
+      "live": "https://stayhungryasi.com/live/crisis-history.json",
+      "max_age_days": 9
+    },
+    {
+      "feed": "fear",
+      "live": "https://stayhungryasi.com/live/fear.json",
+      "max_age_days": 4
+    },
+    {
+      "feed": "vix-history",
+      "live": "https://stayhungryasi.com/live/vix-history.json",
+      "max_age_days": 700
+    },
+    {
+      "feed": "leverage",
+      "live": "https://stayhungryasi.com/live/leverage.json",
+      "max_age_days": 8
+    },
+    {
+      "feed": "dart5",
+      "live": "https://stayhungryasi.com/live/dart5.json",
+      "max_age_days": 5
+    },
+    {
+      "feed": "models",
+      "live": "https://stayhungryasi.com/live/models.json",
+      "max_age_days": 35
+    }
+  ],
+  "updated": "2026-12-18",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

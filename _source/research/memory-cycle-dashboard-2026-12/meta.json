@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "asof": "2026-12-11",
+ "asof": "2026-12-18",
  "category": "sector",
  "title": {
   "ko": "메모리 사이클 대시보드 — 마이크론·SK하이닉스·삼성전자, 회사가 낸 숫자와 말",
@@ -45,12 +45,36 @@
    "サイクルのシグナル:マイクロン「FQ1が底、価格上昇はより緩やか」、SKハイニックス「需要超過は2030年まで」、長期契約(SK 14社、マイクロンSCA 26件)。次回更新12/18。"
   ]
  },
- "tickers": ["MU", "000660", "005930"],
+ "tickers": [
+  "MU",
+  "000660",
+  "005930"
+ ],
  "tags": {
-  "ko": ["메모리", "반도체", "SK하이닉스", "삼성전자"],
-  "en": ["Memory", "Semiconductors", "SK hynix", "Samsung Electronics"],
-  "es": ["Memoria", "Semiconductores", "SK hynix", "Samsung Electronics"],
-  "ja": ["メモリ", "半導体", "SKハイニックス", "サムスン電子"]
+  "ko": [
+   "메모리",
+   "반도체",
+   "SK하이닉스",
+   "삼성전자"
+  ],
+  "en": [
+   "Memory",
+   "Semiconductors",
+   "SK hynix",
+   "Samsung Electronics"
+  ],
+  "es": [
+   "Memoria",
+   "Semiconductores",
+   "SK hynix",
+   "Samsung Electronics"
+  ],
+  "ja": [
+   "メモリ",
+   "半導体",
+   "SKハイニックス",
+   "サムスン電子"
+  ]
  },
  "checkpoints": [
   {
@@ -63,5 +87,7 @@
    }
   }
  ],
- "events": ["mu-q"]
+ "events": [
+  "mu-q"
+ ]
 }

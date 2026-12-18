@@ -38,9 +38,10 @@
     "spacex-3q26.json",
     "univertrix.json",
     "brains.json",
+    "status.json",
     "changelog.json"
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

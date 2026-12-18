@@ -215,6 +215,9 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
 LANG_JS += ESC_JS
 
 SHARE_CSS = '''
+.rsres{margin:14px 0 4px;background:var(--card);border:1px solid var(--line2);border-left:4px solid var(--or);border-radius:12px;padding:12px 16px}.rsres[hidden]{display:none}
+.rsres p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2)}.rsres p+p{margin-top:8px}.rsres b{color:var(--ink)}.rsres small{display:block;font:600 11.5px var(--mono);letter-spacing:.08em;color:var(--or);margin-bottom:4px}
+.rsres a{color:var(--mute);font-size:13px}
 .shr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 4px}.shr span{font:600 12px var(--mono);letter-spacing:.08em;color:var(--mute);margin-right:2px}
 .shr button,.shr a{font-size:13px;font-weight:600;line-height:1;font-family:inherit;color:var(--ink2);background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .shr button:hover,.shr a:hover{color:#fff;border-color:var(--or)}.shr .pri{background:var(--or);border-color:var(--or);color:#fff}
@@ -278,6 +281,26 @@ window.addEventListener('popstate',function(){close(true)});window.addEventListe
 })();
 </script>'''
 
+
+RESULT_JS = r'''<script>
+/* D-066: research tied to key dates (meta.json "events") shows the one-line result as soon as the hub calendar (live/schedule.json) has it. */
+(function(){var box=document.querySelector('.rsres');if(!box)return;var ids=(box.getAttribute('data-ev')||'').split(',').filter(Boolean);if(!ids.length)return;
+var H=document.documentElement,fix=H.getAttribute('data-fix'),
+T={ko:{h:'결과 나왔음',go:'일정 화면에서 보기 →'},en:{h:'RESULT IS IN',go:'See it on the key dates page →'},es:{h:'YA HAY RESULTADO',go:'Verlo en la página de fechas clave →'},ja:{h:'結果が出ました',go:'日程画面で見る →'}};
+fetch('/live/schedule.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(S){
+var today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10),ev=(S.events||[]).filter(function(e){return ids.indexOf(e.id)>=0&&e.result&&e.date<=today});
+if(!ev.length)return;var cur=fix||((document.querySelector('.lt button.on')||{}).getAttribute?document.querySelector('.lt button.on').getAttribute('data-set'):'ko');
+(fix?[fix]:['en','ko','es','ja']).forEach(function(c){var d=document.createElement('div');d.setAttribute('data-l',c);d.hidden=c!==cur;
+var sm=document.createElement('small');sm.textContent='📌 '+T[c].h;d.appendChild(sm);
+ev.forEach(function(e){var tr=(e.i18n||{})[c]||{},p=document.createElement('p'),b=document.createElement('b');b.textContent=e.date.slice(5).replace('-','/')+' '+(c==='ko'?e.title:(tr.t||e.title))+' — ';p.appendChild(b);p.appendChild(document.createTextNode(c==='ko'?e.result:(tr.r||e.result)));d.appendChild(p)});
+var a=document.createElement('a');a.href='/'+c+'/#schedule';a.textContent=T[c].go;var q=document.createElement('p');q.appendChild(a);d.appendChild(q);box.appendChild(d)});
+box.hidden=false}).catch(function(){})})();
+</script>'''
+
+
+def result_box(m):
+    ev = [e for e in m.get('events') or [] if isinstance(e, str)]
+    return f'<div class="rsres" data-ev="{E(",".join(ev))}" hidden></div>' if ev else ''
 
 SHR = '<div class="shr"></div>'
 
@@ -440,7 +463,7 @@ def page_tr(m, allm, base, c):
     return (head(title, m['dek'][c], url, HTML_LANG[c], extra, hattr).replace('<body>', '<body class="w">' if wide else '<body>') + topbar(c) + f'<main{wide}>' + eb
             + f'<h1 class="t">{E(m["title"][c])}</h1>'
             + f'<p class="meta" style="font-size:15px;color:var(--ink2);font-family:inherit" lang="ko">{E(m["title"]["ko"])}</p>'
-            + meta_line(m, c) + SHR + rel_up(brief(m, c), links=False) + trn + body + SHR + related(m, allm, c) + '</main>' + FOOT + LANG_JS + SHARE_JS + '</body></html>\n')
+            + meta_line(m, c) + result_box(m) + SHR + rel_up(brief(m, c), links=False) + trn + body + SHR + related(m, allm, c) + '</main>' + FOOT + LANG_JS + SHARE_JS + (RESULT_JS if result_box(m) else '') + '</body></html>\n')
 
 
 def page(m, allm, base):
@@ -464,7 +487,7 @@ def page(m, allm, base):
     return (head(title, desc, url, 'ko', extra, hattr).replace('<body>', '<body class="w">' if wide else '<body>') + topbar() + f'<main{wide}>' + eb
             + f'<h1 class="t" lang="ko">{E(m["title"]["ko"])}</h1>'
             + ''.join(f'<p class="meta" data-l="{c}" style="font-size:15px;color:var(--ink2);font-family:inherit"{"" if c == "en" else " hidden"} lang="{HTML_LANG[c]}">{E(m["title"][c])}</p>' for c in LANGS if c != 'ko')
-            + meta_line(m) + SHR + brief(m) + body + SHR + related(m, allm) + '</main>' + FOOT + LANG_JS + SHARE_JS + '</body></html>\n')
+            + meta_line(m) + result_box(m) + SHR + brief(m) + body + SHR + related(m, allm) + '</main>' + FOOT + LANG_JS + SHARE_JS + (RESULT_JS if result_box(m) else '') + '</body></html>\n')
 
 
 def index_page(allm, base):

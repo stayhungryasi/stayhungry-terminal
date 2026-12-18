@@ -30,6 +30,7 @@ Base URL: https://stayhungryasi.com/data/
 | univertrix.json | UNIVERTRIX build log: commits, pipeline runs, self-tests, legend benchmark zones |
 | brains.json | BRAINS: Buffett·Munger, Jensen and Musk thinking engines, principles and verified Q&A in 4 languages |
 | research.json | research library: every report's brief in 4 languages, key number, tickers, upcoming checkpoints, and the pre-event precedent card series (`series: "precedent"`, linked schedule event ids in `precedent.events`) (pages at /r/, RSS at /r/feed.xml) |
+| status.json | feed status rules: every live feed, its file, the days it may age before it counts as late and the field holding its time (the hub page status board compares that time with now in the browser) |
 | changelog.json | site changelog |
 
 ```sh
