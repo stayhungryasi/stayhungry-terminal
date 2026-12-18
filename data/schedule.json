@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-18 09:22",
+ "generated_kst": "2026-12-19 07:16",
  "data_updated": "2026-12-18",
  "last_sent_kst": "2026-12-18 09:21",
  "next_send": "2026-12-22",
@@ -37,180 +37,8 @@
    "HD현대중공업"
   ]
  },
- "count": 45,
+ "count": 41,
  "events": [
-  {
-   "id": "reinvent",
-   "date": "2026-11-30",
-   "time": null,
-   "approx": false,
-   "end": "2026-12-04",
-   "local": "미국 현지 날짜",
-   "title": "AWS re:Invent(라스베이거스)",
-   "point": "Trainium",
-   "cat": "AI·산업",
-   "tickers": [
-    "AMZN"
-   ],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://aws.amazon.com/events/reinvent/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "AWS re:Invent (Las Vegas)",
-     "p": "Trainium",
-     "l": "US local date",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "AWS re:Invent (Las Vegas)",
-     "p": "Trainium",
-     "l": "fecha local de EE. UU.",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "AWS re:Invent(ラスベガス)",
-     "p": "Trainium",
-     "l": "米国現地日付",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "sp-rebal-ann",
-   "date": "2026-12-04",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "S&P 분기 리밸런싱 발표(장 마감 후)",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600",
-   "updated": "2026-12-14",
-   "change": "S&P 12/4 보도자료로 확정: 추정 → 확정, 결과 추가",
-   "result": "S&P 500 편입 LNG(체니에르)·ROIV(로이반트), 편출 ARE·MOS — 12/21(월) 장 전 적용",
-   "i18n": {
-    "en": {
-     "t": "S&P quarterly rebalance announcement (after the close)",
-     "p": "",
-     "l": "US local date",
-     "c": "Confirmed by S&P's Dec 4 press release: estimated → confirmed, result added",
-     "r": "S&P 500 adds LNG (Cheniere) and ROIV (Roivant), removes ARE and MOS; effective before the open Mon Dec 21"
-    },
-    "es": {
-     "t": "Anuncio del rebalanceo trimestral de S&P (tras el cierre)",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": "Confirmado por el comunicado de S&P del 4 dic: estimado → confirmado, resultado añadido",
-     "r": "S&P 500: altas LNG (Cheniere) y ROIV (Roivant); bajas ARE y MOS; vigente antes de la apertura del lun 21 dic"
-    },
-    "ja": {
-     "t": "S&P 四半期リバランス発表(引け後)",
-     "p": "",
-     "l": "米国現地日付",
-     "c": "S&P 12/4発表で確定:推定 → 確定、結果を追加",
-     "r": "S&P500 採用 LNG(シェニエール)・ROIV(ロイバント)、除外 ARE・MOS(12/21(月)寄り付き前適用)"
-    }
-   }
-  },
-  {
-   "id": "tsla-agm-2026",
-   "date": "2026-12-04",
-   "time": "06:00",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/3(목) 15:00 CT",
-   "title": "테슬라 정기 주주총회",
-   "point": "이사 3인 선임·보수 자문 투표·감사인 승인",
-   "cat": "공시",
-   "tickers": [
-    "TSLA"
-   ],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.votetesla.com/annual-meeting-details/",
-   "updated": "2026-11-26",
-   "change": "신규: 테슬라 2026 정기 주주총회 12/4(금) 06:00",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Tesla annual shareholder meeting",
-     "p": "Election of three directors, advisory vote on pay, auditor ratification",
-     "l": "US Dec 3 (Thu), 3:00 PM CT",
-     "c": "New: Tesla 2026 annual shareholder meeting, Dec 4 (Fri) 06:00 KST",
-     "r": ""
-    },
-    "es": {
-     "t": "Junta anual de accionistas de Tesla",
-     "p": "Elección de tres consejeros, voto consultivo sobre retribución, ratificación del auditor",
-     "l": "EE. UU., 3 dic (jue), 15:00 CT",
-     "c": "Nuevo: junta anual de accionistas de Tesla 2026, 4 dic (vie) 06:00 KST",
-     "r": ""
-    },
-    "ja": {
-     "t": "テスラ 定時株主総会",
-     "p": "取締役3名の選任、報酬に関する勧告的決議、監査人の承認",
-     "l": "米国 12/3(木) 15:00 CT",
-     "c": "新規:テスラ 2026年定時株主総会 12/4(金) 06:00",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "us-jobs-nov",
-   "date": "2026-12-04",
-   "time": "22:30",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/4(금) 08:30",
-   "title": "미국 11월 고용보고서",
-   "point": "",
-   "cat": "미국 매크로",
-   "tickers": [],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "US November jobs report",
-     "p": "",
-     "l": "US Dec 4 (Fri) 08:30",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "Informe de empleo de EE. UU. de noviembre",
-     "p": "",
-     "l": "EE. UU., 4 dic (vie) 08:30",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "米国 11月雇用統計",
-     "p": "",
-     "l": "米国 12/4(金) 08:30",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
   {
    "id": "spcx-lock180",
    "date": "2026-12-09",
@@ -914,28 +742,28 @@
    "source": "https://www.boj.or.jp/mopo/mpmsche_minu/index.htm",
    "updated": "2026-12-15",
    "change": "발표 시각 '정확'→'경'(일본은행은 시각 미공지), 시장 예상 추가(D-037)",
-   "result": "",
+   "result": "0.25%p 인상 → 1.50%, 7대 2(아사다·사토 위원 동결 주장)",
    "i18n": {
     "en": {
      "t": "Bank of Japan policy decision",
      "p": "Consensus: hike from 1.25% to 1.50% (all 70 in Reuters poll)",
      "l": "Announced when the meeting ends (time not pre-announced, usually midday)",
      "c": "Time changed from exact to approximate (BOJ does not pre-announce it); consensus added",
-     "r": ""
+     "r": "Raised 0.25 pt to 1.50%, 7-2 vote (Asada and Sato preferred no change)"
     },
     "es": {
      "t": "Decisión de política monetaria del Banco de Japón",
      "p": "Consenso: alza de 1.25% a 1.50% (los 70 del sondeo de Reuters)",
      "l": "Se anuncia al terminar la reunión (hora no anunciada, normalmente a mediodía)",
      "c": "Hora cambiada de exacta a aproximada (el BOJ no la anuncia); consenso añadido",
-     "r": ""
+     "r": "Alza de 0.25 pts a 1.50%, votación 7-2 (Asada y Sato preferían mantener)"
     },
     "ja": {
      "t": "日本銀行 金融政策決定",
      "p": "市場予想:1.25%→1.50%への利上げ(ロイター調査70人全員)",
      "l": "会合終了後に発表(時刻は事前公表なし、通常は昼ごろ)",
      "c": "発表時刻を「正確」→「頃」に(日銀は時刻を事前公表しない)、市場予想を追加",
-     "r": ""
+     "r": "0.25ポイント引き上げ → 1.50%、7対2(浅田・佐藤委員は据え置きを主張)"
     }
    }
   },
@@ -1965,6 +1793,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }

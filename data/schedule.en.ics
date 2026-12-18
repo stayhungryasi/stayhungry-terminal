@@ -9,60 +9,6 @@ X-WR-CALDESC:Schedule information\, not investment advice. stayhungryasi.com
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:reinvent@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261205
-SUMMARY:AWS re:Invent (Las Vegas)
-DESCRIPTION:Trainium\nUS local date\nhttps://aws.amazon.com/events/reinvent
- /\nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://aws.amazon.com/events/reinvent/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sp-rebal-ann@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:S&P quarterly rebalance announcement (after the close)
-DESCRIPTION:US local date\nhttps://press.spglobal.com/2026-12-04-Cheniere-E
- nergy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-4
- 00-and-S-P-SmallCap-600\nSchedule information\, not investment advice.\nst
- ayhungryasi.com
-CATEGORIES:지수
-URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
- ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsla-agm-2026@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261203T210000Z
-DTEND:20261203T213000Z
-SUMMARY:Tesla annual shareholder meeting
-DESCRIPTION:Election of three directors\, advisory vote on pay\, auditor ra
- tification\nUS Dec 3 (Thu)\, 3:00 PM CT\n06:00 KST\nhttps://www.votetesla.
- com/annual-meeting-details/\nSchedule information\, not investment advice.
- \nstayhungryasi.com
-CATEGORIES:공시
-URL:https://www.votetesla.com/annual-meeting-details/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-jobs-nov@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:★ US November jobs report
-DESCRIPTION:US Dec 4 (Fri) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule/n
- ews_release/empsit.htm\nSchedule information\, not investment advice.\nsta
- yhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:spcx-lock180@stayhungryasi.com
 DTSTAMP:20261218T000000Z
 DTSTART:20261209T143000Z

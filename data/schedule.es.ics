@@ -9,61 +9,6 @@ X-WR-CALDESC:Información de calendario\, no es asesoría de inversión. stayhun
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:reinvent@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261205
-SUMMARY:AWS re:Invent (Las Vegas)
-DESCRIPTION:Trainium\nfecha local de EE. UU.\nhttps://aws.amazon.com/events
- /reinvent/\nInformación de calendario\, no es asesoría de inversión.\ns
- tayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://aws.amazon.com/events/reinvent/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sp-rebal-ann@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Anuncio del rebalanceo trimestral de S&P (tras el cierre)
-DESCRIPTION:fecha local de EE. UU.\nhttps://press.spglobal.com/2026-12-04-C
- heniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P
- -MidCap-400-and-S-P-SmallCap-600\nInformación de calendario\, no es aseso
- ría de inversión.\nstayhungryasi.com
-CATEGORIES:지수
-URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
- ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsla-agm-2026@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261203T210000Z
-DTEND:20261203T213000Z
-SUMMARY:Junta anual de accionistas de Tesla
-DESCRIPTION:Elección de tres consejeros\, voto consultivo sobre retribuci
- ón\, ratificación del auditor\nEE. UU.\, 3 dic (jue)\, 15:00 CT\n06:00 K
- ST\nhttps://www.votetesla.com/annual-meeting-details/\nInformación de cal
- endario\, no es asesoría de inversión.\nstayhungryasi.com
-CATEGORIES:공시
-URL:https://www.votetesla.com/annual-meeting-details/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-jobs-nov@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:★ Informe de empleo de EE. UU. de noviembre
-DESCRIPTION:EE. UU.\, 4 dic (vie) 08:30\n22:30 KST\nhttps://www.bls.gov/sch
- edule/news_release/empsit.htm\nInformación de calendario\, no es asesorí
- a de inversión.\nstayhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:spcx-lock180@stayhungryasi.com
 DTSTAMP:20261218T000000Z
 DTSTART:20261209T143000Z

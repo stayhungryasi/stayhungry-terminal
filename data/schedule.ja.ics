@@ -9,61 +9,6 @@ X-WR-CALDESC:日程情報であり、投資助言ではありません。 stayhu
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:reinvent@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261205
-SUMMARY:AWS re:Invent(ラスベガス)
-DESCRIPTION:Trainium\n米国現地日付\nhttps://aws.amazon.com/events/rei
- nvent/\n日程情報であり、投資助言ではありません。\nstay
- hungryasi.com
-CATEGORIES:AI·산업
-URL:https://aws.amazon.com/events/reinvent/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sp-rebal-ann@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:S&P 四半期リバランス発表(引け後)
-DESCRIPTION:米国現地日付\nhttps://press.spglobal.com/2026-12-04-Cheni
- ere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-Mid
- Cap-400-and-S-P-SmallCap-600\n日程情報であり、投資助言では
- ありません。\nstayhungryasi.com
-CATEGORIES:지수
-URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
- ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsla-agm-2026@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261203T210000Z
-DTEND:20261203T213000Z
-SUMMARY:テスラ 定時株主総会
-DESCRIPTION:取締役3名の選任、報酬に関する勧告的決議、
- 監査人の承認\n米国 12/3(木) 15:00 CT\n06:00 KST\nhttps://www.vote
- tesla.com/annual-meeting-details/\n日程情報であり、投資助言で
- はありません。\nstayhungryasi.com
-CATEGORIES:공시
-URL:https://www.votetesla.com/annual-meeting-details/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-jobs-nov@stayhungryasi.com
-DTSTAMP:20261218T000000Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:★ 米国 11月雇用統計
-DESCRIPTION:米国 12/4(金) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule
- /news_release/empsit.htm\n日程情報であり、投資助言ではあり
- ません。\nstayhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:spcx-lock180@stayhungryasi.com
 DTSTAMP:20261218T000000Z
 DTSTART:20261209T143000Z
