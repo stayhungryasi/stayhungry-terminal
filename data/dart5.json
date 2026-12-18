@@ -1,16 +1,16 @@
 {
  "kind": "dart5",
  "schema": 1,
- "generated_kst": "2026-12-18 01:29",
+ "generated_kst": "2026-12-19 01:10",
  "last_run": {
-  "at_kst": "2026-12-18 01:29",
-  "target": "20261218",
+  "at_kst": "2026-12-19 01:10",
+  "target": "20261219",
   "range": [
-   "20261214",
-   "20261218"
+   "20261215",
+   "20261219"
   ],
-  "disclosures": 401,
-  "big": 166,
+  "disclosures": 402,
+  "big": 168,
   "watch_matched": 3,
   "flagged": 0
  },
