@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-18",
-      "commit": "HEAD",
+      "commit": "898c1b8",
       "message": "Micron's FQ1 is in: the Dec 11 checklist now opens with a results check (revenue $63.61B and EPS $39.93, both above the top of guidance; gross margin held at 87.0%; next quarter guided to $68.0B, +6.9%), and the memory-cycle dashboard is filled in. Research tied to a key date now shows the one-line result on its own page as soon as the calendar has it. New on the HUB page: a feed status box that checks the time inside each of 15 live files against its usual update cycle (rules: /data/status.json). Not investment advice"
     },
     {
