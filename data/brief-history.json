@@ -1726,5 +1726,37 @@
    "es": "La línea 1 son los resultados de Micron mañana temprano en KST (ayer solo iban dentro del 18/12; hoy es D-1). La 2 es nueva: el incendio en Starbase, con el vuelo 16 en fecha (ejecución del agente, 16/12). La 3 es el análisis de Oracle de hoy. La votación de la FCC salió ayer y aún no tiene resultado: queda como fecha clave. El VIX 25.13 salió ayer; el índice de crisis (informe del 15/12) y el apalancamiento coreano (al 14/12) tienen más de dos días. El análisis de TSMC y el ascenso de Anthropic al n.º 7 (+3) no cupieron.",
    "ja": "1行目は明日早朝(KST)に出るマイクロン決算(昨日までは12/18の日程まとめのみ、今日はD-1)。2行目は新たに入ったスターベース火災とFlight 16の予定維持(エージェント12/16イベント実行)。3行目は本日公開のオラクルリサーチ。FCC採決は昨日1行目に書き、結果がまだないためチェックポイントのみ。VIX 25.13は昨日使用、危機接近度(12/15報告)と信用取引データ(12/14時点)は2日超のため見送り。TSMC 11月売上リサーチとアンソロピック時価総額7位(+3)は枠がなく見送り。"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "lines": [
+   {
+    "href": "#library",
+    "ko": "<b>마이크론 FQ1, 매출·EPS 모두 가이던스 상단 넘었다.</b> 매출 $636.1억(가이던스 $600억~$630억), EPS $39.93, 총마진 87.0%. 다음 분기 가이던스 $680억(+6.9%). <a href=\"#library\">리서치</a>",
+    "en": "<b>Micron FQ1 beat the top of guidance.</b> Revenue $63.61B (guide $60–63B), EPS $39.93, GM 87.0%. Next quarter: $68.0B (+6.9%). <a href=\"#library\">Research</a>",
+    "es": "<b>Micron FQ1 supera su guía.</b> Ingresos US$63,61 mil M (guía 60–63), BPA US$39,93, margen 87,0%. Próximo: US$68 mil M (+6,9%). <a href=\"#library\">Análisis</a>",
+    "ja": "<b>マイクロンFQ1、売上・EPSともガイダンス上限超え。</b>売上636.1億ドル(ガイダンス600億~630億)、EPS39.93ドル、粗利率87.0%。次四半期ガイダンス680億ドル(+6.9%)。<a href=\"#library\">リサーチ</a>"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<b>오늘 12:00경 일본은행 결정, 밤엔 미국 쿼드러플 위칭.</b> 시장 예상은 1.25%→1.50% 인상. 12/21(월) 장 전 앤트로픽 나스닥100 편입이 이어진다. <a href=\"#schedule\">핵심 일정</a>",
+    "en": "<b>BoJ decides ~12:00 KST today; US quad witching tonight.</b> Consensus: 1.25% → 1.50%. Anthropic joins the Nasdaq-100 on 12/21. <a href=\"#schedule\">Key dates</a>",
+    "es": "<b>Banco de Japón hoy ~12:00 KST; cuádruple vencimiento.</b> Consenso: 1,25% → 1,50%. Anthropic entra al Nasdaq-100 el 21/12. <a href=\"#schedule\">Agenda</a>",
+    "ja": "<b>今日12:00頃に日銀決定、夜は米クアドルプル・ウィッチング。</b>市場予想は1.25%→1.50%の利上げ。12/21(月)寄り付き前にアンソロピックがナスダック100入り。<a href=\"#schedule\">主要日程</a>"
+   },
+   {
+    "href": "#radar",
+    "ko": "<b>위기 근접도 29.4, '평온' 구간으로 내려왔다.</b> 12/15 보고 36.9에서 −7.5. VIX는 20.38(12/17)로 한 달 새 −5.08, 빨간불은 3개 남았다. <a href=\"#radar\">레이더</a>",
+    "en": "<b>Crisis proximity 29.4, back to \"calm\".</b> Down 7.5 from 36.9 (12/15). VIX 20.38 (12/17), −5.08 in a month; 3 reds remain. <a href=\"#radar\">Radar</a>",
+    "es": "<b>Proximidad de crisis 29,4: vuelve a \"calma\".</b> −7,5 desde 36,9 (15/12). VIX 20,38 (17/12), −5,08 en un mes; quedan 3 rojas. <a href=\"#radar\">Radar</a>",
+    "ja": "<b>危機接近度29.4、「平穏」圏に戻った。</b>12/15報告の36.9から−7.5。VIXは20.38(12/17)で1か月に−5.08、赤信号は3つ残る。<a href=\"#radar\">レーダー</a>"
+   }
+  ],
+  "why": {
+   "ko": "오늘 새벽 실제로 나온 마이크론 실적을 1순위로(어제는 예고만), 둘째는 오늘 낮 일본은행과 밤 쿼드러플 위칭, 이어지는 12/21 앤트로픽 편입이다. 셋째는 오늘 10:00 새로 나온 위기 근접도(−7.5점, '평온' 복귀)다. 4개 주 AI 소송은 금지명령 전이라 에이전트 판단 변화가 없어 뺐고, FCC 표결은 결과가 아직 피드에 없다. 빚투 지표(12/15 기준)는 2일이 넘어 뺐다.",
+   "en": "Micron's actual results this morning lead (yesterday was only the preview). Second, today's BoJ decision and tonight's quad witching, followed by Anthropic's Nasdaq-100 entry on 12/21. Third, the new 10:00 crisis-proximity reading (−7.5, back to 'calm'). The four-state AI lawsuit is out: no injunction yet and no change in the agent's view. The FCC vote result is not in the feeds yet; leverage data (as of 12/15) is over two days old.",
+   "es": "Primero, los resultados reales de Micron de esta madrugada (ayer solo era el anticipo). Segundo, la decisión del Banco de Japón de hoy y el cuádruple vencimiento, seguidos de la entrada de Anthropic al Nasdaq-100 el 21/12. Tercero, la nueva lectura de proximidad de crisis de las 10:00 (−7,5, vuelve a 'calma'). Fuera: la demanda de cuatro estados contra empresas de IA (sin medida cautelar ni cambio en el agente), la votación de la FCC (sin resultado en los feeds) y el apalancamiento (datos del 15/12, más de dos días).",
+   "ja": "今朝実際に出たマイクロン決算を1番目に(昨日は予告のみ)。2番目は今日昼の日銀決定と夜のクアドルプル・ウィッチング、続く12/21のアンソロピック採用。3番目は今日10:00に出た危機接近度(−7.5、「平穏」復帰)。4州のAI訴訟は差止命令前でエージェント判断に変化がなく外した。FCC採決の結果はまだフィードにない。信用取引指標(12/15時点)は2日超のため外した。"
+  }
  }
 ]
