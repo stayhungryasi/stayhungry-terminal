@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-18",
+      "commit": "898c1b8",
+      "message": "Micron's FQ1 is in: the Dec 11 checklist now opens with a results check (revenue $63.61B and EPS $39.93, both above the top of guidance; gross margin held at 87.0%; next quarter guided to $68.0B, +6.9%), and the memory-cycle dashboard is filled in. Research tied to a key date now shows the one-line result on its own page as soon as the calendar has it. New on the HUB page: a feed status box that checks the time inside each of 15 live files against its usual update cycle (rules: /data/status.json). Not investment advice"
+    },
+    {
       "date": "2026-12-17",
       "commit": "e188b50",
       "message": "Two new research reports, linked from the schedule: Oracle's backlog fell $26B in one quarter ($664B → $638B) while quarterly free cash flow went to −$24.4B, and TSMC's November revenue fell 4.3% but December needs only NT$514.3B–577.9B to meet Q4 guidance. The UNIVERTRIX dev log is refreshed to Dec 16: 1,334 commits in six months, runs at 08:10 · 12:10 · 18:10 KST on an outside clock, 668 self-tests, legend 3 · 4 · 5 · 22, 27 landmines, and November and December on the timeline. Not investment advice"
@@ -522,7 +527,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

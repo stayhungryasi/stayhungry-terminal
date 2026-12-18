@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "asof": "2026-12-11",
+ "asof": "2026-12-18",
  "category": "ai",
  "title": {
   "ko": "마이크론 12/18 FQ1 실적 — 회사가 미리 내놓은 숫자로 보는 체크리스트",
@@ -9,10 +9,10 @@
   "ja": "マイクロン12/18 FQ1決算 — 会社が事前に示した数字で見るチェックリスト"
  },
  "dek": {
-  "ko": "기준선은 9월 가이던스(매출 $615억 ± $15억, 총이익률 약 86.25%, EPS $38.15 ± $1.00)다. 관전 포인트는 회사가 'FY27 총이익률의 바닥'이라고 한 FQ1 이익률이 버티는지.",
-  "en": "The baseline is September's guidance (revenue $61.5B ± $1.5B, gross margin about 86.25%, EPS $38.15 ± $1.00). Watch whether FQ1 margin, which the company called the floor for fiscal 2027, holds.",
-  "es": "La referencia es la guía de septiembre (ingresos de US$61.5 mil millones ± US$1.5 mil millones, margen bruto de cerca de 86.25%, UPA de US$38.15 ± US$1.00). Hay que ver si se sostiene el margen del FQ1, que la empresa llamó el piso de FY27.",
-  "ja": "基準線は9月のガイダンス(売上615億ドル±15億ドル、売上総利益率約86.25%、EPS $38.15±$1.00)。注目は会社が「FY27売上総利益率の底」としたFQ1の利益率が持ちこたえるか。"
+  "ko": "기준선은 9월 가이던스(매출 $615억 ± $15억, 총이익률 약 86.25%, EPS $38.15 ± $1.00)다. 관전 포인트는 회사가 'FY27 총이익률의 바닥'이라고 한 FQ1 이익률이 버티는지. 12/18 결과: 매출 $636.1억·EPS $39.93로 둘 다 가이던스 상단 위, 총이익률 87.0%, 다음 분기 매출 가이던스 $680억.",
+  "en": "The baseline is September's guidance (revenue $61.5B ± $1.5B, gross margin about 86.25%, EPS $38.15 ± $1.00). Watch whether FQ1 margin, which the company called the floor for fiscal 2027, holds. Dec 18 results: revenue $63.61B and EPS $39.93, both above the top of guidance; gross margin 87.0%; next-quarter revenue guidance $68.0B.",
+  "es": "La referencia es la guía de septiembre (ingresos de US$61.5 mil millones ± US$1.5 mil millones, margen bruto de cerca de 86.25%, UPA de US$38.15 ± US$1.00). Hay que ver si se sostiene el margen del FQ1, que la empresa llamó el piso de FY27. Resultados del 18 de dic.: ingresos de US$63.61 mil millones y UPA de US$39.93, ambos por encima del tope de la guía; margen bruto 87.0%; guía de ingresos del siguiente trimestre US$68.0 mil millones.",
+  "ja": "基準線は9月のガイダンス(売上615億ドル±15億ドル、売上総利益率約86.25%、EPS $38.15±$1.00)。注目は会社が「FY27売上総利益率の底」としたFQ1の利益率が持ちこたえるか。 12/18の結果:売上636.1億ドル・EPS $39.93でいずれもガイダンス上限超え、売上総利益率87.0%、次四半期売上ガイダンス680億ドル。"
  },
  "key": {
   "value": "$61.5B",
@@ -45,12 +45,30 @@
    "FQ4のDRAM 398億ドル(価格10%台後半上昇)・NAND 141億ドル(約30%上昇)。電話会議は日本時間12/18 6:30。"
   ]
  },
- "tickers": ["MU"],
+ "tickers": [
+  "MU"
+ ],
  "tags": {
-  "ko": ["마이크론", "실적", "메모리"],
-  "en": ["Micron", "Earnings", "Memory"],
-  "es": ["Micron", "Resultados", "Memoria"],
-  "ja": ["マイクロン", "決算", "メモリ"]
+  "ko": [
+   "마이크론",
+   "실적",
+   "메모리"
+  ],
+  "en": [
+   "Micron",
+   "Earnings",
+   "Memory"
+  ],
+  "es": [
+   "Micron",
+   "Resultados",
+   "Memoria"
+  ],
+  "ja": [
+   "マイクロン",
+   "決算",
+   "メモリ"
+  ]
  },
  "checkpoints": [
   {
@@ -63,5 +81,7 @@
    }
   }
  ],
- "events": ["mu-q"]
+ "events": [
+  "mu-q"
+ ]
 }
