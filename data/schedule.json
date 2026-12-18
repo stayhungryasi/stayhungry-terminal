@@ -1,9 +1,9 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-18 07:17",
- "data_updated": "2026-12-15",
- "last_sent_kst": "2026-12-15 09:21",
+ "generated_kst": "2026-12-18 09:22",
+ "data_updated": "2026-12-18",
+ "last_sent_kst": "2026-12-18 09:21",
  "next_send": "2026-12-22",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
