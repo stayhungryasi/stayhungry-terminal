@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "asof": "2026-12-13",
+ "asof": "2026-12-19",
  "category": "macro",
  "title": {
   "ko": "일본은행 12/18 금리 결정 체크리스트 — 1.50%로 올리면 무엇을 봐야 하나",
@@ -9,10 +9,10 @@
   "ja": "日本銀行12/18金融政策決定チェックリスト — 1.50%に上げたら何を見るべきか"
  },
  "dek": {
-  "ko": "로이터 조사 70명 전원이 1.25% → 1.50% 인상을 예상한다. 정보는 인상보다 '그다음'에 있다: 3월 1.75% 속도 신호, 반대표, 엔화 161엔대, 연준과의 금리차.",
-  "en": "All 70 economists in the Reuters poll expect a hike from 1.25% to 1.50%. The information is in what comes next: the pace signal for 1.75% in March, dissents, the yen in the 161s and the gap with the Fed.",
-  "es": "Los 70 economistas de la encuesta de Reuters esperan un alza de 1.25% a 1.50%. La información está en lo que sigue: la señal de ritmo hacia 1.75% en marzo, los votos en contra, el yen en la zona de 161 y la brecha con la Fed.",
-  "ja": "ロイター調査の70人全員が1.25% → 1.50%への利上げを予想する。情報は利上げより「その次」にある:3月1.75%へのペースのシグナル、反対票、161円台の円、FRBとの金利差。"
+  "ko": "로이터 조사 70명 전원이 1.25% → 1.50% 인상을 예상한다. 정보는 인상보다 '그다음'에 있다: 3월 1.75% 속도 신호, 반대표, 엔화 161엔대, 연준과의 금리차. 12/18 결과: 1.50%로 인상(7대 2, 같은 2명 반대), 다음 인상 시기 언급 없음, 엔화는 161엔대로 되돌아감.",
+  "en": "All 70 economists in the Reuters poll expect a hike from 1.25% to 1.50%. The information is in what comes next: the pace signal for 1.75% in March, dissents, the yen in the 161s and the gap with the Fed. Dec 18 result: raised to 1.50% (7–2, the same two dissents), no timing for the next hike, and the yen slipped back into the 161s.",
+  "es": "Los 70 economistas de la encuesta de Reuters esperan un alza de 1.25% a 1.50%. La información está en lo que sigue: la señal de ritmo hacia 1.75% en marzo, los votos en contra, el yen en la zona de 161 y la brecha con la Fed. Resultado del 18 de dic.: alza a 1.50% (7 a 2, los mismos dos votos en contra), sin fecha para la próxima alza, y el yen volvió a la zona de 161.",
+  "ja": "ロイター調査の70人全員が1.25% → 1.50%への利上げを予想する。情報は利上げより「その次」にある:3月1.75%へのペースのシグナル、反対票、161円台の円、FRBとの金利差。12/18の結果:1.50%へ利上げ(7対2、同じ2人が反対)、次の利上げ時期の言及なし、円は161円台に戻った。"
  },
  "key": {
   "value": "70/70",
@@ -47,10 +47,26 @@
  },
  "tickers": [],
  "tags": {
-  "ko": ["일본은행", "금리", "엔화"],
-  "en": ["Bank of Japan", "Rates", "Yen"],
-  "es": ["Banco de Japón", "Tasas", "Yen"],
-  "ja": ["日本銀行", "金利", "円"]
+  "ko": [
+   "일본은행",
+   "금리",
+   "엔화"
+  ],
+  "en": [
+   "Bank of Japan",
+   "Rates",
+   "Yen"
+  ],
+  "es": [
+   "Banco de Japón",
+   "Tasas",
+   "Yen"
+  ],
+  "ja": [
+   "日本銀行",
+   "金利",
+   "円"
+  ]
  },
  "checkpoints": [
   {
@@ -63,5 +79,7 @@
    }
   }
  ],
- "events": ["boj-dec"]
+ "events": [
+  "boj-dec"
+ ]
 }

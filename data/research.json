@@ -1,6 +1,6 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "count": 43,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
@@ -589,7 +589,7 @@
   },
   {
    "date": "2026-12-13",
-   "asof": "2026-12-13",
+   "asof": "2026-12-19",
    "category": "macro",
    "title": {
     "ko": "일본은행 12/18 금리 결정 체크리스트 — 1.50%로 올리면 무엇을 봐야 하나",
@@ -598,10 +598,10 @@
     "ja": "日本銀行12/18金融政策決定チェックリスト — 1.50%に上げたら何を見るべきか"
    },
    "dek": {
-    "ko": "로이터 조사 70명 전원이 1.25% → 1.50% 인상을 예상한다. 정보는 인상보다 '그다음'에 있다: 3월 1.75% 속도 신호, 반대표, 엔화 161엔대, 연준과의 금리차.",
-    "en": "All 70 economists in the Reuters poll expect a hike from 1.25% to 1.50%. The information is in what comes next: the pace signal for 1.75% in March, dissents, the yen in the 161s and the gap with the Fed.",
-    "es": "Los 70 economistas de la encuesta de Reuters esperan un alza de 1.25% a 1.50%. La información está en lo que sigue: la señal de ritmo hacia 1.75% en marzo, los votos en contra, el yen en la zona de 161 y la brecha con la Fed.",
-    "ja": "ロイター調査の70人全員が1.25% → 1.50%への利上げを予想する。情報は利上げより「その次」にある:3月1.75%へのペースのシグナル、反対票、161円台の円、FRBとの金利差。"
+    "ko": "로이터 조사 70명 전원이 1.25% → 1.50% 인상을 예상한다. 정보는 인상보다 '그다음'에 있다: 3월 1.75% 속도 신호, 반대표, 엔화 161엔대, 연준과의 금리차. 12/18 결과: 1.50%로 인상(7대 2, 같은 2명 반대), 다음 인상 시기 언급 없음, 엔화는 161엔대로 되돌아감.",
+    "en": "All 70 economists in the Reuters poll expect a hike from 1.25% to 1.50%. The information is in what comes next: the pace signal for 1.75% in March, dissents, the yen in the 161s and the gap with the Fed. Dec 18 result: raised to 1.50% (7–2, the same two dissents), no timing for the next hike, and the yen slipped back into the 161s.",
+    "es": "Los 70 economistas de la encuesta de Reuters esperan un alza de 1.25% a 1.50%. La información está en lo que sigue: la señal de ritmo hacia 1.75% en marzo, los votos en contra, el yen en la zona de 161 y la brecha con la Fed. Resultado del 18 de dic.: alza a 1.50% (7 a 2, los mismos dos votos en contra), sin fecha para la próxima alza, y el yen volvió a la zona de 161.",
+    "ja": "ロイター調査の70人全員が1.25% → 1.50%への利上げを予想する。情報は利上げより「その次」にある:3月1.75%へのペースのシグナル、反対票、161円台の円、FRBとの金利差。12/18の結果:1.50%へ利上げ(7対2、同じ2人が反対)、次の利上げ時期の言及なし、円は161円台に戻った。"
    },
    "key": {
     "value": "70/70",
@@ -679,8 +679,8 @@
     "es",
     "ja"
    ],
-   "minutes": 3,
-   "sources": 10,
+   "minutes": 4,
+   "sources": 13,
    "url": "https://stayhungryasi.com/r/boj-dec-hike-checklist-2026-12/",
    "urls": {
     "ko": "https://stayhungryasi.com/r/boj-dec-hike-checklist-2026-12/",
@@ -5418,66 +5418,6 @@
   }
  ],
  "upcoming_checkpoints": [
-  {
-   "date": "2026-12-18",
-   "text": {
-    "ko": "일본은행 금리 결정: 엔화 강세로 달러 강세가 누그러지는지",
-    "en": "Bank of Japan rate decision: whether a stronger yen eases dollar strength",
-    "es": "Decisión de tasas del Banco de Japón: si un yen más fuerte modera la fortaleza del dólar",
-    "ja": "日本銀行の金融政策決定:円高でドル高が和らぐか"
-   },
-   "slug": "rates-fx-gold-banks-map-2026-12"
-  },
-  {
-   "date": "2026-12-18",
-   "text": {
-    "ko": "브로드컴 FY26 10-K 제출 예상(작년 2025-12-18 기준 추정) — 보증 주석 확인",
-    "en": "Broadcom FY26 10-K filing expected (estimate from last year's 2025-12-18): check the guarantee note",
-    "es": "Presentación prevista del 10-K FY26 de Broadcom (estimación según el 2025-12-18 del año pasado): revisar la nota de garantías",
-    "ja": "ブロードコムFY26 10-K提出予想(昨年2025-12-18基準の推定)— 保証注記を確認"
-   },
-   "slug": "broadcom-10k-ai-rack-backstops-2026-12"
-  },
-  {
-   "date": "2026-12-18",
-   "text": {
-    "ko": "쿼드러플 위칭 — S&P 분기 변경·나스닥100 재구성이 이날 종가로 거래",
-    "en": "Quadruple witching: the S&P quarterly changes and the Nasdaq-100 reconstitution trade at this close",
-    "es": "Cuádruple vencimiento: los cambios trimestrales de S&P y la reconstitución del Nasdaq-100 se negocian a este cierre",
-    "ja": "クアドルプル・ウィッチング — S&P四半期入替・ナスダック100入替がこの日の終値で売買"
-   },
-   "slug": "sp500-entry-gates-spacex-anthropic-2026-12"
-  },
-  {
-   "date": "2026-12-18",
-   "text": {
-    "ko": "일본은행 금리 결정(한국 시간 낮, 시각 미정) — 인상 폭·반대표·다음 인상 속도 표현 대조",
-    "en": "Bank of Japan rate decision (midday KST, no fixed time): check the size of the move, dissents and the wording on the next hike's pace",
-    "es": "Decisión de tasas del Banco de Japón (mediodía KST, sin hora fija): revisar el tamaño del movimiento, los votos en contra y el lenguaje sobre el ritmo de la próxima alza",
-    "ja": "日本銀行の金融政策決定(日本時間昼、時刻未定)— 利上げ幅・反対票・次の利上げペースの表現を照合"
-   },
-   "slug": "boj-dec-hike-checklist-2026-12"
-  },
-  {
-   "date": "2026-12-18",
-   "text": {
-    "ko": "마이크론 FQ1 실적(콜 06:30 KST) — 매출 $600억~$630억·총이익률 86.25%·FQ2 이익률 가이던스 대조",
-    "en": "Micron FQ1 results (call 06:30 KST): check revenue vs $60.0B–$63.0B, gross margin vs 86.25%, and FQ2 margin guidance",
-    "es": "Resultados del FQ1 de Micron (llamada 06:30 KST): ingresos frente a US$60.0–63.0 mil millones, margen bruto frente a 86.25% y guía de margen del FQ2",
-    "ja": "マイクロンFQ1決算(電話会議 日本時間6:30)— 売上600億〜630億ドル・売上総利益率86.25%・FQ2利益率ガイダンスと照合"
-   },
-   "slug": "micron-fq1-fy27-checklist-2026-12"
-  },
-  {
-   "date": "2026-12-18",
-   "text": {
-    "ko": "마이크론 FQ1 실제 반영 — 가이던스 대조와 FQ2 총이익률 가이던스('바닥' 확인)",
-    "en": "Add Micron FQ1 actuals: guidance check and FQ2 gross margin guidance (the 'floor' test)",
-    "es": "Añadir las cifras reales del FQ1 de Micron: comparación con la guía y guía de margen bruto del FQ2 (la prueba del 'piso')",
-    "ja": "マイクロンFQ1実績を反映 — ガイダンス照合とFQ2売上総利益率ガイダンス(「底」の確認)"
-   },
-   "slug": "memory-cycle-dashboard-2026-12"
-  },
   {
    "date": "2026-12-21",
    "text": {
