@@ -1758,5 +1758,37 @@
    "es": "Primero, los resultados reales de Micron de esta madrugada (ayer solo era el anticipo). Segundo, la decisión del Banco de Japón de hoy y el cuádruple vencimiento, seguidos de la entrada de Anthropic al Nasdaq-100 el 21/12. Tercero, la nueva lectura de proximidad de crisis de las 10:00 (−7,5, vuelve a 'calma'). Fuera: la demanda de cuatro estados contra empresas de IA (sin medida cautelar ni cambio en el agente), la votación de la FCC (sin resultado en los feeds) y el apalancamiento (datos del 15/12, más de dos días).",
    "ja": "今朝実際に出たマイクロン決算を1番目に(昨日は予告のみ)。2番目は今日昼の日銀決定と夜のクアドルプル・ウィッチング、続く12/21のアンソロピック採用。3番目は今日10:00に出た危機接近度(−7.5、「平穏」復帰)。4州のAI訴訟は差止命令前でエージェント判断に変化がなく外した。FCC採決の結果はまだフィードにない。信用取引指標(12/15時点)は2日超のため外した。"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "lines": [
+   {
+    "href": "#agent",
+    "ko": "<a href=\"#agent\"><b>스타십 Flight 16, 한국 시각 12/21(월) 06:00 발사 목표.</b></a> NET 12/20 21:00 UTC 'Go for Launch', 두 단 모두 캐치 시도·스타링크 V3 24기. 에이전트 중심 $68 불변.",
+    "en": "<a href=\"#agent\"><b>Starship Flight 16 targets 06:00 KST Mon 12/21.</b></a> NET 12/20 21:00 UTC, catch attempts on both stages, 24 Starlink V3. Agent center still $68.",
+    "es": "<a href=\"#agent\"><b>Starship Flight 16: lun 21/12, 06:00 KST.</b></a> NET 20/12 21:00 UTC, captura de ambas etapas, 24 Starlink V3. Centro del agente: US$68.",
+    "ja": "<a href=\"#agent\"><b>スターシップFlight 16、日本・韓国時間12/21(月)6:00打ち上げ目標。</b></a>NET 12/20 21:00 UTC「Go for Launch」、両段キャッチ試行・スターリンクV3 24基。エージェント中心$68は不変。"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>12/21(월) 앤트로픽 나스닥100 편입 적용.</b></a> 시가총액 $2조720억, 직전 스냅샷보다 두 계단 올라 세계 7위. 브로드컴(8위)·TSMC(9위)를 앞섰다.",
+    "en": "<a href=\"#schedule\"><b>Anthropic joins the Nasdaq-100 on Mon 12/21.</b></a> At $2.072T it rose two places to No. 7 worldwide, ahead of Broadcom (No. 8) and TSMC (No. 9).",
+    "es": "<a href=\"#schedule\"><b>Anthropic entra al Nasdaq-100 el lun 21/12.</b></a> Con US$2.072 mil M sube dos puestos al n.º 7 mundial, por delante de Broadcom y TSMC.",
+    "ja": "<a href=\"#schedule\"><b>12/21(月)アンソロピック、ナスダック100採用。</b></a>時価総額$2兆720億、前回スナップショットから2つ上げて世界7位。ブロードコム(8位)・TSMC(9位)を上回った。"
+   },
+   {
+    "href": "#radar",
+    "ko": "<a href=\"#radar\"><b>VIX 17.39, 일주일 새 −5.86.</b></a> 12/18 기준 '보통' 구간, 한 달 새 −7.17. 위기 근접도는 29.4 '평온', 버핏지수는 227.7%(추정)로 높은 채다.",
+    "en": "<a href=\"#radar\"><b>VIX 17.39, down 5.86 in a week.</b></a> 'Normal' as of 12/18 (−7.17 in a month). Crisis proximity 29.4 'calm'; Buffett Index 227.7% (est.).",
+    "es": "<a href=\"#radar\"><b>VIX 17,39: −5,86 en una semana.</b></a> 'Normal' al 18/12 (−7,17 en un mes). Proximidad de crisis 29,4 'calma'; índice Buffett 227,7% (est.).",
+    "ja": "<a href=\"#radar\"><b>VIX 17.39、1週間で−5.86。</b></a>12/18時点で「通常」圏、1か月で−7.17。危機接近度は29.4「平穏」、バフェット指数は227.7%(推定)と高水準のまま。"
+   }
+  ],
+  "why": {
+   "ko": "주말 사이 실제로 일어나는 일 두 개를 앞에 뒀다. 월요일 새벽 스타십 Flight 16과, 같은 날 앤트로픽 나스닥100 편입(오늘은 시총 세계 7위로 두 계단 오른 숫자가 새로 나왔다). 셋째는 새로 바뀐 VIX(17.39, 1주 −5.86)다. 스페이스X CEO의 '매월 주식 출연' 발언은 발행 공시가 없어 뺐고, 다음 락업은 D-47로 멀다. 빚투 지표(12/16 기준)는 2일이 넘어 뺐다.",
+   "en": "The two things that actually happen over the weekend lead: Starship Flight 16 early Monday KST, and Anthropic's Nasdaq-100 entry the same day (new today: it rose two places to No. 7 by market cap). Third is the freshly lower VIX (17.39, −5.86 in a week). Left out: the SpaceX CEO's 'monthly share contribution' post (no issuance filing yet), the next lock-up (47 days away), and leverage data (as of 12/16, over two days old).",
+   "es": "Primero, lo que de verdad ocurre este fin de semana: Starship Flight 16 la madrugada del lunes (KST) y la entrada de Anthropic al Nasdaq-100 ese mismo día (novedad: sube dos puestos al n.º 7 por capitalización). Tercero, la nueva baja del VIX (17,39, −5,86 en una semana). Fuera: la publicación del CEO de SpaceX sobre aportes mensuales de acciones (sin registro de emisión), el próximo lock-up (a 47 días) y el apalancamiento (datos del 16/12, más de dos días).",
+   "ja": "週末に実際に起きる2つを先頭に置いた。月曜早朝のスターシップFlight 16と、同日のアンソロピックのナスダック100採用(今日は時価総額で2つ上げ世界7位という新しい数字)。3番目は新たに下がったVIX(17.39、1週間で−5.86)。スペースXのCEOによる「毎月の株式拠出」投稿は発行開示がないため外し、次のロックアップはD-47と遠い。信用取引指標(12/16時点)は2日超のため外した。"
+  }
  }
 ]
