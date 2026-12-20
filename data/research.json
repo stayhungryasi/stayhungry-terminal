@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-19",
- "count": 43,
+ "updated": "2026-12-20",
+ "count": 45,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -46,6 +46,219 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-20",
+   "asof": "2026-12-20",
+   "category": "macro",
+   "title": {
+    "ko": "미국 11월 PCE 체크리스트(12/23) — 근원 3.3%가 지켜질까, 3.4%로 오를까",
+    "en": "US November PCE checklist (Dec 23): will core hold at 3.3% or rise to 3.4%?",
+    "es": "Lista para el PCE de noviembre en EE. UU. (23 de dic.): ¿el subyacente se queda en 3.3% o sube a 3.4%?",
+    "ja": "米国11月PCEチェックリスト(12/23)— コア3.3%を守るか、3.4%に上がるか"
+   },
+   "dek": {
+    "ko": "11월 근원 PCE 예상은 전월 +0.21~0.26%, 전년 3.3~3.4%. 연준이 12/9에 내놓은 올해 근원 전망(3.3%)과 같은 숫자라, 3.4%면 '연준 전망보다 뜨겁다'는 첫 신호다. 같은 날 3분기 GDP 확정치(2차 4.3%)도 나온다.",
+    "en": "November core PCE is expected at +0.21–0.26% m/m and 3.3–3.4% y/y. That matches the Fed's Dec 9 projection for this year's core (3.3%), so 3.4% would be the first sign of inflation running hotter than the Fed's forecast. The Q3 GDP third estimate (second estimate 4.3%) comes the same day.",
+    "es": "Se espera el PCE subyacente de noviembre en +0.21–0.26% mensual y 3.3–3.4% anual. Coincide con la proyección de la Fed del 9 de dic. para el subyacente de este año (3.3%), así que un 3.4% sería la primera señal de una inflación más caliente que la previsión de la Fed. El mismo día sale la tercera estimación del PIB del 3T (segunda estimación 4.3%).",
+    "ja": "11月コアPCEの予想は前月比+0.21〜0.26%、前年比3.3〜3.4%。FRBが12/9に示した今年のコア見通し(3.3%)と同じ数字で、3.4%なら「FRB見通しより熱い」最初のシグナルだ。同じ日に第3四半期GDP確定値(改定値4.3%)も出る。"
+   },
+   "key": {
+    "value": "3.3%",
+    "label": {
+     "ko": "연준 12/9 올해 근원 PCE 전망 — 10월 실제 3.3%, 11월 예상 3.3~3.4%",
+     "en": "Fed's Dec 9 projection for this year's core PCE; October actual 3.3%, November expected 3.3–3.4%",
+     "es": "Proyección de la Fed del 9 de dic. para el PCE subyacente de este año; octubre real 3.3%, noviembre esperado 3.3–3.4%",
+     "ja": "FRB 12/9の今年のコアPCE見通し — 10月実績3.3%、11月予想3.3〜3.4%"
+    }
+   },
+   "points": {
+    "ko": [
+     "10월 PCE 3.8%, 근원 3.3%. 근원은 2023년 11월(3.4%) 이후 가장 높은 12개월 상승률이다.",
+     "11월 근원 예상은 전월 +0.21~0.26%. CPI는 전월 −0.1%로 식었지만 근원 PPI가 +0.4%로 예상의 두 배여서 PPI 뒤 추정치가 올라갔다(골드만 0.18→0.21%, BofA 0.21→0.25%, 판테온 0.22→0.26%).",
+     "연준 12/9 전망: 올해 PCE 3.7%·근원 3.3%(9월 3.4%에서 낮춤), 2027년 말 금리 중간값 약 4.6%. 11월이 이 경로 안에 있는지가 1월 회의 전 첫 점검이다."
+    ],
+    "en": [
+     "October PCE 3.8%, core 3.3%. Core was the highest 12-month rate since November 2023 (3.4%).",
+     "November core is expected at +0.21–0.26% m/m. CPI cooled to −0.1% m/m, but core PPI rose +0.4%, twice the forecast, so estimates moved up after PPI (Goldman 0.18→0.21%, BofA 0.21→0.25%, Pantheon 0.22→0.26%).",
+     "Fed's Dec 9 projections: PCE 3.7% and core 3.3% for this year (cut from 3.4% in September), median rate about 4.6% at end-2027. Whether November stays on that path is the first check before the January meeting."
+    ],
+    "es": [
+     "PCE de octubre 3.8%, subyacente 3.3%. El subyacente marcó la mayor tasa de 12 meses desde noviembre de 2023 (3.4%).",
+     "Se espera el subyacente de noviembre en +0.21–0.26% mensual. El IPC se enfrió a −0.1% mensual, pero el IPP subyacente subió +0.4%, el doble de lo previsto, y las estimaciones subieron tras el IPP (Goldman 0.18→0.21%, BofA 0.21→0.25%, Pantheon 0.22→0.26%).",
+     "Proyecciones de la Fed del 9 de dic.: PCE 3.7% y subyacente 3.3% este año (bajó desde 3.4% en septiembre), mediana de tasa cerca de 4.6% a fines de 2027. Si noviembre sigue esa trayectoria es la primera prueba antes de la reunión de enero."
+    ],
+    "ja": [
+     "10月PCE 3.8%、コア3.3%。コアは2023年11月(3.4%)以来最も高い12か月上昇率。",
+     "11月コアの予想は前月比+0.21〜0.26%。CPIは前月比−0.1%と冷えたが、コアPPIが+0.4%と予想の2倍で、PPI後に予想が上がった(ゴールドマン0.18→0.21%、BofA 0.21→0.25%、パンテオン0.22→0.26%)。",
+     "FRB 12/9見通し:今年のPCE 3.7%・コア3.3%(9月の3.4%から引き下げ)、2027年末の金利中央値約4.6%。11月がこの経路内にあるかが1月会合前の最初の点検。"
+    ]
+   },
+   "tickers": [],
+   "tags": {
+    "ko": [
+     "PCE",
+     "연준",
+     "물가"
+    ],
+    "en": [
+     "PCE",
+     "Fed",
+     "Inflation"
+    ],
+    "es": [
+     "PCE",
+     "Fed",
+     "Inflación"
+    ],
+    "ja": [
+     "PCE",
+     "FRB",
+     "物価"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-23",
+     "text": {
+      "ko": "미국 11월 PCE·3분기 GDP 확정치(22:30 KST) — 근원 전월·전년을 예상 범위(+0.21~0.26%, 3.3~3.4%)와 대조",
+      "en": "US November PCE and Q3 GDP third estimate (22:30 KST): check core m/m and y/y against the expected range (+0.21–0.26%, 3.3–3.4%)",
+      "es": "PCE de noviembre y tercera estimación del PIB del 3T en EE. UU. (22:30 KST): comparar el subyacente mensual y anual con el rango esperado (+0.21–0.26%, 3.3–3.4%)",
+      "ja": "米国11月PCE・第3四半期GDP確定値(日本時間22:30)— コア前月比・前年比を予想範囲(+0.21〜0.26%、3.3〜3.4%)と照合"
+     }
+    }
+   ],
+   "events": [
+    "us-gdp-q3c"
+   ],
+   "slug": "us-nov-pce-checklist-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 11,
+   "url": "https://stayhungryasi.com/r/us-nov-pce-checklist-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/us-nov-pce-checklist-2026-12/",
+    "en": "https://stayhungryasi.com/r/us-nov-pce-checklist-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/us-nov-pce-checklist-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/us-nov-pce-checklist-2026-12/ja/"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "asof": "2026-12-20",
+   "category": "macro",
+   "title": {
+    "ko": "연준 전망 vs 실제 추적표 — 12/9 전망(근원 PCE 3.3%·실업률 4.1%)과 매달 실제 숫자",
+    "en": "Fed projections vs actual tracker: the Dec 9 projections (core PCE 3.3%, unemployment 4.1%) against each month's data",
+    "es": "Proyecciones de la Fed vs datos reales: las proyecciones del 9 de dic. (PCE subyacente 3.3%, desempleo 4.1%) frente a cada mes",
+    "ja": "FRB見通しvs実績トラッカー — 12/9見通し(コアPCE 3.3%・失業率4.1%)と毎月の実績"
+   },
+   "dek": {
+    "ko": "연준이 12/9에 그린 올해 끝 모습과 매달 실제 숫자를 한 장에. 10월 근원 PCE 3.3%는 올해 전망과 같고, 헤드라인 3.8%는 전망(3.7%)보다 0.1%p 위, 11월 실업률 4.0%는 전망(4.1%)보다 0.1%p 아래. 매달 PCE·고용 발표 때 한 줄씩 채운다.",
+    "en": "The Fed's Dec 9 picture of where this year ends, next to each month's data. October core PCE of 3.3% equals this year's projection, headline 3.8% is 0.1 pt above it (3.7%), and November unemployment of 4.0% is 0.1 pt below (4.1%). A row is added at each PCE and jobs release.",
+    "es": "Cómo ve la Fed el cierre del año (9 de dic.) junto a los datos de cada mes. El PCE subyacente de octubre, 3.3%, es igual a la proyección del año; el general, 3.8%, está 0.1 pt por encima (3.7%), y el desempleo de noviembre, 4.0%, 0.1 pt por debajo (4.1%). Se añade una fila con cada dato de PCE y empleo.",
+    "ja": "FRBが12/9に描いた今年の着地と毎月の実績を1枚に。10月コアPCE 3.3%は今年の見通しと同じ、総合3.8%は見通し(3.7%)より0.1ポイント上、11月失業率4.0%は見通し(4.1%)より0.1ポイント下。毎月のPCE・雇用発表で1行ずつ埋める。"
+   },
+   "key": {
+    "value": "3.3% = 3.3%",
+    "label": {
+     "ko": "10월 근원 PCE 실제 vs 연준 12/9 올해 전망",
+     "en": "October core PCE actual vs the Fed's Dec 9 projection for this year",
+     "es": "PCE subyacente real de octubre vs la proyección de la Fed del 9 de dic. para este año",
+     "ja": "10月コアPCE実績 vs FRB 12/9の今年見通し"
+    }
+   },
+   "points": {
+    "ko": [
+     "연준 12/9 전망 중간값: 올해 성장률 2.9%(9월 2.3%), 실업률 4.1%, PCE 3.7%, 근원 3.3%(9월 3.4%), 연말 금리 4.1%. 2027년 근원 2.7%, 2027년 말 금리 4.6%.",
+     "실제: 근원 PCE 8월 3.0% → 9월 3.1% → 10월 3.3%로 올해 전망에 도달. 헤드라인은 10월 3.8%로 전망(3.7%)보다 0.1%p 위.",
+     "11월 실업률 4.0%로 전망(4.1%)보다 낮지만 같은 달 일자리는 −6천 명. 경제활동인구 감소 영향이라는 분석이 있어 낮은 실업률만으로 고용이 강하다고 읽지 않는다."
+    ],
+    "en": [
+     "Fed's Dec 9 medians: this year's growth 2.9% (September 2.3%), unemployment 4.1%, PCE 3.7%, core 3.3% (September 3.4%), year-end rate 4.1%. Core 2.7% in 2027, rate 4.6% at end-2027.",
+     "Actual: core PCE went 3.0% in August → 3.1% in September → 3.3% in October, reaching this year's projection. Headline was 3.8% in October, 0.1 pt above the projection (3.7%).",
+     "November unemployment of 4.0% is below the projection (4.1%), but payrolls fell 6,000 that month. Some analysis points to a shrinking labor force, so a low rate alone is not read as strong hiring."
+    ],
+    "es": [
+     "Medianas de la Fed del 9 de dic.: crecimiento de este año 2.9% (septiembre 2.3%), desempleo 4.1%, PCE 3.7%, subyacente 3.3% (septiembre 3.4%), tasa a fin de año 4.1%. Subyacente 2.7% en 2027, tasa 4.6% a fines de 2027.",
+     "Real: el PCE subyacente pasó de 3.0% en agosto a 3.1% en septiembre y 3.3% en octubre, alcanzando la proyección del año. El general fue 3.8% en octubre, 0.1 pt por encima de la proyección (3.7%).",
+     "El desempleo de noviembre, 4.0%, está por debajo de la proyección (4.1%), pero las nóminas cayeron 6,000 ese mes. Algunos análisis apuntan a una fuerza laboral más pequeña, así que una tasa baja por sí sola no se lee como contratación fuerte."
+    ],
+    "ja": [
+     "FRB 12/9見通し中央値:今年の成長率2.9%(9月2.3%)、失業率4.1%、PCE 3.7%、コア3.3%(9月3.4%)、年末金利4.1%。2027年コア2.7%、2027年末金利4.6%。",
+     "実績:コアPCEは8月3.0% → 9月3.1% → 10月3.3%と今年の見通しに到達。総合は10月3.8%で見通し(3.7%)より0.1ポイント上。",
+     "11月失業率4.0%は見通し(4.1%)より低いが、同月の雇用者数は−6千人。労働力人口減少の影響との分析があり、低い失業率だけで雇用が強いとは読まない。"
+    ]
+   },
+   "tickers": [],
+   "tags": {
+    "ko": [
+     "연준",
+     "PCE",
+     "실업률"
+    ],
+    "en": [
+     "Fed",
+     "PCE",
+     "Unemployment"
+    ],
+    "es": [
+     "Fed",
+     "PCE",
+     "Desempleo"
+    ],
+    "ja": [
+     "FRB",
+     "PCE",
+     "失業率"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-23",
+     "text": {
+      "ko": "11월 PCE 발표 — 근원·헤드라인 11월 칸 채우기(올해 전망 3.3%·3.7%와 대조)",
+      "en": "November PCE release: fill the November core and headline cells (vs this year's 3.3% and 3.7%)",
+      "es": "Dato de PCE de noviembre: completar las celdas de noviembre del subyacente y el general (vs 3.3% y 3.7% de este año)",
+      "ja": "11月PCE発表 — コア・総合の11月欄を埋める(今年の見通し3.3%・3.7%と照合)"
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "text": {
+      "ko": "12월 고용 보고서 — 실업률 12월 칸 채우기(올해 전망 4.1%와 대조)",
+      "en": "December jobs report: fill the December unemployment cell (vs this year's 4.1%)",
+      "es": "Informe de empleo de diciembre: completar la celda de desempleo de diciembre (vs 4.1% de este año)",
+      "ja": "12月雇用統計 — 失業率の12月欄を埋める(今年の見通し4.1%と照合)"
+     }
+    }
+   ],
+   "events": [
+    "us-gdp-q3c"
+   ],
+   "slug": "fed-sep-vs-actual-tracker-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 9,
+   "url": "https://stayhungryasi.com/r/fed-sep-vs-actual-tracker-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/fed-sep-vs-actual-tracker-2026-12/",
+    "en": "https://stayhungryasi.com/r/fed-sep-vs-actual-tracker-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/fed-sep-vs-actual-tracker-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/fed-sep-vs-actual-tracker-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-17",
    "asof": "2026-12-17",
@@ -5449,6 +5662,26 @@
    "slug": "nasdaq100-reconstitution-anthropic-2026-12"
   },
   {
+   "date": "2026-12-23",
+   "text": {
+    "ko": "미국 11월 PCE·3분기 GDP 확정치(22:30 KST) — 근원 전월·전년을 예상 범위(+0.21~0.26%, 3.3~3.4%)와 대조",
+    "en": "US November PCE and Q3 GDP third estimate (22:30 KST): check core m/m and y/y against the expected range (+0.21–0.26%, 3.3–3.4%)",
+    "es": "PCE de noviembre y tercera estimación del PIB del 3T en EE. UU. (22:30 KST): comparar el subyacente mensual y anual con el rango esperado (+0.21–0.26%, 3.3–3.4%)",
+    "ja": "米国11月PCE・第3四半期GDP確定値(日本時間22:30)— コア前月比・前年比を予想範囲(+0.21〜0.26%、3.3〜3.4%)と照合"
+   },
+   "slug": "us-nov-pce-checklist-2026-12"
+  },
+  {
+   "date": "2026-12-23",
+   "text": {
+    "ko": "11월 PCE 발표 — 근원·헤드라인 11월 칸 채우기(올해 전망 3.3%·3.7%와 대조)",
+    "en": "November PCE release: fill the November core and headline cells (vs this year's 3.3% and 3.7%)",
+    "es": "Dato de PCE de noviembre: completar las celdas de noviembre del subyacente y el general (vs 3.3% y 3.7% de este año)",
+    "ja": "11月PCE発表 — コア・総合の11月欄を埋める(今年の見通し3.3%・3.7%と照合)"
+   },
+   "slug": "fed-sep-vs-actual-tracker-2026-12"
+  },
+  {
    "date": "2026-12-31",
    "text": {
     "ko": "로켓랩 Neutron 첫 발사의 연내 성사 여부",
@@ -5477,6 +5710,16 @@
     "ja": "期日型解除3回目(最大3.03億株)"
    },
    "slug": "anthropic-first-lockup-dec15-2026-12"
+  },
+  {
+   "date": "2027-01-08",
+   "text": {
+    "ko": "12월 고용 보고서 — 실업률 12월 칸 채우기(올해 전망 4.1%와 대조)",
+    "en": "December jobs report: fill the December unemployment cell (vs this year's 4.1%)",
+    "es": "Informe de empleo de diciembre: completar la celda de desempleo de diciembre (vs 4.1% de este año)",
+    "ja": "12月雇用統計 — 失業率の12月欄を埋める(今年の見通し4.1%と照合)"
+   },
+   "slug": "fed-sep-vs-actual-tracker-2026-12"
   },
   {
    "date": "2027-01-08",

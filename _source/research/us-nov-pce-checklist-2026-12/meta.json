@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-20",
+ "asof": "2026-12-20",
+ "category": "macro",
+ "title": {
+  "ko": "미국 11월 PCE 체크리스트(12/23) — 근원 3.3%가 지켜질까, 3.4%로 오를까",
+  "en": "US November PCE checklist (Dec 23): will core hold at 3.3% or rise to 3.4%?",
+  "es": "Lista para el PCE de noviembre en EE. UU. (23 de dic.): ¿el subyacente se queda en 3.3% o sube a 3.4%?",
+  "ja": "米国11月PCEチェックリスト(12/23)— コア3.3%を守るか、3.4%に上がるか"
+ },
+ "dek": {
+  "ko": "11월 근원 PCE 예상은 전월 +0.21~0.26%, 전년 3.3~3.4%. 연준이 12/9에 내놓은 올해 근원 전망(3.3%)과 같은 숫자라, 3.4%면 '연준 전망보다 뜨겁다'는 첫 신호다. 같은 날 3분기 GDP 확정치(2차 4.3%)도 나온다.",
+  "en": "November core PCE is expected at +0.21–0.26% m/m and 3.3–3.4% y/y. That matches the Fed's Dec 9 projection for this year's core (3.3%), so 3.4% would be the first sign of inflation running hotter than the Fed's forecast. The Q3 GDP third estimate (second estimate 4.3%) comes the same day.",
+  "es": "Se espera el PCE subyacente de noviembre en +0.21–0.26% mensual y 3.3–3.4% anual. Coincide con la proyección de la Fed del 9 de dic. para el subyacente de este año (3.3%), así que un 3.4% sería la primera señal de una inflación más caliente que la previsión de la Fed. El mismo día sale la tercera estimación del PIB del 3T (segunda estimación 4.3%).",
+  "ja": "11月コアPCEの予想は前月比+0.21〜0.26%、前年比3.3〜3.4%。FRBが12/9に示した今年のコア見通し(3.3%)と同じ数字で、3.4%なら「FRB見通しより熱い」最初のシグナルだ。同じ日に第3四半期GDP確定値(改定値4.3%)も出る。"
+ },
+ "key": {
+  "value": "3.3%",
+  "label": {
+   "ko": "연준 12/9 올해 근원 PCE 전망 — 10월 실제 3.3%, 11월 예상 3.3~3.4%",
+   "en": "Fed's Dec 9 projection for this year's core PCE; October actual 3.3%, November expected 3.3–3.4%",
+   "es": "Proyección de la Fed del 9 de dic. para el PCE subyacente de este año; octubre real 3.3%, noviembre esperado 3.3–3.4%",
+   "ja": "FRB 12/9の今年のコアPCE見通し — 10月実績3.3%、11月予想3.3〜3.4%"
+  }
+ },
+ "points": {
+  "ko": [
+   "10월 PCE 3.8%, 근원 3.3%. 근원은 2023년 11월(3.4%) 이후 가장 높은 12개월 상승률이다.",
+   "11월 근원 예상은 전월 +0.21~0.26%. CPI는 전월 −0.1%로 식었지만 근원 PPI가 +0.4%로 예상의 두 배여서 PPI 뒤 추정치가 올라갔다(골드만 0.18→0.21%, BofA 0.21→0.25%, 판테온 0.22→0.26%).",
+   "연준 12/9 전망: 올해 PCE 3.7%·근원 3.3%(9월 3.4%에서 낮춤), 2027년 말 금리 중간값 약 4.6%. 11월이 이 경로 안에 있는지가 1월 회의 전 첫 점검이다."
+  ],
+  "en": [
+   "October PCE 3.8%, core 3.3%. Core was the highest 12-month rate since November 2023 (3.4%).",
+   "November core is expected at +0.21–0.26% m/m. CPI cooled to −0.1% m/m, but core PPI rose +0.4%, twice the forecast, so estimates moved up after PPI (Goldman 0.18→0.21%, BofA 0.21→0.25%, Pantheon 0.22→0.26%).",
+   "Fed's Dec 9 projections: PCE 3.7% and core 3.3% for this year (cut from 3.4% in September), median rate about 4.6% at end-2027. Whether November stays on that path is the first check before the January meeting."
+  ],
+  "es": [
+   "PCE de octubre 3.8%, subyacente 3.3%. El subyacente marcó la mayor tasa de 12 meses desde noviembre de 2023 (3.4%).",
+   "Se espera el subyacente de noviembre en +0.21–0.26% mensual. El IPC se enfrió a −0.1% mensual, pero el IPP subyacente subió +0.4%, el doble de lo previsto, y las estimaciones subieron tras el IPP (Goldman 0.18→0.21%, BofA 0.21→0.25%, Pantheon 0.22→0.26%).",
+   "Proyecciones de la Fed del 9 de dic.: PCE 3.7% y subyacente 3.3% este año (bajó desde 3.4% en septiembre), mediana de tasa cerca de 4.6% a fines de 2027. Si noviembre sigue esa trayectoria es la primera prueba antes de la reunión de enero."
+  ],
+  "ja": [
+   "10月PCE 3.8%、コア3.3%。コアは2023年11月(3.4%)以来最も高い12か月上昇率。",
+   "11月コアの予想は前月比+0.21〜0.26%。CPIは前月比−0.1%と冷えたが、コアPPIが+0.4%と予想の2倍で、PPI後に予想が上がった(ゴールドマン0.18→0.21%、BofA 0.21→0.25%、パンテオン0.22→0.26%)。",
+   "FRB 12/9見通し:今年のPCE 3.7%・コア3.3%(9月の3.4%から引き下げ)、2027年末の金利中央値約4.6%。11月がこの経路内にあるかが1月会合前の最初の点検。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": ["PCE", "연준", "물가"],
+  "en": ["PCE", "Fed", "Inflation"],
+  "es": ["PCE", "Fed", "Inflación"],
+  "ja": ["PCE", "FRB", "物価"]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-23",
+   "text": {
+    "ko": "미국 11월 PCE·3분기 GDP 확정치(22:30 KST) — 근원 전월·전년을 예상 범위(+0.21~0.26%, 3.3~3.4%)와 대조",
+    "en": "US November PCE and Q3 GDP third estimate (22:30 KST): check core m/m and y/y against the expected range (+0.21–0.26%, 3.3–3.4%)",
+    "es": "PCE de noviembre y tercera estimación del PIB del 3T en EE. UU. (22:30 KST): comparar el subyacente mensual y anual con el rango esperado (+0.21–0.26%, 3.3–3.4%)",
+    "ja": "米国11月PCE・第3四半期GDP確定値(日本時間22:30)— コア前月比・前年比を予想範囲(+0.21〜0.26%、3.3〜3.4%)と照合"
+   }
+  }
+ ],
+ "events": ["us-gdp-q3c"]
+}

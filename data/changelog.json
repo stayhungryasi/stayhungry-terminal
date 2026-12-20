@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-20",
+      "commit": "505fd88",
+      "message": "Two new research reports and market consensus on the key dates. US November PCE checklist (Dec 23): core is expected at +0.21–0.26% m/m and 3.3–3.4% y/y, right on the Fed's 3.3% for this year, with four things to watch. A Fed projections vs actual tracker puts the Dec 9 projections next to each month's data (October core PCE 3.3% = projection; November unemployment 4.0% vs 4.1%) and gains a row with each PCE and jobs release. Key dates now show the market consensus next to an event and, once the result is in, an above / in line / below badge (November PPI 5.7% vs 5.9% expected: below). Not investment advice"
+    },
+    {
       "date": "2026-12-18",
       "commit": "898c1b8",
       "message": "Micron's FQ1 is in: the Dec 11 checklist now opens with a results check (revenue $63.61B and EPS $39.93, both above the top of guidance; gross margin held at 87.0%; next quarter guided to $68.0B, +6.9%), and the memory-cycle dashboard is filled in. Research tied to a key date now shows the one-line result on its own page as soon as the calendar has it. New on the HUB page: a feed status box that checks the time inside each of 15 live files against its usual update cycle (rules: /data/status.json). Not investment advice"
@@ -527,7 +532,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
