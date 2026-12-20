@@ -1790,5 +1790,37 @@
    "es": "Primero, lo que de verdad ocurre este fin de semana: Starship Flight 16 la madrugada del lunes (KST) y la entrada de Anthropic al Nasdaq-100 ese mismo día (novedad: sube dos puestos al n.º 7 por capitalización). Tercero, la nueva baja del VIX (17,39, −5,86 en una semana). Fuera: la publicación del CEO de SpaceX sobre aportes mensuales de acciones (sin registro de emisión), el próximo lock-up (a 47 días) y el apalancamiento (datos del 16/12, más de dos días).",
    "ja": "週末に実際に起きる2つを先頭に置いた。月曜早朝のスターシップFlight 16と、同日のアンソロピックのナスダック100採用(今日は時価総額で2つ上げ世界7位という新しい数字)。3番目は新たに下がったVIX(17.39、1週間で−5.86)。スペースXのCEOによる「毎月の株式拠出」投稿は発行開示がないため外し、次のロックアップはD-47と遠い。信用取引指標(12/16時点)は2日超のため外した。"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "lines": [
+   {
+    "href": "#agent",
+    "ko": "<a href=\"#agent\"><b>내일(12/21 월) 새벽 6시 스타십 Flight 16, 같은 날 앤트로픽 나스닥100 편입.</b></a> NET 12/20 21:00 UTC, 두 단 모두 캐치 시도. 앤트로픽 시총 $2조720억, 세계 7위.",
+    "en": "<a href=\"#agent\"><b>Mon 12/21: Starship Flight 16 at 06:00 KST, Anthropic joins the Nasdaq-100.</b></a> NET 12/20 21:00 UTC. Anthropic: $2.072T, No. 7.",
+    "es": "<a href=\"#agent\"><b>Lun 21/12: Starship Flight 16 a las 06:00 KST; Anthropic entra al Nasdaq-100.</b></a> NET 20/12 21:00 UTC. Anthropic: US$2.072 mil M.",
+    "ja": "<a href=\"#agent\"><b>明日12/21(月)6:00スターシップFlight 16、同日アンソロピックがナスダック100入り。</b></a>NET 12/20 21:00 UTC、両段キャッチ試行。アンソロピック時価総額$2兆720億、世界7位。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>12/23(수) 22:30 미국 11월 PCE, 근원 3.3%냐 3.4%냐.</b></a> 시장 예상 전년 3.3~3.4%, 전월 +0.21~0.26%. 연준 12/9 올해 전망은 3.3%. 체크리스트·추적표 새로 올림.",
+    "en": "<a href=\"#library\"><b>US Nov PCE, Wed 12/23 22:30 KST: core 3.3% or 3.4%?</b></a> Consensus 3.3–3.4% y/y, +0.21–0.26% m/m; Fed Dec 9 projection 3.3%.",
+    "es": "<a href=\"#library\"><b>PCE de nov., mié 23/12 22:30 KST: ¿3,3% o 3,4%?</b></a> Consenso subyacente 3,3–3,4% anual, +0,21–0,26% mensual; la Fed proyectó 3,3%.",
+    "ja": "<a href=\"#library\"><b>12/23(水)22:30 米11月PCE、コア3.3%か3.4%か。</b></a>市場予想は前年比3.3〜3.4%、前月比+0.21〜0.26%。FRBの12/9見通しは3.3%。チェックリストと追跡表を新規掲載。"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<a href=\"#spcxlock\"><b>다음 스페이스X 락업 해제 2027-02-03, D-46.</b></a> 확장투자자 20% 3억5,190만주, 유통 주식 대비 +6.6%, 약 $536억(12/17 종가 $152.41 기준). 현재 유통 39.5%.",
+    "en": "<a href=\"#spcxlock\"><b>Next SpaceX lock-up expiry: 2027-02-03, D-46.</b></a> 351.9M shares, +6.6% vs tradable, ≈$53.6B at the 12/17 close ($152.41).",
+    "es": "<a href=\"#spcxlock\"><b>Próximo lock-up de SpaceX: 03/02/2027, D-46.</b></a> 351,9 M acciones, +6,6% sobre las negociables, ≈US$53,6 mil M (cierre 17/12).",
+    "ja": "<a href=\"#spcxlock\"><b>次のスペースXロックアップ解除は2027-02-03、D-46。</b></a>拡張投資家20%の3.519億株、流通株比+6.6%、約$536億(12/17終値$152.41基準)。現在の流通比率39.5%。"
+   }
+  ],
+  "why": {
+   "ko": "내일 실제로 일어나는 두 일(스타십 Flight 16, 앤트로픽 나스닥100 편입)은 어제 따로 썼던 것을 D-1로 한 줄에 묶었다. 둘째는 이번 주 가장 큰 숫자 발표인 12/23 PCE로, 시장 예상과 새 리서치 두 편이 붙었다. 셋째는 사흘간 안 쓴 다음 스페이스X 락업(D-46)이다. 위기 근접도(29.4, 12/18 보고)와 VIX·버핏지수는 어제 썼고 새 숫자가 없어 뺐다. 빚투 지표(12/16 기준)는 2일이 넘어 뺐고, CEO의 '매월 주식 출연' 발언은 발행 공시가 없어 뺐다.",
+   "en": "The two things that actually happen tomorrow (Starship Flight 16, Anthropic's Nasdaq-100 entry) appeared separately yesterday; now D-1, they share one line. Second is this week's biggest data release, Dec 23 PCE, now with a market consensus and two new research reports. Third is the next SpaceX lock-up (D-46), not covered in three days. Left out: crisis proximity (29.4, 12/18 report), VIX and the Buffett Index (covered yesterday, nothing new), leverage data (as of 12/16, over two days old) and the CEO's 'monthly share contribution' post (no issuance filing).",
+   "es": "Lo que de verdad ocurre mañana (Starship Flight 16 y la entrada de Anthropic al Nasdaq-100) salió por separado ayer; ahora, a D-1, comparten una línea. Segundo, el dato más importante de la semana, el PCE del 23/12, ya con consenso y dos informes nuevos. Tercero, el próximo lock-up de SpaceX (D-46), sin mención en tres días. Fuera: proximidad de crisis (29,4, informe del 18/12), VIX e índice Buffett (ayer, sin novedad), apalancamiento (datos del 16/12, más de dos días) y la publicación del CEO sobre aportes mensuales de acciones (sin registro de emisión).",
+   "ja": "明日実際に起きる2つ(スターシップFlight 16、アンソロピックのナスダック100入り)は昨日別々に書いたが、D-1となったので1行にまとめた。2番目は今週最大の指標発表である12/23のPCEで、市場予想と新しいリサーチ2本が加わった。3番目は3日間取り上げていない次のスペースXロックアップ(D-46)。危機接近度(29.4、12/18報告)とVIX・バフェット指数は昨日書いて新しい数字がないため外し、信用取引指標(12/16時点)は2日超のため、CEOの「毎月の株式拠出」発言は発行開示がないため外した。"
+  }
  }
 ]
