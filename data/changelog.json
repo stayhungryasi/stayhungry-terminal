@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-21",
+      "commit": "HEAD",
+      "message": "New series in the research library: seasonality fact-checks, which count a yearly market saying with the hub's own data. No. 1 is the Santa Claus rally window (Dec 24–Jan 5): the long-run figure is +1.3% on average (press quotes of the Stock Trader's Almanac), but the 11 windows from 2015 to 2025 averaged +0.23% with 7 up, no different from any 7 trading days (+0.33%), and the last 3 years were all down. Three cards in four languages, a bar chart and a Jan 6 results check; the library has a Seasonality checks filter and the Dec 25 US holiday links to it. Key dates now show the S&P 500's same-day move next to each past US date in RESULTS · LAST 14 DAYS (a same-day move, not cause and effect), from a new /data/spx.json file. Past records only, not investment advice"
+    },
+    {
       "date": "2026-12-20",
       "commit": "505fd88",
       "message": "Two new research reports and market consensus on the key dates. US November PCE checklist (Dec 23): core is expected at +0.21–0.26% m/m and 3.3–3.4% y/y, right on the Fed's 3.3% for this year, with four things to watch. A Fed projections vs actual tracker puts the Dec 9 projections next to each month's data (October core PCE 3.3% = projection; November unemployment 4.0% vs 4.1%) and gains a row with each PCE and jobs release. Key dates now show the market consensus next to an event and, once the result is in, an above / in line / below badge (November PPI 5.7% vs 5.9% expected: below). Not investment advice"
