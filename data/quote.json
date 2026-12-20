@@ -1,7 +1,7 @@
 {
  "kind": "quote",
  "schema": 1,
- "generated_kst": "2026-12-20 08:00",
+ "generated_kst": "2026-12-20 20:18",
  "anchor": "2026-10-19",
  "send_kst": "08:00",
  "rule": "Weekday picks the theme (0 = Monday). From fresh.from on, a quote is never sent twice: each weekday moves one quote forward per week from fresh.start, and new quotes are only appended. Before that date: index = floor((date - anchor) / 7 days) mod fresh.start. calendar lists the quote id for each day (last 7 days to next 14); use it rather than recomputing. Same rule as quote_card.py slot().",
@@ -38,11 +38,11 @@
   "2026-12-29": "1-6",
   "2026-12-30": "2-7",
   "2026-12-31": "3-7",
-  "2027-01-01": "4-0",
-  "2027-01-02": "5-0",
-  "2027-01-03": "6-0"
+  "2027-01-01": "4-7",
+  "2027-01-02": "5-7",
+  "2027-01-03": "6-8"
  },
- "runway_days": 12,
+ "runway_days": 21,
  "themes": {
   "0": {
    "tag": "MONDAY · WAR ROOM",
@@ -432,6 +432,42 @@
       "order": "やめたいことを一つ選び、今日あと一歩だけ押し進めてください。"
      }
     }
+   },
+   {
+    "id": "0-8",
+    "ko": "당신과 내가 문밖으로 나갔다가 다시 들어와서, 그 일을 우리 손으로 직접 하면 안 될 이유가 뭔가?",
+    "hl": "우리 손으로 직접 하면",
+    "en": "Why shouldn't you and I walk out the door, come back and do it ourselves?",
+    "who": "앤디 그로브",
+    "ctx": "『편집광만이 살아남는다』(1996) · 1985년 고든 무어와의 대화",
+    "story": "1985년 인텔은 일본 업체에 밀려 메모리 반도체에서 고전하고 있었습니다. 그로브가 '이사회가 우리를 내보내고 새 CEO를 데려오면 그는 뭘 할까'라고 묻자 무어는 '메모리에서 손을 떼겠지'라고 답했습니다. 인텔은 메모리를 접고 7,000명 넘게 감원한 뒤 마이크로프로세서에 집중했습니다.",
+    "order": "'내가 해임되고 후임이 온다면 첫날 무엇을 끊을까'를 적고, 오늘 그 일을 직접 시작하십시오.",
+    "i18n": {
+     "en": {
+      "text": "Why shouldn't you and I walk out the door, come back and do it ourselves?",
+      "hl": "do it ourselves",
+      "who": "Andy Grove",
+      "ctx": "Only the Paranoid Survive (1996), recalling a 1985 talk with Gordon Moore",
+      "story": "In 1985 Intel was being beaten in memory chips by Japanese rivals. Grove asked Moore what a new CEO would do if the board threw them out. \"He would get us out of memories,\" Moore said. Intel exited memory, cut more than 7,000 jobs and bet on microprocessors.",
+      "order": "Write down what your successor would cut on day one if you were fired, and start doing it yourself today."
+     },
+     "es": {
+      "text": "¿Por qué no salimos tú y yo por esa puerta, volvemos a entrar y lo hacemos nosotros mismos?",
+      "hl": "lo hacemos nosotros mismos",
+      "who": "Andy Grove",
+      "ctx": "Only the Paranoid Survive (1996), sobre una conversación de 1985 con Gordon Moore",
+      "story": "En 1985 Intel perdía la batalla de los chips de memoria frente a rivales japoneses. Grove preguntó a Moore qué haría un nuevo CEO si el consejo los echaba. «Nos sacaría de las memorias», respondió Moore. Intel abandonó las memorias, recortó más de 7.000 empleos y apostó por los microprocesadores.",
+      "order": "Escribe qué eliminaría tu sucesor el primer día si te despidieran, y empieza a hacerlo tú mismo hoy."
+     },
+     "ja": {
+      "text": "君と私でいったんドアの外に出て、戻ってきて、それを自分たちの手でやればいいじゃないか。",
+      "hl": "自分たちの手でやれば",
+      "who": "アンディ・グローブ",
+      "ctx": "『インテル戦略転換』(1996)・1985年のゴードン・ムーアとの会話",
+      "story": "1985年、インテルはメモリー事業で日本勢に押されていました。グローブが「取締役会が我々を追い出して新CEOを連れてきたら、彼は何をするだろう」と聞くと、ムーアは「メモリーから撤退するだろう」と答えました。インテルはメモリーをやめ、7,000人超を削減してマイクロプロセッサーに集中しました。",
+      "order": "自分が解任され後任が来たら初日に何をやめるかを書き出し、今日それを自分の手で始めてください。"
+     }
+    }
    }
   ],
   "1": [
@@ -684,6 +720,42 @@
       "ctx": "『ルキリウスへの手紙』第2書簡",
       "story": "セネカはこの手紙で、本から本へ渡り歩かず、少数の著者を深く読めと勧めます。旅ばかりする者は宿の主人は多くても友はいない、という比喩が続きます。",
       "order": "今日は開いているタブとアプリを一つだけ残してすべて閉じてください。"
+     }
+    }
+   },
+   {
+    "id": "1-7",
+    "ko": "빌과 나는 서로 아무 상의도 없이, 둘 다 '집중'이라는 단어를 적었다.",
+    "hl": "'집중'이라는 단어",
+    "en": "Bill and I, without any collaboration at all, both wrote the word 'focus.'",
+    "who": "워런 버핏",
+    "ctx": "1991년 게이츠 가족 모임 일화 · 버핏이 훗날 인터뷰에서 회고",
+    "story": "1991년 빌 게이츠는 어머니의 권유로 마지못해 버핏을 만나러 갔습니다. 그 자리에서 게이츠의 아버지가 '지금까지 가장 도움이 된 것'을 한 단어로 적어 보라고 하자, 훗날 세계 최고 부자 자리를 번갈아 차지한 두 사람이 같은 단어를 적었습니다.",
+    "order": "오늘 할 일 중 단 하나에 동그라미를 치고, 그것이 끝나기 전엔 다른 창을 열지 마십시오.",
+    "i18n": {
+     "en": {
+      "text": "Bill and I, without any collaboration at all, both wrote the word 'focus.'",
+      "hl": "both wrote the word 'focus.'",
+      "who": "Warren Buffett",
+      "ctx": "A 1991 gathering with the Gates family, as Buffett later recalled in interviews",
+      "story": "In 1991 Bill Gates reluctantly went to meet Buffett because his mother insisted. Gates's father asked everyone to write down one word for what had helped them most. The two men who would later trade places at the top of the world's rich list wrote the same word.",
+      "order": "Circle just one task on today's list, and don't open anything else until it's done."
+     },
+     "es": {
+      "text": "Bill y yo, sin ponernos de acuerdo en absoluto, escribimos los dos la palabra «enfoque».",
+      "hl": "la palabra «enfoque»",
+      "who": "Warren Buffett",
+      "ctx": "Una reunión con la familia Gates en 1991, según recordó Buffett en entrevistas",
+      "story": "En 1991 Bill Gates fue a conocer a Buffett a regañadientes, porque su madre insistió. El padre de Gates pidió a todos que escribieran una palabra sobre lo que más les había ayudado. Los dos hombres que luego se turnarían en la cima de la lista de los más ricos escribieron la misma.",
+      "order": "Rodea con un círculo una sola tarea de hoy y no abras nada más hasta terminarla."
+     },
+     "ja": {
+      "text": "ビルと私は何の相談もなく、二人とも「集中」という言葉を書いた。",
+      "hl": "「集中」という言葉",
+      "who": "ウォーレン・バフェット",
+      "ctx": "1991年、ゲイツ家との集まり・バフェットが後のインタビューで回想",
+      "story": "1991年、ビル・ゲイツは母親に勧められ、しぶしぶバフェットに会いに行きました。その場でゲイツの父が「これまで一番役に立ったもの」を一語で書くよう求めると、のちに世界一の富豪の座を分け合う二人は同じ言葉を書きました。",
+      "order": "今日のやることから一つだけに丸をつけ、それが終わるまで他のものを開かないでください。"
      }
     }
    }
@@ -976,6 +1048,42 @@
       "order": "今日、行き詰まっている仕事を一つ選び、その障害そのものを次の一手として書き出してください。"
      }
     }
+   },
+   {
+    "id": "2-8",
+    "ko": "위대함은 바로 그 몸부림 속에서 나온다.",
+    "hl": "몸부림 속에서",
+    "en": "The Struggle is where greatness comes from.",
+    "who": "벤 호로위츠",
+    "ctx": "2012년 6월 15일 a16z 블로그 글 「The Struggle」 · 『하드씽』(2014) 수록",
+    "story": "호로위츠가 공동 창업한 라우드클라우드는 상장 뒤 주가가 0.35달러까지 떨어졌습니다. 2002년 그는 매출 전부였던 관리형 서비스 사업을 EDS에 6,350만 달러에 팔고 소프트웨어 회사 옵스웨어로 다시 시작했고, 2007년 HP에 16억 달러에 매각했습니다.",
+    "order": "지금 가장 피하고 싶은 문제 하나를 적고, 오늘 그 문제에 30분을 가장 먼저 쓰십시오.",
+    "i18n": {
+     "en": {
+      "text": "The Struggle is where greatness comes from.",
+      "hl": "where greatness comes from",
+      "who": "Ben Horowitz",
+      "ctx": "\"The Struggle\", a16z blog, June 15, 2012; later in The Hard Thing About Hard Things (2014)",
+      "story": "Loudcloud, which Horowitz co-founded, saw its stock fall to $0.35 after its IPO. In 2002 he sold the managed-services business, all of its revenue, to EDS for $63.5 million and restarted as software company Opsware, which HP bought for $1.6 billion in 2007.",
+      "order": "Write down the problem you most want to avoid, and give it the first 30 minutes of your day."
+     },
+     "es": {
+      "text": "La grandeza nace precisamente de la lucha.",
+      "hl": "nace precisamente de la lucha",
+      "who": "Ben Horowitz",
+      "ctx": "«The Struggle», blog de a16z, 15 de junio de 2012; luego en The Hard Thing About Hard Things (2014)",
+      "story": "Loudcloud, cofundada por Horowitz, vio caer su acción a 0,35 dólares tras salir a bolsa. En 2002 vendió a EDS por 63,5 millones el negocio de servicios gestionados, todos sus ingresos, y volvió a empezar como la empresa de software Opsware, que HP compró por 1.600 millones en 2007.",
+      "order": "Escribe el problema que más quieres evitar y dedícale los primeros 30 minutos del día."
+     },
+     "ja": {
+      "text": "偉大さは、まさにその苦闘の中から生まれる。",
+      "hl": "苦闘の中から生まれる",
+      "who": "ベン・ホロウィッツ",
+      "ctx": "2012年6月15日 a16zブログ「The Struggle」・『HARD THINGS』(2014)所収",
+      "story": "ホロウィッツが共同創業したラウドクラウドは、上場後に株価が0.35ドルまで落ちました。2002年、売上のすべてだったマネージドサービス事業をEDSに6,350万ドルで売り、ソフトウェア会社オプスウェアとして再出発。2007年にHPへ16億ドルで売却しました。",
+      "order": "いちばん避けたい問題を一つ書き出し、今日の最初の30分をそれに使ってください。"
+     }
+    }
    }
   ],
   "3": [
@@ -1266,6 +1374,42 @@
       "order": "保有銘柄を一つ選び、30%下がったら何をするかを今日のうちに書いておいてください。"
      }
     }
+   },
+   {
+    "id": "3-8",
+    "ko": "지금까지 덱스터는 내가 한 최악의 거래다.",
+    "hl": "최악의 거래",
+    "en": "To date, Dexter is the worst deal that I've made.",
+    "who": "워런 버핏",
+    "ctx": "2007년 버크셔 해서웨이 주주서한(2008년 2월 발표)",
+    "story": "1993년 버핏은 덱스터 슈를 사면서 현금 대신 버크셔 A주 25,203주(당시 약 4억 3,300만 달러)를 내줬습니다. 회사는 곧 가치를 잃었고, 그는 '훌륭한 회사의 1.6%를 주고 쓸모없는 회사를 샀다'며 주주들이 치른 비용이 4억 달러가 아니라 35억 달러라고 썼습니다.",
+    "order": "보유 종목 하나를 골라 '지금 이 값이라도 처음부터 살 것인가'를 묻고, 답을 한 줄로 적으십시오.",
+    "i18n": {
+     "en": {
+      "text": "To date, Dexter is the worst deal that I've made.",
+      "hl": "the worst deal that I've made",
+      "who": "Warren Buffett",
+      "ctx": "Berkshire Hathaway 2007 shareholder letter (published February 2008)",
+      "story": "In 1993 Buffett paid for Dexter Shoe with 25,203 Berkshire Class A shares, worth about $433 million, instead of cash. The business soon became worthless. He wrote that he gave away 1.6% of a wonderful business, so the real cost was not $400 million but $3.5 billion.",
+      "order": "Pick one holding, ask whether you'd buy it from scratch at today's price, and write the answer in one line."
+     },
+     "es": {
+      "text": "Hasta hoy, Dexter es el peor negocio que he hecho.",
+      "hl": "el peor negocio que he hecho",
+      "who": "Warren Buffett",
+      "ctx": "Carta a los accionistas de Berkshire Hathaway de 2007 (publicada en febrero de 2008)",
+      "story": "En 1993 Buffett pagó Dexter Shoe con 25.203 acciones clase A de Berkshire, unos 433 millones de dólares, en lugar de efectivo. La empresa pronto no valió nada. Escribió que regaló el 1,6 % de un negocio maravilloso: el coste real no fue de 400 millones, sino de 3.500 millones.",
+      "order": "Elige una posición, pregúntate si la comprarías desde cero al precio de hoy y escribe la respuesta en una línea."
+     },
+     "ja": {
+      "text": "これまでのところ、デクスターは私が行った最悪の取引だ。",
+      "hl": "最悪の取引",
+      "who": "ウォーレン・バフェット",
+      "ctx": "バークシャー・ハサウェイ2007年株主への手紙(2008年2月公表)",
+      "story": "1993年、バフェットはデクスター・シューを現金ではなくバークシャーA株25,203株(当時約4億3,300万ドル)で買いました。会社はほどなく価値を失い、彼は「素晴らしい会社の1.6%を差し出して価値のない会社を買った」とし、株主の負担は4億ドルではなく35億ドルだと書きました。",
+      "order": "保有銘柄を一つ選び「今の値段でも最初から買うか」を問い、答えを一行で書いてください。"
+     }
+    }
    }
   ],
   "4": [
@@ -1520,6 +1664,78 @@
       "order": "今週の予定から後で思い出しもしないことを一つ消し、先延ばしにしてきた大事なことを入れてください。"
      }
     }
+   },
+   {
+    "id": "4-7",
+    "ko": "우리에게 주어진 시간이 짧은 것이 아니라, 우리가 많은 시간을 허비하는 것이다.",
+    "hl": "많은 시간을 허비하는 것",
+    "en": "Non exiguum temporis habemus, sed multum perdidimus.",
+    "who": "세네카",
+    "ctx": "『인생의 짧음에 관하여(De Brevitate Vitae)』 1장 · 기원후 49년경",
+    "story": "세네카는 이 글을 로마의 곡물 공급을 맡던 장인 파울리누스에게 썼습니다. 그는 사람들이 재산은 악착같이 지키면서 시간은 아무에게나 내준다고 꼬집었고, 같은 대목에서 '인생은 충분히 길다(Satis longa vita)'고 덧붙였습니다.",
+    "order": "오늘 하루 시간을 쓴 곳을 30분 단위로 적고, 내일 그중 한 칸을 되찾으십시오.",
+    "i18n": {
+     "en": {
+      "text": "It is not that we have a short time to live, but that we waste a lot of it.",
+      "hl": "we waste a lot of it",
+      "who": "Seneca",
+      "ctx": "On the Shortness of Life (De Brevitate Vitae), chapter 1, around AD 49",
+      "story": "Seneca wrote this to his father-in-law Paulinus, who ran Rome's grain supply. He mocked people who guard their property fiercely yet hand their time to anyone, and in the same passage added: \"Life is long enough\" (Satis longa vita).",
+      "order": "Log where your time went today in 30-minute blocks, and take back one block tomorrow."
+     },
+     "es": {
+      "text": "No es que tengamos poco tiempo, sino que perdemos mucho.",
+      "hl": "perdemos mucho",
+      "who": "Séneca",
+      "ctx": "Sobre la brevedad de la vida (De Brevitate Vitae), capítulo 1, hacia el año 49",
+      "story": "Séneca escribió esto a su suegro Paulino, encargado del suministro de grano de Roma. Se burlaba de quienes defienden con uñas y dientes sus bienes pero regalan su tiempo a cualquiera, y en el mismo pasaje añadió: «La vida es bastante larga» (Satis longa vita).",
+      "order": "Anota en bloques de 30 minutos en qué se te fue el día y mañana recupera uno de esos bloques."
+     },
+     "ja": {
+      "text": "我々に与えられた時間が短いのではない。我々が多くを浪費しているのだ。",
+      "hl": "多くを浪費している",
+      "who": "セネカ",
+      "ctx": "『人生の短さについて(De Brevitate Vitae)』第1章・紀元49年頃",
+      "story": "セネカはこれを、ローマの穀物供給を担っていた義父パウリヌスに宛てて書きました。財産は必死に守るのに時間は誰にでも差し出す人々を皮肉り、同じ箇所で「人生は十分に長い(Satis longa vita)」と付け加えています。",
+      "order": "今日の時間の使い道を30分単位で書き出し、明日そのうち一枠を取り戻してください。"
+     }
+    }
+   },
+   {
+    "id": "4-8",
+    "ko": "시간은 당신이 가진 전부다. 그리고 언젠가 그것이 생각보다 적다는 걸 알게 될지도 모른다.",
+    "hl": "생각보다 적다",
+    "en": "Time is all you have. And you may find one day that you have less than you think.",
+    "who": "랜디 포시",
+    "ctx": "『마지막 강의(The Last Lecture)』(2008) · 카네기멜런대 컴퓨터과학 교수",
+    "story": "2007년 8월 췌장암으로 '건강하게 지낼 날이 3~6개월 남았다'는 말을 들은 랜디 포시는 9월 18일 카네기멜런대에서 마지막 강의를 했습니다. 영상은 한 달 만에 100만 번 넘게 재생됐고, 그는 2008년 7월 25일 세상을 떠났습니다.",
+    "order": "이번 주 일정에서 의미 없는 약속 하나를 빼고, 그 시간을 가장 소중한 사람에게 주십시오.",
+    "i18n": {
+     "en": {
+      "text": "Time is all you have. And you may find one day that you have less than you think.",
+      "hl": "less than you think",
+      "who": "Randy Pausch",
+      "ctx": "The Last Lecture (2008); Carnegie Mellon computer science professor",
+      "story": "In August 2007 Randy Pausch was told pancreatic cancer left him three to six months of good health. On September 18 he gave his last lecture at Carnegie Mellon. The video passed a million views within a month. He died on July 25, 2008.",
+      "order": "Cut one meaningless commitment from this week and give that time to the person who matters most."
+     },
+     "es": {
+      "text": "El tiempo es todo lo que tienes. Y quizá un día descubras que tienes menos del que crees.",
+      "hl": "menos del que crees",
+      "who": "Randy Pausch",
+      "ctx": "La última lección (2008); profesor de informática en Carnegie Mellon",
+      "story": "En agosto de 2007 le dijeron a Randy Pausch que el cáncer de páncreas le dejaba de tres a seis meses de buena salud. El 18 de septiembre dio su última lección en Carnegie Mellon. El video superó el millón de visitas en un mes. Murió el 25 de julio de 2008.",
+      "order": "Quita un compromiso sin sentido de esta semana y dale ese tiempo a la persona que más te importa."
+     },
+     "ja": {
+      "text": "時間は君が持つすべてだ。そしていつの日か、思っていたより少ないと気づくかもしれない。",
+      "hl": "思っていたより少ない",
+      "who": "ランディ・パウシュ",
+      "ctx": "『最後の授業(The Last Lecture)』(2008)・カーネギーメロン大学計算機科学教授",
+      "story": "2007年8月、膵臓がんで「元気に過ごせるのはあと3〜6か月」と告げられたランディ・パウシュは、9月18日にカーネギーメロン大学で最後の講義をしました。動画はひと月で100万回以上再生され、彼は2008年7月25日に亡くなりました。",
+      "order": "今週の予定から意味のない約束を一つ外し、その時間をいちばん大切な人に使ってください。"
+     }
+    }
    }
   ],
   "5": [
@@ -1772,6 +1988,78 @@
       "ctx": "1974年 カリフォルニア工科大学卒業式スピーチ「カーゴ・カルト・サイエンス」",
       "story": "1965年にノーベル物理学賞を受けたファインマンは、滑走路を整え、木で作ったヘッドホンをつけて飛行機を待った南太平洋の島民の「カーゴ・カルト」にたとえ、形だけの科学を批判しました。",
       "order": "今日、自分が一番信じたい仮説を一つ選び、それに反する証拠を一つ探してください。"
+     }
+    }
+   },
+   {
+    "id": "5-7",
+    "ko": "모두가 보는 앞에서 그렇게 틀린 것은 지독한 굴욕이었고, 내가 쌓은 거의 전부를 앗아 갔다.",
+    "hl": "모두가 보는 앞에서",
+    "en": "Being so wrong—and especially so publicly wrong—was incredibly humbling and cost me just about everything I had built at Bridgewater.",
+    "who": "레이 달리오",
+    "ctx": "『원칙(Principles)』(2017) · 1982년 공황 예측 실패 회고",
+    "story": "1982년 멕시코가 디폴트를 선언하자 달리오는 공황이 온다고 공개적으로 장담했지만, 연준이 돈을 풀면서 증시는 오히려 크게 올랐습니다. 그는 직원들을 내보내야 했고, 이후 '내가 옳다'가 아니라 '내가 옳다는 걸 어떻게 아는가'를 먼저 묻게 됐습니다.",
+    "order": "지금 가장 확신하는 판단 하나를 적고, 반대 의견을 가진 사람에게 오늘 반론을 청하십시오.",
+    "i18n": {
+     "en": {
+      "text": "Being so wrong—and especially so publicly wrong—was incredibly humbling and cost me just about everything I had built at Bridgewater.",
+      "hl": "especially so publicly wrong",
+      "who": "Ray Dalio",
+      "ctx": "Principles (2017), on his failed 1982 depression call",
+      "story": "When Mexico defaulted in 1982, Dalio publicly predicted a depression. Instead the Fed eased and stocks rallied hard. He had to let his employees go, and afterward he stopped asking \"Am I right?\" and started asking \"How do I know I'm right?\"",
+      "order": "Write down the call you're most sure of, and ask someone who disagrees to argue against it today."
+     },
+     "es": {
+      "text": "Equivocarme tanto, y sobre todo tan públicamente, fue enormemente humillante y me costó casi todo lo que había construido en Bridgewater.",
+      "hl": "sobre todo tan públicamente",
+      "who": "Ray Dalio",
+      "ctx": "Principios (2017), sobre su fallida predicción de depresión en 1982",
+      "story": "Cuando México entró en suspensión de pagos en 1982, Dalio predijo en público una depresión. En cambio, la Fed relajó su política y las bolsas subieron con fuerza. Tuvo que despedir a sus empleados y desde entonces dejó de preguntarse «¿tengo razón?» para preguntarse «¿cómo sé que tengo razón?».",
+      "order": "Escribe la opinión de la que estás más seguro y pide hoy a alguien que discrepe que la rebata."
+     },
+     "ja": {
+      "text": "あれほど間違えたこと、それも皆の前で間違えたことは、ひどい屈辱であり、ブリッジウォーターで築いたほぼすべてを失わせた。",
+      "hl": "皆の前で間違えた",
+      "who": "レイ・ダリオ",
+      "ctx": "『PRINCIPLES 人生と仕事の原則』(2017)・1982年の恐慌予測の失敗を回想",
+      "story": "1982年にメキシコがデフォルトすると、ダリオは恐慌が来ると公言しました。ところがFRBが緩和し、株価は大きく上昇。彼は社員を手放すことになり、以後「自分は正しい」ではなく「自分が正しいとどうしてわかるのか」をまず問うようになりました。",
+      "order": "いちばん確信している判断を一つ書き、反対意見の人に今日反論を頼んでください。"
+     }
+    }
+   },
+   {
+    "id": "5-8",
+    "ko": "나는 그 질문에 완전히 틀린 답을 했습니다.",
+    "hl": "완전히 틀린 답",
+    "en": "I answered that question completely wrong.",
+    "who": "사티아 나델라",
+    "ctx": "2014년 10월 그레이스 호퍼 콘퍼런스 발언 직후 마이크로소프트 전 직원 이메일",
+    "story": "CEO에 오른 지 8개월째인 2014년 10월, 나델라는 '임금 인상을 요구하지 않는 여성에게는 좋은 카르마가 돌아온다'고 말해 거센 비판을 받았습니다. 그는 곧바로 실언을 인정했고, 이메일에서 '인상받을 자격이 있다고 생각하면 그냥 요구하라'고 고쳐 말했습니다.",
+    "order": "최근 틀렸던 판단 하나를 찾아, 관련된 사람에게 오늘 '내가 틀렸다'고 먼저 말하십시오.",
+    "i18n": {
+     "en": {
+      "text": "I answered that question completely wrong.",
+      "hl": "completely wrong",
+      "who": "Satya Nadella",
+      "ctx": "Company-wide Microsoft email after his remarks at the Grace Hopper Celebration, October 2014",
+      "story": "Eight months into his job as CEO, in October 2014, Nadella said women who don't ask for raises would get \"good karma\" later, and drew heavy criticism. He quickly admitted the mistake and wrote in an email: \"If you think you deserve a raise, you should just ask.\"",
+      "order": "Find one recent call you got wrong, and be the first to tell the people involved, \"I was wrong,\" today."
+     },
+     "es": {
+      "text": "Respondí esa pregunta de forma completamente equivocada.",
+      "hl": "completamente equivocada",
+      "who": "Satya Nadella",
+      "ctx": "Correo a toda Microsoft tras sus palabras en la Grace Hopper Celebration, octubre de 2014",
+      "story": "A los ocho meses de ser CEO, en octubre de 2014, Nadella dijo que las mujeres que no piden aumentos recibirían «buen karma» más adelante, y recibió duras críticas. Reconoció enseguida el error y escribió en un correo: «Si crees que mereces un aumento, simplemente pídelo».",
+      "order": "Busca una decisión reciente en la que te equivocaste y sé hoy el primero en decir a los implicados: «Me equivoqué»."
+     },
+     "ja": {
+      "text": "私はあの質問に完全に間違った答えをしました。",
+      "hl": "完全に間違った答え",
+      "who": "サティア・ナデラ",
+      "ctx": "2014年10月グレース・ホッパー・カンファレンスでの発言後、マイクロソフト全社員へのメール",
+      "story": "CEO就任8か月目の2014年10月、ナデラは「昇給を求めない女性には良いカルマが返ってくる」と発言し、強い批判を浴びました。彼はすぐに失言を認め、メールで「昇給に値すると思うなら、ただ求めればいい」と言い直しました。",
+      "order": "最近間違えた判断を一つ見つけ、関係者に今日自分から「私が間違っていた」と伝えてください。"
      }
     }
    }
@@ -2064,19 +2352,55 @@
       "order": "今週、自分に勝った瞬間と負けた瞬間を一つずつ書いてください。来週変えるのは負けた方です。"
      }
     }
+   },
+   {
+    "id": "6-8",
+    "ko": "나는 날마다 세 번 나 자신을 돌아본다.",
+    "hl": "세 번 나 자신을 돌아본다",
+    "en": "吾日三省吾身",
+    "who": "증자",
+    "ctx": "『논어』 학이편 4장",
+    "story": "공자의 제자 증자는 날마다 세 가지를 물었습니다. 남을 위해 일을 도모하며 정성을 다했는가, 벗과 사귀며 믿음을 지켰는가, 배운 것을 익혔는가. 질문은 셋뿐이었고, 그는 그것을 매일 했습니다.",
+    "order": "잠들기 전 증자의 세 질문에 한 줄씩 답을 적으십시오. 셋 중 가장 약한 답이 다음 주의 숙제입니다.",
+    "i18n": {
+     "en": {
+      "text": "Each day I examine myself on three counts.",
+      "hl": "examine myself on three counts",
+      "who": "Zengzi",
+      "ctx": "The Analects, Book 1 (Xue Er), chapter 4",
+      "story": "Zengzi, a disciple of Confucius, asked himself three things every day: in working for others, have I been wholehearted? With friends, have I kept my word? Have I practiced what I was taught? Only three questions, asked daily.",
+      "order": "Before bed, answer Zengzi's three questions in one line each. The weakest answer is next week's homework."
+     },
+     "es": {
+      "text": "Cada día me examino a mí mismo en tres cosas.",
+      "hl": "me examino a mí mismo",
+      "who": "Zengzi",
+      "ctx": "Analectas, libro 1 (Xue Er), capítulo 4",
+      "story": "Zengzi, discípulo de Confucio, se hacía tres preguntas cada día: al trabajar para otros, ¿puse todo mi empeño? Con mis amigos, ¿cumplí mi palabra? ¿Practiqué lo que me enseñaron? Solo tres preguntas, cada día.",
+      "order": "Antes de dormir, responde en una línea cada una de las tres preguntas de Zengzi. La respuesta más débil es la tarea de la próxima semana."
+     },
+     "ja": {
+      "text": "吾日に吾が身を三省す。",
+      "hl": "三省す",
+      "who": "曾子",
+      "ctx": "『論語』学而篇 第4章",
+      "story": "孔子の弟子・曾子は毎日三つを問いました。人のために謀って誠を尽くしたか、友と交わって信を守ったか、習ったことを復習したか。問いは三つだけ、それを毎日続けました。",
+      "order": "寝る前に曾子の三つの問いに一行ずつ答えてください。いちばん弱い答えが来週の宿題です。"
+     }
+    }
    }
   ]
  },
- "count": 53,
+ "count": 62,
  "today": {
   "date": "2026-12-20",
   "id": "6-6"
  },
  "last_run": {
   "sent_date": "2026-12-20",
-  "run_at_kst": "2026-12-20 08:00:37",
-  "trigger": "workflow_dispatch",
-  "status": "success"
+  "run_at_kst": "2026-12-20 11:16:28",
+  "trigger": "schedule",
+  "status": "skipped (already sent today)"
  },
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
