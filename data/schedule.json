@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-20 07:16",
+ "generated_kst": "2026-12-20 09:52",
  "data_updated": "2026-12-18",
  "last_sent_kst": "2026-12-18 09:21",
  "next_send": "2026-12-22",
@@ -593,6 +593,19 @@
      "c": "",
      "r": "前月比−0.1%、前年比5.7%、コア(食品・エネルギー・流通除く)前月比+0.4%・前年比4.9%"
     }
+   },
+   "cons": {
+    "k": "PPI 전년",
+    "i18n": {
+     "en": "PPI y/y",
+     "es": "IPP anual",
+     "ja": "PPI前年比"
+    },
+    "lo": 5.9,
+    "hi": 5.9,
+    "u": "%",
+    "act": 5.7,
+    "src": "https://www.fxbrokertrust.com/insights/us-november-ppi-rises-57-yoy-below-expected-59"
    }
   },
   {
@@ -851,6 +864,19 @@
      "c": "",
      "r": ""
     }
+   },
+   "cons": {
+    "k": "근원 PCE 전년",
+    "i18n": {
+     "en": "Core PCE y/y",
+     "es": "PCE subyacente anual",
+     "ja": "コアPCE前年比"
+    },
+    "lo": 3.3,
+    "hi": 3.4,
+    "u": "%",
+    "act": null,
+    "src": "https://globaleye24.com/news/us-core-pce-seen-near-3-pct-for-november-12-month-rate-at-three-year-high-5641"
    }
   },
   {
