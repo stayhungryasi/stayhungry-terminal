@@ -1,0 +1,183 @@
+{
+ "slug": "seasonality-01-santa-rally-2026-12",
+ "date": "2026-12-21",
+ "asof": "2026-12-18 종가",
+ "category": "macro",
+ "series": "seasonality",
+ "seasonality": {
+  "no": 1,
+  "events": [
+   "us-hol-xmas"
+  ],
+  "event_date": "2026-12-24",
+  "kind": {
+   "ko": "산타 랠리 창",
+   "en": "Santa Claus rally",
+   "es": "Rally de Santa Claus",
+   "ja": "サンタラリーの期間"
+  }
+ },
+ "title": {
+  "ko": "산타 랠리 창(12/24~1/5) — 최근 11번은 '평범한 7일'과 다르지 않았다",
+  "en": "Santa Claus rally window (Dec 24–Jan 5): the last 11 looked like any 7 days",
+  "es": "Rally de Santa Claus (24 dic.–5 ene.): las últimas 11 ventanas fueron una semana cualquiera",
+  "ja": "サンタラリーの期間(12/24〜1/5)— 直近11回は「普通の7日間」と変わらなかった"
+ },
+ "dek": {
+  "ko": "'산타 랠리'는 12월 마지막 5거래일과 1월 첫 2거래일의 S&P 500 수익률이다. 1950년 이후 장기 통계로는 평균 +1.3%(보도 인용)지만, 허브 데이터로 2015~2025년 11번을 직접 세면 평균 +0.23%로 아무 7거래일 평균(+0.33%)과 차이가 없고, 최근 3년은 연속 하락했다.",
+  "en": "The 'Santa Claus rally' is the S&P 500's return over the last 5 trading days of December and the first 2 of January. The long-run figure since 1950 is +1.3% on average (as quoted in the press), but counting the 11 windows from 2015 to 2025 with the hub's own data gives +0.23%, no different from any 7 trading days (+0.33%), and the last 3 years were all down.",
+  "es": "El 'rally de Santa Claus' es el rendimiento del S&P 500 en los últimos 5 días hábiles de diciembre y los 2 primeros de enero. La cifra de largo plazo desde 1950 es +1.3% en promedio (citada en la prensa), pero al contar las 11 ventanas de 2015 a 2025 con los datos del hub sale +0.23%, igual que cualquier periodo de 7 días hábiles (+0.33%), y los últimos 3 años bajaron.",
+  "ja": "「サンタラリー」は12月最後の5営業日と1月最初の2営業日のS&P500の騰落率。1950年以降の長期統計では平均+1.3%(報道の引用)だが、ハブのデータで2015〜2025年の11回を数えると平均+0.23%で、任意の7営業日の平均(+0.33%)と変わらず、直近3年は連続で下落した。"
+ },
+ "key": {
+  "value": "+0.23%",
+  "label": {
+   "ko": "2015~2025년 산타 랠리 창 11번 평균 — 아무 7거래일 평균은 +0.33%",
+   "en": "Average of the last 11 windows (2015–2025); any 7 trading days: +0.33%",
+   "es": "Promedio de las últimas 11 ventanas (2015–2025); 7 días hábiles cualesquiera: +0.33%",
+   "ja": "2015〜2025年のサンタラリー期間11回の平均 — 任意の7営業日の平均は+0.33%"
+  }
+ },
+ "points": {
+  "ko": [
+   "올해 창은 12/24(목, 13시 조기 폐장) ~ 2027-01-05(화), 기준 종가는 12/23(수). 12/25·1/1 휴장이라 7거래일은 12/24·28·29·30·31·1/4·1/5.",
+   "장기 통계: 평균 +1.3%, 상승 확률 약 78%(1950년~). 스톡 트레이더스 알머낵 정의·수치를 인용한 보도 기준이며, 같은 창을 +1.5%로 쓰는 인용도 있다.",
+   "허브 직접 계산(2015~2025, 11번): 평균 +0.23%, 중앙값 +0.43%, 상승 7번, 최대 +1.43%(2021), 최저 −2.30%(2015). 2023 −0.88%, 2024 −0.53%, 2025 −0.11%로 3년 연속 하락."
+  ],
+  "en": [
+   "This year: Dec 24 (1 p.m. early close) to Jan 5, 2027, from the Dec 23 close. Dec 25 and Jan 1 are holidays, so the 7 days are Dec 24, 28–31 and Jan 4–5.",
+   "Long-run figures: +1.3% on average, up about 78% of the time (since 1950). These come from press reports quoting the Stock Trader's Almanac; some reports quote +1.5% for the same window.",
+   "The hub's own count (2015–2025, 11 windows): average +0.23%, median +0.43%, 7 up, best +1.43% (2021), worst −2.30% (2015). 2023 −0.88%, 2024 −0.53%, 2025 −0.11%: three years down in a row."
+  ],
+  "es": [
+   "Este año: del 24 de dic. (cierre a la 1 p. m.) al 5 de ene. de 2027, desde el cierre del 23 de dic. Con feriados el 25 de dic. y el 1 de ene., los 7 días son 24 y 28–31 de dic. y 4–5 de ene.",
+   "Cifras de largo plazo: +1.3% en promedio, al alza cerca del 78% de las veces (desde 1950). Vienen de notas de prensa que citan el Stock Trader's Almanac; algunas citan +1.5% para la misma ventana.",
+   "Cálculo propio del hub (2015–2025, 11 ventanas): promedio +0.23%, mediana +0.43%, 7 alzas, máximo +1.43% (2021), mínimo −2.30% (2015). 2023 −0.88%, 2024 −0.53%, 2025 −0.11%: tres años seguidos a la baja."
+  ],
+  "ja": [
+   "今年の期間は12/24(木、13時に短縮取引)〜2027年1/5(火)、基準は12/23の終値。12/25・1/1は休場のため、7営業日は12/24・28〜31・1/4・1/5。",
+   "長期統計:平均+1.3%、上昇確率約78%(1950年〜)。ストック・トレーダーズ・アルマナックの定義・数値を引用した報道ベースで、同じ期間を+1.5%とする引用もある。",
+   "ハブの独自計算(2015〜2025、11回):平均+0.23%、中央値+0.43%、上昇7回、最大+1.43%(2021)、最小−2.30%(2015)。2023 −0.88%、2024 −0.53%、2025 −0.11%と3年連続で下落。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "계절성 팩트체크",
+   "산타 랠리",
+   "S&P 500",
+   "계절성"
+  ],
+  "en": [
+   "Seasonality check",
+   "Santa Claus rally",
+   "S&P 500",
+   "Seasonality"
+  ],
+  "es": [
+   "Verificación estacional",
+   "Rally de Santa Claus",
+   "S&P 500",
+   "Estacionalidad"
+  ],
+  "ja": [
+   "季節性ファクトチェック",
+   "サンタラリー",
+   "S&P500",
+   "季節性"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-06",
+   "text": {
+    "ko": "산타 랠리 창 결과: 12/23 → 1/5 종가 S&P 500 수익률을 최근 11번 평균(+0.23%)과 대조",
+    "en": "Santa Claus rally result: S&P 500 return from the Dec 23 to the Jan 5 close vs the last 11 windows' +0.23% average",
+    "es": "Resultado del rally de Santa Claus: rendimiento del S&P 500 del cierre del 23 de dic. al del 5 de ene. frente al promedio de +0.23% de las últimas 11 ventanas",
+    "ja": "サンタラリーの結果:12/23 → 1/5終値のS&P500騰落率を直近11回の平均(+0.23%)と照合"
+   }
+  }
+ ],
+ "cards": {
+  "ko": {
+   "label": "카드뉴스 · 계절성 팩트체크 #1",
+   "files": [
+    [
+     "card-01.webp",
+     "card-01.webp",
+     "산타 랠리 창(12/24~1/5) — 최근 11번은 '평범한 7일'과 다르지 않았다 1/3"
+    ],
+    [
+     "card-02.webp",
+     "card-02.webp",
+     "산타 랠리 창(12/24~1/5) — 최근 11번은 '평범한 7일'과 다르지 않았다 2/3"
+    ],
+    [
+     "card-03.webp",
+     "card-03.webp",
+     "산타 랠리 창(12/24~1/5) — 최근 11번은 '평범한 7일'과 다르지 않았다 3/3"
+    ]
+   ]
+  },
+  "en": {
+   "label": "Cards · SEASONALITY CHECK #1",
+   "files": [
+    [
+     "card-01.en.webp",
+     "card-01.en.webp",
+     "Santa Claus rally window (Dec 24–Jan 5): the last 11 looked like any 7 days 1/3"
+    ],
+    [
+     "card-02.en.webp",
+     "card-02.en.webp",
+     "Santa Claus rally window (Dec 24–Jan 5): the last 11 looked like any 7 days 2/3"
+    ],
+    [
+     "card-03.en.webp",
+     "card-03.en.webp",
+     "Santa Claus rally window (Dec 24–Jan 5): the last 11 looked like any 7 days 3/3"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Tarjetas · VERIFICACIÓN ESTACIONAL #1",
+   "files": [
+    [
+     "card-01.es.webp",
+     "card-01.es.webp",
+     "Rally de Santa Claus (24 dic.–5 ene.): las últimas 11 ventanas fueron una semana cualquiera 1/3"
+    ],
+    [
+     "card-02.es.webp",
+     "card-02.es.webp",
+     "Rally de Santa Claus (24 dic.–5 ene.): las últimas 11 ventanas fueron una semana cualquiera 2/3"
+    ],
+    [
+     "card-03.es.webp",
+     "card-03.es.webp",
+     "Rally de Santa Claus (24 dic.–5 ene.): las últimas 11 ventanas fueron una semana cualquiera 3/3"
+    ]
+   ]
+  },
+  "ja": {
+   "label": "カードニュース · 季節性ファクトチェック #1",
+   "files": [
+    [
+     "card-01.ja.webp",
+     "card-01.ja.webp",
+     "サンタラリーの期間(12/24〜1/5)— 直近11回は「普通の7日間」と変わらなかった 1/3"
+    ],
+    [
+     "card-02.ja.webp",
+     "card-02.ja.webp",
+     "サンタラリーの期間(12/24〜1/5)— 直近11回は「普通の7日間」と変わらなかった 2/3"
+    ],
+    [
+     "card-03.ja.webp",
+     "card-03.ja.webp",
+     "サンタラリーの期間(12/24〜1/5)— 直近11回は「普通の7日間」と変わらなかった 3/3"
+    ]
+   ]
+  }
+ }
+}

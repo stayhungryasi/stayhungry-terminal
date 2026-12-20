@@ -40,6 +40,7 @@ CAT = {
 # series shown on top of the categories (meta.json "series"); precedent cards come from rxtools/precedent.py
 SERIES = {
     'precedent': {'en': 'Precedent cards', 'ko': '선례 카드', 'es': 'Tarjetas de precedentes', 'ja': '先例カード'},
+    'seasonality': {'en': 'Seasonality checks', 'ko': '계절성 팩트체크', 'es': 'Verificación estacional', 'ja': '季節性ファクトチェック'},
 }
 
 
@@ -47,6 +48,9 @@ def eyebrow(m, c):
     if m.get('series') == 'precedent':
         one = {'en': 'PRECEDENT CARD', 'ko': '선례 카드', 'es': 'TARJETA DE PRECEDENTES', 'ja': '先例カード'}[c]
         return f'{one} #{m["precedent"]["no"]} · {m["precedent"]["event_date"]}'
+    if m.get('series') == 'seasonality':
+        one = {'en': 'SEASONALITY CHECK', 'ko': '계절성 팩트체크', 'es': 'VERIFICACIÓN ESTACIONAL', 'ja': '季節性ファクトチェック'}[c]
+        return f'{one} #{m["seasonality"]["no"]} · {m["seasonality"]["event_date"]}'
     return 'RESEARCH'
 
 

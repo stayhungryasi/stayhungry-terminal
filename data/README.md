@@ -24,12 +24,13 @@ Base URL: https://stayhungryasi.com/data/
 | quote.json | STAY HUNGRY morning card: 7 weekday themes, every quote with source, story and today's order in 4 languages, rotation anchor and last Telegram send (written by the quote bot) |
 | schedule.json | key dates: every public earnings, macro and IPO date with KST time, status and source, plus a one-line `result` (and `i18n.*.r`) once a past date has an official outcome (written by the schedule bot after each refresh). Calendar feeds: schedule.ics (ko), schedule.en.ics, schedule.es.ics, schedule.ja.ics |
 | fear.json | Buffett Index x VIX: values, percentiles, full time series, valuation x fear quadrant (written by the bot after each Tue/Thu report) |
+| spx.json | S&P 500 daily closes for about the last year (written by breaking_bot from its Yahoo ^GSPC cache; the key-dates screen shows the same-day move on past US dates) |
 | vix-history.json | VIX daily closes since 1990 reduced to the highest close of each week, with summary shares and yearly peaks (static file from FRED VIXCLS; the page adds recent days from fear.json) |
 | rank.json | global market-cap Top 20 from univertrix.com daily snapshots: rank and market cap per company per day since the first snapshot, names in 4 languages |
 | spacex-3q26.json | SpaceX 3Q26 revenue mix and results vs consensus |
 | univertrix.json | UNIVERTRIX build log: commits, pipeline runs, self-tests, legend benchmark zones |
 | brains.json | BRAINS: Buffett·Munger, Jensen and Musk thinking engines, principles and verified Q&A in 4 languages |
-| research.json | research library: every report's brief in 4 languages, key number, tickers, upcoming checkpoints, and the pre-event precedent card series (`series: "precedent"`, linked schedule event ids in `precedent.events`) (pages at /r/, RSS at /r/feed.xml) |
+| research.json | research library: every report's brief in 4 languages, key number, tickers, upcoming checkpoints, and the pre-event precedent card series (`series: "precedent"`, linked schedule event ids in `precedent.events`) and the seasonality fact-check series (`series: "seasonality"`, number and window in `seasonality`) (pages at /r/, RSS at /r/feed.xml) |
 | status.json | feed status rules: every live feed, its file, the days it may age before it counts as late and the field holding its time (the hub page status board compares that time with now in the browser) |
 | changelog.json | site changelog |
 

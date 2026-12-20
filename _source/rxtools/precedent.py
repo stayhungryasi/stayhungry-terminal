@@ -29,7 +29,9 @@ precedent.json (every text field is {"ko","en","es","ja"}):
   "limit": {...},                        # one-line limitation
   "notes": {"ko": ["paragraph", ...], ...},   # optional: how to read the table
   "sources": [{"t": "name", "u": "https://..."}],
-  "tickers": [], "tags": {...}, "checkpoints": []
+  "tickers": [], "tags": {...}, "checkpoints": [],
+  "series": "seasonality",               # optional (D-078): the "seasonality fact-check" series, same format, own numbering
+  "chart": {"title": {...}, "col": 2, "label_col": 0, "ref": {"v": 0.33, "label": {...}}}   # optional bar chart of a {"p"} column
 }
 Rules: every number must come from a source listed in "sources" (or be computed from one, said so in notes);
 past records only, no buy/sell wording (research.py refuses forbidden terms). Credit: stayhungryasi.com.
@@ -54,6 +56,57 @@ H = {
                past='過去の記録にすぎません。今後も同じになるという意味ではなく、投資助言でもありません。', label='カードニュース', d0='当日', key='重要な数字'),
 }
 SERIES_TAG = {'ko': '선례 카드', 'en': 'Precedent card', 'es': 'Precedentes', 'ja': '先例カード'}
+# D-078: the same 3-card format also makes the "seasonality fact-check" series (precedent.json "series": "seasonality"):
+# a market saying checked against the hub's own data. Only the labels below differ from precedent cards.
+SER = {
+    'seasonality': dict(
+        series={'ko': '계절성 팩트체크', 'en': 'SEASONALITY CHECK', 'es': 'VERIFICACIÓN ESTACIONAL', 'ja': '季節性ファクトチェック'},
+        counter={'ko': '통설과 반대로 간 해', 'en': 'Years that went against the saying', 'es': 'Años que contradijeron el dicho', 'ja': '通説と逆になった年'},
+        label={'ko': '카드뉴스', 'en': 'Cards', 'es': 'Tarjetas', 'ja': 'カードニュース'},
+        tag={'ko': '계절성 팩트체크', 'en': 'Seasonality check', 'es': 'Verificación estacional', 'ja': '季節性ファクトチェック'}),
+}
+
+
+def labels(P, c):
+    """H[c] with the series' own labels on top (precedent cards keep H as is)."""
+    h = dict(H[c])
+    s = SER.get(P.get('series', 'precedent'))
+    if s:
+        h.update(series=s['series'][c], counter=s['counter'][c], label=s['label'][c])
+    return h
+
+
+def chart_svg(P, c):
+    """Optional bar chart (precedent.json "chart": {"title", "col": table column with {"p"} cells, "label_col", "ref": {"v", "label"}})."""
+    C = P.get('chart')
+    if not C:
+        return ''
+    rows = [r for r in P['table']['rows'] if isinstance(r[C['col']], dict) and r[C['col']].get('p') is not None]
+    vals = [r[C['col']]['p'] for r in rows]
+    ref = C.get('ref')
+    lo, hi = min(vals + [0, ref['v'] if ref else 0]), max(vals + [0, ref['v'] if ref else 0])
+    pad = (hi - lo) * .12 or 1
+    lo, hi = lo - pad, hi + pad
+    W, Hh, L, R, Tp, B = 640, 260, 44, 12, 14, 26
+    y = lambda v: Tp + (hi - v) / (hi - lo) * (Hh - Tp - B)
+    bw = (W - L - R) / len(rows)
+    out = [f'<svg viewBox="0 0 {W} {Hh}" role="img" aria-label="{E(tx(C["title"], c))}" style="width:100%;max-width:{W}px;height:auto;display:block;margin:8px 0 4px;font-family:system-ui,sans-serif">']
+    step = 1 if hi - lo < 6 else 2
+    import math
+    for g in range(math.ceil(lo / step), math.floor(hi / step) + 1):
+        v = g * step
+        out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="#8D95A8" stroke-opacity="{.6 if v == 0 else .2}"/>'
+                   f'<text x="{L - 6}" y="{y(v) + 4:.1f}" text-anchor="end" font-size="11" fill="#8D95A8">{"+" if v > 0 else ""}{v:g}%</text>')
+    for i, (r, v) in enumerate(zip(rows, vals)):
+        x = L + i * bw + bw * .18
+        col = UP[c] if v > 0 else DN[c]
+        out.append(f'<rect x="{x:.1f}" y="{min(y(v), y(0)):.1f}" width="{bw * .64:.1f}" height="{abs(y(v) - y(0)):.1f}" fill="{col}"><title>{E(str(tx(r[C["label_col"]], c)))} {pct(v)}</title></rect>'
+                   f'<text x="{x + bw * .32:.1f}" y="{Hh - 8}" text-anchor="middle" font-size="11" fill="#8D95A8">{E(str(tx(r[C["label_col"]], c))[-2:])}</text>')
+    if ref:
+        out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(ref["v"]):.1f}" y2="{y(ref["v"]):.1f}" stroke="#F26522" stroke-width="2" stroke-dasharray="6 4"/>'
+                   f'<text x="{W - R}" y="{y(ref["v"]) - 6:.1f}" text-anchor="end" font-size="12" font-weight="700" fill="#F26522">{E(tx(ref["label"], c))}</text>')
+    out.append('</svg>')
+    return f'<h2>{E(tx(C["title"], c))}</h2>' + ''.join(out)
 
 
 def tx(v, c):
@@ -87,11 +140,12 @@ def table_html(P, c, card=False):
 
 
 def body(P, c, cards):
-    h = H[c]
+    h = labels(P, c)
     out = [f'<blockquote><p><b>{E(h["verdict"])}</b><br>{E(tx(P["verdict"], c))}</p></blockquote>']
     out.append(f'<h2>{E(tx(P["table"]["title"], c))}</h2>')
     out.append(f'<div class="tw">{table_html(P, c)}</div>')
     out.append(f'<p><b>{E(tx(P["table"]["summary"], c))}</b></p>')
+    out.append(chart_svg(P, c))
     out.append(f'<p>⚠ {E(h["past"])}</p>')
     out.append(f'<h2>{E(h["counter"])}</h2><ul>' + ''.join(f'<li>{E(x)}</li>' for x in P['counter'][c]) + '</ul>')
     out.append(f'<h2>{E(h["limit"])}</h2><p>{E(tx(P["limit"], c))}</p>')
@@ -139,7 +193,7 @@ html[lang=ja] *{word-break:normal!important;line-break:strict}
 
 
 def card_pages(P, c):
-    h, n, tot = H[c], P['no'], 3
+    h, n, tot = labels(P, c), P['no'], 3
     ed = P['event_date']
     top = lambda k: (f'<div class="top"><span><i></i>STAY HUNGRY.ASI</span><b>{E(h["series"])} #{n}</b></div>')
     ft = lambda k: f'<div class="ft"><span>{ed} · {E(tx(P["kind"], c))}</span><span><b>stayhungryasi.com</b> · {k}/{tot}</span></div>'
@@ -210,18 +264,22 @@ def main():
     for c in LANGS:
         fn = 'body.html' if c == 'ko' else f'body.{c}.html'
         open(os.path.join(d, fn), 'w', encoding='utf-8').write(body(P, c, files[c]))
-    tags = {c: [SERIES_TAG[c]] + [t for t in P.get('tags', {}).get(c, []) if t != SERIES_TAG[c]] for c in LANGS}
+    ser = P.get('series', 'precedent')
+    stag = SER[ser]['tag'] if ser in SER else SERIES_TAG
+    tags = {c: [stag[c]] + [t for t in P.get('tags', {}).get(c, []) if t != stag[c]] for c in LANGS}
     meta = {
         'slug': slug, 'date': P['date'], 'asof': P['asof'], 'category': P['category'],
-        'series': 'precedent', 'precedent': {'no': P['no'], 'events': P['events'], 'event_date': P['event_date'], 'kind': P['kind']},
+        'series': ser, ser: {'no': P['no'], 'events': P['events'], 'event_date': P['event_date'], 'kind': P['kind']},
         'title': P['title'], 'dek': P['dek'], 'key': P['key'], 'points': P['points'],
         'tickers': P.get('tickers', []), 'tags': tags, 'checkpoints': P.get('checkpoints', []),
-        'cards': {c: {'label': f'{H[c]["label"]} · {H[c]["series"]} #{P["no"]}', 'files': [[f, f, f'{tx(P["title"], c)} {i}/{len(files[c])}'] for i, f in enumerate(files[c], 1)]} for c in LANGS if files[c]},
+        'cards': {c: {'label': f'{labels(P, c)["label"]} · {labels(P, c)["series"]} #{P["no"]}', 'files': [[f, f, f'{tx(P["title"], c)} {i}/{len(files[c])}'] for i, f in enumerate(files[c], 1)]} for c in LANGS if files[c]},
     }
     json.dump(meta, open(os.path.join(d, 'meta.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if ser != 'precedent':
+        meta['events'] = P['events']          # the key-dates screen links these ids to the report (📚)
     if files['ko']:
         subprocess.run([sys.executable, '-B', os.path.join(HERE, 'og.py'), slug], check=False)
-    print('precedent', slug, '->', ', '.join(sum(files.values(), [])) or 'no cards')
+    print(ser, slug, '->', ', '.join(sum(files.values(), [])) or 'no cards')
 
 
 if __name__ == '__main__':

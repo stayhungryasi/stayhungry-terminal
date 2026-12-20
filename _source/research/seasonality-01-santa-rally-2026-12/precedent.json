@@ -1,0 +1,362 @@
+{
+ "series": "seasonality",
+ "no": 1,
+ "events": [
+  "us-hol-xmas"
+ ],
+ "event_date": "2026-12-24",
+ "date": "2026-12-21",
+ "asof": "2026-12-18 종가",
+ "category": "macro",
+ "kind": {
+  "ko": "산타 랠리 창",
+  "en": "Santa Claus rally",
+  "es": "Rally de Santa Claus",
+  "ja": "サンタラリーの期間"
+ },
+ "title": {
+  "ko": "산타 랠리 창(12/24~1/5) — 최근 11번은 '평범한 7일'과 다르지 않았다",
+  "en": "Santa Claus rally window (Dec 24–Jan 5): the last 11 looked like any 7 days",
+  "es": "Rally de Santa Claus (24 dic.–5 ene.): las últimas 11 ventanas fueron una semana cualquiera",
+  "ja": "サンタラリーの期間(12/24〜1/5)— 直近11回は「普通の7日間」と変わらなかった"
+ },
+ "dek": {
+  "ko": "'산타 랠리'는 12월 마지막 5거래일과 1월 첫 2거래일의 S&P 500 수익률이다. 1950년 이후 장기 통계로는 평균 +1.3%(보도 인용)지만, 허브 데이터로 2015~2025년 11번을 직접 세면 평균 +0.23%로 아무 7거래일 평균(+0.33%)과 차이가 없고, 최근 3년은 연속 하락했다.",
+  "en": "The 'Santa Claus rally' is the S&P 500's return over the last 5 trading days of December and the first 2 of January. The long-run figure since 1950 is +1.3% on average (as quoted in the press), but counting the 11 windows from 2015 to 2025 with the hub's own data gives +0.23%, no different from any 7 trading days (+0.33%), and the last 3 years were all down.",
+  "es": "El 'rally de Santa Claus' es el rendimiento del S&P 500 en los últimos 5 días hábiles de diciembre y los 2 primeros de enero. La cifra de largo plazo desde 1950 es +1.3% en promedio (citada en la prensa), pero al contar las 11 ventanas de 2015 a 2025 con los datos del hub sale +0.23%, igual que cualquier periodo de 7 días hábiles (+0.33%), y los últimos 3 años bajaron.",
+  "ja": "「サンタラリー」は12月最後の5営業日と1月最初の2営業日のS&P500の騰落率。1950年以降の長期統計では平均+1.3%(報道の引用)だが、ハブのデータで2015〜2025年の11回を数えると平均+0.23%で、任意の7営業日の平均(+0.33%)と変わらず、直近3年は連続で下落した。"
+ },
+ "verdict": {
+  "ko": "장기 통계는 평균 +1.3%지만, 2015~2025년 11번을 직접 세면 평균 +0.23%·상승 7번. 아무 7거래일(+0.33%, 상승 61.3%)과 차이가 없고 최근 3년은 연속 하락했다.",
+  "en": "Long run: +1.3% on average. But the 11 windows from 2015 to 2025 averaged +0.23% with 7 up, no different from any 7 trading days (+0.33%), and the last 3 years were all down.",
+  "es": "Largo plazo: +1.3% de promedio. Pero las 11 ventanas de 2015–2025 dieron +0.23% con 7 alzas, igual que 7 días hábiles cualesquiera (+0.33%), y los últimos 3 años bajaron.",
+  "ja": "長期平均は+1.3%だが、2015〜2025年の11回は平均+0.23%・上昇7回。任意の7営業日(+0.33%、上昇61.3%)と差がなく、直近3年は連続で下落した。"
+ },
+ "key": {
+  "value": "+0.23%",
+  "label": {
+   "ko": "2015~2025년 산타 랠리 창 11번 평균 — 아무 7거래일 평균은 +0.33%",
+   "en": "Average of the last 11 windows (2015–2025); any 7 trading days: +0.33%",
+   "es": "Promedio de las últimas 11 ventanas (2015–2025); 7 días hábiles cualesquiera: +0.33%",
+   "ja": "2015〜2025年のサンタラリー期間11回の平均 — 任意の7営業日の平均は+0.33%"
+  }
+ },
+ "points": {
+  "ko": [
+   "올해 창은 12/24(목, 13시 조기 폐장) ~ 2027-01-05(화), 기준 종가는 12/23(수). 12/25·1/1 휴장이라 7거래일은 12/24·28·29·30·31·1/4·1/5.",
+   "장기 통계: 평균 +1.3%, 상승 확률 약 78%(1950년~). 스톡 트레이더스 알머낵 정의·수치를 인용한 보도 기준이며, 같은 창을 +1.5%로 쓰는 인용도 있다.",
+   "허브 직접 계산(2015~2025, 11번): 평균 +0.23%, 중앙값 +0.43%, 상승 7번, 최대 +1.43%(2021), 최저 −2.30%(2015). 2023 −0.88%, 2024 −0.53%, 2025 −0.11%로 3년 연속 하락."
+  ],
+  "en": [
+   "This year: Dec 24 (1 p.m. early close) to Jan 5, 2027, from the Dec 23 close. Dec 25 and Jan 1 are holidays, so the 7 days are Dec 24, 28–31 and Jan 4–5.",
+   "Long-run figures: +1.3% on average, up about 78% of the time (since 1950). These come from press reports quoting the Stock Trader's Almanac; some reports quote +1.5% for the same window.",
+   "The hub's own count (2015–2025, 11 windows): average +0.23%, median +0.43%, 7 up, best +1.43% (2021), worst −2.30% (2015). 2023 −0.88%, 2024 −0.53%, 2025 −0.11%: three years down in a row."
+  ],
+  "es": [
+   "Este año: del 24 de dic. (cierre a la 1 p. m.) al 5 de ene. de 2027, desde el cierre del 23 de dic. Con feriados el 25 de dic. y el 1 de ene., los 7 días son 24 y 28–31 de dic. y 4–5 de ene.",
+   "Cifras de largo plazo: +1.3% en promedio, al alza cerca del 78% de las veces (desde 1950). Vienen de notas de prensa que citan el Stock Trader's Almanac; algunas citan +1.5% para la misma ventana.",
+   "Cálculo propio del hub (2015–2025, 11 ventanas): promedio +0.23%, mediana +0.43%, 7 alzas, máximo +1.43% (2021), mínimo −2.30% (2015). 2023 −0.88%, 2024 −0.53%, 2025 −0.11%: tres años seguidos a la baja."
+  ],
+  "ja": [
+   "今年の期間は12/24(木、13時に短縮取引)〜2027年1/5(火)、基準は12/23の終値。12/25・1/1は休場のため、7営業日は12/24・28〜31・1/4・1/5。",
+   "長期統計:平均+1.3%、上昇確率約78%(1950年〜)。ストック・トレーダーズ・アルマナックの定義・数値を引用した報道ベースで、同じ期間を+1.5%とする引用もある。",
+   "ハブの独自計算(2015〜2025、11回):平均+0.23%、中央値+0.43%、上昇7回、最大+1.43%(2021)、最小−2.30%(2015)。2023 −0.88%、2024 −0.53%、2025 −0.11%と3年連続で下落。"
+  ]
+ },
+ "table": {
+  "title": {
+   "ko": "S&P 500 산타 랠리 창, 최근 11번",
+   "en": "S&P 500 in the Santa Claus rally window, last 11",
+   "es": "El S&P 500 en la ventana del rally de Santa Claus, últimas 11",
+   "ja": "サンタラリー期間のS&P500、直近11回"
+  },
+  "cols": {
+   "ko": [
+    "창(12월)",
+    "기준일 → 종료일",
+    "7일",
+    "다음 해"
+   ],
+   "en": [
+    "Window (Dec)",
+    "Base → end",
+    "7 days",
+    "Next year"
+   ],
+   "es": [
+    "Ventana (dic.)",
+    "Base → fin",
+    "7 días",
+    "Año siguiente"
+   ],
+   "ja": [
+    "期間(12月)",
+    "基準日 → 終了日",
+    "7日間",
+    "翌年"
+   ]
+  },
+  "rows": [
+   [
+    "2015",
+    "15/12/23 → 16/01/05",
+    {
+     "p": -2.3
+    },
+    {
+     "p": 9.54
+    }
+   ],
+   [
+    "2016",
+    "16/12/22 → 17/01/04",
+    {
+     "p": 0.43
+    },
+    {
+     "p": 19.42
+    }
+   ],
+   [
+    "2017",
+    "17/12/21 → 18/01/03",
+    {
+     "p": 1.06
+    },
+    {
+     "p": -6.24
+    }
+   ],
+   [
+    "2018",
+    "18/12/21 → 19/01/03",
+    {
+     "p": 1.29
+    },
+    {
+     "p": 28.88
+    }
+   ],
+   [
+    "2019",
+    "19/12/23 → 20/01/03",
+    {
+     "p": 0.34
+    },
+    {
+     "p": 16.26
+    }
+   ],
+   [
+    "2020",
+    "20/12/23 → 21/01/05",
+    {
+     "p": 1.0
+    },
+    {
+     "p": 26.89
+    }
+   ],
+   [
+    "2021",
+    "21/12/23 → 22/01/04",
+    {
+     "p": 1.43
+    },
+    {
+     "p": -19.44
+    }
+   ],
+   [
+    "2022",
+    "22/12/22 → 23/01/04",
+    {
+     "p": 0.8
+    },
+    {
+     "p": 24.23
+    }
+   ],
+   [
+    "2023",
+    "23/12/21 → 24/01/03",
+    {
+     "p": -0.88
+    },
+    {
+     "p": 23.31
+    }
+   ],
+   [
+    "2024",
+    "24/12/23 → 25/01/03",
+    {
+     "p": -0.53
+    },
+    {
+     "p": 16.39
+    }
+   ],
+   [
+    "2025",
+    "25/12/23 → 26/01/05",
+    {
+     "p": -0.11
+    },
+    {
+     "p": 6.66
+    }
+   ]
+  ],
+  "next": [
+   {
+    "ko": "2026 (이번)",
+    "en": "2026 (this time)",
+    "es": "2026 (esta vez)",
+    "ja": "2026(今回)"
+   },
+   "26/12/23 → 27/01/05",
+   {
+    "p": null
+   },
+   {
+    "p": null
+   }
+  ],
+  "summary": {
+   "ko": "평균 +0.23% · 중앙값 +0.43% · 상승 7/11. 같은 기간 아무 7거래일 3,002개는 평균 +0.33%, 상승 61.3%.",
+   "en": "Average +0.23% · median +0.43% · 7 of 11 up. Over the same years, all 3,002 seven-day spans averaged +0.33%, 61.3% up.",
+   "es": "Promedio +0.23% · mediana +0.43% · 7 de 11 al alza. En los mismos años, los 3,002 periodos de 7 días promediaron +0.33%, 61.3% al alza.",
+   "ja": "平均+0.23%・中央値+0.43%・上昇7/11。同期間の任意の7営業日3,002個は平均+0.33%、上昇61.3%。"
+  }
+ },
+ "chart": {
+  "title": {
+   "ko": "연도별 산타 랠리 창 7일 수익률(S&P 500)",
+   "en": "7-day return in each Santa Claus rally window (S&P 500)",
+   "es": "Rendimiento de 7 días en cada ventana del rally de Santa Claus (S&P 500)",
+   "ja": "年別サンタラリー期間の7日間騰落率(S&P500)"
+  },
+  "col": 2,
+  "label_col": 0,
+  "ref": {
+   "v": 0.33,
+   "label": {
+    "ko": "아무 7거래일 평균 +0.33%",
+    "en": "Any 7 trading days: +0.33%",
+    "es": "Cualquier periodo de 7 días: +0.33%",
+    "ja": "任意の7営業日平均 +0.33%"
+   }
+  }
+ },
+ "counter": {
+  "ko": [
+   "창이 하락한 4번(2015·2023·2024·2025) 다음 해는 모두 연간 상승이었다. '산타가 오지 않으면 곰이 온다'는 경고와 반대다.",
+   "연간 하락 2번(2018 −6.24%, 2022 −19.44%)은 오히려 창이 +1% 넘게 오른 뒤(2017 +1.06%, 2021 +1.43%) 왔다."
+  ],
+  "en": [
+   "All 4 years after a down window (2015, 2023, 2024, 2025) ended up for the year, the opposite of the warning 'if Santa should fail to call, bears may come'.",
+   "Both down years (2018 −6.24%, 2022 −19.44%) came after windows that rose more than 1% (2017 +1.06%, 2021 +1.43%)."
+  ],
+  "es": [
+   "Los 4 años tras una ventana bajista (2015, 2023, 2024, 2025) cerraron al alza, al revés de 'si Santa no llega, vienen los osos'.",
+   "Los 2 años bajistas (2018 −6.24%, 2022 −19.44%) siguieron a ventanas de más de +1% (2017 +1.06%, 2021 +1.43%)."
+  ],
+  "ja": [
+   "期間が下落した4回(2015・2023・2024・2025)の翌年はすべて年間で上昇した。「サンタが来なければ熊が来る」という警告とは逆。",
+   "年間で下落した2回(2018 −6.24%、2022 −19.44%)は、むしろ期間が+1%超上昇した後(2017 +1.06%、2021 +1.43%)に来た。"
+  ]
+ },
+ "limit": {
+  "ko": "표본 11개라 평균 차이 0.1%p는 통계적으로 의미가 없고 '효과가 없다'고도 단정할 수 없다. 장기 수치(+1.3%·78%)는 알머낵 원문이 아닌 보도 인용이고, 허브 캐시가 2015년부터라 그 이전은 재계산하지 못했다.",
+  "en": "11 samples: a 0.1-point gap means nothing statistically, nor does it prove there is no effect. The long-run +1.3% and 78% are press quotes, not the Almanac's table, and the hub's data starts in 2015.",
+  "es": "Con 11 muestras, una diferencia de 0.1 puntos no significa nada estadísticamente, ni prueba que no haya efecto. El +1.3% y el 78% de largo plazo son citas de prensa, no la tabla del Almanac, y los datos del hub empiezan en 2015.",
+  "ja": "標本11個では平均0.1ポイントの差に統計的な意味はなく、「効果がない」とも断定できない。長期の数値(+1.3%・78%)はアルマナック原文ではなく報道の引用で、ハブのデータは2015年からのため、それ以前は再計算できなかった。"
+ },
+ "notes": {
+  "ko": [
+   "정의: 1972년 예일 허쉬가 만든 『스톡 트레이더스 알머낵』의 산타 랠리는 12월 마지막 5거래일 + 1월 첫 2거래일, 모두 7거래일의 S&P 500 수익률이다. 알머낵은 \"산타가 오지 않으면 곰이 브로드·월가에 온다\"는 문구로, 이 창이 하락하면 새해가 약하다는 경고로도 쓴다.",
+   "계산: 허브 캐시(breaking_bot data/cache/IDX_GSPC.csv, Yahoo ^GSPC 일별 종가, 2015-01-02~2026-12-18)로 창 시작 전날 종가 → 새해 둘째 거래일 종가를 셌다. 종가 기준 지수 수익률이며 배당은 뺐다. '아무 7거래일'은 같은 기간 모든 7거래일 구간 3,002개다.",
+   "'다음 해'는 12월 마지막 종가 → 다음 해 12월 마지막 종가로, 새해 첫 2거래일이 창과 겹친다. 2025년 창의 다음 해(2026년)는 12/18 종가까지 +6.66%다.",
+   "올해 창 안팎의 일정: 12/23 22:30 KST 미국 11월 PCE·3분기 GDP 확정치(기준 종가 12/23에 반영), 12/24 미국 13시 조기 폐장, 12/31 04:00 KST FOMC 의사록, 12/25·12/31 한국 휴장. 1/6에 올해 창 결과를 이 표에 대조해 넣는다."
+  ],
+  "en": [
+   "Definition: the Santa Claus rally, as defined by Yale Hirsch in the Stock Trader's Almanac in 1972, is the S&P 500's return over the last 5 trading days of December plus the first 2 of January, 7 trading days in all. The Almanac also uses it as a warning that a down window means a weak new year: 'If Santa Claus should fail to call, bears may come to Broad and Wall.'",
+   "Method: the hub's cache (breaking_bot data/cache/IDX_GSPC.csv, Yahoo ^GSPC daily closes, 2015-01-02 to 2026-12-18), from the close the day before the window to the close of the second trading day of the new year. Index price returns on closes, without dividends. 'Any 7 trading days' means all 3,002 seven-day spans over the same years.",
+   "'Next year' is the last December close to the next year's last December close, so it overlaps the window's first 2 January days. For the 2025 window, the next year (2026) is +6.66% through the Dec 18 close.",
+   "Dates in and around this year's window: Dec 23, 22:30 KST US November PCE and Q3 GDP third estimate (in the Dec 23 base close), Dec 24 US early close at 1 p.m., Dec 31, 04:00 KST FOMC minutes, Korea closed Dec 25 and Dec 31. This year's result will be added to the table on Jan 6."
+  ],
+  "es": [
+   "Definición: el rally de Santa Claus, definido por Yale Hirsch en el Stock Trader's Almanac en 1972, es el rendimiento del S&P 500 en los últimos 5 días hábiles de diciembre más los 2 primeros de enero, 7 días hábiles en total. El Almanac también lo usa como advertencia de que una ventana bajista anticipa un año débil: 'Si Santa Claus no llega, los osos pueden venir a Broad y Wall.'",
+   "Método: caché del hub (breaking_bot data/cache/IDX_GSPC.csv, cierres diarios de Yahoo ^GSPC, del 2015-01-02 al 2026-12-18), del cierre del día previo a la ventana al cierre del segundo día hábil del año nuevo. Rendimientos de precio del índice al cierre, sin dividendos. 'Cualquier periodo de 7 días' son los 3,002 periodos de 7 días hábiles de esos mismos años.",
+   "'Año siguiente' va del último cierre de diciembre al último cierre de diciembre del año siguiente, así que se superpone con los 2 primeros días de enero de la ventana. Para la ventana de 2025, el año siguiente (2026) va +6.66% hasta el cierre del 18 de dic.",
+   "Fechas dentro y alrededor de la ventana de este año: 23 de dic., 22:30 KST, PCE de noviembre y tercera estimación del PIB del 3T en EE. UU. (en el cierre base del 23 de dic.), 24 de dic. cierre anticipado en EE. UU. a la 1 p. m., 31 de dic., 04:00 KST, actas de la FOMC, Corea cerrada el 25 y el 31 de dic. El resultado de este año se añadirá a la tabla el 6 de ene."
+  ],
+  "ja": [
+   "定義:1972年にイェール・ハーシュが『ストック・トレーダーズ・アルマナック』で定めたサンタラリーは、12月最後の5営業日+1月最初の2営業日、計7営業日のS&P500の騰落率。アルマナックは「サンタが来なければ熊がブロード街とウォール街にやって来る」という言葉で、この期間が下落すれば新年は弱いという警告にも使う。",
+   "計算:ハブのキャッシュ(breaking_bot data/cache/IDX_GSPC.csv、Yahoo ^GSPC日次終値、2015-01-02〜2026-12-18)で、期間開始前日の終値 → 新年2営業日目の終値を数えた。終値ベースの指数騰落率で配当は含まない。「任意の7営業日」は同期間のすべての7営業日区間3,002個。",
+   "「翌年」は12月最後の終値 → 翌年12月最後の終値で、新年最初の2営業日が期間と重なる。2025年の期間の翌年(2026年)は12/18終値まで+6.66%。",
+   "今年の期間前後の日程:12/23 22:30 KST 米国11月PCE・第3四半期GDP確定値(基準の12/23終値に反映)、12/24 米国13時短縮取引、12/31 04:00 KST FOMC議事録、12/25・12/31 韓国休場。1/6に今年の結果をこの表に加える。"
+  ]
+ },
+ "sources": [
+  {
+   "t": "Yahoo Finance, S&P 500 (^GSPC) daily closes (hub cache IDX_GSPC)",
+   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+  },
+  {
+   "t": "Yahoo Finance, Almanac average +1.3% since 1950",
+   "u": "https://finance.yahoo.com/news/investors-see-santa-claus-rally-222000164.html"
+  },
+  {
+   "t": "Yahoo Finance, +1.5% quoted for the same window",
+   "u": "https://finance.yahoo.com/blogs/breakout/santa-claus-rally-not-believe-153852263.html"
+  },
+  {
+   "t": "Investing.com, up 78% of the time (LPL)",
+   "u": "https://www.investing.com/analysis/will-the-santa-claus-rally-spark-a-bullish-start-to-2026-200672289"
+  },
+  {
+   "t": "Wikipedia, Santa Claus rally",
+   "u": "https://en.wikipedia.org/wiki/Santa_Claus_rally"
+  },
+  {
+   "t": "ICE, NYSE 2026–2028 holidays and early closings",
+   "u": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+  }
+ ],
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "산타 랠리",
+   "S&P 500",
+   "계절성"
+  ],
+  "en": [
+   "Santa Claus rally",
+   "S&P 500",
+   "Seasonality"
+  ],
+  "es": [
+   "Rally de Santa Claus",
+   "S&P 500",
+   "Estacionalidad"
+  ],
+  "ja": [
+   "サンタラリー",
+   "S&P500",
+   "季節性"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-06",
+   "text": {
+    "ko": "산타 랠리 창 결과: 12/23 → 1/5 종가 S&P 500 수익률을 최근 11번 평균(+0.23%)과 대조",
+    "en": "Santa Claus rally result: S&P 500 return from the Dec 23 to the Jan 5 close vs the last 11 windows' +0.23% average",
+    "es": "Resultado del rally de Santa Claus: rendimiento del S&P 500 del cierre del 23 de dic. al del 5 de ene. frente al promedio de +0.23% de las últimas 11 ventanas",
+    "ja": "サンタラリーの結果:12/23 → 1/5終値のS&P500騰落率を直近11回の平均(+0.23%)と照合"
+   }
+  }
+ ]
+}
