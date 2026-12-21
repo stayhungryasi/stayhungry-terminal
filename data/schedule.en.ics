@@ -300,6 +300,33 @@ URL:https://www.nyse.com/trade/hours-calendars
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-yearend-last@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Korea: last trade date for Dec 31 dividends and the major-sharehold
+ er test
+DESCRIPTION:Record date Dec 31\; trades settle two trading days later\, Dec
+  30\nhttps://www.fnnews.com/news/202612200601224127\nSchedule information\
+ , not investment advice.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.fnnews.com/news/202612200601224127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-yearend-ex@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Korea: ex-dividend date for Dec 31 record-date stocks
+DESCRIPTION:Only for stocks with a Dec 31 record date\nhttps://www.fnnews.c
+ om/news/202612200601224127\nSchedule information\, not investment advice.\
+ nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.fnnews.com/news/202612200601224127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-close@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261231

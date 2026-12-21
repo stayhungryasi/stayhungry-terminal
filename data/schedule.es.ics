@@ -317,6 +317,33 @@ URL:https://www.nyse.com/trade/hours-calendars
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-yearend-last@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Corea: último día de operación para dividendos con registro 31 d
+ ic y la prueba de gran accionista
+DESCRIPTION:Fecha de registro 31 dic\; liquida dos días hábiles después\
+ , 30 dic\nhttps://www.fnnews.com/news/202612200601224127\nInformación de 
+ calendario\, no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.fnnews.com/news/202612200601224127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-yearend-ex@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Corea: fecha ex-dividendo de acciones con registro 31 dic
+DESCRIPTION:Solo acciones con fecha de registro 31 dic\nhttps://www.fnnews.
+ com/news/202612200601224127\nInformación de calendario\, no es asesoría 
+ de inversión.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.fnnews.com/news/202612200601224127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-close@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261231

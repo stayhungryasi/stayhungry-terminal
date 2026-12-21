@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-22 07:16",
+ "generated_kst": "2026-12-22 07:37",
  "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-18 09:21",
  "next_send": "2026-12-25",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 41,
+ "count": 43,
  "events": [
   {
    "id": "spcx-lock180",
@@ -962,6 +962,92 @@
      "r": ""
     }
    }
+  },
+  {
+   "id": "kr-yearend-last",
+   "date": "2026-12-28",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "한국 12월 말 기준일 배당·대주주 판정 마지막 체결일",
+   "point": "기준일 12/31(목), 체결 2거래일 뒤인 12/30(수) 결제",
+   "cat": "시장",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "kr",
+   "source": "https://www.fnnews.com/news/202612200601224127",
+   "updated": "2026-12-22",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea: last trade date for Dec 31 dividends and the major-shareholder test",
+     "p": "Record date Dec 31; trades settle two trading days later, Dec 30",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Corea: último día de operación para dividendos con registro 31 dic y la prueba de gran accionista",
+     "p": "Fecha de registro 31 dic; liquida dos días hábiles después, 30 dic",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国 12月末基準の配当・大株主判定の最終約定日",
+     "p": "基準日 12/31(木)、2営業日後の12/30(水)に受渡",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   },
+   "settle": "last"
+  },
+  {
+   "id": "kr-yearend-ex",
+   "date": "2026-12-29",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "한국 12월 말 기준일 종목 배당락일",
+   "point": "기준일 12/31(목)인 종목만",
+   "cat": "시장",
+   "tickers": [],
+   "imp": 1,
+   "status": "confirmed",
+   "country": "kr",
+   "source": "https://www.fnnews.com/news/202612200601224127",
+   "updated": "2026-12-22",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea: ex-dividend date for Dec 31 record-date stocks",
+     "p": "Only for stocks with a Dec 31 record date",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Corea: fecha ex-dividendo de acciones con registro 31 dic",
+     "p": "Solo acciones con fecha de registro 31 dic",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国 12月末基準銘柄の配当落ち日",
+     "p": "基準日が12/31(木)の銘柄のみ",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   },
+   "settle": "ex"
   },
   {
    "id": "kr-close",

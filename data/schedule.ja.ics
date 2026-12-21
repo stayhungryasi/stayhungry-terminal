@@ -311,6 +311,32 @@ URL:https://www.nyse.com/trade/hours-calendars
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-yearend-last@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:韓国 12月末基準の配当・大株主判定の最終約定日
+DESCRIPTION:基準日 12/31(木)、2営業日後の12/30(水)に受渡\nhtt
+ ps://www.fnnews.com/news/202612200601224127\n日程情報であり、投
+ 資助言ではありません。\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.fnnews.com/news/202612200601224127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-yearend-ex@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:韓国 12月末基準銘柄の配当落ち日
+DESCRIPTION:基準日が12/31(木)の銘柄のみ\nhttps://www.fnnews.com/n
+ ews/202612200601224127\n日程情報であり、投資助言ではあり
+ ません。\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.fnnews.com/news/202612200601224127
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-close@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261231
