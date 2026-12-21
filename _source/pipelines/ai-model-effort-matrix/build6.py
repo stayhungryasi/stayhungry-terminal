@@ -1,5 +1,5 @@
 """Assemble v6 dashboard: data6.json + text (X) + template (old CSS head + body6.html)."""
-import json, re, sys
+import datetime, json, re, sys
 d = json.load(open("data6.json", encoding="utf-8"))
 C, R, T = d["cells"], d["rows"], [t["id"] for t in d["tasks"]]
 TN = {t["id"]: t["name"] for t in d["tasks"]}
@@ -9,27 +9,23 @@ def s(m, l, t): return C[m][l]["s"][t]
 def cost(m, l): return C[m][l]["cost"]
 def tm(m, l): return C[m][l]["time"]
 def money(v): return f"${v:.2f}"
-def mins(v): return f"{v/60:.1f}분" if v / 60 < 10 else f"{round(v/60)}분"
+def mins(v): return "미측정" if v is None else f"{v/60:.1f}분" if v / 60 < 10 else f"{round(v/60)}분"
 def nm(m, l): return f"{LAB[m]} {LVK[l]}"
 def pct(a, b): return round(a / b * 100)
 def wins(a, b):
     w = sum(1 for t in T if s(*a, t) - s(*b, t) >= 0.2); tie = sum(1 for t in T if abs(s(*a, t) - s(*b, t)) < 0.2)
     return w, tie, 5 - w - tie
 
-# ---------------- hero: cheapest Claude combo that is >= current setting on every task
-cur = ("fable51", "xhigh")
-cands = [(m, l) for m in C for l in C[m] if d["models"][[x["id"] for x in d["models"]].index(m)]["group"] in ("claude", "claudeold")
-         and all(s(m, l, t) >= s(*cur, t) for t in T) and cost(m, l) is not None]
-to = min(cands, key=lambda x: cost(*x))
-hero = {"from": list(cur), "to": list(to)}
+# ---------------- hero: computed in compute_v6.py (REF)
+hero = d["hero"]; RULER = d["ruler"]
 
-f52 = R["fable52"]; o55 = R["opus55"]; f51 = R["fable51"]; a63 = R["astra63"]; neo = R["neon"]
-bigShift = (f"<span><b>11/11 이후 바뀐 것 세 가지.</b> ① 12월 11일 나온 <b>GPT-6.3 Astra</b>가 AA 지수 {a63['max']['ii']}로 Fable 5.2 최대({f52['max']['ii']})에 1점 차 2위입니다. "
-            f"과제당 비용은 {money(a63['max']['cost'])}로 Fable 5.2 최대({money(f52['max']['cost'])})의 {pct(a63['max']['cost'], f52['max']['cost'])}%이고, 엑스트라({a63['xhigh']['ii']}, {money(a63['xhigh']['cost'])})만으로 Fable 5.2 높음({f52['high']['ii']}, {money(f52['high']['cost'])})과 지수가 같습니다. "
-            f"그래서 ‘전 벤더’ 추천에서 코딩 3개 업무(시스템 고도화·게임·프로그램)의 최고품질·가성비가 Astra로 바뀌었습니다. Claude만 놓고 본 추천은 11/11판과 같습니다. "
-            f"② Gemini 4 Neon·Hydrogen, GPT-6.2 Sol, MiniMax-M4, Qwen4 Max, GLM-5.4 등 새 모델·새 버전 11종이 들어왔습니다. "
-            f"③ Artificial Analysis 지수가 v5.0.1 → v5.0.2로 바뀌었습니다. 벤치 9개와 가중치는 그대로이고, Terminal-Bench 4.0이 4.1(같은 66개 과제, 채점기 교체, 기존 결과 재채점)로 바뀌고 FrontierCode 2.0이 전 모델 재채점됐습니다. "
-            f"그래서 같은 모델도 두 벤치 값이 조금 달라졌습니다(예: Fable 5.2 최대 Terminal-Bench 59.6% → {f52['max']['tb4']}%).</span>")
+f52 = R["fable52"]; o56 = R["opus56"]; s56 = R["sonnet56"]; o55 = R["opus55"]; s55 = R["sonnet55"]; a63 = R["astra63"]; neo = R["neon"]; hel = R["helium"]
+bigShift = (f"<span><b>12/16판 이후 바뀐 것 세 가지.</b> ① 12월 21일 나온 <b>Claude Opus 5.6</b>이 AA 지수 {o56['max']['ii']}로 새 1위입니다. Fable 5.2 최대({f52['max']['ii']})와 GPT-6.3 Astra 최대({a63['max']['ii']})보다 높고, "
+            f"과제당 비용은 {money(o56['max']['cost'])}로 Fable 5.2 최대({money(f52['max']['cost'])})의 {pct(o56['max']['cost'], f52['max']['cost'])}%입니다. 가장 낮은 노력 단계({o56['low']['ii']}, {money(o56['low']['cost'])})만으로 Fable 5.2 엑스트라({f52['xhigh']['ii']}, {money(f52['xhigh']['cost'])})와 지수가 같습니다. "
+            f"그래서 5개 업무의 가성비 추천이 모두 Opus 5.6으로 바뀌었습니다. "
+            f"② 같은 날 나온 Claude Sonnet 5.6을 비롯해 Gemini Helium, Mistral 5 Flash·Nano, SubQ Savant 1.5, Muse Glimmer 1.5까지 새 모델 7종이 들어왔습니다. "
+            f"③ Artificial Analysis 지수가 v5.0.2 → v5.1로 바뀌었습니다. CritPt v2가 빠지고 FrontierPhysics가 들어왔고, AutomationBench와 GDP.pdf는 새 버전으로 다시 쟀습니다. "
+            f"모든 모델을 새 기준으로 다시 읽었으며, <b>지난 판의 지수와 직접 비교할 수 없습니다</b>(예: Fable 5.2 최대 65 → {f52['max']['ii']}는 성능 하락이 아니라 시험이 바뀐 것).</span>")
 
 # ---------------- reasons per pick
 def why(scope, tid, k):
@@ -39,64 +35,62 @@ def why(scope, tid, k):
     return base
 def topof(tid): return d["recs"]["claude"][tid]["top"]
 EXTRA = {
- "t1": {"quality": f"Fable 5.2는 높음에서 FrontierCode 2.0 {f52['high']['fc']}%·Terminal-Bench 4.1 {f52['high']['tb4']}%로 크게 뛰고, 그 위 단계는 비용만 늘어납니다.",
-        "value": "가성비 기준(90%)에서도 같은 조합이 가장 쌉니다.",
-        "allValue": f"GPT-6.3 Astra 중간: 과제당 {money(a63['medium']['cost'])}·{mins(a63['medium']['time'])}. Terminal-Bench-Science {a63['medium']['tbsci']}%로 Fable 5.2 최대({f52['max']['tbsci']}%)와 같습니다."},
- "t2": {"quality": f"환각 억제(AA-Omniscience) {f52['max']['omni']}로 측정 모델 중 최고. 단 GDP.pdf(긴 전문 문서)는 {f52['max']['gdppdf']}%로 GPT-6.3 Astra({min(r['gdppdf'] for r in a63.values())}–{max(r['gdppdf'] for r in a63.values())}%)·Gemini 4 Neon({min(r['gdppdf'] for r in neo.values())}–{max(r['gdppdf'] for r in neo.values())}%)보다 낮습니다.",
-        "value": f"앱 기본값(중간) 그대로. 환각 억제 {f52['medium']['omni']}로 Opus 5.5 최대({o55['max']['omni']})보다 높습니다.",
-        "allValue": f"GPT-6.3 Astra 엑스트라: Fable 5.2 중간({money(f52['medium']['cost'])})보다 싸고 업무 점수도 비슷합니다. 다만 환각 억제는 {a63['xhigh']['omni']}로 Fable 5.2보다 낮습니다."},
- "t3": {"quality": f"HLE-Diamond {f52['max']['hled']}%, CritPt v2 {f52['max']['crit']}%로 리서치 지표는 최대까지 계속 오릅니다.",
-        "value": f"중간→높음에서 HLE-Diamond {f52['medium']['hled']}→{f52['high']['hled']}%로 가장 크게 뜁니다."},
+ "t1": {"quality": f"FrontierCode 2.0 {o56['xhigh']['fc']}%·Terminal-Bench 4.1 {o56['xhigh']['tb4']}%. 최대로 올리면 비용이 ×{o56['max']['cost']/o56['xhigh']['cost']:.1f}가 됩니다.",
+        "value": f"Opus 5.6은 낮음에서도 FrontierCode 2.0 {o56['low']['fc']}%로 측정 조합 중 가장 높습니다."},
+ "t2": {"quality": f"업무 점수 1위는 Fable 5.2 최대지만, Opus 5.6 최대가 거의 같은 점수를 {pct(o56['max']['cost'], f52['max']['cost'])}% 비용에 냅니다. 환각 억제(AA-Omniscience)도 {o56['max']['omni']}로 가장 높습니다.",
+        "value": f"환각 억제가 낮음에서도 {o56['low']['omni']}로 Fable 5.2 엑스트라({f52['xhigh']['omni']})와 같습니다."},
+ "t3": {"quality": f"HLE-Diamond는 Fable 5.2 최대({f52['max']['hled']}%)가 Opus 5.6 최대({o56['max']['hled']}%)보다 높습니다. 최고 난도 지식 문제가 핵심이면 Fable 5.2가 여전히 앞섭니다.",
+        "value": f"HLE-Diamond {o56['high']['hled']}%로 Fable 5.2 높음({f52['high']['hled']}%)과 비슷한데 비용은 {pct(o56['high']['cost'], f52['high']['cost'])}%입니다."},
  "t4": {"quality": "직접 대응 벤치가 없어 근거가 가장 약한 업무입니다(FrontierCode 비중 45%).",
-        "value": f"Fable 5.2 중간은 최고점의 {pct(s('fable52','medium','t4'), topof('t4'))}%로 기준선 아래. 엑스트라 Opus가 Fable 5.2 높음보다 {100-pct(o55['xhigh']['cost'], f52['high']['cost'])}% 쌉니다.",
-        "allValue": f"전 벤더 1위는 GPT-6.3 Astra 최대입니다. Terminal-Bench-Science가 {a63['max']['tbsci']}%로 측정 모델 중 가장 높기 때문입니다."},
- "t5": {"quality": f"높음 이후로는 점수가 거의 안 오릅니다(높음 {s('fable52','high','t5'):.1f} → 최대 {s('fable52','max','t5'):.1f}, 비용 ×{f52['max']['cost']/f52['high']['cost']:.1f}).",
-        "value": f"Fable 5.2 중간은 최고점의 {pct(s('fable52','medium','t5'), topof('t5'))}%로 기준선에 못 미칩니다.",
-        "allValue": f"GPT-6.3 Astra 중간: Claude 가성비 조합(Opus 5.5 엑스트라 {money(o55['xhigh']['cost'])})보다 {100-pct(a63['medium']['cost'], o55['xhigh']['cost'])}% 쌉니다. API·ChatGPT를 쓸 수 있으면 대안."},
+        "value": f"GPT-6.3 Astra 중간({money(a63['medium']['cost'])})이 조금 더 싸지만 가성비 기준선(최고점의 90%)에 못 미칩니다."},
+ "t5": {"quality": f"엑스트라 이후로는 점수가 거의 안 오릅니다(엑스트라 {s('opus56','xhigh','t5'):.1f} → 최대 {s('opus56','max','t5'):.1f}, 비용 ×{o56['max']['cost']/o56['xhigh']['cost']:.1f}).",
+        "value": f"더 싸게 쓰려면 Sonnet 5.6 중간({money(s56['medium']['cost'])})이 최고점의 {pct(s('sonnet56','medium','t5'), topof('t5'))}%를 냅니다."},
 }
+NOTIME = "새로 나온 Opus 5.6·Sonnet 5.6은 AA가 아직 과제당 시간을 재지 않아 속도 후보에서 빠졌습니다."
 reasons = {}
 for tid in T:
-    reasons[tid] = {k: why("claude", tid, k) + " " + EXTRA[tid].get(k, "") for k in ("quality", "value", "speed")}
-    reasons[tid]["allValue"] = why("all", tid, "value") + " " + EXTRA[tid].get("allValue", "")
+    reasons[tid] = {k: why("claude", tid, k) + (" " + EXTRA[tid][k] if k in EXTRA[tid] else " " if k == "speed" else "") for k in ("quality", "value", "speed")}
+    reasons[tid]["speed"] += NOTIME
+    reasons[tid]["allValue"] = (why("all", tid, "value") + " " + EXTRA[tid].get("allValue", "")).strip()
 
 # ---------------- findings
-cb = R["carbon"]["high"]; sol = R["sol62"]; ter = R["terra61"]; kimi = R["kimi"]["max"]; em = R["ember11"]["max"]; hk = R["haiku55"]; hy = R["hydrogen"]; ds = R["deepseek"]["max"]
-w_sol = wins(("sol62", "max"), ("opus55", "medium"))
+kimi = R["kimi"]["max"]; em = R["ember11"]["max"]; hk = R["haiku55"]; hy = R["hydrogen"]; ds = R["deepseek"]["max"]; sol = R["sol62"]; ter = R["terra61"]; m5 = R["mistral5f"]["max"]
+w_son = wins(("sonnet56", "high"), ("fable52", "medium"))
 w_em = wins(("ember11", "max"), ("haiku55", "max"))
 LVS = lambda r, k: " → ".join(str(r[l][k]) for l in ["low","medium","high","xhigh","max"] if l in r)
 LVC = lambda r: " → ".join(money(r[l]["cost"]) for l in ["low","medium","high","xhigh","max"] if l in r)
 findings = [
- ["v", "검증", f"GPT-6.3 Astra(12/11): 토큰 단가 $8/$40(Fable 5.2와 같음), 5단계 지원, API 기본 중간. AA 지수 {LVS(a63,'ii')}, 과제당 {LVC(a63)}. 같은 지수대에서 Fable 5.2보다 3–4배 싸고, 과제당 시간도 최대 기준 {mins(a63['max']['time'])} vs {mins(f52['max']['time'])}입니다."],
- ["v", "검증", f"Astra와 Fable 5.2는 강점이 갈립니다(둘 다 최대). Fable 5.2가 앞서는 곳: 환각 억제 {f52['max']['omni']} vs {a63['max']['omni']}, HLE-Diamond {f52['max']['hled']}% vs {a63['max']['hled']}%, CritPt v2 {f52['max']['crit']}% vs {a63['max']['crit']}%, AA-Briefcase {f52['max']['brief']} vs {a63['max']['brief']}. Astra가 앞서는 곳: Terminal-Bench 4.1 {a63['max']['tb4']}% vs {f52['max']['tb4']}%, Terminal-Bench-Science {a63['max']['tbsci']}% vs {f52['max']['tbsci']}%, GDP.pdf {a63['max']['gdppdf']}% vs {f52['max']['gdppdf']}%. 그래서 코딩 업무는 Astra, 기업분석·리서치는 Fable 5.2가 1위입니다."],
- ["v", "검증", f"가장 큰 격차는 여전히 환각 억제(AA-Omniscience v1.1): Fable 5.2 {f52['low']['omni']}–{f52['max']['omni']} vs Gemini 4 Neon {neo['low']['omni']}–{neo['xhigh']['omni']}, Opus 5.5 {o55['low']['omni']}–{o55['max']['omni']}, GPT-6.3 Astra {min(r['omni'] for r in a63.values())}–{max(r['omni'] for r in a63.values())}. 숫자를 다루는 기업분석·리서치에서 Fable 5.2가 앞서는 주된 이유입니다."],
- ["v", "검증", f"Fable 5.2의 약점: 긴 전문 문서(GDP.pdf)는 노력을 올릴수록 {f52['low']['gdppdf']}% → {f52['xhigh']['gdppdf']}%로 떨어지고(최대 {f52['max']['gdppdf']}%), Terminal-Bench 4.1도 최대 {f52['max']['tb4']}%로 Kimi K3.1 Pro {kimi['tb4']}%·GPT-6.3 Astra 엑스트라 {a63['xhigh']['tb4']}%·Gemini 4 Carbon 높음 {cb['tb4']}%·Sonnet 5.5 최대 {R['sonnet55']['max']['tb4']}%보다 낮습니다."],
- ["v", "검증", f"Google Gemini 4 Neon(11/18, $3/$15): 엑스트라 지수 {neo['xhigh']['ii']}·과제당 {money(neo['xhigh']['cost'])}로 Carbon 높음({cb['ii']}, {money(cb['cost'])})보다 높고 쌉니다. AutomationBench {neo['xhigh']['auto']}%는 측정 모델 중 최고. Gemini 4 Hydrogen(11/12, $1.50/$7.50)은 엑스트라 {hy['xhigh']['ii']}·{money(hy['xhigh']['cost'])}."],
- ["v", "검증", f"OpenAI 가성비: GPT-6.2 Sol 최대(11/17, 지수 {sol['max']['ii']}, {money(sol['max']['cost'])})가 Opus 5.5 중간({o55['medium']['ii']}, {money(o55['medium']['cost'])})보다 5개 업무 중 {w_sol[0]}개에서 높고 비용은 {pct(sol['max']['cost'], o55['medium']['cost'])}%입니다. GPT-6.1 Terra 최대는 {ter['max']['ii']}·{money(ter['max']['cost'])}."],
- ["v", "검증", f"경량급: Meta Muse Ember 1.1(12/8, $0.07/$0.35)이 지수 {em['ii']}·과제당 {money(em['cost'])}로 Claude Haiku 5.5 최대({hk['max']['ii']}, {money(hk['max']['cost'])})보다 지수가 높고 비용은 {pct(em['cost'], hk['max']['cost'])}%입니다. 업무 점수는 {w_em[0]}개 우위·{w_em[1]}개 동급·{w_em[2]}개 열위."],
- ["v", "검증", f"오픈 웨이트 1위는 여전히 Kimi K3.1 Pro(지수 {kimi['ii']}, {money(kimi['cost'])}). Terminal-Bench 4.1 {kimi['tb4']}%는 전체 측정 모델 중 최고지만 과제당 {mins(kimi['time'])}이 걸려 가장 느린 축입니다. DeepSeek V4.1 Flash는 1214 버전(12/14)으로 바뀌며 지수 33 → {ds['ii']}로 올랐습니다(같은 이름의 새 버전)."],
- ["v", "검증", f"Sonnet 5.5는 곡선이 가장 가파릅니다: 지수 {LVS(R['sonnet55'],'ii')}. 최대는 과제당 {money(R['sonnet55']['max']['cost'])}로 Opus 5.5 최대({money(o55['max']['cost'])})와 비슷한데 점수는 낮습니다."],
- ["x", "정정", f"11/11판의 전 벤더 가성비 1위(시스템 고도화: Gemini 4 Carbon 높음, 프로그램 개발: GPT-6 Astra 엑스트라)는 이제 GPT-6.3 Astra 중간({money(a63['medium']['cost'])})입니다. 게임·프로그램 개발의 전 벤더 1위도 Fable 5.2 최대에서 GPT-6.3 Astra 최대로 바뀌었습니다."],
- ["x", "정정", f"v5.0.2 재채점으로 같은 모델의 Terminal-Bench 값이 바뀌었습니다(Fable 5.2 최대 59.6 → {f52['max']['tb4']}%, Sonnet 5.5 최대 63.6 → {R['sonnet55']['max']['tb4']}%, Kimi K3.1 Pro 67.2 → {kimi['tb4']}%). 모델이 바뀐 게 아니라 채점기가 바뀐 것입니다. Claude Haiku 5.5는 과제당 비용이 다시 측정돼 최대 $0.41 → {money(hk['max']['cost'])}로 올랐습니다(토큰 단가는 그대로)."],
+ ["v", "검증", f"Claude Opus 5.6(12/21): 토큰 단가 $4/$20로 Opus 5.5와 같고, 5단계 지원, API 기본 중간. AA 지수 {LVS(o56,'ii')}, 과제당 {LVC(o56)}. 낮음부터 엑스트라까지 지수 차이가 {o56['xhigh']['ii']-o56['low']['ii']}점뿐이라, 낮은 단계로 써도 손해가 작습니다."],
+ ["v", "검증", f"Opus 5.5 → 5.6(같은 단계, 같은 단가): 지수가 낮음 {o55['low']['ii']} → {o56['low']['ii']}, 중간 {o55['medium']['ii']} → {o56['medium']['ii']}, 최대 {o55['max']['ii']} → {o56['max']['ii']}. 중간 단계의 과제당 비용은 {money(o55['medium']['cost'])} → {money(o56['medium']['cost'])}로 오히려 내렸습니다."],
+ ["v", "검증", f"Opus 5.6과 Fable 5.2의 강점 차이(둘 다 최대). Opus 5.6이 앞서는 곳: Terminal-Bench 4.1 {o56['max']['tb4']}% vs {f52['max']['tb4']}%, AutomationBench {o56['max']['auto']}% vs {f52['max']['auto']}%, FrontierCode 2.0 {o56['max']['fc']}% vs {f52['max']['fc']}%, 환각 억제 {o56['max']['omni']} vs {f52['max']['omni']}. Fable 5.2가 앞서는 곳: HLE-Diamond {f52['max']['hled']}% vs {o56['max']['hled']}%, AA-Briefcase {f52['max']['brief']} vs {o56['max']['brief']}, GDP.pdf {f52['max']['gdppdf']}% vs {o56['max']['gdppdf']}%."],
+ ["v", "검증", f"Claude Sonnet 5.6(12/21, $2/$10): AA 지수 {LVS(s56,'ii')}. 높음({s56['high']['ii']}, {money(s56['high']['cost'])})이 Fable 5.2 중간({f52['medium']['ii']}, {money(f52['medium']['cost'])})과 지수가 같고 비용은 {pct(s56['high']['cost'], f52['medium']['cost'])}%입니다. 업무 점수는 {w_son[0]}개 우위·{w_son[1]}개 동급·{w_son[2]}개 열위."],
+ ["v", "검증", f"GPT-6.3 Astra는 최대 지수 {a63['max']['ii']}·{money(a63['max']['cost'])}로 Anthropic 밖 1위입니다. Terminal-Bench-Science {a63['max']['tbsci']}%와 FrontierPhysics {a63['max']['phys']}%는 측정 모델 중 최고라 과학 계산 작업에서는 Opus 5.6보다 앞섭니다."],
+ ["v", "검증", f"구글 신작 Gemini Helium(12/18, $1.50/$7.50): 엑스트라 지수 {hel['xhigh']['ii']}·과제당 {money(hel['xhigh']['cost'])}로 같은 단가의 Gemini 4 Hydrogen({hy['xhigh']['ii']}, {money(hy['xhigh']['cost'])})보다 높습니다. 구글 최상위는 여전히 Gemini 4 Neon({neo['xhigh']['ii']}, {money(neo['xhigh']['cost'])})."],
+ ["v", "검증", f"과제당 1달러대: Opus 5.6 낮음({o56['low']['ii']}, {money(o56['low']['cost'])})이 가장 높고, 그다음이 지수 {sol['max']['ii']}인 GPT-6.2 Sol 최대({money(sol['max']['cost'])})·GPT-6.3 Astra 중간({money(a63['medium']['cost'])})·Sonnet 5.6 높음({money(s56['high']['cost'])})입니다. 1달러 아래에서는 GPT-6.2 Sol 엑스트라({sol['xhigh']['ii']}, {money(sol['xhigh']['cost'])})가 1위입니다."],
+ ["v", "검증", f"경량급: Meta Muse Ember 1.1($0.07/$0.35)이 지수 {em['ii']}·과제당 {money(em['cost'])}로 Claude Haiku 5.5 최대({hk['max']['ii']}, {money(hk['max']['cost'])})보다 지수가 높고 비용은 {pct(em['cost'], hk['max']['cost'])}%입니다. 업무 점수는 {w_em[0]}개 우위·{w_em[1]}개 동급·{w_em[2]}개 열위."],
+ ["v", "검증", f"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 {kimi['ii']}, {money(kimi['cost'])}), 그다음은 DeepSeek V4.1 Flash({ds['ii']}, {money(ds['cost'])})와 새로 나온 Mistral 5 Flash({m5['ii']}, {money(m5['cost'])})입니다. Kimi는 GDP.pdf {kimi['gdppdf']}%로 전체 1위지만 과제당 {mins(kimi['time'])}이 걸립니다."],
+ ["x", "정정", f"12/16판의 추천은 대부분 바뀌었습니다. 전 벤더 기준 최고품질 추천이 코딩 3개 업무는 GPT-6.3 Astra에서, 기업분석·리서치는 Fable 5.2에서 모두 Opus 5.6으로 넘어왔습니다. 기업분석·리서치의 업무 점수 1위는 여전히 Fable 5.2 최대지만 차이는 0.1점 이내입니다."],
+ ["x", "정정", "AA가 새 기준(v5.1)으로 다시 재지 않은 4종은 뺐습니다: Claude Fable 5.1, Claude Opus 5, Gemini 4 Argon, MiniMax-M3.1-Flash. 옛 기준 점수와 섞으면 비교가 틀리기 때문입니다."],
 ]
 uncert = [
- ["Fable 5.2 우위의 상당 부분은 환각 억제 점수입니다", f"기업분석·리서치 가중치의 25–30%가 AA-Omniscience이고, 여기서 Fable 5.2({f52['low']['omni']}–{f52['max']['omni']})와 GPT-6.3 Astra({min(r['omni'] for r in a63.values())}–{max(r['omni'] for r in a63.values())})의 차이가 가장 큽니다. 코딩 3개 업무는 이미 Astra가 앞섭니다. ‘모르면 모른다고 하는 성향’이 실제 업무에서 얼마나 중요한지가 결론을 좌우합니다.", "실측 #2·#3·#7·#8·#16"],
+ ["Opus 5.6·Sonnet 5.6은 출시 직후 측정값입니다", "12월 21일 출시 당일의 AA 값이고, 과제당 시간과 출력 속도는 아직 측정되지 않았습니다. 속도 추천은 시간이 측정되면 바뀔 수 있습니다.", "실측 #1–10"],
  ["구독 사용량은 API 비용과 다릅니다", "과제당 비용은 AA가 API로 잰 값입니다. 앱에서 쓰면 구독 주간 한도로 소모되고, 그 소모 속도는 API 비용과 비례한다는 보장이 없습니다.", "실측 #1–10 (사용량 체감 칸)"],
  ["업무 매핑은 제 판단입니다", "AA v5의 9개 벤치를 5대 업무에 가중합했습니다. 게임 개발은 직접 대응 벤치가 없어 가장 약하고, 한국어·국내 종목 맥락은 어느 벤치도 재지 않습니다.", "실측 #2·#3·#7·#8·#11·#12"],
- ["새 모델은 측정 초기입니다", f"GPT-6.3 Astra(12/11)·DeepSeek V4.1 Flash 1214(12/14)는 출시 직후 측정값입니다. Astra의 ‘Persistent’ 모드(지수 63, 과제당 $18.53)는 노력 단계가 아니라서 뺐습니다. Haiku 5.5 비용이 크게 오른 이유는 AA 페이지에서 확인하지 못했습니다.", "실측 #16·#18"],
+ ["리서치 점수의 15%는 새 벤치입니다", f"빠진 CritPt v2 자리를 FrontierPhysics로 그대로 바꿨습니다(가중치 동일). 최고 모델도 {a63['max']['phys']}%에 그치는 어려운 시험이라 모델 간 차이가 크게 벌어집니다. 물리 연구 능력이 일반 리서치를 얼마나 대표하는지는 추정입니다.", "실측 #3·#8·#12"],
 ]
 # ---------------- crossover pairs
 PAIRS_RAW = [
- (("fable52", "low"), ("fable51", "xhigh"), "현재 설정을 대체할 수 있나"),
- (("fable52", "medium"), ("opus55", "high"), "앱 기본값 vs Opus 권장 기본"),
- (("fable52", "high"), ("opus55", "max"), "Fable 5.2 높음이 Opus 최대를 대체하나"),
- (("opus55", "xhigh"), ("fable52", "medium"), "Opus를 올릴까, Fable을 기본으로 쓸까"),
- (("sonnet55", "xhigh"), ("opus55", "high"), "Sonnet 엑스트라 vs Opus 높음"),
- (("astra63", "max"), ("fable52", "max"), "GPT 1위 vs Claude 1위"),
- (("astra63", "medium"), ("fable52", "medium"), "기본값 대 기본값: Astra vs Fable 5.2"),
- (("neon", "xhigh"), ("fable52", "high"), "구글 신작 vs Fable 5.2 높음"),
- (("sol62", "max"), ("opus55", "medium"), "GPT 가성비 vs Opus 기본값"),
- (("sol62", "max"), ("fable52", "low"), "GPT 가성비 vs Fable 5.2 최저"),
- (("kimi", "max"), ("opus55", "medium"), "오픈 웨이트 1위 vs Opus 기본값"),
+ (("opus56", "high"), ("fable52", "high"), "Fable 5.2 높음을 Opus 5.6으로 대체할 수 있나"),
+ (("opus56", "max"), ("fable52", "max"), "새 1위 vs 이전 1위"),
+ (("opus56", "low"), ("opus55", "xhigh"), "Opus 5.6 최저가 Opus 5.5 엑스트라를 대체하나"),
+ (("opus56", "medium"), ("fable52", "medium"), "앱 기본값 대 기본값: Opus 5.6 vs Fable 5.2"),
+ (("sonnet56", "high"), ("opus56", "low"), "Sonnet을 올릴까, Opus를 낮출까"),
+ (("sonnet56", "medium"), ("sonnet55", "xhigh"), "Sonnet 새 기본값 vs 이전 엑스트라"),
+ (("opus56", "max"), ("astra63", "max"), "Claude 1위 vs GPT 1위"),
+ (("opus56", "medium"), ("astra63", "medium"), "기본값 대 기본값: Opus 5.6 vs Astra"),
+ (("neon", "xhigh"), ("opus56", "xhigh"), "구글 1위 vs Opus 5.6 엑스트라"),
+ (("sol62", "max"), ("opus56", "low"), "GPT 가성비 vs Opus 5.6 최저"),
+ (("kimi", "max"), ("sonnet56", "low"), "오픈 웨이트 1위 vs Sonnet 5.6 최저"),
  (("ember11", "max"), ("haiku55", "max"), "경량급: Meta vs Anthropic"),
 ]
 pairs = []
@@ -112,89 +106,65 @@ for a, b, q in PAIRS_RAW:
 # ---------------- effort notes
 def gain(m, a, b): return R[m][b]["ii"] - R[m][a]["ii"]
 effNotes = {
- "fable52": f"지수가 가장 크게 뛰는 구간은 중간→높음(+{gain('fable52','medium','high')}, 비용 ×{f52['high']['cost']/f52['medium']['cost']:.1f})이고, 엑스트라는 높음과 지수가 같습니다.",
- "opus55": f"엑스트라에서 지수 +{gain('opus55','high','xhigh')}(비용 ×{o55['xhigh']['cost']/o55['high']['cost']:.1f}). Terminal-Bench 4.1은 엑스트라 {o55['xhigh']['tb4']}%에서 멈춥니다.",
- "sonnet55": "낮음·중간은 다른 모델의 낮음보다도 약해, Sonnet은 엑스트라 이상에서만 쓸 만합니다.",
- "fable51": f"최대(지수 {f51['max']['ii']})가 엑스트라({f51['xhigh']['ii']})보다 낮은 과잉사고 구간이 있습니다. CritPt v2는 {f51['xhigh']['crit']}% → {f51['max']['crit']}%로 떨어집니다.",
+ "opus56": f"낮음에서 이미 지수 {o56['low']['ii']}이고 엑스트라까지 {gain('opus56','low','xhigh')}점만 오릅니다. 최대는 엑스트라보다 +{gain('opus56','xhigh','max')}점이지만 비용이 ×{o56['max']['cost']/o56['xhigh']['cost']:.1f}입니다.",
+ "sonnet56": f"중간→높음에서 지수 +{gain('sonnet56','medium','high')}로 가장 크게 뛰고, 최대는 엑스트라보다 +{gain('sonnet56','xhigh','max')}점에 비용 ×{s56['max']['cost']/s56['xhigh']['cost']:.1f}입니다.",
+ "fable52": f"지수가 가장 크게 뛰는 구간은 중간→높음(+{gain('fable52','medium','high')}, 비용 ×{f52['high']['cost']/f52['medium']['cost']:.1f})입니다.",
+ "opus55": "Opus 5.6이 같은 단가로 모든 단계에서 지수가 높습니다.",
+ "sonnet55": "Sonnet 5.6이 같은 단가로 모든 단계에서 지수가 높습니다.",
  "haiku55": f"최대에서도 Terminal-Bench 4.1 {hk['max']['tb4']}%라 코딩 에이전트 주력으로는 부족합니다.",
- "astra63": f"낮음→중간 구간에서 지수가 {gain('astra63','low','medium')}점 올라 가장 크게 뛰고, 최대는 엑스트라보다 비용 ×{a63['max']['cost']/a63['xhigh']['cost']:.1f}에 지수 +{gain('astra63','xhigh','max')}뿐입니다.",
- "sol62": f"최대(과제당 {money(sol['max']['cost'])})까지 올려도 Claude Opus 5.5 중간({money(o55['medium']['cost'])})보다 쌉니다.",
+ "astra63": f"낮음→중간 구간에서 지수가 {gain('astra63','low','medium')}점 올라 가장 크게 뛰고, 최대는 엑스트라보다 비용 ×{a63['max']['cost']/a63['xhigh']['cost']:.1f}에 지수 +{gain('astra63','xhigh','max')}입니다.",
+ "sol62": f"최대까지 올려도 과제당 {money(sol['max']['cost'])}입니다.",
  "terra61": f"최대에서 지수가 {ter['xhigh']['ii']} → {ter['max']['ii']}로 크게 뛰지만 비용도 ×{ter['max']['cost']/ter['xhigh']['cost']:.1f}입니다.",
  "neon": f"높음→엑스트라는 지수 +{gain('neon','high','xhigh')}에 비용 ×{neo['xhigh']['cost']/neo['high']['cost']:.1f}입니다. 높음이 가성비 지점.",
  "hydrogen": f"중간→높음 구간에서 지수가 {gain('hydrogen','medium','high')}점 올라 가장 크게 뜁니다.",
- "minimax4": f"낮음~엑스트라는 지수 {R['minimax4']['low']['ii']}–{R['minimax4']['xhigh']['ii']}로 거의 같고 최대에서만 {R['minimax4']['max']['ii']}입니다.",
+ "helium": f"낮음→중간 구간에서 지수가 {gain('helium','low','medium')}점 올라 가장 크게 뛰고, 엑스트라까지 꾸준히 오릅니다.",
 }
 AAM = "https://artificialanalysis.ai/models/"
-newRel = [
- ["2026-12-14", "DeepSeek V4.1 Flash 1214 (오픈 웨이트)", f"$0.30/$1.20, AA {ds['ii']}(1017판 33)", AAM + "deepseek-v4-1-flash"],
- ["2026-12-11", "GPT-6.3 Astra", f"$8/$40, AA 최대 {a63['max']['ii']} · {money(a63['max']['cost'])}, 전체 2위", AAM + "gpt-6-3-astra"],
- ["2026-12-08", "Meta Muse Ember 1.1", f"$0.07/$0.35, AA {em['ii']} · 과제당 {money(em['cost'])}", AAM + "muse-ember-1-1"],
- ["2026-12-03", "MiniMax-M4", f"$0.80/$3.10, AA 최대 {R['minimax4']['max']['ii']}", AAM + "minimax-m4"],
- ["2026-12-02", "GLM-5.4 (Z AI)", f"$1.40/$4.40, AA 최대 {R['glm54']['max']['ii']}", AAM + "glm-5-4"],
- ["2026-12-01", "Amazon Ergo (오픈 웨이트)", f"$1/$3, AA {R['ergo']['max']['ii']}", AAM + "amazon-ergo"],
- ["2026-11-30", "Step 5 (StepFun)", f"$1/$2.70, AA {R['step5']['max']['ii']}", AAM + "step-5"],
- ["2026-11-18", "Google Gemini 4 Neon", f"$3/$15, AA 엑스트라 {neo['xhigh']['ii']} · {money(neo['xhigh']['cost'])}", AAM + "gemini-4-neon"],
- ["2026-11-17", "GPT-6.2 Sol", f"$2/$10, AA 최대 {sol['max']['ii']} · {money(sol['max']['cost'])}", AAM + "gpt-6-2-sol"],
- ["2026-11-16", "Qwen4 Max (Alibaba)", f"$1.50/$4.50, AA {R['qwen4']['max']['ii']}", AAM + "qwen4-max"],
- ["2026-11-12", "Google Gemini 4 Hydrogen", f"$1.50/$7.50, AA 엑스트라 {hy['xhigh']['ii']} · {money(hy['xhigh']['cost'])}", AAM + "gemini-4-hydrogen"],
- ["2026-11-09", "Claude Fable 5.2 · Mythos 5.2", f"$8/$40, AA 지수 1위({f52['max']['ii']}). Mythos 5.2는 검증된 기관만, AA 미측정", "https://www.anthropic.com/claude-fable-and-mythos-5-2"],
-]
+# computed: the 12 newest listed models. The first figure is the token price, then the AA index and cost at the best level.
+def rel_row(m):
+    b = max(R[m["id"]], key=lambda l: R[m["id"]][l]["ii"]); r = R[m["id"]][b]
+    price = f"${m['price'][0]:g}/${m['price'][1]:g}, " if m["price"] else ""
+    return [m["release"], m["label"], f"{price}AA {r['ii']}" + (f" · {money(r['cost'])}" if r["cost"] else ""), AAM + m["slug"]]
+newest = sorted(d["models"], key=lambda m: m["release"], reverse=True)[:12]
+newRel = [rel_row(m) for m in newest]
 verdicts = [
- ["Claude Fable 5.1", "없음", f"Fable 5.2가 같은 단계 5개 전부에서 AA 지수가 높고({', '.join(f'{LVK[l]} {f51[l][chr(105)+chr(105)]}→{f52[l][chr(105)+chr(105)]}' for l in ['low','medium','high','xhigh','max'])}), 토큰 단가도 20% 낮음."],
- ["Claude Opus 5", "없음", f"v5 기준 최대 지수 {R['opus5']['max']['ii']} vs Opus 5.5 최대 {o55['max']['ii']}, 과제당 {money(R['opus5']['max']['cost'])} vs {money(o55['max']['cost'])}."],
- ["Claude Fable 5", "없음", "v5 지수 미측정(AA가 Opus 4.8로 대체 실행). 옛 지수(v4.3) 50으로 Fable 5.1보다 낮았음."],
- ["Claude Opus 4.8 · 4.7 · 4.6 · Opus 3", "없음", "v5 지수 미측정. 옛 지수 기준 42 · 41(추정) · 32(추정) · 9(추정)."],
- ["Claude Sonnet 5 · Sonnet 4.6", "없음", "v5 지수 미측정. 옛 지수 38 · 30으로 Sonnet 5.5(옛 지수 56)에 크게 뒤짐."],
- ["Claude Haiku 4.5", "없음", "Haiku 5.5가 토큰 단가 90% 저렴($0.10/$0.50, 10만 토큰 이하). Anthropic 문서상 퇴역 예정일(10/15 이후)은 지났지만 아직 사용 가능으로 표시."],
+ ["Claude Opus 5.5", "없음", f"Opus 5.6이 같은 단가($4/$20)로 같은 단계 5개 전부에서 AA 지수가 높음({', '.join(f'{LVK[l]} {o55[l][chr(105)+chr(105)]}→{o56[l][chr(105)+chr(105)]}' for l in ['low','medium','high','xhigh','max'])})."],
+ ["Claude Sonnet 5.5", "거의 없음", f"Sonnet 5.6이 같은 단가($2/$10)로 같은 단계 5개 전부에서 지수가 높음({', '.join(f'{LVK[l]} {s55[l][chr(105)+chr(105)]}→{s56[l][chr(105)+chr(105)]}' for l in ['low','medium','high','xhigh','max'])}). 최대 단계의 AA-Briefcase({s55['max']['brief']} vs {s56['max']['brief']}), Terminal-Bench 4.1({s55['max']['tb4']}% vs {s56['max']['tb4']}%), GDP.pdf({s55['max']['gdppdf']}% vs {s56['max']['gdppdf']}%)만 5.5가 앞섬."],
+ ["Claude Fable 5.1", "없음", "v5.1 지수 미측정. 옛 기준(v5.0.2)에서 Fable 5.2가 같은 단계 5개 전부 높았고, 토큰 단가도 20% 낮음."],
+ ["Claude Opus 5 · 4.8 · 4.7 · 4.6", "없음", "v5.1 지수 미측정. 토큰 단가도 $5/$25로 Opus 5.6($4/$20)보다 비쌈."],
+ ["Claude Sonnet 5 · Sonnet 4.6", "없음", "v5.1 지수 미측정. Sonnet 5는 Sonnet 5.6과 단가가 같고, Sonnet 4.6은 $3/$15로 더 비쌈."],
+ ["Claude Haiku 4.5", "없음", "Haiku 5.5가 토큰 단가 90% 저렴($0.10/$0.50, 10만 토큰 이하)."],
 ]
 support = [
  ["Fable 5.2", ["low","medium","high","xhigh","max"], "높음", "중간", "$8 / $40"],
+ ["Opus 5.6", ["low","medium","high","xhigh","max"], "중간", "미확인", "$4 / $20"],
+ ["Sonnet 5.6", ["low","medium","high","xhigh","max"], "중간", "미확인", "$2 / $10"],
+ ["Haiku 5.5", ["low","medium","high","xhigh","max"], "중간", "미확인", "$0.10 / $0.50"],
  ["Opus 5.5", ["low","medium","high","xhigh","max"], "중간", "미확인", "$4 / $20"],
  ["Sonnet 5.5", ["low","medium","high","xhigh","max"], "높음", "중간", "$2 / $10"],
- ["Haiku 5.5", ["low","medium","high","xhigh","max"], "중간", "미확인", "$0.10 / $0.50"],
- ["Fable 5.1", ["low","medium","high","xhigh","max"], "높음", "중간", "$10 / $50"],
  ["Opus 4.6 · Sonnet 4.6", ["low","medium","high","max"], "높음", "—", "$5/$25 · $3/$15"],
  ["Haiku 4.5", [], "노력 미지원", "—", "$1 / $5"],
 ]
-supportNote = "API 기본값은 Anthropic 노력 문서(11/11), 앱 기본값은 각 모델 발표문 기준. Fable은 출시 프로모션으로 Pro·Team 표준 좌석 주간 사용 한도의 최대 50%까지 쓸 수 있습니다(Anthropic 발표). 단계명은 영문 도움말 ‘Extra high (xhigh)’, 한국어 도움말 ‘매우 높음(xhigh)’, 앱 화면은 ‘엑스트라’입니다."
+supportNote = "API 기본값은 Anthropic 노력 문서(12/22 확인), 앱 기본값은 각 모델 발표문 기준. Claude 앱에서 Opus 5.6·Sonnet 5.6은 모든 유료 요금제에서 쓸 수 있고, 무료 사용자의 기본 모델은 Sonnet 5.6입니다(Anthropic 발표). 단계명은 영문 도움말 ‘Extra high (xhigh)’, 한국어 도움말 ‘매우 높음(xhigh)’, 앱 화면은 ‘엑스트라’입니다."
 formula = [
  "벤치 원점수를 백분율로 통일: AA-Briefcase Elo는 (Elo − 500) ÷ 20, AA-Omniscience 음수는 0.",
  "벤치마다 측정된 모든 모델·노력 조합 중 최고값을 10으로 정규화.",
  "업무 점수 = 정규화 점수의 업무별 가중합(가중치는 위 표).",
- "모든 점수는 AA Intelligence Index v5.0.2가 그 모델·노력 조합을 직접 잰 값에서만 나옵니다. 다른 모델 곡선을 빌리거나 보간한 값은 없습니다(10/24판과 다른 점).",
+ f"모든 점수는 AA Intelligence Index {RULER} 기준으로 그 모델·노력 조합을 직접 잰 값에서만 나옵니다. 다른 모델 곡선을 빌리거나 보간한 값은 없습니다.",
  "추천: 최고품질 = 최고점의 97% 이상 중 과제당 비용 최소, 가성비 = 90% 이상 중 비용 최소, 속도 = 75% 이상 중 과제당 시간 최소. ‘Claude’ 추천은 Claude 모델만, ‘전 벤더’는 전부를 후보로 씁니다.",
  "과제당 비용·시간은 AA가 지수 전체 과제를 돌릴 때의 평균입니다. 구독 앱의 사용량 소모와 비례한다는 보장은 없습니다.",
- "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Fable 5.1·Opus 5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.0.2 값이 있어 그대로 실었습니다.",
+ "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.1 값이 있어 비교용으로 실었습니다. 비용이 아직 없는 단계(Muse Ember 1.1 높음·엑스트라)는 뺐습니다.",
 ]
-v5note = ("<span><b>왜 10/24판과 숫자가 다른가.</b> Artificial Analysis가 10월 27일 지수를 v5로 바꿨습니다(현재 v5.0.2). "
-          "빠진 벤치: GDPval-AA·SciCode·AA-LCR·HLE. 새로 들어온 벤치: FrontierCode 2.0·Terminal-Bench-Science 0.1·HLE-Diamond. 바뀐 벤치: CritPt → CritPt v2(Hard), AA-Omniscience → v1.1, Terminal-Bench 4.0 → 4.1(v5.0.2, 12월; 기존 결과 재채점, FrontierCode 2.0도 재채점). "
-          "과제 구성이 달라 같은 모델도 지수와 과제당 비용이 바뀌었습니다. 이 대시보드는 v5 벤치만으로 업무 매핑을 새로 짰습니다. "
-          "또 v5에선 CursorBench·FrontierCode 1.1 같은 공급사 자체 측정값을 쓰지 않습니다. FrontierCode 2.0을 AA가 직접 재기 때문입니다.</span>")
+v5note = ("<span><b>왜 12/16판과 숫자가 다른가.</b> Artificial Analysis가 12월에 지수를 v5.0.2에서 v5.1로 바꿨습니다. "
+          "빠진 벤치: CritPt v2(Hard). 새로 들어온 벤치: FrontierPhysics(같은 가중치 10%). 새 버전으로 다시 잰 벤치: AutomationBench-AA v1.0.6 → v1.5, GDP.pdf v1.0 → v1.1. 나머지 6개 벤치와 가중치는 그대로입니다. "
+          "AA는 v5.0.2 점수와 직접 비교할 수 없다고 밝혔습니다. 이 대시보드의 업무 매핑은 CritPt v2 자리에 FrontierPhysics를 같은 가중치로 넣은 것 말고는 바꾸지 않았습니다.</span>")
 sources = [
- ["Anthropic", "Claude Fable 5.2 and Mythos 5.2 (2026-11-09)", "https://www.anthropic.com/claude-fable-and-mythos-5-2"],
- ["Claude Platform Docs", "Pricing — Fable 5.2 $8/$40", "https://platform.claude.com/docs/en/about-claude/pricing"],
+ ["Anthropic", "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)", "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"],
+ ["Claude Platform Docs", "Models overview — 단가·기본 노력", "https://platform.claude.com/docs/en/about-claude/models/overview"],
  ["Claude Platform Docs", "Effort — 단계·기본값", "https://platform.claude.com/docs/en/build-with-claude/effort"],
- ["Claude Platform Docs", "Models overview", "https://platform.claude.com/docs/en/about-claude/models/overview"],
- ["Claude Platform Docs", "Model deprecations", "https://platform.claude.com/docs/en/about-claude/model-deprecations"],
- ["Artificial Analysis", "Intelligence Index v5 발표 (2026-10-27)", "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"],
- ["Artificial Analysis", "방법론 — v5.0.2 벤치·가중치", "https://artificialanalysis.ai/methodology/intelligence-benchmarking"],
+ ["Artificial Analysis", f"방법론 — {RULER} 벤치·가중치", "https://artificialanalysis.ai/methodology/intelligence-benchmarking"],
  ["Artificial Analysis", "모델 순위표", "https://artificialanalysis.ai/leaderboards/models"],
- ["Artificial Analysis", "Fable 5.2 vs Opus 5.5 (최대)", "https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-claude-opus-5-5"],
- ["Artificial Analysis", "Opus 5.5 · Sonnet 5.5 · Fable 5.1 · Haiku 5.5 노력별 비교 페이지", "https://artificialanalysis.ai/models/comparisons/claude-opus-5-5-low-vs-claude-opus-5-5-xhigh"],
- ["Artificial Analysis", "GPT-6.3 Astra 모델 페이지 (노력별)", "https://artificialanalysis.ai/models/gpt-6-3-astra"],
- ["Artificial Analysis", "GPT-6.2 Sol 모델 페이지 (노력별)", "https://artificialanalysis.ai/models/gpt-6-2-sol"],
- ["Artificial Analysis", "Gemini 4 Neon · Hydrogen 모델 페이지", "https://artificialanalysis.ai/models/gemini-4-neon"],
- ["Artificial Analysis", "Gemini 4 Carbon vs Argon", "https://artificialanalysis.ai/models/comparisons/gemini-4-carbon-vs-gemini-4-argon"],
- ["Artificial Analysis", "Muse Wonder Full vs Kimi K3.1 Pro", "https://artificialanalysis.ai/models/comparisons/muse-wonder-full-vs-kimi-k3-1-pro"],
- ["OpenAI Developers", "GPT-6.1 Terra 모델 문서", "https://developers.openai.com/api/docs/models/gpt-6.1-terra"],
- ["OpenAI Developers", "API Pricing", "https://developers.openai.com/api/docs/pricing"],
- ["OpenAI", "GPT-6.1 Terra 시스템 카드 부록", "https://deploymentsafety.openai.com/gpt-6-1-terra"],
- ["Google", "Introducing Gemini 4 Carbon", "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"],
- ["Artificial Analysis", "Muse Ember 1.1 모델 페이지", "https://artificialanalysis.ai/models/muse-ember-1-1"],
- ["Tencent", "Tencent launches Hy4", "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"],
- ["Mistral", "Mistral Large 4 open weights", "https://mistral.ai/news/mistral-large-4-oss/"],
- ["Opper", "모델 출시 일지 (출시일 교차 확인)", "https://opper.ai/model-releases"],
-]
+] + [["Artificial Analysis", f"{m['label']} 모델 페이지", AAM + m["slug"]] for m in d["models"]]
 prompts = {
  "t1": "첨부한 [파일명].py는 종목 스캐너 모듈이다.\n룰북의 다음 규칙 1개를 새 함수로 반영하라: [규칙 원문].\n\n조건\n- 기존 함수의 시그니처·반환형·기존 규칙 로직은 한 줄도 바꾸지 말 것\n- pytest 단위테스트 5개(정상 2, 경계 2, 예외 1)를 함께 작성\n- 변경 diff와 테스트 실행 결과만 제시",
  "t2": "첨부한 [종목] 재무데이터(최근 8분기)로 기업분석을 작성하라.\n1) 밸류에이션: PER·PBR·EV/EBITDA, 동종 3사 비교\n2) 표면 내러티브 → 숨은 의도 → 게임이론 프레이밍\n3) 가장 강력한 반론을 포함한 Bull 케이스\n4) 한 줄 결론\n\n모든 수치는 첨부 데이터에서만 인용하고 출처 행을 표시하라.",
@@ -209,23 +179,23 @@ rubric = {
  "t4": [{"k":"run","l":"첫 실행 작동","type":"toggle"},{"k":"bugs","l":"버그 수","type":"errors"},{"k":"feel","l":"조작감","type":"slider"},{"k":"visual","l":"비주얼","type":"slider"}],
  "t5": [{"k":"run","l":"첫 실행 성공","type":"toggle"},{"k":"req","l":"요구사항 충족률 (%)","type":"pct"},{"k":"loops","l":"디버깅 왕복 횟수","type":"errors"}],
 }
-plan = ([["fable51", "xhigh", t, "기준선: Fable 5.1 엑스트라"] for t in T] +
-        [["fable52", "low", t, f"대체 후보 (비용 {pct(f52['low']['cost'], f51['xhigh']['cost'])}%)"] for t in T] +
-        [["fable52", "medium", "t2", "앱 기본값으로 분석이 충분한가"], ["fable52", "medium", "t3", "앱 기본값으로 리서치가 충분한가"],
-         ["fable52", "high", "t1", "고도화 최종본"], ["fable52", "high", "t4", "게임 최종본"],
-         ["opus55", "xhigh", "t5", "Opus 엑스트라가 Fable 5.2를 대신하나"], ["opus55", "high", "t2", "Opus 권장 기본 vs Fable 5.2"],
-         ["sonnet55", "xhigh", "t5", "Sonnet 엑스트라로 스크립트 충분한가"], ["sol62", "max", "t2", "GPT 가성비 교차 확인 (API·Codex)"],
+plan = ([["fable52", "high", t, "기준선: Fable 5.2 높음"] for t in T] +
+        [["opus56", "high", t, f"대체 후보 (비용 {pct(o56['high']['cost'], f52['high']['cost'])}%)"] for t in T] +
+        [["opus56", "low", "t2", "최저 단계로 분석이 충분한가"], ["opus56", "low", "t3", "최저 단계로 리서치가 충분한가"],
+         ["opus56", "xhigh", "t1", "고도화 최종본"], ["opus56", "xhigh", "t4", "게임 최종본"],
+         ["sonnet56", "high", "t5", "Sonnet 높음으로 스크립트 충분한가"], ["sonnet56", "medium", "t2", "Sonnet 기본값으로 분석이 충분한가"],
+         ["astra63", "medium", "t5", "GPT 기본값 교차 확인"], ["sol62", "max", "t2", "GPT 가성비 교차 확인 (API·Codex)"],
          ["haiku55", "max", "t5", "바닥선: 최저가 Claude"], ["fable52", "max", "t3", "최대까지 올릴 가치"]])
-planLede = "1–10번이 가장 중요합니다. Fable 5.1 엑스트라 설정을 Fable 5.2 낮음이 대체할 수 있는지 5개 업무 전부에서 확인하고, 사용량 체감 칸으로 구독 한도 소모도 함께 기록합니다."
+planLede = "1–10번이 가장 중요합니다. Fable 5.2 높음을 Opus 5.6 높음이 대체할 수 있는지 5개 업무 전부에서 확인하고, 사용량 체감 칸으로 구독 한도 소모도 함께 기록합니다."
 genNote = "같은 노력 단계의 AA 실측끼리 비교. 단계 버튼으로 바꿔 보세요."
 X = dict(hero=hero, bigShift=bigShift, reasons=reasons, findings=findings, uncert=uncert, pairs=pairs, effNotes=effNotes,
-         newRel=newRel, newIds=["astra63", "sol62", "neon", "hydrogen", "ember11", "minimax4", "qwen4", "glm54", "deepseek", "step5", "ergo"], verdicts=verdicts, support=support,
+         newRel=newRel, newIds=[m["id"] for m in d["models"] if (datetime.date.fromisoformat(d["asof"]) - datetime.date.fromisoformat(m["release"])).days <= 45], verdicts=verdicts, support=support,
          supportNote=supportNote, formula=formula, v5note=v5note, sources=sources, prompts=prompts, rubric=rubric, plan=plan,
-         planLede=planLede, genNote=genNote, subline=f"실무 5대 업무 기준 · 현존 주요 모델 {len(d['models'])}종 × 노력 단계 = 조합 {sum(len(v) for v in C.values())}개 · 한 잣대(AA 지수 v5.0.2)",
+         planLede=planLede, genNote=genNote, subline=f"실무 5대 업무 기준 · 현존 주요 모델 {len(d['models'])}종 × 노력 단계 = 조합 {sum(len(v) for v in C.values())}개 · 한 잣대(AA 지수 {RULER})",
          credit="stayhungryasi.com · 정보 제공 목적.")
 
 head = open("head6.html", encoding="utf-8").read()
-body = open("body6.html", encoding="utf-8").read()
+body = open("body6.html", encoding="utf-8").read().replace("{{RULER}}", RULER).replace("{{ASOF}}", d["asof"])
 page = head + "\n" + body
 page = page.replace("/*__DATA__*/null", json.dumps(d, ensure_ascii=False, separators=(",", ":")), 1)
 page = page.replace("/*__TEXT__*/null", json.dumps(X, ensure_ascii=False, separators=(",", ":")), 1)
@@ -242,7 +212,7 @@ if "--page" in args:
     # standalone page for https://stayhungryasi.com/p/ai-models/ (the hub's BUILT menu, "AI models" page)
     import html as _h
     nm, nc = len(d["models"]), sum(len(v) for v in C.values())
-    desc = _h.escape(f"현존 주요 AI 모델 {nm}종 × 노력 단계 = 조합 {nc}개를 Artificial Analysis 지수 v5.0.2 한 잣대로 실무 5대 업무에 매핑한 대시보드. 기준일 {d['asof']}, 매월 갱신.")
+    desc = _h.escape(f"현존 주요 AI 모델 {nm}종 × 노력 단계 = 조합 {nc}개를 Artificial Analysis 지수 {RULER} 한 잣대로 실무 5대 업무에 매핑한 대시보드. 기준일 {d['asof']}, 새 모델이 나오면 갱신.")
     url = "https://stayhungryasi.com/p/ai-models/"
     fav = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0B0F'/%3E%3Cpath d='M5 22c7 5 16 4 21-9' stroke='%234FE0EF' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='26' cy='12' r='3' fill='%234FE0EF'/%3E%3C/svg%3E"
     meta = (f'<!doctype html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'

@@ -25,9 +25,9 @@
     </a>
     <div class="titleblock">
       <h1>AI 모델·노력 매트릭스</h1>
-      <p class="sub" id="subline">실무 5대 업무 기준 · 현존 주요 모델 전체 × 노력 단계 · 한 잣대(AA 지수 v5.0.2)</p>
+      <p class="sub" id="subline">실무 5대 업무 기준 · 현존 주요 모델 전체 × 노력 단계 · 한 잣대(AA 지수 {{RULER}})</p>
       <div class="metaline">
-        <span>기준일 2026-12-16 (월간 갱신)</span>
+        <span>기준일 {{ASOF}} (새 모델이 나오면 갱신)</span>
         <span><span class="bdg v">검증</span> 출처 수치 그대로</span>
         <span><span class="bdg e">추정</span> 벤치→업무 매핑</span>
         <span><span class="bdg u">미확인</span> 데이터 없음</span>
@@ -155,14 +155,9 @@
     <!-- GENERATION -->
     <section class="panel" id="p-gen" hidden>
       <div class="sec" style="gap:4px"><h2>세대 비교: 같은 노력 단계끼리</h2><p class="lede">막대 오른쪽은 개선, 왼쪽은 후퇴입니다. 같은 노력 단계의 AA 실측끼리만 비교했습니다.</p></div>
-      <div class="sec">
-        <div class="sechead"><h3>Fable 5.1 → Fable 5.2</h3><div class="mrow" id="genLv"></div></div>
-        <div class="card" id="genFable"></div>
-      </div>
-      <div class="grid2">
-        <div class="sec min0"><h3>Opus 5 → Opus 5.5 (최대)</h3><div class="card" id="genOpus"></div></div>
-        <div class="sec min0"><h3>Haiku 5.5 vs Muse Ember 1.1 (경량급, 최대)</h3><div class="card" id="genLite"></div></div>
-      </div>
+      <div class="mrow" id="genLv"></div>
+      <div class="grid2" id="genPairs"></div>
+      <div class="sec min0"><h3>Haiku 5.5 vs Muse Ember 1.1 (경량급, 최대)</h3><div class="card" id="genLite"></div></div>
       <div class="sec"><h3>구버전을 쓸 이유가 있는가</h3><div class="tscroll" id="verdicts"></div></div>
     </section>
 
@@ -235,16 +230,16 @@
       </div>
       <div class="sec"><h2>점수 산출식</h2><ol class="steps" id="formula"></ol></div>
       <div class="sec">
-        <h2>원자료 전체 (AA v5.0.2) <span class="bdg v">검증</span></h2>
+        <h2>원자료 전체 (AA {{RULER}}) <span class="bdg v">검증</span></h2>
         <p class="lede">Elo는 원래 단위, 나머지는 %(AA-Omniscience는 순점수). 시간·속도는 AA 실시간 값이라 같은 날에도 페이지마다 조금씩 다릅니다.</p>
         <div class="tscroll" id="rawFull"></div>
       </div>
       <div class="sec"><h2>Claude 노력 단계 지원·기본값 <span class="bdg v">검증</span></h2><div class="tscroll" id="support"></div></div>
-      <div class="sec"><h2>출처 (확인일 2026-12-16)</h2><div class="tscroll" id="sources"></div></div>
+      <div class="sec"><h2>출처 (확인일 {{ASOF}})</h2><div class="tscroll" id="sources"></div></div>
     </section>
   </main>
 
-  <footer class="foot"><span id="credit">stayhungryasi.com · 정보 제공 목적.</span><span>모든 수치는 공급사·평가기관 발표값이며 재현하지 않았습니다. 시간·속도는 AA 실시간 값(2026-12-16)입니다.</span></footer>
+  <footer class="foot"><span id="credit">stayhungryasi.com · 정보 제공 목적.</span><span>모든 수치는 공급사·평가기관 발표값이며 재현하지 않았습니다. 시간·속도는 AA 실시간 값({{ASOF}})입니다.</span></footer>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
@@ -264,13 +259,13 @@ const GROUPS = [["claude","Claude 주력"],["claudeold","Claude 이전 세대"],
 const GVAR = {claude:"--s1", claudeold:"--s1", openai:"--g1", google:"--s3", meta:"--s2", other:"--s0"};
 const VVAR = {Anthropic:"--s1", OpenAI:"--g1", Google:"--s3", Meta:"--s2"};
 const LADDER_IDS = Object.keys(D.ladders);
-const S = {tab:"summary", task:"t1", effort:"best", model: LADDER_IDS.includes("fable52") ? "fable52" : LADDER_IDS[0], genLv:"high", runs:[], db:null, dbState:"loading", charts:{}};
+const S = {tab:"summary", task:"t1", effort:"best", model: LADDER_IDS.includes(X.hero.to[0]) ? X.hero.to[0] : LADDER_IDS[0], genLv:"high", runs:[], db:null, dbState:"loading", charts:{}};
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const f1 = x => x == null ? "—" : Number(x).toFixed(1);
-const f2 = x => x == null ? "—" : Number(x).toFixed(2);
-const money = v => v == null ? "—" : "$" + v.toFixed(2);
+const f1 = x => x == null || !isFinite(x) ? "—" : Number(x).toFixed(1);
+const f2 = x => x == null || !isFinite(x) ? "—" : Number(x).toFixed(2);
+const money = v => v == null ? "—" : "$" + v.toFixed(v > 0 && v < 0.01 ? 3 : 2);
 const mins = s => s == null ? "—" : (s/60 < 10 ? (s/60).toFixed(1) : Math.round(s/60)) + "분";
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const isFixed = mid => MB[mid] && MB[mid].levels.length === 1;
@@ -486,8 +481,9 @@ function renderGen(){
   $("#genLv").innerHTML = LV.map(l => `<button class="chip" type="button" data-glv="${l}" aria-pressed="${l===S.genLv}">${LVK[l]}</button>`).join("");
   $$("#genLv [data-glv]").forEach(b => b.onclick = () => { S.genLv = b.dataset.glv; renderGen(); });
   const l = S.genLv;
-  $("#genFable").innerHTML = D.rows.fable51 && D.rows.fable52 ? deltaRows(D.rows.fable51[l], D.rows.fable52[l]) + `<p class="chartnote">${esc(X.genNote)}</p>` : "";
-  $("#genOpus").innerHTML = D.rows.opus5 ? deltaRows(D.rows.opus5.max, D.rows.opus55.max) : "";
+  /* every superseded model still measured on the current index, against its successor */
+  $("#genPairs").innerHTML = M.map(o => [o, M.find(n => n.slug === o.supersededBy)]).filter(p => p[1] && D.rows[p[0].id][l] && D.rows[p[1].id][l]).map(([o, n]) =>
+    `<div class="sec min0"><h3>${esc(shortLab(o.id))} → ${esc(shortLab(n.id))}</h3><div class="card">${deltaRows(D.rows[o.id][l], D.rows[n.id][l])}<p class="chartnote">${esc(X.genNote)}</p></div></div>`).join("");
   $("#genLite").innerHTML = D.rows.ember11 ? deltaRows(D.rows.haiku55.max, D.rows.ember11.max) + `<p class="chartnote">왼쪽 = Haiku 5.5 최대, 오른쪽 = Muse Ember 1.1 최대. 오른쪽이 높으면 초록.</p>` : "";
   $("#verdicts").innerHTML = `<table><thead><tr><th>구버전</th><th>쓸 이유</th><th>근거</th></tr></thead><tbody>${X.verdicts.map(([n, r, w]) => `<tr><td><b>${esc(n)}</b></td><td>${esc(r)}</td><td class="muted">${esc(w)}</td></tr>`).join("")}</tbody></table>`;
 }
@@ -499,7 +495,7 @@ function buildKit(){
   if(kitBuilt) return; kitBuilt = true;
   $("#kTask").innerHTML = T.map(t => `<option value="${t.id}">${TC[t.id]} ${esc(t.name)}</option>`).join("");
   $("#kModel").innerHTML = GROUPS.map(([g, gn]) => { const ids = KIT_IDS.filter(id => MB[id].group === g); return ids.length ? `<optgroup label="${esc(gn)}">${ids.map(id => `<option value="${id}">${esc(MB[id].label)}</option>`).join("")}</optgroup>` : ""; }).join("");
-  $("#kModel").value = KIT_IDS.includes("fable52") ? "fable52" : KIT_IDS[0];
+  $("#kModel").value = KIT_IDS.includes(X.hero.to[0]) ? X.hero.to[0] : KIT_IDS[0];
   $("#kTask").onchange = () => { buildCrit(); $("#kPrompt").textContent = X.prompts[$("#kTask").value]; kitScore(); };
   $("#kModel").onchange = () => { buildEffortSel(); };
   buildEffortSel(); buildCrit(); $("#kPrompt").textContent = X.prompts[$("#kTask").value];

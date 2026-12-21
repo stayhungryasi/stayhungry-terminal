@@ -1,51 +1,54 @@
-# AI model × effort matrix — monthly refresh runbook
+# AI model × effort matrix — runbook
 
-Pipeline for the hub's **AI models** page: reader page id `models` in the BUILT (만든 것) menu, plus the full dashboard at `/p/ai-models/` on stayhungryasi.com. It is NOT a research-library entry (do not create `_source/research/ai-model-effort-matrix/`). Lives in `_source/pipelines/ai-model-effort-matrix/`. Run all commands from this folder. Everything here is public; never add private wording to these files.
+Pipeline for the hub's **AI models** page: reader page id `models` in the BUILT (만든 것) menu, plus the full dashboard at `/p/ai-models/` (Korean) and `/p/ai-models/{en,es,ja}/`. It is NOT a research-library entry (do not create `_source/research/ai-model-effort-matrix/`). Run all commands from this folder. Everything here is public; never add private wording to these files.
 
-Outputs (repo root): `p/ai-models/index.html` (full Korean dashboard, standalone page), `live/models.json` (read by the reader page, 4 languages) and `data/models.json` (open data API, same content). Both JSON files are pipeline-owned (`bot_owned` in apiData), so `build.py` never writes them.
+A scheduled task runs the check every day. A new edition is published only when Artificial Analysis (AA) shows something new, so most days end at step 1.
+
+Outputs (repo root): `p/ai-models/**`, `live/models.json` (read by the reader page) and `data/models.json` (open data API, same content). Both JSON files are pipeline-owned, so `build.py` never writes them.
 
 ## Files
 | File | Role |
 |---|---|
-| `aa_v6.py` | Artificial Analysis (AA) Intelligence Index v5.0.1 rows: Anthropic + Google + Meta + other labs, per effort level |
-| `aa_v6_gpt.py` | OpenAI rows |
-| `compute_v6.py` | Model list (META), task weights, scoring, recommendations → `data6.json` |
-| `build6.py` | Text (findings, notes, sources) + `head6.html` + `body6.html` → page. `--page` = standalone document for /p/ai-models/ (title, canonical, og), `--out FILE` |
+| `fetch_aa.py` | Reads AA. `--check` = is there anything new; without a flag writes the next three files |
+| `registry.json` | Our model id ↔ AA slug, vendor, group, app default level, note. New releases are added automatically |
+| `rows.json` | Every measured model × level of this edition (generated, committed) |
+| `aa_state.json` | What AA showed at the last edition; `--check` compares against it (generated, committed) |
+| `compute_v6.py` | Benchmarks, task weights, scoring, recommendations → `data6.json` (generated, not committed) |
+| `build6.py` | Text (findings, notes, sources) + `head6.html` + `body6.html` → Korean page |
 | `check6.py` | Pre-publish checks. Exit 1 = do not publish |
-| `make_live.py` | Reader-page/API summary → `live/models.json` + `data/models.json` (every number computed from `data6.json`) |
-| `head6.html`, `body6.html` | Page styles and layout/JS |
-| `data6_prev.json` | Last published data (for month-over-month comparison) |
+| `translate6.py`, `seg6.py`, `tr6.json` | English, Spanish and Japanese pages |
+| `make_live.py` | Reader-page/API summary, computed from `data6.json` |
+| `hub_build.py` | Regenerates `template.html`, builds the hub and copies it into the repo. `--pin <hash>` pins the changelog entry |
+| `view_check.py` | Opens the hub page and the dashboard in 4 languages × 3 sizes (needs `pip install playwright`, Chrome) |
+| `data6_prev.json` | Data of the last published edition |
 
-## Monthly procedure
-1. **Ruler check.** Open https://artificialanalysis.ai/methodology/intelligence-benchmarking. If the index version is no longer v5.0.x, or the benchmark list or weights changed: STOP, do not publish, and report what changed (the task mapping must be redesigned by a person).
-2. **New models.** Check https://artificialanalysis.ai/leaderboards/models (top 40) and the vendors' news pages (Anthropic, OpenAI, Google, Meta, xAI, DeepSeek, Moonshot, Alibaba, Tencent, Mistral). Add any model that enters the AA top 40 or is a new flagship of a listed vendor; drop models AA no longer lists. New model = new META line in `compute_v6.py` (id, label, vendor, group, price, open weights, release date, app default, note).
-3. **Fetch rows.** For every model in `aa_v6.py` / `aa_v6_gpt.py`, refetch AA comparison pages (`/models/comparisons/<a>-vs-<b>`, e.g. `claude-fable-5-2-low-vs-claude-fable-5-2-xhigh`, `...-medium-vs-...-high`, and a max pairing). Confirm each page says v5.0.x; AA serves stale cached pages — append `?nocache=<date>` when a page shows GDPval/SciCode/LCR (v4) columns. Record: ii, brief, auto, gdppdf, fc, tb4, tbsci, crit, omni, hled, cost, out, speed, e2e, time.
-4. **Cross-check.** Fetch three combos a second time from a different comparison page (the current #1, the Claude value pick, the cheapest frontier point). Index and benchmark values must match exactly; cost within 3%, time within 10%.
-5. **Compute + check.** `python3 compute_v6.py && python3 check6.py --prev data6_prev.json`. Any ERROR → STOP, report, do not publish. WARNINGs about index moves ≥6 must be explained in the findings.
-6. **Text.** Most findings are computed from data, but `build6.py` also has hand-written sentences (EXTRA, effNotes, newRel, verdicts, support, uncert, sources). Re-read every one against the new data and sources; rewrite anything no longer true; add the month's new releases to `newRel` (keep the last ~10); mark reversed conclusions with an `["x","정정", ...]` finding.
-7. **Build.** `python3 build6.py --page --out ../../../p/ai-models/index.html`, then `python3 check6.py ../../../p/ai-models/index.html`. The header carries the stayhungryasi.com logo (outlined SVG inside `body6.html`; master files in `assets/brand/`).
-8. **Reader summary.** `python3 make_live.py ../../..` (writes `live/models.json` and `data/models.json`). The reader-page text is in `_source/page.html` (`MDX` dictionary, en/ko/es/ja) and only formats these numbers; if the JSON shape changes, update `rModels()`, the dev-view `models(t)` file and the `models` chat command too. Spot-check that the leader, the cost-switch % and the 5 task picks match the dashboard.
-9. **Publish** with the stayhungry-hub-update procedure: changelog entry (4 languages, `"h":"HEAD"`), regenerate `_source/template.html`, build to a scratch dir, copy outputs (never crisis.json / fear.json / models.json — build.py skips them), Playwright screenshots of `#models` and `/p/ai-models/` (1440×900, 1280×760, 390×860; ko/en/es/ja), forbidden-term scan, commit, `git fetch` + rebase, push, pin the changelog hash, verify live (`/live/models.json` shows the new `asof`, `/p/ai-models/` shows the new 기준일).
-10. **Archive.** Copy the new `data6.json` to `data6_prev.json` in the same commit.
-11. **Report** (Korean, to the site owner): what changed this month (new models, rank changes, recommendation changes), anything that stopped the run, and unverifiable items.
+## Steps
+1. **Check.** `python3 -B fetch_aa.py --check`. Exit 0 = nothing new: stop here, change nothing. Exit 10 = publish; `why` lists the reasons. Exit 1 = AA could not be read or its layout changed: retry once later in the run, then see "When it breaks".
+2. **Fetch.** `python3 -B fetch_aa.py`. Every benchmark value is read from two AA pages and must match exactly, otherwise nothing is written. If `why` had a ruler change, do "Ruler change" first.
+3. **New models.** For each model added to `registry.json`: confirm the release on the vendor's own news or docs page, then set `appDefault` (only if the vendor states it) and a short Korean `note`. Leave out what cannot be confirmed.
+4. **Compute.** `python3 -B compute_v6.py && python3 -B check6.py --prev data6_prev.json`. Any ERROR = do not publish. Explain index moves of 6 or more in the findings.
+5. **Text.** `build6.py` has hand-written sentences: `EXTRA`, `bigShift`, `findings`, `effNotes`, `verdicts`, `support`, `uncert`. Read every one against the new data, rewrite what is no longer true, and mark reversed conclusions with `["x","정정", ...]`. `bigShift` says what changed since the previous edition. The new-release list and the source dates are computed.
+6. **Build.** `python3 -B build6.py --page --out ../../../p/ai-models/index.html && python3 -B check6.py ../../../p/ai-models/index.html && python3 -B translate6.py ../../../p/ai-models/index.html && python3 -B make_live.py ../../..`
+   `translate6.py` stops and lists sentences without a translation: add them to `tr6.json` as `{en, es, ja}`. Same numbers, same `${...}` and `\n`, no raw double quotes, hub wording (ja 思考量 / 業務 / コスパ, es esfuerzo / área / valor). Sentences where only numbers changed are handled by the script.
+7. **Changelog and hub.** Add an entry at the top of `CHANGELOG` in `_source/page.html` (4 languages, `"h":"HEAD"`), then `python3 -B hub_build.py`.
+8. **Look.** `python3 -B view_check.py /tmp/shots` must report all views fine; open a few of the screenshots.
+9. **Publish.** `cp data6.json data6_prev.json`, commit (not `data6.json`), `git fetch origin main && git rebase origin/main`. If main had moved, run `hub_build.py` again and amend. Push to main. Then `python3 -B hub_build.py --pin <short hash>`, commit, push.
+10. **Verify live.** `https://stayhungryasi.com/live/models.json` and `/p/ai-models/` show the new date.
+11. **Report** (Korean, to the site owner): new models, changes at the top and in the picks, corrected conclusions, links, what could not be verified.
+
+## Ruler change
+AA changes its index now and then. Scores from two versions are never mixed: every row is re-read on the new version, and models AA did not re-measure are dropped and named on the page.
+- Read https://artificialanalysis.ai/methodology/intelligence-benchmarking for the benchmark list and weights, and the AA changelog for the reason.
+- **Version bump, or one benchmark replaced by another at the same weight:** carry on. Update `FIELDS` in `fetch_aa.py`, `BENCH` and the key in `TASKS` in `compute_v6.py` (same task weight), and the benchmark names in the text. Say on the page that scores cannot be compared with the previous edition. Example: v5.0.2 → v5.1 (2026-12-22), CritPt v2 → FrontierPhysics.
+- **Benchmarks added or removed, or weights moved:** the task weights in `TASKS` need a new decision. Do not publish. Propose new weights with the resulting picks, and ask the site owner.
+
+## When it breaks
+- Page layout changed: fix the reader (`flight`, `objects`, `ruler`) only when the values can still be confirmed on two pages. Otherwise change nothing and report.
+- `check6.py` error, or the two AA pages disagree: do not publish, report which value.
+- Nothing half-finished goes to main: an edition is all of rows, text, four languages and hub, or none.
 
 ## Guardrails
-- Never publish numbers that were not read from an AA page this run. If a model's page cannot be fetched, keep last month's row only if AA still lists the same values on its leaderboard; otherwise drop the model and say so.
-- Scores are a weighted mapping of AA benchmarks (estimates); say so on the page.
+- Never publish numbers that were not read from AA in this run.
+- Task scores are a weighted mapping of AA benchmarks (estimates); the page says so.
+- Never touch bot-owned feeds (`crisis.json`, `fear.json`, `spx.json` and others); `hub_build.py` leaves them alone.
 - Credit line: stayhungryasi.com
-
-## Four languages (since 2026-11-14)
-
-The dashboard is published in Korean (`/p/ai-models/`) plus English, Spanish and Japanese (`/p/ai-models/en/`, `/es/`, `/ja/`).
-
-After step 7 (build + check), always run:
-
-```
-python3 translate6.py ../../../p/ai-models/index.html
-```
-
-- `seg6.py` finds every piece of Korean text in the built page; `tr6.json` maps each piece to `{en, es, ja}`.
-- A piece with no translation stops the run and is listed. Add it to `tr6.json` and run again. Sentences that carry this month's numbers are new every month, so expect a few dozen. Rules: same numbers, same `${...}` expressions and `\n` escapes, no raw double quotes inside a translation, hub wording (ja 思考量 / 業務 / コスパ, es esfuerzo / área / valor, levels as in `tr6.json`).
-- The script also adds the language bar, hreflang links and the language redirect to the Korean page (safe to run twice).
-- Check: open all 8 tabs in each language, no Korean left, no console errors, charts drawn.
-- The hub links to the edition of the reader's language (`mdUrl()` in `_source/page.html`); the sitemap lists all four (`_source/build.py`).

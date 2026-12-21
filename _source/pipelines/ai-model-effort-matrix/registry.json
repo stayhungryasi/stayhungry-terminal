@@ -1,0 +1,237 @@
+{
+ "fable52": {
+  "slug": "claude-fable-5-2",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "앱·Claude Code 기본 중간, API 기본 높음",
+  "appDefault": "medium"
+ },
+ "opus56": {
+  "slug": "claude-opus-5-6",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "Opus 5.5 후속. API 기본 중간",
+  "appDefault": "medium"
+ },
+ "sonnet56": {
+  "slug": "claude-sonnet-5-6",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "Sonnet 5.5 후속. API 기본 중간",
+  "appDefault": "medium"
+ },
+ "haiku55": {
+  "slug": "claude-haiku-5-5",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "API 기본 중간, 10만 토큰 이하 단가",
+  "appDefault": "medium"
+ },
+ "opus55": {
+  "slug": "claude-opus-5-5",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "Opus 5.6으로 대체됨. API 기본 중간",
+  "appDefault": "medium"
+ },
+ "sonnet55": {
+  "slug": "claude-sonnet-5-5",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "Sonnet 5.6으로 대체됨. API 기본 높음",
+  "appDefault": "medium"
+ },
+ "fable51": {
+  "slug": "claude-fable-5-1",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "현재 설정(엑스트라). AA 순위표에선 빠짐(5.2로 대체)",
+  "appDefault": "medium"
+ },
+ "opus5": {
+  "slug": "claude-opus-5",
+  "vendor": "Anthropic",
+  "group": "claude",
+  "note": "최대만 측정. AA 순위표에선 빠짐(5.5로 대체)"
+ },
+ "astra63": {
+  "slug": "gpt-6-3-astra",
+  "vendor": "OpenAI",
+  "group": "openai",
+  "note": "API 기본 중간(AA). GPT-6 Astra 후속",
+  "appDefault": "medium"
+ },
+ "sol62": {
+  "slug": "gpt-6-2-sol",
+  "vendor": "OpenAI",
+  "group": "openai",
+  "note": "API 기본 중간(AA). GPT-6.1 Sol 후속",
+  "appDefault": "medium"
+ },
+ "terra61": {
+  "slug": "gpt-6-1-terra",
+  "vendor": "OpenAI",
+  "group": "openai",
+  "note": "API 기본 중간, ChatGPT는 Work·Codex만",
+  "appDefault": "medium"
+ },
+ "luna": {
+  "slug": "gpt-6-luna",
+  "vendor": "OpenAI",
+  "group": "openai",
+  "note": "ChatGPT 무료 기본 모델"
+ },
+ "neon": {
+  "slug": "gemini-4-neon",
+  "vendor": "Google",
+  "group": "google",
+  "note": "API 기본 높음(AA)"
+ },
+ "carbon": {
+  "slug": "gemini-4-carbon",
+  "vendor": "Google",
+  "group": "google",
+  "note": "제한 공개"
+ },
+ "hydrogen": {
+  "slug": "gemini-4-hydrogen",
+  "vendor": "Google",
+  "group": "google",
+  "note": "API 기본 높음(AA)"
+ },
+ "argon": {
+  "slug": "gemini-4-argon",
+  "vendor": "Google",
+  "group": "google",
+  "note": ""
+ },
+ "musefull": {
+  "slug": "muse-wonder-full",
+  "vendor": "Meta",
+  "group": "meta",
+  "note": "공개 API 없음"
+ },
+ "muse": {
+  "slug": "muse-wonder",
+  "vendor": "Meta",
+  "group": "meta",
+  "note": ""
+ },
+ "ember11": {
+  "slug": "muse-ember-1-1",
+  "vendor": "Meta",
+  "group": "meta",
+  "note": "Muse Ember 후속"
+ },
+ "kimi": {
+  "slug": "kimi-k3-1-pro",
+  "vendor": "Moonshot",
+  "group": "other",
+  "note": "오픈 웨이트 1위"
+ },
+ "minimax4": {
+  "slug": "minimax-m4",
+  "vendor": "MiniMax",
+  "group": "other",
+  "note": ""
+ },
+ "qwen4": {
+  "slug": "qwen4-max",
+  "vendor": "Alibaba",
+  "group": "other",
+  "note": "Qwen3.8 Max 후속"
+ },
+ "glm54": {
+  "slug": "glm-5-4",
+  "vendor": "Z AI",
+  "group": "other",
+  "note": "GLM-5.3 후속"
+ },
+ "deepseek": {
+  "slug": "deepseek-v4-1-flash",
+  "vendor": "DeepSeek",
+  "group": "other",
+  "note": "1214 버전",
+  "label": "DeepSeek V4.1 Flash"
+ },
+ "step5": {
+  "slug": "step-5",
+  "vendor": "StepFun",
+  "group": "other",
+  "note": ""
+ },
+ "ergo": {
+  "slug": "amazon-ergo",
+  "vendor": "Amazon",
+  "group": "other",
+  "note": ""
+ },
+ "grok": {
+  "slug": "grok-4-7",
+  "vendor": "xAI",
+  "group": "other",
+  "note": "AA 표기 SpaceXAI"
+ },
+ "hy4": {
+  "slug": "tencent-hy4",
+  "vendor": "Tencent",
+  "group": "other",
+  "note": "",
+  "label": "Tencent Hy4"
+ },
+ "inkling": {
+  "slug": "inkling-2-small",
+  "vendor": "Thinking Machines",
+  "group": "other",
+  "note": ""
+ },
+ "mimo": {
+  "slug": "mimo-v2-6-pro",
+  "vendor": "Xiaomi",
+  "group": "other",
+  "note": "",
+  "label": "MiMo-V2.6-Pro"
+ },
+ "minimax": {
+  "slug": "minimax-m3-1-flash",
+  "vendor": "MiniMax",
+  "group": "other",
+  "note": ""
+ },
+ "mistral": {
+  "slug": "mistral-large-4",
+  "vendor": "Mistral",
+  "group": "other",
+  "note": ""
+ },
+ "helium": {
+  "slug": "gemini-helium",
+  "vendor": "Google",
+  "group": "google",
+  "note": ""
+ },
+ "mistral5f": {
+  "slug": "mistral-5-0-flash",
+  "vendor": "Mistral",
+  "group": "other",
+  "note": ""
+ },
+ "mistral5n": {
+  "slug": "mistral-5-0-nano",
+  "vendor": "Mistral",
+  "group": "other",
+  "note": ""
+ },
+ "subq": {
+  "slug": "subq-savant-1-5",
+  "vendor": "Subquadratic",
+  "group": "other",
+  "note": ""
+ },
+ "glimmer": {
+  "slug": "muse-glimmer-1-5",
+  "vendor": "Meta",
+  "group": "meta",
+  "note": ""
+ }
+}

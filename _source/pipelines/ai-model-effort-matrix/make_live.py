@@ -10,16 +10,13 @@ M = {m["id"]: m for m in d["models"]}
 def combo(m, l, with_tasks=False):
     r = R[m][l]
     o = {"id": m, "model": M[m]["label"], "vendor": M[m]["vendor"], "level": l, "index": r["ii"],
-         "cost_usd": r["cost"], "minutes": round(r["time"] / 60, 1) if r.get("time") else None}
+         "cost_usd": round(r["cost"], 2) if r["cost"] is not None else None, "minutes": round(r["time"] / 60, 1) if r.get("time") else None}
     if with_tasks: o["tasks"] = C[m][l]["s"]
     return o
 
 allc = [(m, l) for m in R for l in R[m]]
 lead = max(allc, key=lambda x: R[x[0]][x[1]]["ii"])
-ref = ("fable51", "xhigh")
-cands = [(m, l) for m, l in allc if M[m]["group"] in ("claude", "claudeold") and C[m][l]["cost"] is not None
-         and all(C[m][l]["s"][t] >= C[ref[0]][ref[1]]["s"][t] for t in T)]
-to = min(cands, key=lambda x: C[x[0]][x[1]]["cost"])
+ref, to = d["hero"]["from"], d["hero"]["to"]
 outside = max(((m, l) for m, l in allc if M[m]["vendor"] != "Anthropic"), key=lambda x: R[x[0]][x[1]]["ii"])
 cheap = min(((m, l) for m, l in allc if R[m][l]["ii"] >= 55 and R[m][l]["cost"] is not None), key=lambda x: R[x[0]][x[1]]["cost"])
 openw = max(((m, l) for m, l in allc if M[m]["open"]), key=lambda x: R[x[0]][x[1]]["ii"])
@@ -31,7 +28,7 @@ def rel(m):
     except ValueError: return None
 new = sorted((m for m in M if rel(m) and (asof - rel(m)).days <= 45), key=lambda m: rel(m), reverse=True)
 out = {
- "asof": d["asof"], "ruler": "Artificial Analysis Intelligence Index v5.0.2", "update": "monthly",
+ "asof": d["asof"], "ruler": "Artificial Analysis Intelligence Index " + d["ruler"], "update": "on every new model",
  "page": "https://stayhungryasi.com/p/ai-models/",
  "n_models": len(M), "n_combos": sum(len(v) for v in C.values()),
  "leader": combo(*lead),
