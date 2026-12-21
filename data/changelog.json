@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-22",
-      "commit": "HEAD",
+      "commit": "f8c8953",
       "message": "Korea year-end deadlines. Trades executed by Dec 28 (Mon) settle on Dec 30, so that is the last trade date for Dec 31 record-date dividends and the major-shareholder tax test; the ex-dividend date is Dec 29. A new dividend record-date map checks Korea's top 20 companies against original DART filings: 7 will set the date after year-end, Dec 31 is confirmed for 1 (Samsung Electronics), and for 12 no date was found in the filings. Key dates now work out the last trade date and the ex-dividend date by themselves from the record date and the holiday list. Not tax or investment advice"
     },
     {
