@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-22",
+ "asof": "2026-12-22",
+ "category": "macro",
+ "title": {
+  "ko": "한국 증시 연말 마감일 — 배당도 대주주 판정도 12/28(월) 체결분에서 갈린다",
+  "en": "Korea year-end deadlines: dividends and the major-shareholder test both turn on Dec 28 trades",
+  "es": "Plazos de fin de año en Corea: dividendos y gran accionista dependen de lo operado hasta el 28 de dic.",
+  "ja": "韓国株の年末締め切り — 配当も大株主判定も12/28(月)の約定分で決まる"
+ },
+ "dek": {
+  "ko": "마지막 거래일은 12/30이지만 결제가 2영업일 걸려, 12월 말 기준일에 맞는 마지막 체결일은 12/28이다. 다만 지난해 코스피 결산배당금의 68%는 기준일이 이듬해로 옮겨 가 '연말 보유 = 배당' 공식은 약해졌다.",
+  "en": "The last session is Dec 30, but settlement takes two business days, so the last trade date for a Dec 31 record date is Dec 28. And 68% of last year's KOSPI year-end dividends had moved their record date into the next year, weakening the 'hold at year-end, get the dividend' rule.",
+  "es": "La última sesión es el 30 de dic., pero la liquidación tarda dos días hábiles, así que el último día de operación para un registro del 31 es el 28. Y el 68% de los dividendos finales del KOSPI del año pasado había pasado su fecha de registro al año siguiente.",
+  "ja": "最終取引日は12/30だが受渡に2営業日かかるため、12月末基準に間に合う最終約定日は12/28。昨年のKOSPI期末配当金の68%は基準日が翌年に移っており、「年末保有=配当」の公式は弱まった。"
+ },
+ "key": {
+  "value": "12/28",
+  "label": {
+   "ko": "12월 말 기준일에 맞는 마지막 체결일(월) — 12/30 결제",
+   "en": "Last trade date (Mon) for a Dec 31 record date; settles Dec 30",
+   "es": "Último día de operación (lun) para el registro del 31 de dic.; liquida el 30",
+   "ja": "12月末基準に間に合う最終約定日(月)— 12/30受渡"
+  }
+ },
+ "points": {
+  "ko": [
+   "12/28 체결은 12/30에 결제되고, 12/31은 휴장이라 12/29 체결은 2027-01-04로 넘어간다. 배당락일은 12/29(화).",
+   "이미 배당금의 68%, 회사 수로는 1,197곳 중 394곳(32.9%)이 기준일을 이듬해로 옮겼다. 회사별 확인이 필요하다.",
+   "대주주 기준은 종목당 50억 원 또는 코스피 1%·코스닥 2%. 이미 올해 대주주라면 연말에 팔아도 올해 과세는 그대로다."
+  ],
+  "en": [
+   "Dec 28 trades settle on Dec 30; the market is closed on Dec 31, so Dec 29 trades settle on Jan 4, 2027. Ex-dividend date: Dec 29 (Tue).",
+   "68% of the dividend money and 394 of 1,197 companies (32.9%) have already moved the record date to the next year, so check each company.",
+   "The major-shareholder line is KRW 5 billion per stock, or 1% on KOSPI and 2% on KOSDAQ. If you already are one this year, a year-end sale does not change this year's tax."
+  ],
+  "es": [
+   "Lo operado el 28 se liquida el 30; el 31 no hay mercado, así que lo operado el 29 se liquida el 4 de ene. de 2027. Ex-dividendo: 29 de dic. (mar).",
+   "El 68% del dinero de los dividendos y 394 de 1,197 empresas (32.9%) ya pasaron la fecha de registro al año siguiente: hay que mirar cada empresa.",
+   "El umbral de gran accionista es de 5,000 millones de wones por acción, o 1% en KOSPI y 2% en KOSDAQ. Si ya lo eres este año, vender a fin de año no cambia el impuesto de este año."
+  ],
+  "ja": [
+   "12/28の約定は12/30に受渡、12/31は休場のため12/29の約定は2027-01-04にずれる。配当落ち日は12/29(火)。",
+   "すでに配当金の68%、会社数では1,197社中394社(32.9%)が基準日を翌年に移した。会社ごとの確認が必要。",
+   "大株主の基準は1銘柄50億ウォン、またはKOSPI 1%・KOSDAQ 2%。すでに今年の大株主なら、年末に売っても今年の課税は変わらない。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "한국 증시",
+   "배당",
+   "대주주 양도세"
+  ],
+  "en": [
+   "Korea",
+   "Dividends",
+   "Capital gains tax"
+  ],
+  "es": [
+   "Corea",
+   "Dividendos",
+   "Impuesto a ganancias"
+  ],
+  "ja": [
+   "韓国株",
+   "配当",
+   "譲渡所得税"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-28",
+   "text": {
+    "ko": "12월 말 기준일에 맞는 마지막 체결일(12/30 결제)",
+    "en": "Last trade date for a Dec 31 record date (settles Dec 30)",
+    "es": "Último día de operación para el registro del 31 de dic. (liquida el 30)",
+    "ja": "12月末基準に間に合う最終約定日(12/30受渡)"
+   }
+  }
+ ],
+ "events": [
+  "kr-yearend-last",
+  "kr-close"
+ ]
+}
