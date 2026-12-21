@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-20 09:52",
- "data_updated": "2026-12-18",
+ "generated_kst": "2026-12-22 07:16",
+ "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-18 09:21",
- "next_send": "2026-12-22",
+ "next_send": "2026-12-25",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -799,28 +799,28 @@
    "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
    "updated": "2026-12-09",
    "change": "신규: 나스닥 12/3 공지로 편입 확정",
-   "result": "",
+   "result": "12/21 장 전 나스닥100 편입 적용(연간 재구성과 동시)",
    "i18n": {
     "en": {
      "t": "Anthropic (ANT) joins the Nasdaq-100",
      "p": "Fast Entry, same day as the annual reconstitution",
      "l": "US Dec 21 (Mon) before the open",
      "c": "New: inclusion confirmed by Nasdaq's Dec 3 notice",
-     "r": ""
+     "r": "In the Nasdaq-100 from before the open Dec 21 (with the annual reconstitution)"
     },
     "es": {
      "t": "Anthropic (ANT) entra al Nasdaq-100",
      "p": "Fast Entry, el mismo día de la reconstitución anual",
      "l": "EE. UU. 21 dic (lun) antes de la apertura",
      "c": "Nuevo: inclusión confirmada por el aviso de Nasdaq del 3 dic",
-     "r": ""
+     "r": "En el Nasdaq-100 desde antes de la apertura del 21 dic (junto con la reconstitución anual)"
     },
     "ja": {
      "t": "アンソロピック(ANT) ナスダック100採用適用",
      "p": "Fast Entry、年次入替と同日",
      "l": "米国 12/21(月) 寄り付き前",
      "c": "新規:ナスダック12/3発表で採用確定",
-     "r": ""
+     "r": "12/21寄り付き前にナスダック100採用が適用(年次入替と同時)"
     }
    }
   },
@@ -971,36 +971,36 @@
    "end": null,
    "local": "",
    "title": "한국거래소 연말 휴장",
-   "point": "",
+   "point": "올해 마지막 거래일 12/30(수), 2027년 첫 거래 1/4(월) 10시 개장",
    "cat": "시장",
    "tickers": [],
    "imp": 1,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "kr",
-   "source": "https://www.krx.co.kr/",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://m.sedaily.com/article/20127818",
+   "updated": "2026-12-22",
+   "change": "한국거래소 발표(12/17)로 확정",
    "result": "",
    "i18n": {
     "en": {
      "t": "Korea Exchange year-end holiday",
-     "p": "",
+     "p": "Last trading day Dec 30 (Wed); 2027 trading starts Jan 4 (Mon) at 10:00 KST",
      "l": "",
-     "c": "",
+     "c": "Confirmed by the Korea Exchange announcement (Dec 17)",
      "r": ""
     },
     "es": {
      "t": "Feriado de fin de año de la Bolsa de Corea",
-     "p": "",
+     "p": "Último día de operaciones: 30 dic (mié); 2027 abre el 4 ene (lun) a las 10:00 KST",
      "l": "",
-     "c": "",
+     "c": "Confirmado por el anuncio de la Bolsa de Corea (17 dic)",
      "r": ""
     },
     "ja": {
      "t": "韓国取引所 年末休場",
-     "p": "",
+     "p": "年内最終取引日は12/30(水)、2027年は1/4(月)10時に取引開始",
      "l": "",
-     "c": "",
+     "c": "韓国取引所の発表(12/17)で確定",
      "r": ""
     }
    }
@@ -1819,6 +1819,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
