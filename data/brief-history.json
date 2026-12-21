@@ -1822,5 +1822,37 @@
    "es": "Lo que de verdad ocurre mañana (Starship Flight 16 y la entrada de Anthropic al Nasdaq-100) salió por separado ayer; ahora, a D-1, comparten una línea. Segundo, el dato más importante de la semana, el PCE del 23/12, ya con consenso y dos informes nuevos. Tercero, el próximo lock-up de SpaceX (D-46), sin mención en tres días. Fuera: proximidad de crisis (29,4, informe del 18/12), VIX e índice Buffett (ayer, sin novedad), apalancamiento (datos del 16/12, más de dos días) y la publicación del CEO sobre aportes mensuales de acciones (sin registro de emisión).",
    "ja": "明日実際に起きる2つ(スターシップFlight 16、アンソロピックのナスダック100入り)は昨日別々に書いたが、D-1となったので1行にまとめた。2番目は今週最大の指標発表である12/23のPCEで、市場予想と新しいリサーチ2本が加わった。3番目は3日間取り上げていない次のスペースXロックアップ(D-46)。危機接近度(29.4、12/18報告)とVIX・バフェット指数は昨日書いて新しい数字がないため外し、信用取引指標(12/16時点)は2日超のため、CEOの「毎月の株式拠出」発言は発行開示がないため外した。"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>오늘(12/21 월) 앤트로픽 나스닥100 편입 적용.</b></a> 시가총액 $2조720억으로 세계 7위, 8위 브로드컴($1조8,700억)보다 약 $2,020억 크다.",
+    "en": "<a href=\"#schedule\"><b>Today (Mon 12/21): Anthropic joins the Nasdaq-100.</b></a> At $2.072T it ranks No. 7 worldwide, about $202B above No. 8 Broadcom ($1.870T).",
+    "es": "<a href=\"#schedule\"><b>Hoy (lun 21/12) Anthropic entra al Nasdaq-100.</b></a> Con US$2.072 mil M es la 7.ª del mundo, unos US$202 mil M por encima de Broadcom (8.ª).",
+    "ja": "<a href=\"#schedule\"><b>本日12/21(月)、アンソロピックがナスダック100入り。</b></a>時価総額$2兆720億で世界7位、8位ブロードコム($1兆8,700億)を約$2,020億上回る。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>산타 랠리, 숫자로 세어 보니 평범했다.</b></a> 2015~2025년 12/24~1/5 창 11번 평균 +0.23%(7번 상승), 아무 7거래일 평균 +0.33%와 차이 없고 최근 3년은 모두 하락. 새 리서치.",
+    "en": "<a href=\"#library\"><b>The Santa rally, counted: ordinary.</b></a> 11 Dec 24–Jan 5 windows (2015–25) averaged +0.23%, vs +0.33% for any 7 sessions; last 3 fell.",
+    "es": "<a href=\"#library\"><b>El rally de Santa, contado: normal.</b></a> 11 ventanas 24/12–5/1 (2015–25): media +0,23%, frente a +0,33% de 7 sesiones cualquiera.",
+    "ja": "<a href=\"#library\"><b>サンタラリーを数えてみたら平凡だった。</b></a>2015〜2025年の12/24〜1/5の11回は平均+0.23%(上昇7回)、任意の7営業日平均+0.33%と差がなく、直近3年はすべて下落。新リサーチ。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>D-2, 12/23(수) 22:30 미국 11월 PCE.</b></a> 근원 시장 예상 전년 3.3~3.4%. 10월 근원 3.3%는 연준 12/9 올해 전망 3.3%와 같았다. 추적표에 11월 칸이 채워진다.",
+    "en": "<a href=\"#library\"><b>D-2: US Nov PCE, Wed 12/23 22:30 KST.</b></a> Core consensus 3.3–3.4% y/y. October core (3.3%) matched the Fed's Dec 9 projection of 3.3%.",
+    "es": "<a href=\"#library\"><b>D-2: PCE de nov. en EE. UU., mié 23/12 22:30 KST.</b></a> Consenso subyacente 3,3–3,4% anual; el de octubre (3,3%) igualó la proyección de la Fed.",
+    "ja": "<a href=\"#library\"><b>D-2、12/23(水)22:30 米11月PCE。</b></a>コアの市場予想は前年比3.3〜3.4%。10月のコア3.3%はFRBの12/9見通し3.3%と同じだった。追跡表に11月分が加わる。"
+   }
+  ],
+  "why": {
+   "ko": "오늘 실제로 일어나는 일은 앤트로픽 나스닥100 편입 하나라 1순위로 올리고, 오늘 스냅샷 숫자(8위와의 격차)를 새로 붙였다. 둘째는 오늘 새로 올라온 산타 랠리 리서치로, 사흘 뒤 시작하는 창을 숫자로 점검했다. 셋째 PCE는 어제도 썼지만 D-2가 됐고 10월 실제치와 연준 전망 비교를 새로 붙였다. 스타십 Flight 16은 결과가 허브 피드에 아직 없어 뺐고, 위기 근접도(25.6, 29.4에서 −3.8)는 5점 미만 변화라 뺐다. 스페이스X 락업(D-45)은 어제 썼고, 빚투 지표(12/16 기준)는 2일이 넘어 뺐다.",
+   "en": "The one thing actually happening today is Anthropic's Nasdaq-100 entry, so it leads, with today's snapshot gap to No. 8. Second is today's new Santa rally report, checking a window that opens in three days. Third, PCE ran yesterday but is now D-2, with the October actual vs the Fed projection added. Left out: Starship Flight 16 (no result in the hub feeds yet), crisis proximity (25.6, down 3.8 from 29.4, under the 5-point bar), the SpaceX lock-up (D-45, covered yesterday) and leverage data (as of 12/16, over two days old).",
+   "es": "Lo único que ocurre hoy es la entrada de Anthropic al Nasdaq-100, así que va primero, con la distancia a la 8.ª según la foto de hoy. Segundo, el nuevo informe sobre el rally de Santa, ventana que abre en tres días. Tercero, el PCE ya salió ayer, pero ahora es D-2 y suma el dato real de octubre frente a la Fed. Fuera: Starship Flight 16 (sin resultado aún en los feeds), proximidad de crisis (25,6, −3,8 desde 29,4, bajo el umbral de 5), el lock-up de SpaceX (D-45, ayer) y apalancamiento (datos del 16/12, más de dos días).",
+   "ja": "今日実際に起きるのはアンソロピックのナスダック100入りだけなので1番目にし、今日のスナップショットでの8位との差を加えた。2番目は今日掲載のサンタラリーのリサーチで、3日後に始まる期間を数字で点検した。3番目のPCEは昨日も書いたがD-2となり、10月実績とFRB見通しの比較を加えた。スターシップFlight 16はハブのフィードに結果がまだないため、危機接近度(25.6、29.4から−3.8)は5ポイント未満の変化のため、スペースXロックアップ(D-45)は昨日書いたため、信用取引指標(12/16時点)は2日超のため外した。"
+  }
  }
 ]
