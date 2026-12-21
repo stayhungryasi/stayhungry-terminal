@@ -83,7 +83,7 @@ PAIRS_RAW = [
  (("opus56", "high"), ("fable52", "high"), "Fable 5.2 높음을 Opus 5.6으로 대체할 수 있나"),
  (("opus56", "max"), ("fable52", "max"), "새 1위 vs 이전 1위"),
  (("opus56", "low"), ("opus55", "xhigh"), "Opus 5.6 최저가 Opus 5.5 엑스트라를 대체하나"),
- (("opus56", "medium"), ("fable52", "medium"), "앱 기본값 대 기본값: Opus 5.6 vs Fable 5.2"),
+ (("opus56", "medium"), ("fable52", "medium"), "같은 중간 단계끼리: Opus 5.6 vs Fable 5.2"),
  (("sonnet56", "high"), ("opus56", "low"), "Sonnet을 올릴까, Opus를 낮출까"),
  (("sonnet56", "medium"), ("sonnet55", "xhigh"), "Sonnet 새 기본값 vs 이전 엑스트라"),
  (("opus56", "max"), ("astra63", "max"), "Claude 1위 vs GPT 1위"),

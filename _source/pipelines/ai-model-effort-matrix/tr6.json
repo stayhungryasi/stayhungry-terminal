@@ -2709,11 +2709,6 @@
 "es": "Según cinco áreas de trabajo reales · todos los modelos principales actuales × niveles de esfuerzo · una sola vara (índice AA v5.1)",
 "ja": "実務5業務基準 · 現行の主要モデル全体 × 思考量 · 一つの物差し（AA指数 v5.1）"
 },
-"앱 기본값 대 기본값: Opus 5.6 vs Fable 5.2": {
-"en": "App default vs default: Opus 5.6 vs Fable 5.2",
-"es": "Valor por defecto de la app: Opus 5.6 vs Fable 5.2",
-"ja": "アプリ既定値同士：Opus 5.6 vs Fable 5.2"
-},
 "오픈 웨이트 1위 vs Sonnet 5.6 최저": {
 "en": "Open-weights No. 1 vs Sonnet 5.6 at its lowest",
 "es": "N.º 1 de pesos abiertos vs Sonnet 5.6 al mínimo",
@@ -2808,5 +2803,10 @@
 "en": "Dashboard mapping 33 current major AI models × effort levels = 90 combinations onto five work areas, all on one yardstick, the Artificial Analysis index v5.1. As of 2026-12-22, updated when new models ship.",
 "es": "Panel que aplica 33 modelos de IA actuales × niveles de esfuerzo = 90 combinaciones a cinco áreas de trabajo con una sola vara, el índice de Artificial Analysis v5.1. Al 2026-12-22, se actualiza cuando salen modelos nuevos.",
 "ja": "現行の主要AIモデル33種 × 思考量 = 90通りを、Artificial Analysis指数 v5.1という一つの物差しで5つの業務に当てはめたダッシュボード。基準日 2026-12-22、新モデルが出れば更新。"
+},
+"같은 중간 단계끼리: Opus 5.6 vs Fable 5.2": {
+"en": "Both at Medium: Opus 5.6 vs Fable 5.2",
+"es": "Ambos en Medio: Opus 5.6 vs Fable 5.2",
+"ja": "同じ「中」どうし：Opus 5.6 vs Fable 5.2"
 }
 }
