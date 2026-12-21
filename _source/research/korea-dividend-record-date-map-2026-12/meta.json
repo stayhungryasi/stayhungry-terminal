@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-22",
+ "asof": "2026-12-22",
+ "category": "macro",
+ "title": {
+  "ko": "배당기준일 지도 — 시총 상위 20곳 중 7곳은 12/31에 들고 있어도 결산배당과 무관",
+  "en": "Korea dividend record-date map: at 7 of the top 20, holding on Dec 31 does not earn the year-end dividend",
+  "es": "Mapa de fechas de registro en Corea: en 7 de las 20 mayores, tener acciones el 31 de dic. no da el dividendo final",
+  "ja": "韓国 配当基準日マップ — 上位20社のうち7社は12/31に保有しても期末配当とは無関係"
+ },
+ "dek": {
+  "ko": "시총 상위 20곳의 2026년 결산배당 기준일을 DART 공시 원문으로 확인했다. 7곳은 해를 넘겨 이사회가 정하고, 12월 31일 기준이 확인된 곳은 삼성전자 1곳, 나머지 12곳은 공시에서 찾지 못했다. 새 공시가 나오면 표를 고친다.",
+  "en": "We checked the FY2026 year-end dividend record dates of Korea's 20 largest companies against original DART filings. At 7 the board decides after year-end, Dec 31 is confirmed for 1 (Samsung Electronics), and for 12 no date was found in the filings. The table is updated as new filings come in.",
+  "es": "Revisamos en los avisos originales de DART las fechas de registro del dividendo final de 2026 de las 20 mayores empresas de Corea. En 7 decide el consejo tras el cierre del año, el 31 de dic. está confirmado en 1 (Samsung Electronics) y en 12 no se encontró fecha. La tabla se actualiza con cada nuevo aviso.",
+  "ja": "韓国の時価総額上位20社の2026年期末配当の基準日をDARTの開示原文で確認した。7社は年明けに取締役会が決め、12月31日基準が確認できたのはサムスン電子の1社、残る12社は開示から見つからなかった。新しい開示が出れば表を更新する。"
+ },
+ "key": {
+  "value": "7/20",
+  "label": {
+   "ko": "2026년 결산배당 기준일을 해 넘겨 정한다고 공시한 시총 상위 기업",
+   "en": "Top-20 companies that filed to set the FY2026 record date after year-end",
+   "es": "De las 20 mayores, las que fijarán la fecha de registro de 2026 tras el cierre del año",
+   "ja": "2026年期末配当の基準日を年明けに決めると開示した上位企業"
+  }
+ },
+ "points": {
+  "ko": [
+   "해 넘겨 정하는 7곳: SK하이닉스·현대차·삼성생명·신한지주·기아·한화에어로스페이스·하나금융지주. 나중에 정한 기준일에 주식이 있어야 결산배당을 받는다.",
+   "12월에 쏟아진 '12/31 기준일' 공시는 대부분 정기주총 의결권용이다. 배당 기준일로 읽으면 틀릴 수 있다.",
+   "지난해 실제 기준일은 12월 31일이 6곳, 2~4월이 9곳, 결산배당 공시 없음이 5곳이었다. 삼성생명과 한화에어로스페이스는 올해 바뀐다."
+  ],
+  "en": [
+   "The 7 that decide after year-end: SK hynix, Hyundai Motor, Samsung Life, Shinhan Financial, Kia, Hanwha Aerospace and Hana Financial. The dividend goes to holders on the date set later.",
+   "Most of the 'Dec 31 record date' filings in December are for voting at the annual meeting. Reading them as dividend dates can be wrong.",
+   "Last year's actual dates: Dec 31 at 6, February to April at 9, no year-end dividend filing at 5. Samsung Life and Hanwha Aerospace change this year."
+  ],
+  "es": [
+   "Las 7 que deciden tras el cierre del año: SK hynix, Hyundai Motor, Samsung Life, Shinhan Financial, Kia, Hanwha Aerospace y Hana Financial. Cobra quien tenga acciones en la fecha que se fije después.",
+   "La mayoría de los avisos de diciembre con 'fecha de registro 31 dic.' son para votar en la junta anual. Leerlos como fecha de dividendo puede ser un error.",
+   "Fechas reales del año pasado: 31 de dic. en 6, de febrero a abril en 9 y sin aviso de dividendo final en 5. Samsung Life y Hanwha Aerospace cambian este año."
+  ],
+  "ja": [
+   "年明けに決める7社:SKハイニックス・現代自動車・サムスン生命・新韓金融持株・起亜・ハンファエアロスペース・ハナ金融持株。後で決まる基準日に株を持つ株主が期末配当を受け取る。",
+   "12月に相次いだ「12/31基準日」の開示は、多くが定時株主総会の議決権用。配当基準日と読むと誤ることがある。",
+   "昨年の実際の基準日は12月31日が6社、2〜4月が9社、期末配当の開示なしが5社。サムスン生命とハンファエアロスペースは今年変わる。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "한국 증시",
+   "배당",
+   "배당기준일"
+  ],
+  "en": [
+   "Korea",
+   "Dividends",
+   "Record dates"
+  ],
+  "es": [
+   "Corea",
+   "Dividendos",
+   "Fechas de registro"
+  ],
+  "ja": [
+   "韓国株",
+   "配当",
+   "基準日"
+  ]
+ },
+ "checkpoints": [],
+ "events": [
+  "kr-yearend-ex"
+ ]
+}
