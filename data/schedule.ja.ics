@@ -43,7 +43,7 @@ UID:tsmc-rev-nov@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:TSMC 11月月次売上高 (推定)
+SUMMARY:TSMC 11月月次売上高
 DESCRIPTION:https://investor.tsmc.com/\n日程情報であり、投資助
  言ではありません。\nstayhungryasi.com
 CATEGORIES:AI·산업
@@ -198,17 +198,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:avgo-10k@stayhungryasi.com
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:★ AVGO FY26 10-K 提出予想 (推定)
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:★ AVGO FY26 10-K 提出
 DESCRIPTION:AIラック・バックストップ2件(最大約290億ドル
  ・約430億ドル、重複は未確認)と、上限420億ドルの転換
- 社債の発行有無を確認\nhttps://www.sec.gov/Archives/edgar/data/00
- 01730168/000119312526434271/d148323d8k.htm\n日程情報であり、投資
- 助言ではありません。\nstayhungryasi.com
+ 社債の発行有無を確認\n米国現地日付\nhttps://investors.broa
+ dcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635123acbd29\n日程情報
+ であり、投資助言ではありません。\nstayhungryasi.com
 CATEGORIES:공시
-URL:https://www.sec.gov/Archives/edgar/data/0001730168/000119312526434271/d
- 148323d8k.htm
+URL:https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635
+ 123acbd29
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

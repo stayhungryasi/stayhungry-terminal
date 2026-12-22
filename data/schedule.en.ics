@@ -40,7 +40,7 @@ UID:tsmc-rev-nov@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:TSMC November monthly revenue (est.)
+SUMMARY:TSMC November monthly revenue
 DESCRIPTION:https://investor.tsmc.com/\nSchedule information\, not investme
  nt advice.\nstayhungryasi.com
 CATEGORIES:AI·산업
@@ -192,17 +192,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:avgo-10k@stayhungryasi.com
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:★ AVGO FY26 10-K filing expected (est.)
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:★ AVGO FY26 10-K filed
 DESCRIPTION:Check the two AI-rack backstops (up to ~$29B and ~$43B\; overla
  p unconfirmed) and whether any of the up-to-$42B convertible notes were is
- sued\nhttps://www.sec.gov/Archives/edgar/data/0001730168/00011931252643427
- 1/d148323d8k.htm\nSchedule information\, not investment advice.\nstayhungr
- yasi.com
+ sued\nUS local date\nhttps://investors.broadcom.com/static-files/eb060c5e-
+ fb54-4e4f-b7eb-635123acbd29\nSchedule information\, not investment advice.
+ \nstayhungryasi.com
 CATEGORIES:공시
-URL:https://www.sec.gov/Archives/edgar/data/0001730168/000119312526434271/d
- 148323d8k.htm
+URL:https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635
+ 123acbd29
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

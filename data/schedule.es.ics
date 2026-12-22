@@ -43,7 +43,7 @@ UID:tsmc-rev-nov@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Ingresos mensuales de noviembre de TSMC (estimado)
+SUMMARY:Ingresos mensuales de noviembre de TSMC
 DESCRIPTION:https://investor.tsmc.com/\nInformación de calendario\, no es 
  asesoría de inversión.\nstayhungryasi.com
 CATEGORIES:AI·산업
@@ -201,18 +201,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:avgo-10k@stayhungryasi.com
 DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:★ Presentación prevista del 10-K FY26 de AVGO (estimado)
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:★ 10-K FY26 de AVGO presentado
 DESCRIPTION:Revisar los dos respaldos de racks de IA (hasta ~US$29 mil mill
  ones y ~US$43 mil millones\; superposición sin confirmar) y si se emitió
-  alguna de las notas convertibles de hasta US$42 mil millones\nhttps://www
- .sec.gov/Archives/edgar/data/0001730168/000119312526434271/d148323d8k.htm\
- nInformación de calendario\, no es asesoría de inversión.\nstayhungryas
- i.com
+  alguna de las notas convertibles de hasta US$42 mil millones\nfecha local
+  de EE. UU.\nhttps://investors.broadcom.com/static-files/eb060c5e-fb54-4e4
+ f-b7eb-635123acbd29\nInformación de calendario\, no es asesoría de inver
+ sión.\nstayhungryasi.com
 CATEGORIES:공시
-URL:https://www.sec.gov/Archives/edgar/data/0001730168/000119312526434271/d
- 148323d8k.htm
+URL:https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635
+ 123acbd29
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

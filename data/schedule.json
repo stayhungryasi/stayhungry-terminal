@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-22 09:22",
+ "generated_kst": "2026-12-23 07:17",
  "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-22 09:22",
  "next_send": "2026-12-25",
@@ -139,7 +139,7 @@
     "TSM"
    ],
    "imp": 1,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "tw",
    "source": "https://investor.tsmc.com/",
    "updated": "2026-10-09",
@@ -610,45 +610,45 @@
   },
   {
    "id": "avgo-10k",
-   "date": "2026-12-18",
+   "date": "2026-12-16",
    "time": null,
    "approx": false,
    "end": null,
-   "local": "",
-   "title": "AVGO FY26 10-K 제출 예상",
+   "local": "미국 현지 날짜",
+   "title": "AVGO FY26 10-K 제출",
    "point": "AI 랙 백스톱 2건·전환사채 한도 $420억 확인",
    "cat": "공시",
    "tickers": [
     "AVGO"
    ],
    "imp": 3,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "us",
-   "source": "https://www.sec.gov/Archives/edgar/data/0001730168/000119312526434271/d148323d8k.htm",
+   "source": "https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635123acbd29",
    "updated": "2026-12-15",
    "change": "포인트 보강: 백스톱 2건·전환사채 한도(D-051)",
-   "result": "제출 완료 — FY2026 10-K(회계연도 11/1 종료), 경영진 인증서 날짜 12/16(예상보다 2일 빠름)",
+   "result": "12/16 제출 — AI 랙 보증 한도를 6월분 $290억·10월분 $430억으로 각각 기재, 구매 약정 $1,304.7억(11/1 기준)",
    "i18n": {
     "en": {
-     "t": "AVGO FY26 10-K filing expected",
+     "t": "AVGO FY26 10-K filed",
      "p": "Check the two AI-rack backstops (up to ~$29B and ~$43B; overlap unconfirmed) and whether any of the up-to-$42B convertible notes were issued",
-     "l": "",
+     "l": "US local date",
      "c": "Point expanded: two backstops and the convertible note cap (D-051)",
-     "r": "Filed: FY2026 10-K (fiscal year ended Nov 1); officer certifications dated Dec 16, 2 days before the estimate"
+     "r": "Filed Dec 16: AI-rack guarantee caps listed separately at $29B (June) and $43B (October); purchase commitments $130.47B at Nov 1"
     },
     "es": {
-     "t": "Presentación prevista del 10-K FY26 de AVGO",
+     "t": "10-K FY26 de AVGO presentado",
      "p": "Revisar los dos respaldos de racks de IA (hasta ~US$29 mil millones y ~US$43 mil millones; superposición sin confirmar) y si se emitió alguna de las notas convertibles de hasta US$42 mil millones",
-     "l": "",
+     "l": "fecha local de EE. UU.",
      "c": "Punto ampliado: dos respaldos y el tope de notas convertibles (D-051)",
-     "r": "Presentado: 10-K del FY2026 (ejercicio cerrado el 1 nov); certificaciones fechadas el 16 dic, 2 días antes de lo estimado"
+     "r": "Presentado el 16 dic: topes de garantía de racks de IA por separado, US$29 mil millones (junio) y US$43 mil millones (octubre); compromisos de compra de US$130.47 mil millones al 1 nov"
     },
     "ja": {
-     "t": "AVGO FY26 10-K 提出予想",
+     "t": "AVGO FY26 10-K 提出",
      "p": "AIラック・バックストップ2件(最大約290億ドル・約430億ドル、重複は未確認)と、上限420億ドルの転換社債の発行有無を確認",
-     "l": "",
+     "l": "米国現地日付",
      "c": "ポイント補強:バックストップ2件・転換社債上限(D-051)",
-     "r": "提出済み:FY2026 10-K(11/1終了の会計年度)、経営陣の証明書の日付は12/16(予想より2日早い)"
+     "r": "12/16提出:AIラック保証の上限を6月分290億ドル・10月分430億ドルと個別に記載、購入約定1,304.7億ドル(11/1時点)"
     }
    }
   },
@@ -1905,6 +1905,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
