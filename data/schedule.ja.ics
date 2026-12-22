@@ -354,12 +354,12 @@ UID:fomc-min-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20261230T190000Z
 DTEND:20261230T193000Z
-SUMMARY:FOMC議事要旨 (推定)
+SUMMARY:FOMC議事要旨
 DESCRIPTION:米国 12/30(水) 14:00\n04:00 KST\nhttps://www.federalreserve.
- gov/monetarypolicy/fomccalendars.htm\n日程情報であり、投資助言
- ではありません。\nstayhungryasi.com
+ gov/newsevents/2026-december.htm\n日程情報であり、投資助言で
+ はありません。\nstayhungryasi.com
 CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/newsevents/2026-december.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -404,14 +404,14 @@ UID:us-congress-120@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270103T170000Z
 DTEND:20270103T173000Z
-SUMMARY:米国 第120議会 開会 (推定)
+SUMMARY:米国 第120議会 開会
 DESCRIPTION:下院議長選出・議員宣誓\n米国 1/3(日) 正午 ET\n
- ≈ 02:00 KST\nhttps://bipartisanpolicy.org/article/the-2026-midterms-key-
- dates-and-events/\n日程情報であり、投資助言ではありませ
- ん。\nstayhungryasi.com
+ ≈ 02:00 KST\nhttps://democraticwhip.house.gov/newsroom/press-releases/ma
+ jority-leader-elect-clark-releases-2027-house-calendar\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
 CATEGORIES:정치
-URL:https://bipartisanpolicy.org/article/the-2026-midterms-key-dates-and-ev
- ents/
+URL:https://democraticwhip.house.gov/newsroom/press-releases/majority-leade
+ r-elect-clark-releases-2027-house-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -457,12 +457,12 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:JPモルガン・ヘルスケア・カンファレンス(サンフ
- ランシスコ) (推定)
-DESCRIPTION:米国現地日付\nhttps://www.bcg.com/industries/health-care/
- jp-morgan-health-care-conference\n日程情報であり、投資助言で
+ ランシスコ)
+DESCRIPTION:米国現地日付\nhttps://www.jpmorgan.com/about-us/events-co
+ nferences/health-care-conference\n日程情報であり、投資助言で
  はありません。\nstayhungryasi.com
 CATEGORIES:시장
-URL:https://www.bcg.com/industries/health-care/jp-morgan-health-care-confer
+URL:https://www.jpmorgan.com/about-us/events-conferences/health-care-confer
  ence
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -344,12 +344,12 @@ UID:fomc-min-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20261230T190000Z
 DTEND:20261230T193000Z
-SUMMARY:FOMC minutes (est.)
+SUMMARY:FOMC minutes
 DESCRIPTION:US Dec 30 (Wed) 14:00\n04:00 KST\nhttps://www.federalreserve.go
- v/monetarypolicy/fomccalendars.htm\nSchedule information\, not investment 
- advice.\nstayhungryasi.com
+ v/newsevents/2026-december.htm\nSchedule information\, not investment advi
+ ce.\nstayhungryasi.com
 CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/newsevents/2026-december.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -393,14 +393,14 @@ UID:us-congress-120@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270103T170000Z
 DTEND:20270103T173000Z
-SUMMARY:120th US Congress convenes (est.)
+SUMMARY:120th US Congress convenes
 DESCRIPTION:Speaker election and swearing-in\nUS Jan 3 (Sun)\, noon ET\n≈
-  02:00 KST\nhttps://bipartisanpolicy.org/article/the-2026-midterms-key-dat
- es-and-events/\nSchedule information\, not investment advice.\nstayhungrya
- si.com
+  02:00 KST\nhttps://democraticwhip.house.gov/newsroom/press-releases/major
+ ity-leader-elect-clark-releases-2027-house-calendar\nSchedule information\
+ , not investment advice.\nstayhungryasi.com
 CATEGORIES:정치
-URL:https://bipartisanpolicy.org/article/the-2026-midterms-key-dates-and-ev
- ents/
+URL:https://democraticwhip.house.gov/newsroom/press-releases/majority-leade
+ r-elect-clark-releases-2027-house-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -445,12 +445,12 @@ UID:jpm-hc-2027@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
-SUMMARY:J.P. Morgan Healthcare Conference (San Francisco) (est.)
-DESCRIPTION:US local dates\nhttps://www.bcg.com/industries/health-care/jp-m
- organ-health-care-conference\nSchedule information\, not investment advice
+SUMMARY:J.P. Morgan Healthcare Conference (San Francisco)
+DESCRIPTION:US local dates\nhttps://www.jpmorgan.com/about-us/events-confer
+ ences/health-care-conference\nSchedule information\, not investment advice
  .\nstayhungryasi.com
 CATEGORIES:시장
-URL:https://www.bcg.com/industries/health-care/jp-morgan-health-care-confer
+URL:https://www.jpmorgan.com/about-us/events-conferences/health-care-confer
  ence
 TRANSP:TRANSPARENT
 END:VEVENT
