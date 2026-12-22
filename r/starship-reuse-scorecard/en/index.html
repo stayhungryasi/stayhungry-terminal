@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-fix="en" data-langs="ko,en,es,ja" data-home="/r/starship-reuse-scorecard/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starship reuse scorecard: 4 booster and 2 Ship recoveries, no Ship has flown twice · Stayhungry.ASI</title>
+<meta name="description" content="One table that tracks how each booster and Ship ended, which vehicles flew again and R&amp;D spending per flight. It gains a row with every flight.">
+<link rel="canonical" href="https://stayhungryasi.com/r/starship-reuse-scorecard/en/">
+<meta property="og:type" content="article"><meta property="og:title" content="Starship reuse scorecard: 4 booster and 2 Ship recoveries, no Ship has flown twice · Stayhungry.ASI"><meta property="og:description" content="One table that tracks how each booster and Ship ended, which vehicles flew again and R&amp;D spending per flight. It gains a row with every flight."><meta property="og:url" content="https://stayhungryasi.com/r/starship-reuse-scorecard/en/">
+<meta name="twitter:site" content="@shaferwineX">
+<meta name="theme-color" content="#0A0C10"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230D111D'/%3E%3Cpath d='M8 11l6 5-6 5' stroke='%23E9B7A2' stroke-width='2.6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M16 22h8' stroke='%23E9B7A2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/rss+xml" title="Stayhungry.ASI research" href="/r/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0C10;--card:#12161E;--line:#1D2330;--line2:#2E3445;--ink:#EEF0F5;--ink2:#C3C9D6;--mute:#8D95A8;--or:#F26522;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink2);font:16px/1.75 "Noto Sans KR",system-ui,sans-serif}
+a{color:var(--or)}
+.top{position:sticky;top:0;z-index:5;background:#0A0C10ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:980px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-family:var(--mono);font-size:13px;letter-spacing:.2em;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+.brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--or);margin-right:10px;vertical-align:1px}
+.top a.back{margin-left:auto}.top a.devb{font-family:var(--mono);font-size:12px;color:var(--or);text-decoration:none;border:1px solid var(--line2);border-radius:8px;padding:6px 9px;white-space:nowrap;flex:none}.top a.devb:hover{border-color:var(--or)}@media(max-width:560px){.top a.devb{display:none}}
+.top a.back{font-family:var(--mono);font-size:12.5px;color:var(--or);text-decoration:none;white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+main{max-width:980px;margin:0 auto;padding:30px 20px 60px}
+.eb{font-family:var(--mono);font-size:12.5px;letter-spacing:.18em;color:var(--or);text-transform:uppercase}
+h1.t{color:var(--ink);font-size:clamp(28px,4.6vw,46px);line-height:1.2;font-weight:900;margin:.3em 0 .35em;letter-spacing:-.01em}
+.meta{font-family:var(--mono);font-size:12.5px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 16px}
+.brief{margin:26px 0 30px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+.lt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.lt button{font:600 12.5px var(--mono);letter-spacing:.06em;color:var(--ink2);background:none;border:1px solid var(--line2);border-radius:999px;padding:6px 12px;cursor:pointer}
+.lt button.on{background:var(--or);border-color:var(--or);color:#0A0C10}
+.bp[hidden]{display:none}
+.dek{color:var(--ink);font-size:clamp(19px,2.3vw,24px);font-weight:800;line-height:1.45;margin:0 0 16px}
+.kg{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;align-items:start}
+.kv b{display:block;font-size:clamp(34px,5vw,52px);font-weight:900;color:var(--or);line-height:1.05;letter-spacing:-.02em;word-break:keep-all}
+.kv small,.lbl{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--mute);margin:6px 0}
+.pts{margin:0;padding-left:20px}.pts li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.chips span{font-family:var(--mono);font-size:12px;border:1px solid var(--line2);border-radius:999px;padding:3px 10px;color:var(--ink2)}
+.ck{margin:12px 0 0;padding:0;list-style:none}.ck li{font-size:14.5px;margin:3px 0}.ck time{font-family:var(--mono);color:var(--or);margin-right:8px}
+.note{font-size:13px;color:var(--mute);border:1px dashed var(--line2);border-radius:10px;padding:10px 14px;margin:18px 0 0;line-height:1.6}
+.doc h2{color:var(--ink);font-size:clamp(21px,2.6vw,27px);font-weight:900;margin:2em 0 .5em;padding-top:.6em;border-top:1px solid var(--line);line-height:1.35}
+.doc h3{color:var(--ink);font-size:19px;font-weight:800;margin:1.5em 0 .4em}
+.doc b{color:var(--ink)}.doc li p{margin:.2em 0}
+.doc ul.check{list-style:none;padding-left:4px}.doc ul.check li:before{content:"☐ ";color:var(--or)}
+.doc blockquote{margin:16px 0;border-left:3px solid var(--or);padding:4px 16px;color:var(--ink2)}
+.doc hr{border:0;border-top:1px solid var(--line);margin:24px 0}
+.tw{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.55}
+th,td{text-align:left;vertical-align:top;padding:8px 11px;border-bottom:1px solid var(--line)}
+th{background:var(--card);color:var(--ink);font-weight:700}th p,td p{margin:0}
+figure.fig{margin:20px 0;background:#fcfcfb;border-radius:12px;padding:12px;overflow-x:auto}
+figure.fig svg{width:100%;height:auto;min-width:560px;display:block;
+ --cds-text-primary:#141413;--cds-text-secondary:#5E5D59;--cds-chart-axis:#9A988F;--cds-chart-muted:#C9C7BD;--cds-chart-reference:#7B7A73;--cds-chart-categorical-1:#D9480F;--cds-chart-reference-tint:#F0EEE6;--cds-chart-grid:#E6E4DC;--cds-chart-status-good:#2EA87A;--cds-chart-status-critical:#E5484D;--cds-chart-status-warning:#E3A008}
+figure.fig figcaption{font-size:12.5px;color:#5E5D59;margin-top:6px}
+.frame{width:100%;border:1px solid var(--line);border-radius:14px;background:#0A0C10;min-height:80vh;display:block}
+.wide{max-width:1240px}body.w .top .in,body.w footer{max-width:1240px}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
+.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink2)}
+.rel a:hover{border-color:var(--or)}.rel b{display:block;color:var(--ink);font-size:16px;line-height:1.4}.rel small{font-family:var(--mono);font-size:11.5px;color:var(--mute)}
+footer{max-width:980px;margin:0 auto;padding:20px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12.5px;color:var(--mute);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--mute);text-decoration:none}
+footer .fr{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.soc{display:flex;gap:6px;flex-wrap:wrap}footer a.soci{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--mute)}footer a.soci:hover{color:var(--or,#F26522);border-color:var(--or,#F26522)}@media(max-width:640px){footer .fr{align-items:flex-start}}
+@media (max-width:640px){.kg{grid-template-columns:1fr}.brief{padding:16px}main{padding:22px 16px 48px}}
+
+.rsres{margin:14px 0 4px;background:var(--card);border:1px solid var(--line2);border-left:4px solid var(--or);border-radius:12px;padding:12px 16px}.rsres[hidden]{display:none}
+.rsres p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2)}.rsres p+p{margin-top:8px}.rsres b{color:var(--ink)}.rsres small{display:block;font:600 11.5px var(--mono);letter-spacing:.08em;color:var(--or);margin-bottom:4px}
+.rsres a{color:var(--mute);font-size:13px}
+.shr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 4px}.shr span{font:600 12px var(--mono);letter-spacing:.08em;color:var(--mute);margin-right:2px}
+.shr button,.shr a{font-size:13px;font-weight:600;line-height:1;font-family:inherit;color:var(--ink2);background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:9px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.shr button:hover,.shr a:hover{color:#fff;border-color:var(--or)}.shr .pri{background:var(--or);border-color:var(--or);color:#fff}
+.lb{position:fixed;inset:0;z-index:200;background:#06080c;display:flex;flex-direction:column}.lb[hidden]{display:none}
+.lbh{display:flex;align-items:center;gap:8px;padding:10px 14px;flex:none}.lbh b{font:600 14px var(--mono);color:var(--ink2);margin-right:auto}
+.lbh button{font-size:13px;font-weight:600;line-height:1;font-family:inherit;color:var(--ink);background:#161b25;border:1px solid var(--line2);border-radius:999px;padding:9px 13px;cursor:pointer}.lbh button:hover{border-color:var(--or)}.lbh .pri{background:var(--or);border-color:var(--or);color:#fff}
+.lbt{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}.lbt::-webkit-scrollbar{display:none}
+.lbt div{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;padding:4px 10px 14px;min-width:0}
+.lbt img{max-width:100%;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);width:auto;height:auto;object-fit:contain;border-radius:10px;margin:0}
+.lbn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(18,22,30,.85);color:#fff;font-size:22px;cursor:pointer}.lbn.p{left:14px}.lbn.n{right:14px}.lbn[disabled]{opacity:.25;cursor:default}
+@media(max-width:700px){.lbn{display:none}.lbh{padding:8px 10px;gap:6px}.lbh button{padding:9px 11px}}
+.tst{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:300;background:#fff;color:#0A0C10;font-size:14px;font-weight:700;line-height:1;padding:12px 18px;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+</style><link rel="alternate" hreflang="ko" href="https://stayhungryasi.com/r/starship-reuse-scorecard/"><link rel="alternate" hreflang="en" href="https://stayhungryasi.com/r/starship-reuse-scorecard/en/"><link rel="alternate" hreflang="es-MX" href="https://stayhungryasi.com/r/starship-reuse-scorecard/es/"><link rel="alternate" hreflang="ja" href="https://stayhungryasi.com/r/starship-reuse-scorecard/ja/"><link rel="alternate" hreflang="x-default" href="https://stayhungryasi.com/r/starship-reuse-scorecard/en/"><meta property="og:image" content="https://stayhungryasi.com/r/starship-reuse-scorecard/og.en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://stayhungryasi.com/r/starship-reuse-scorecard/og.en.jpg"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Starship reuse scorecard: 4 booster and 2 Ship recoveries, no Ship has flown twice", "inLanguage": "en", "datePublished": "2026-12-23", "description": "One table that tracks how each booster and Ship ended, which vehicles flew again and R&D spending per flight. It gains a row with every flight.", "url": "https://stayhungryasi.com/r/starship-reuse-scorecard/en/", "translationOfWork": {"@type": "Article", "url": "https://stayhungryasi.com/r/starship-reuse-scorecard/", "inLanguage": "ko"}, "author": {"@type": "Organization", "name": "Stayhungry.ASI", "url": "https://stayhungryasi.com/"}, "publisher": {"@type": "Organization", "name": "Stayhungry.ASI", "url": "https://stayhungryasi.com/"}}</script><meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="/"><i></i>STAY HUNGRY.ASI</a><a class="back" data-l="en" data-lib href="/en/#library">← Research library</a><a class="back" data-l="ko" data-lib href="/ko/#library" hidden>← 리서치 라이브러리</a><a class="back" data-l="es" data-lib href="/es/#library" hidden>← Biblioteca de investigación</a><a class="back" data-l="ja" data-lib href="/ja/#library" hidden>← リサーチライブラリ</a><a class="devb" href="/#dev" data-dev title="Esc">&lt;/&gt; DEV</a></div></header><main><p class="eb">RESEARCH · Sectors · TRANSLATED FROM KOREAN</p><h1 class="t">Starship reuse scorecard: 4 booster and 2 Ship recoveries, no Ship has flown twice</h1><p class="meta" style="font-size:15px;color:var(--ink2);font-family:inherit" lang="ko">스타십 재사용 성적표 — 부스터 회수 4회·Ship 회수 2회, Ship 재비행은 아직 0회</p><div class="meta" data-l="en"><span>Sectors</span><span>Published 2026-12-23</span><span>Data as of 2026-12-22</span><span>2 min read</span><span>10 sources</span></div><div class="meta" data-l="ko" hidden><span>섹터</span><span>작성 2026-12-23</span><span>데이터 기준 2026-12-22</span><span>2분 분량</span><span>출처 10개</span></div><div class="meta" data-l="es" hidden><span>Sectores</span><span>Publicado 2026-12-23</span><span>Datos al 2026-12-22</span><span>2 min de lectura</span><span>10 fuentes</span></div><div class="meta" data-l="ja" hidden><span>セクター</span><span>作成 2026-12-23</span><span>データ基準 2026-12-22</span><span>2分で読める</span><span>出典10件</span></div><div class="rsres" data-ev="starship-17" hidden></div><div class="shr"></div><section class="brief"><div class="lt" role="tablist"><button data-set="en" class="on">EN</button><button data-set="ko" class="">한국어</button><button data-set="es" class="">ES</button><button data-set="ja" class="">日本語</button></div><div class="bp" data-l="en">
+<p class="dek">One table that tracks how each booster and Ship ended, which vehicles flew again and R&amp;D spending per flight. It gains a row with every flight.</p>
+<div class="kg"><div class="kv"><small>KEY NUMBER</small><b>0/3</b><small style="letter-spacing:.04em;text-transform:none">Reflights of the same Ship / hub milestone (2028)</small></div>
+<div><p class="lbl">BRIEF</p><ul class="pts"><li>Booster and Ship have been recovered on the same flight once: Flight 16, launched 2026-12-21.</li><li>From first recovery to first reflight took 465 days for Falcon 9 and 226 for the Starship booster. The Ship count is at day 38.</li><li>Space segment R&amp;D per flight is $1.08B (Jan–Sep 2026), more than 10 times the hub milestone of $100M. That figure includes development and is not launch cost.</li></ul></div></div>
+<div class="chips"><span>SPCX</span><span>Starship</span><span>Reuse</span><span>SpaceX</span></div>
+<p class="note">AI-assisted research from stayhungryasi.com. Written on the date shown; numbers may have changed since. Not investment advice.</p></div><div class="bp" data-l="ko" hidden>
+<p class="dek">비행마다 부스터와 Ship이 어떻게 끝났는지, 다시 난 기체가 있는지, 비행당 연구개발비가 얼마인지 한 표에 쌓는다. 비행이 있을 때마다 한 줄씩 늘어난다.</p>
+<div class="kg"><div class="kv"><small>핵심 숫자</small><b>0/3</b><small style="letter-spacing:.04em;text-transform:none">같은 Ship 재비행 횟수 / 허브 이정표(2028)</small></div>
+<div><p class="lbl">요약</p><ul class="pts"><li>한 비행에서 부스터와 Ship을 모두 회수한 것은 1회, 2026-12-21에 발사한 Flight 16이다.</li><li>첫 회수에서 첫 재비행까지 팰컨 9은 465일, 스타십 부스터는 226일 걸렸다. Ship은 38일째 세는 중이다.</li><li>비행당 우주부문 연구개발비는 $10.8억(2026년 1~9월)으로 허브 이정표 $1억의 10배가 넘는다. 발사 원가가 아니라 개발비가 포함된 숫자다.</li></ul></div></div>
+<div class="chips"><span>SPCX</span><span>스타십</span><span>재사용</span><span>스페이스X</span></div>
+<p class="note">AI 도움을 받아 작성한 stayhungryasi.com 리서치입니다. 작성일 기준이며 이후 숫자가 바뀌었을 수 있습니다. 투자 권유가 아닙니다.</p></div><div class="bp" data-l="es" hidden>
+<p class="dek">Una sola tabla con el final de cada propulsor y cada Ship, los vehículos que volvieron a volar y la I+D por vuelo. Suma una fila con cada vuelo.</p>
+<div class="kg"><div class="kv"><small>CIFRA CLAVE</small><b>0/3</b><small style="letter-spacing:.04em;text-transform:none">Revuelos del mismo Ship / hito del hub (2028)</small></div>
+<div><p class="lbl">RESUMEN</p><ul class="pts"><li>Propulsor y Ship se recuperaron en un mismo vuelo una vez: el vuelo 16, lanzado el 2026-12-21.</li><li>De la primera recuperación al primer revuelo pasaron 465 días en Falcon 9 y 226 en el propulsor de Starship. La cuenta del Ship va en el día 38.</li><li>La I+D del segmento espacial por vuelo es de 1,077 millones USD (ene.–sep. 2026), más de 10 veces el hito del hub de 100 millones USD. Incluye desarrollo y no es el costo de lanzamiento.</li></ul></div></div>
+<div class="chips"><span>SPCX</span><span>Starship</span><span>Reutilización</span><span>SpaceX</span></div>
+<p class="note">Investigación asistida por IA de stayhungryasi.com. Vigente a la fecha indicada; las cifras pueden haber cambiado. No es asesoría de inversión.</p></div><div class="bp" data-l="ja" hidden>
+<p class="dek">飛行ごとにブースターとShipがどう終わったか、再び飛んだ機体はあるか、1飛行あたりの研究開発費はいくらかを1つの表に積み上げる。飛行のたびに1行ずつ増える。</p>
+<div class="kg"><div class="kv"><small>重要な数字</small><b>0/3</b><small style="letter-spacing:.04em;text-transform:none">同じShipの再飛行回数 / ハブの目安(2028年)</small></div>
+<div><p class="lbl">要約</p><ul class="pts"><li>1回の飛行でブースターとShipの両方を回収したのは1回、2026-12-21に打ち上げたFlight 16だ。</li><li>初回収から初の再飛行まで、ファルコン9は465日、スターシップのブースターは226日かかった。Shipは38日目で、まだ数えている。</li><li>1飛行あたりの宇宙部門研究開発費は10.8億ドル(2026年1〜9月)で、ハブの目安1億ドルの10倍を超える。打ち上げ原価ではなく開発費を含む数字だ。</li></ul></div></div>
+<div class="chips"><span>SPCX</span><span>スターシップ</span><span>再使用</span><span>SpaceX</span></div>
+<p class="note">AIの支援を受けて作成したstayhungryasi.comのリサーチです。作成日時点の内容で、その後数値が変わっている可能性があります。投資助言ではありません。</p></div></section><p class="note" style="margin:0 0 26px">This is a translation of the Korean original. If anything differs, the Korean original prevails. <a href="/r/starship-reuse-scorecard/?ko" hreflang="ko">Read the Korean original →</a></p><article class="doc" id="full" lang="en"><p><b>As of Dec 22, 2026 (US) · one row added per flight · sources: Launch Library records, SpaceX 10-Q</b></p>
+<blockquote><p><b>💡 The one-line answer</b><br>Recovery so far: boosters 4, Ships 2, both on one flight 1. Reuse so far: boosters 2, and 0 for a Ship that came back from orbit.</p></blockquote>
+<h2>Scorecard</h2>
+<div class="tw"><table><thead><tr><th>Item</th><th>Now</th><th>Hub milestone</th><th>How to read it</th></tr></thead><tbody>
+<tr><td><b>Booster tower recoveries</b></td><td><b>4</b></td><td>—</td><td>Total since 2024</td></tr>
+<tr><td><b>Ship tower recoveries</b></td><td><b>2</b></td><td>—</td><td>Upper stages back from orbit</td></tr>
+<tr><td><b>Booster reflights</b></td><td><b>2</b></td><td>—</td><td>Times the same booster flew a second time</td></tr>
+<tr><td><b>Ship reflights</b></td><td><b>0</b></td><td>Same Ship 3+ times (2028)</td><td>The line that decides reuse economics</td></tr>
+<tr><td><b>Flights per year</b></td><td><b>5 in 2026</b></td><td>12+ a year (2027)</td><td>Orbital and suborbital together</td></tr>
+<tr><td><b>Space segment R&amp;D per flight</b></td><td><b>$1.08B</b></td><td>$100M or less (2029)</td><td>Jan–Sep 2026: $3.23B ÷ 3 flights</td></tr>
+</tbody></table></div>
+<h2>Flight by flight (2026)</h2>
+<div class="tw"><table><thead><tr><th>Flight</th><th>Launch (US)</th><th>Booster</th><th>Ship</th><th>Record</th></tr></thead><tbody>
+<tr><td><b>16</b></td><td>Dec 21, 2026</td><td><b style="color:#2EA87A">Tower recovery</b> <small>B23</small></td><td><b style="color:#2EA87A">Tower recovery</b> <small>S43</small></td><td><a href="https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/" target="_blank" rel="noopener">Launch record</a></td></tr>
+<tr><td><b>15</b></td><td>Nov 13, 2026</td><td><b style="color:#E5484D">Landing failed / lost</b> <small>B22</small></td><td><b style="color:#2EA87A">Tower recovery</b> <small>S42</small></td><td><a href="https://ll.thespacedevs.com/2.4.0/launches/0f867f0c-5422-4d44-93b8-d7faaae7019b/" target="_blank" rel="noopener">Launch record</a></td></tr>
+<tr><td><b>14</b></td><td>Sep 28, 2026</td><td><b style="color:#2F8FDD">Splashdown</b> <small>B21</small></td><td><b style="color:#2F8FDD">Splashdown</b> <small>S41</small></td><td><a href="https://ll.thespacedevs.com/2.4.0/launches/7d1afb26-6f9c-429b-9ccf-29012fd1e519/" target="_blank" rel="noopener">Launch record</a></td></tr>
+<tr><td><b>13</b></td><td>Jul 24, 2026</td><td><b style="color:#E5484D">Landing failed / lost</b> <small>B20</small></td><td><b style="color:#2F8FDD">Splashdown</b> <small>S40</small></td><td><a href="https://ll.thespacedevs.com/2.4.0/launches/ac897b9f-44d2-4ff4-8416-1a0a076e98a2/" target="_blank" rel="noopener">Launch record</a></td></tr>
+<tr><td><b>12</b></td><td>May 22, 2026</td><td><b style="color:#E5484D">Landing failed / lost</b> <small>B19</small></td><td><b style="color:#2F8FDD">Splashdown</b> <small>S39</small></td><td><a href="https://ll.thespacedevs.com/2.4.0/launches/ed83366c-872c-4484-97c1-bc74832304fc/" target="_blank" rel="noopener">Launch record</a></td></tr>
+</tbody></table></div>
+<p>Next is Flight 17. The launch record targets Jan 2027, with no date set.</p>
+<h2>Days from first recovery to first reflight</h2>
+<div style="overflow-x:auto"><svg viewBox="0 0 680 184" role="img" aria-label="Days from first recovery to first reflight" style="width:100%;min-width:520px;max-width:680px;height:auto;display:block;margin:10px 0;font-family:'Noto Sans KR',system-ui,sans-serif"><defs><pattern id="shc" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#2A3040"/><rect width="4" height="8" fill="#F26522"/></pattern></defs><text x="0" y="18" font-size="15" fill="#C3C9D6">Falcon 9 booster (2015-12-21 → 2017-03-30)</text><rect x="0" y="26" width="500" height="24" rx="4" fill="#8D95A8"/><text x="510" y="44" font-size="17" font-weight="800" fill="#EEF0F5">465 days</text><text x="0" y="80" font-size="15" fill="#C3C9D6">Starship booster (2024-10-13 → 2025-05-27)</text><rect x="0" y="88" width="243" height="24" rx="4" fill="#2F8FDD"/><text x="253" y="106" font-size="17" font-weight="800" fill="#EEF0F5">226 days</text><text x="0" y="142" font-size="15" fill="#C3C9D6">Ship (first recovery 2026-11-14 → not yet)</text><rect x="0" y="150" width="41" height="24" rx="4" fill="url(#shc)"/><text x="51" y="168" font-size="17" font-weight="800" fill="#EEF0F5">day 38, no reflight</text></svg></div>
+<p>All three bars run from the first recovery of any vehicle of that type to the first time a recovered one flew again. Hatching means the count is still running.</p>
+<h2>Vehicles that flew again</h2>
+<div class="tw"><table><thead><tr><th>Vehicle</th><th>First flight</th><th>Second flight</th><th>Gap</th></tr></thead><tbody>
+<tr><td><b>B14</b></td><td>Jan 16, 2025</td><td>May 27, 2025</td><td><b>131 days</b></td></tr>
+<tr><td><b>B15</b></td><td>Mar 6, 2025</td><td>Oct 13, 2025</td><td><b>221 days</b></td></tr>
+</tbody></table></div>
+<h2>Limits</h2><ul><li>R&amp;D per flight is not launch cost. It includes all development of new vehicles, and SpaceX does not publish a cost per flight.</li><li>The hub milestones are checkpoints set by the hub&#x27;s overnight research agent, not SpaceX targets.</li><li>2026 outcomes were checked in the original launch records. The 2024–2025 recoveries and reflights and the Falcon 9 dates were checked in search excerpts.</li></ul>
+<h2>Sources</h2><ul><li><a href="https://ll.thespacedevs.com/2.4.0/launches/?search=Starship" target="_blank" rel="noopener">Launch Library 2: Starship launch records (per-flight links in the table)</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R27.htm" target="_blank" rel="noopener">SpaceX 10-Q (Q3 2026), segment note: Space segment R&amp;D</a></li><li><a href="https://en.wikipedia.org/wiki/List_of_Super_Heavy_boosters" target="_blank" rel="noopener">Wikipedia: List of Super Heavy boosters</a></li><li><a href="https://en.wikipedia.org/wiki/SES-10" target="_blank" rel="noopener">Wikipedia: SES-10, first Falcon 9 reflight (2017-03-30)</a></li><li><a href="https://stayhungryasi.com/#agent" target="_blank" rel="noopener">Hub SpaceX overnight agent: milestones</a></li></ul>
+<p>stayhungryasi.com</p>
+</article><div class="shr"></div><div data-l="en"><p class="lbl" style="margin-top:40px">MORE RESEARCH</p><div class="rel"><a href="/r/starship-flight-16-recovered-not-reused-2026-12/en/"><small>Sectors · 2026-12-23</small><b>Starship Flight 16: both stages recovered, but no Ship has been reused yet</b></a><a href="/r/memory-cycle-dashboard-2026-12/en/"><small>Sectors · 2026-12-11</small><b>Memory cycle dashboard: Micron, SK hynix and Samsung in their own numbers and words</b></a><a href="/r/precedent-01-spcx-lockup-2026-12/en/"><small>Sectors · 2026-12-06</small><b>SpaceX lock-up days: what the stock did the last 8 times</b></a></div></div><div data-l="ko" hidden><p class="lbl" style="margin-top:40px">다른 리서치</p><div class="rel"><a href="/r/starship-flight-16-recovered-not-reused-2026-12/"><small>섹터 · 2026-12-23</small><b>스타십 Flight 16 — 두 단을 모두 회수했다, Ship 재사용은 아직 0번</b></a><a href="/r/memory-cycle-dashboard-2026-12/"><small>섹터 · 2026-12-11</small><b>메모리 사이클 대시보드 — 마이크론·SK하이닉스·삼성전자, 회사가 낸 숫자와 말</b></a><a href="/r/precedent-01-spcx-lockup-2026-12/"><small>섹터 · 2026-12-06</small><b>스페이스X 락업 해제일, 주가는 어땠나 — 지난 8번</b></a></div></div><div data-l="es" hidden><p class="lbl" style="margin-top:40px">MÁS INVESTIGACIÓN</p><div class="rel"><a href="/r/starship-flight-16-recovered-not-reused-2026-12/es/"><small>Sectores · 2026-12-23</small><b>Vuelo 16 de Starship: ambas etapas recuperadas, pero ningún Ship se ha reutilizado</b></a><a href="/r/memory-cycle-dashboard-2026-12/es/"><small>Sectores · 2026-12-11</small><b>Tablero del ciclo de memoria: Micron, SK hynix y Samsung en sus propias cifras y palabras</b></a><a href="/r/precedent-01-spcx-lockup-2026-12/es/"><small>Sectores · 2026-12-06</small><b>Días de lock-up de SpaceX: qué hizo la acción las últimas 8 veces</b></a></div></div><div data-l="ja" hidden><p class="lbl" style="margin-top:40px">ほかのリサーチ</p><div class="rel"><a href="/r/starship-flight-16-recovered-not-reused-2026-12/ja/"><small>セクター · 2026-12-23</small><b>スターシップ Flight 16 — 2段とも回収、Shipの再使用はまだ0回</b></a><a href="/r/memory-cycle-dashboard-2026-12/ja/"><small>セクター · 2026-12-11</small><b>メモリサイクル・ダッシュボード — マイクロン・SKハイニックス・サムスン電子、会社が出した数字と発言</b></a><a href="/r/precedent-01-spcx-lockup-2026-12/ja/"><small>セクター · 2026-12-06</small><b>スペースXのロックアップ解除日、株価はどう動いたか — 過去8回</b></a></div></div></main><footer><span>Not investment advice. 투자 권유 아님.</span><span class="fr"><span class="soc"><a class="soci" href="https://www.youtube.com/@futurefieldtrip" target="_blank" rel="noopener" title="YouTube @futurefieldtrip" aria-label="YouTube @futurefieldtrip"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8.5 5.5v13l10.5-6.5z" fill="currentColor"/></svg></a><a class="soci" href="https://www.instagram.com/stayhungryasi/" target="_blank" rel="noopener" title="Instagram @stayhungryasi" aria-label="Instagram @stayhungryasi"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3.8 8.6h3.4l1.7-2.6h6.2l1.7 2.6h3.4v10.2H3.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13.4" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></a><a class="soci" href="https://x.com/shaferwineX" target="_blank" rel="noopener" title="X @shaferwineX" aria-label="X @shaferwineX"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.5 5.5l11 13M17.5 5.5l-11 13" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg></a><a class="soci" href="https://www.threads.com/@stayhungryasi" target="_blank" rel="noopener" title="Threads @stayhungryasi" aria-label="Threads @stayhungryasi"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><text x="12" y="17.2" text-anchor="middle" font-size="16.5" font-weight="700" fill="currentColor" font-family="Inter,system-ui,sans-serif">@</text></svg></a><a class="soci" href="https://www.tiktok.com/@shaferwinex" target="_blank" rel="noopener" title="TikTok @shaferwinex" aria-label="TikTok @shaferwinex"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M10 17.2V5.2l8-1.6v11.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="7.6" cy="17.4" rx="2.6" ry="2" fill="currentColor"/><ellipse cx="15.6" cy="15.6" rx="2.6" ry="2" fill="currentColor"/></svg></a><a class="soci" href="https://t.me/stayhungryasi" target="_blank" rel="noopener" title="Telegram @stayhungryasi" aria-label="Telegram @stayhungryasi"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3.6 11.4L20.2 4.6l-2.9 14.6-5.4-4.3-3 2.9v-4.9l8.3-6.3-10 5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a></span><a href="https://stayhungryasi.com/" target="_blank" rel="noopener">stayhungryasi.com</a></span></footer><script>
+(function(){var L=['en','ko','es','ja'],H=document.documentElement,fix=H.getAttribute('data-fix'),av=(H.getAttribute('data-langs')||'ko').split(','),home=H.getAttribute('data-home')||'',p=null;
+try{p=JSON.parse(localStorage.getItem('sha-lang'))}catch(e){}
+if(L.indexOf(p)<0){var n=(navigator.language||'en').toLowerCase().slice(0,2);p=L.indexOf(n)>=0?n:'en'}
+if(!fix&&home&&p!=='ko'&&av.indexOf(p)>=0&&!/[?&]ko/.test(location.search)&&!/bot|crawl|spider|slurp|preview/i.test(navigator.userAgent)){location.replace(home+p+'/'+location.hash);return;}
+if(fix)p=fix;
+function go(c){if(!home||av.indexOf(c)<0||c===(fix||'ko'))return false;location.href=c==='ko'?home+'?ko':home+c+'/';return true;}
+function set(c){document.querySelectorAll('[data-l]').forEach(function(e){e.hidden=e.getAttribute('data-l')!==c});
+document.querySelectorAll('.lt button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-set')===c)});
+document.querySelectorAll('a[data-lib]').forEach(function(a){a.href='/'+c+'/#library'});}
+document.addEventListener('click',function(e){var b=e.target.closest('[data-set]');if(b){var c=b.getAttribute('data-set');try{localStorage.setItem('sha-lang',JSON.stringify(c))}catch(x){}if(!go(c))set(c);}});
+set(p);})();
+</script><script>
+/* Esc (or the DEV button) opens the hub's developer view on the research library, like every hub page does. */
+(function(){function go(){var b=document.querySelector('.top a.back:not([hidden])'),h=b?b.getAttribute('href'):'/#library';try{localStorage.setItem('sha-file','"library"')}catch(e){}location.href=h.replace(/#.*$/,'')+'#dev'}
+document.addEventListener('keydown',function(e){if(e.key!=='Escape'||e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey)return;var t=e.target,lb=document.querySelector('.lb');
+if((lb&&!lb.hidden)||(t&&/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))||(t&&t.isContentEditable))return;e.preventDefault();go()});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-dev]');if(a){e.preventDefault();go()}})})();
+</script><script>
+(function(){var H=document.documentElement,lg=H.getAttribute('data-fix')||'ko',
+T={ko:{lbl:'공유',sh:'공유하기',cp:'링크 복사',ok:'링크를 복사했습니다',sv:'저장',all:'전체 공유',one:'이 장 공유',x:'닫기',fail:'이 기기에서는 이미지 공유가 안 됩니다. 저장을 눌러 주세요'},
+en:{lbl:'SHARE',sh:'Share',cp:'Copy link',ok:'Link copied',sv:'Save',all:'Share all',one:'Share card',x:'Close',fail:'Image sharing is not available on this device. Use Save'},
+es:{lbl:'COMPARTIR',sh:'Compartir',cp:'Copiar enlace',ok:'Enlace copiado',sv:'Guardar',all:'Compartir todo',one:'Compartir tarjeta',x:'Cerrar',fail:'Este dispositivo no permite compartir imágenes. Usa Guardar'},
+ja:{lbl:'共有',sh:'共有する',cp:'リンクをコピー',ok:'リンクをコピーしました',sv:'保存',all:'すべて共有',one:'この1枚を共有',x:'閉じる',fail:'この端末では画像を共有できません。保存をお使いください'}}[lg],
+url=location.origin+location.pathname,h1=document.querySelector('h1'),title=(h1?h1.textContent.trim():document.title)+' · Stayhungry.ASI',enc=encodeURIComponent;
+function toast(s){var t=document.createElement('div');t.className='tst';t.textContent=s;document.body.appendChild(t);setTimeout(function(){t.remove()},2200)}
+function copy(){function ok(){toast(T.ok)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,fb)}else fb();
+function fb(){var a=document.createElement('textarea');a.value=url;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}}
+document.querySelectorAll('.shr').forEach(function(b){var h='<span>'+T.lbl+'</span>';
+if(navigator.share)h+='<button type="button" class="pri" data-sh="native">'+T.sh+'</button>';
+h+='<a href="https://twitter.com/intent/tweet?text='+enc(title)+'&url='+enc(url)+'" target="_blank" rel="noopener">X</a>'
++'<a href="https://t.me/share/url?url='+enc(url)+'&text='+enc(title)+'" target="_blank" rel="noopener">Telegram</a>'
++(lg==='ja'?'<a href="https://social-plugins.line.me/lineit/share?url='+enc(url)+'" target="_blank" rel="noopener">LINE</a>':'')
++'<button type="button" data-sh="copy">'+T.cp+'</button>';b.innerHTML=h});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-sh]');if(!b)return;
+if(b.getAttribute('data-sh')==='copy')copy();else navigator.share({title:title,url:url}).catch(function(){})});
+/* card viewer: image links that sit together become one swipeable set */
+var links=[].slice.call(document.querySelectorAll('main a[href]')).filter(function(a){return /\.(webp|png|jpe?g)(\?|$)/i.test(a.getAttribute('href'))&&a.querySelector('img')});
+if(!links.length)return;
+var sets=[],lone=[];links.forEach(function(a){var p=a.parentNode,n=[].filter.call(p.children,function(c){return links.indexOf(c)>=0}).length;
+if(n>1){var s=sets.filter(function(x){return x.p===p})[0];if(!s){s={p:p,a:[]};sets.push(s)}s.a.push(a);a._set=s.a}else{lone.push(a);a._set=lone}});
+var lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.setAttribute('role','dialog');lb.setAttribute('aria-modal','true');
+lb.innerHTML='<div class="lbh"><b></b><button type="button" class="pri" data-lb="one">'+T.one+'</button><button type="button" data-lb="all">'+T.all+'</button><button type="button" data-lb="save">'+T.sv+'</button><button type="button" data-lb="x" aria-label="'+T.x+'">✕</button></div><div class="lbt"></div><button type="button" class="lbn p" data-lb="p" aria-label="prev">‹</button><button type="button" class="lbn n" data-lb="n" aria-label="next">›</button>';
+document.body.appendChild(lb);
+var tr=lb.querySelector('.lbt'),cnt=lb.querySelector('b'),cur=[],i=0,pushed=false;
+var canFiles=false;try{canFiles=!!(navigator.canShare&&navigator.canShare({files:[new File([''],'a.jpg',{type:'image/jpeg'})]}))}catch(e){}
+lb.querySelector('[data-lb=one]').hidden=!canFiles;lb.querySelector('[data-lb=all]').hidden=!canFiles;
+function upd(){i=Math.max(0,Math.min(cur.length-1,Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth))));cnt.textContent=(i+1)+' / '+cur.length;
+lb.querySelector('.p').disabled=i===0;lb.querySelector('.n').disabled=i===cur.length-1;lb.querySelector('[data-lb=all]').style.display=cur.length>1?'':'none'}
+function go(k,smooth){tr.scrollTo({left:k*tr.clientWidth,behavior:smooth?'smooth':'auto'})}
+function open(set,k){cur=set;tr.innerHTML=set.map(function(a){var m=a.querySelector('img');return '<div><img src="'+a.href+'" alt="'+(m.alt||'').replace(/"/g,'&quot;')+'" decoding="async"></div>'}).join('');
+lb.hidden=false;document.body.style.overflow='hidden';go(k);i=k;upd();try{history.pushState({lb:1},'');pushed=true}catch(e){}}
+function close(fromPop){if(lb.hidden)return;lb.hidden=true;document.body.style.overflow='';tr.innerHTML='';if(pushed&&!fromPop){pushed=false;history.back()}pushed=false}
+function jpg(src){return new Promise(function(ok,no){var m=new Image();m.onload=function(){var c=document.createElement('canvas');c.width=m.naturalWidth;c.height=m.naturalHeight;c.getContext('2d').drawImage(m,0,0);c.toBlob(function(b){b?ok(b):no()},'image/jpeg',.93)};m.onerror=no;m.src=src})}
+function name(k){var s=(location.pathname.match(/\/r\/([^\/]+)/)||[0,'stayhungryasi'])[1];return s+'-'+('0'+(k+1)).slice(-2)+'.jpg'}
+function shareFiles(ks){Promise.all(ks.map(function(k){return jpg(cur[k].href).then(function(b){return new File([b],name(k),{type:'image/jpeg'})})})).then(function(fs){
+if(navigator.canShare&&navigator.canShare({files:fs}))return navigator.share({files:fs,title:title,text:title+'\n'+url});toast(T.fail)}).catch(function(e){if(!e||e.name!=='AbortError')toast(T.fail)})}
+function save(k){jpg(cur[k].href).then(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name(k);document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)})}
+links.forEach(function(a){a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();open(a._set,a._set.indexOf(a))})});
+var raf;tr.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(upd)});
+lb.addEventListener('click',function(e){var b=e.target.closest('[data-lb]');if(!b){if(e.target===tr||e.target.parentNode===tr)close();return}var k=b.getAttribute('data-lb');
+if(k==='x')close();else if(k==='p')go(i-1,1);else if(k==='n')go(i+1,1);else if(k==='save')save(i);else if(k==='one')shareFiles([i]);else if(k==='all')shareFiles(cur.map(function(_,j){return j}))});
+document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')close();else if(e.key==='ArrowLeft')go(i-1,1);else if(e.key==='ArrowRight')go(i+1,1)});
+window.addEventListener('popstate',function(){close(true)});window.addEventListener('resize',function(){if(!lb.hidden)go(i)});
+})();
+</script><script>
+/* D-066: research tied to key dates (meta.json "events") shows the one-line result as soon as the hub calendar (live/schedule.json) has it. */
+(function(){var box=document.querySelector('.rsres');if(!box)return;var ids=(box.getAttribute('data-ev')||'').split(',').filter(Boolean);if(!ids.length)return;
+var H=document.documentElement,fix=H.getAttribute('data-fix'),
+T={ko:{h:'결과 나왔음',go:'일정 화면에서 보기 →'},en:{h:'RESULT IS IN',go:'See it on the key dates page →'},es:{h:'YA HAY RESULTADO',go:'Verlo en la página de fechas clave →'},ja:{h:'結果が出ました',go:'日程画面で見る →'}};
+fetch('/live/schedule.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(S){
+var today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10),ev=(S.events||[]).filter(function(e){return ids.indexOf(e.id)>=0&&e.result&&e.date<=today});
+if(!ev.length)return;var cur=fix||((document.querySelector('.lt button.on')||{}).getAttribute?document.querySelector('.lt button.on').getAttribute('data-set'):'ko');
+(fix?[fix]:['en','ko','es','ja']).forEach(function(c){var d=document.createElement('div');d.setAttribute('data-l',c);d.hidden=c!==cur;
+var sm=document.createElement('small');sm.textContent='📌 '+T[c].h;d.appendChild(sm);
+ev.forEach(function(e){var tr=(e.i18n||{})[c]||{},p=document.createElement('p'),b=document.createElement('b');b.textContent=e.date.slice(5).replace('-','/')+' '+(c==='ko'?e.title:(tr.t||e.title))+' — ';p.appendChild(b);p.appendChild(document.createTextNode(c==='ko'?e.result:(tr.r||e.result)));d.appendChild(p)});
+var a=document.createElement('a');a.href='/'+c+'/#schedule';a.textContent=T[c].go;var q=document.createElement('p');q.appendChild(a);d.appendChild(q);box.appendChild(d)});
+box.hidden=false}).catch(function(){})})();
+</script></body></html>
