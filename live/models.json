@@ -3,8 +3,8 @@
  "ruler": "Artificial Analysis Intelligence Index v5.1",
  "update": "on every new model",
  "page": "https://stayhungryasi.com/p/ai-models/",
- "n_models": 33,
- "n_combos": 90,
+ "n_models": 34,
+ "n_combos": 93,
  "leader": {
   "id": "opus56",
   "model": "Claude Opus 5.6",
@@ -12,7 +12,7 @@
   "level": "max",
   "index": 65,
   "cost_usd": 11.56,
-  "minutes": null
+  "minutes": 26.2
  },
  "switch": {
   "from": {
@@ -22,7 +22,7 @@
    "level": "high",
    "index": 58,
    "cost_usd": 11.0,
-   "minutes": 18.5
+   "minutes": 18.8
   },
   "to": {
    "id": "opus56",
@@ -31,7 +31,7 @@
    "level": "high",
    "index": 61,
    "cost_usd": 2.2,
-   "minutes": null
+   "minutes": 5.7
   },
   "cost_pct": 20,
   "higher_on_all_tasks": true
@@ -52,7 +52,7 @@
   "level": "low",
   "index": 59,
   "cost_usd": 1.44,
-  "minutes": null
+  "minutes": 4.2
  },
  "open_weights": {
   "id": "kimi",
@@ -61,7 +61,7 @@
   "level": "max",
   "index": 43,
   "cost_usd": 4.59,
-  "minutes": 37.4
+  "minutes": 38.5
  },
  "top": [
   {
@@ -71,7 +71,7 @@
    "level": "max",
    "index": 65,
    "cost_usd": 11.56,
-   "minutes": null
+   "minutes": 26.2
   },
   {
    "id": "fable52",
@@ -80,7 +80,7 @@
    "level": "max",
    "index": 62,
    "cost_usd": 32.63,
-   "minutes": 51.1
+   "minutes": 51.4
   },
   {
    "id": "astra63",
@@ -98,7 +98,7 @@
    "level": "max",
    "index": 59,
    "cost_usd": 7.89,
-   "minutes": null
+   "minutes": 22.0
   },
   {
    "id": "neon",
@@ -116,7 +116,7 @@
    "level": "max",
    "index": 55,
    "cost_usd": 12.22,
-   "minutes": 28.3
+   "minutes": 28.4
   },
   {
    "id": "carbon",
@@ -125,7 +125,7 @@
    "level": "high",
    "index": 55,
    "cost_usd": 8.8,
-   "minutes": 24.4
+   "minutes": 23.8
   },
   {
    "id": "helium",
@@ -143,7 +143,7 @@
    "level": "max",
    "index": 54,
    "cost_usd": 1.14,
-   "minutes": 11.4
+   "minutes": 11.3
   },
   {
    "id": "sonnet55",
@@ -152,7 +152,7 @@
    "level": "max",
    "index": 52,
    "cost_usd": 12.25,
-   "minutes": 37.8
+   "minutes": 38.1
   }
  ],
  "tasks": [
@@ -172,7 +172,7 @@
     "level": "max",
     "index": 65,
     "cost_usd": 11.56,
-    "minutes": null,
+    "minutes": 26.2,
     "score": 9.78
    },
    "value_all": {
@@ -182,7 +182,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    },
    "value_claude": {
     "id": "opus56",
@@ -191,7 +191,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    }
   },
   {
@@ -211,8 +211,8 @@
     "level": "max",
     "index": 62,
     "cost_usd": 32.63,
-    "minutes": 51.1,
-    "score": 9.47
+    "minutes": 51.4,
+    "score": 9.48
    },
    "value_all": {
     "id": "opus56",
@@ -221,7 +221,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    },
    "value_claude": {
     "id": "opus56",
@@ -230,7 +230,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    }
   },
   {
@@ -250,8 +250,8 @@
     "level": "max",
     "index": 62,
     "cost_usd": 32.63,
-    "minutes": 51.1,
-    "score": 9.64
+    "minutes": 51.4,
+    "score": 9.65
    },
    "value_all": {
     "id": "opus56",
@@ -260,7 +260,7 @@
     "level": "high",
     "index": 61,
     "cost_usd": 2.2,
-    "minutes": null
+    "minutes": 5.7
    },
    "value_claude": {
     "id": "opus56",
@@ -269,7 +269,7 @@
     "level": "high",
     "index": 61,
     "cost_usd": 2.2,
-    "minutes": null
+    "minutes": 5.7
    }
   },
   {
@@ -287,7 +287,7 @@
     "level": "max",
     "index": 65,
     "cost_usd": 11.56,
-    "minutes": null,
+    "minutes": 26.2,
     "score": 9.59
    },
    "value_all": {
@@ -297,7 +297,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    },
    "value_claude": {
     "id": "opus56",
@@ -306,7 +306,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    }
   },
   {
@@ -324,7 +324,7 @@
     "level": "max",
     "index": 65,
     "cost_usd": 11.56,
-    "minutes": null,
+    "minutes": 26.2,
     "score": 9.75
    },
    "value_all": {
@@ -334,7 +334,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    },
    "value_claude": {
     "id": "opus56",
@@ -343,7 +343,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": null
+    "minutes": 4.2
    }
   }
  ],
@@ -364,6 +364,12 @@
    "id": "subq",
    "model": "SubQ Savant 1.5",
    "vendor": "Subquadratic",
+   "release": "2026-12-21"
+  },
+  {
+   "id": "kimi32f",
+   "model": "Kimi K3.2 Flash",
+   "vendor": "Moonshot",
    "release": "2026-12-21"
   },
   {

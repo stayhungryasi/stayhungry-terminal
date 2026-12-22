@@ -45,7 +45,7 @@
    "open": false,
    "group": "claude",
    "release": "2026-12-21",
-   "apiDefault": "high",
+   "apiDefault": "medium",
    "appDefault": "medium",
    "supersededBy": null,
    "note": "Sonnet 5.5 후속. API 기본 중간"
@@ -506,7 +506,7 @@
    "open": false,
    "group": "other",
    "release": "2026-12-21",
-   "apiDefault": null,
+   "apiDefault": "high",
    "appDefault": null,
    "supersededBy": null,
    "note": ""
@@ -523,6 +523,19 @@
    "appDefault": null,
    "supersededBy": null,
    "note": ""
+  },
+  "kimi32f": {
+   "slug": "kimi-k3-2-flash",
+   "label": "Kimi K3.2 Flash",
+   "vendor": "Moonshot",
+   "price": null,
+   "open": false,
+   "group": "other",
+   "release": "2026-12-21",
+   "apiDefault": "max",
+   "appDefault": null,
+   "supersededBy": null,
+   "note": "앱 먼저 공개, API·가중치는 몇 주 내(공식 발표)"
   }
  },
  "rows": {
@@ -541,8 +554,8 @@
     "cost": 3.74,
     "out": 45.8,
     "reas": 20.3,
-    "speed": 110,
-    "time": 417.3
+    "speed": 108,
+    "time": 422.8
    },
    "medium": {
     "ii": 54,
@@ -558,8 +571,8 @@
     "cost": 4.61,
     "out": 55.1,
     "reas": 25.3,
-    "speed": 108,
-    "time": 508.8
+    "speed": 106,
+    "time": 519.7
    },
    "high": {
     "ii": 58,
@@ -575,8 +588,8 @@
     "cost": 11.0,
     "out": 121.6,
     "reas": 69.0,
-    "speed": 110,
-    "time": 1109.4
+    "speed": 108,
+    "time": 1129.6
    },
    "xhigh": {
     "ii": 59,
@@ -592,12 +605,12 @@
     "cost": 18.26,
     "out": 198.5,
     "reas": 124.2,
-    "speed": 110,
-    "time": 1808.5
+    "speed": 109,
+    "time": 1829.0
    },
    "max": {
     "ii": 62,
-    "brief": 1775,
+    "brief": 1778,
     "omni": 67,
     "auto": 81.3,
     "gdppdf": 43.6,
@@ -609,8 +622,8 @@
     "cost": 32.63,
     "out": 333.5,
     "reas": 224.0,
-    "speed": 109,
-    "time": 3063.8
+    "speed": 108,
+    "time": 3084.8
    }
   },
   "opus56": {
@@ -628,8 +641,8 @@
     "cost": 1.44,
     "out": 30.9,
     "reas": 10.1,
-    "speed": null,
-    "time": null
+    "speed": 123,
+    "time": 252.1
    },
    "medium": {
     "ii": 59,
@@ -645,8 +658,8 @@
     "cost": 1.62,
     "out": 34.4,
     "reas": 11.7,
-    "speed": null,
-    "time": null
+    "speed": 125,
+    "time": 275.9
    },
    "high": {
     "ii": 61,
@@ -662,8 +675,8 @@
     "cost": 2.2,
     "out": 44.8,
     "reas": 16.9,
-    "speed": null,
-    "time": null
+    "speed": 131,
+    "time": 341.1
    },
    "xhigh": {
     "ii": 62,
@@ -679,12 +692,12 @@
     "cost": 3.48,
     "out": 68.2,
     "reas": 30.3,
-    "speed": null,
-    "time": null
+    "speed": 131,
+    "time": 519.4
    },
    "max": {
     "ii": 65,
-    "brief": 1758,
+    "brief": 1757,
     "omni": 69,
     "auto": 91.8,
     "gdppdf": 42.0,
@@ -696,8 +709,8 @@
     "cost": 11.56,
     "out": 199.4,
     "reas": 115.6,
-    "speed": null,
-    "time": null
+    "speed": 127,
+    "time": 1569.3
    }
   },
   "sonnet56": {
@@ -715,8 +728,8 @@
     "cost": 0.56,
     "out": 24.6,
     "reas": 9.1,
-    "speed": null,
-    "time": null
+    "speed": 158,
+    "time": 155.6
    },
    "medium": {
     "ii": 49,
@@ -732,8 +745,8 @@
     "cost": 0.74,
     "out": 32.1,
     "reas": 13.0,
-    "speed": null,
-    "time": null
+    "speed": 154,
+    "time": 208.2
    },
    "high": {
     "ii": 54,
@@ -749,8 +762,8 @@
     "cost": 1.42,
     "out": 56.7,
     "reas": 27.6,
-    "speed": null,
-    "time": null
+    "speed": 161,
+    "time": 352.2
    },
    "xhigh": {
     "ii": 57,
@@ -766,8 +779,8 @@
     "cost": 2.83,
     "out": 100.2,
     "reas": 56.2,
-    "speed": null,
-    "time": null
+    "speed": 161,
+    "time": 623.8
    },
    "max": {
     "ii": 59,
@@ -783,8 +796,8 @@
     "cost": 7.89,
     "out": 221.1,
     "reas": 138.0,
-    "speed": null,
-    "time": null
+    "speed": 167,
+    "time": 1322.1
    }
   },
   "haiku55": {
@@ -802,8 +815,8 @@
     "cost": 0.18,
     "out": 39.8,
     "reas": 22.6,
-    "speed": 228,
-    "time": 174.7
+    "speed": 225,
+    "time": 177.1
    },
    "medium": {
     "ii": 22,
@@ -819,8 +832,8 @@
     "cost": 0.46,
     "out": 70.2,
     "reas": 43.0,
-    "speed": 230,
-    "time": 305.8
+    "speed": 227,
+    "time": 309.1
    },
    "high": {
     "ii": 26,
@@ -836,8 +849,8 @@
     "cost": 0.84,
     "out": 109.4,
     "reas": 71.1,
-    "speed": 230,
-    "time": 475.6
+    "speed": 224,
+    "time": 488.2
    },
    "xhigh": {
     "ii": 31,
@@ -853,8 +866,8 @@
     "cost": 1.33,
     "out": 164.1,
     "reas": 115.3,
-    "speed": 242,
-    "time": 679.1
+    "speed": 240,
+    "time": 685.0
    },
    "max": {
     "ii": 34,
@@ -870,8 +883,8 @@
     "cost": 2.28,
     "out": 281.4,
     "reas": 212.1,
-    "speed": 260,
-    "time": 1083.7
+    "speed": 256,
+    "time": 1099.7
    }
   },
   "opus55": {
@@ -890,7 +903,7 @@
     "out": 23.6,
     "reas": 8.5,
     "speed": null,
-    "time": 215.8
+    "time": 215.6
    },
    "medium": {
     "ii": 45,
@@ -907,7 +920,7 @@
     "out": 53.3,
     "reas": 24.6,
     "speed": null,
-    "time": 479.9
+    "time": 487.1
    },
    "high": {
     "ii": 48,
@@ -924,7 +937,7 @@
     "out": 72.9,
     "reas": 37.3,
     "speed": null,
-    "time": 664.6
+    "time": 673.1
    },
    "xhigh": {
     "ii": 54,
@@ -941,11 +954,11 @@
     "out": 124.9,
     "reas": 74.2,
     "speed": null,
-    "time": 1108.3
+    "time": 1126.3
    },
    "max": {
     "ii": 55,
-    "brief": 1789,
+    "brief": 1788,
     "omni": 48,
     "auto": 64.7,
     "gdppdf": 39.4,
@@ -958,7 +971,7 @@
     "out": 201.8,
     "reas": 133.9,
     "speed": null,
-    "time": 1697.3
+    "time": 1704.2
    }
   },
   "sonnet55": {
@@ -977,7 +990,7 @@
     "out": 27.1,
     "reas": 11.7,
     "speed": null,
-    "time": 203.9
+    "time": 206.0
    },
    "medium": {
     "ii": 28,
@@ -994,7 +1007,7 @@
     "out": 38.9,
     "reas": 18.4,
     "speed": null,
-    "time": 276.1
+    "time": 278.7
    },
    "high": {
     "ii": 38,
@@ -1011,7 +1024,7 @@
     "out": 73.1,
     "reas": 39.2,
     "speed": null,
-    "time": 517.4
+    "time": 530.9
    },
    "xhigh": {
     "ii": 46,
@@ -1028,7 +1041,7 @@
     "out": 151.8,
     "reas": 95.8,
     "speed": null,
-    "time": 1081.3
+    "time": 1110.4
    },
    "max": {
     "ii": 52,
@@ -1045,7 +1058,7 @@
     "out": 347.5,
     "reas": 243.5,
     "speed": null,
-    "time": 2268.6
+    "time": 2288.4
    }
   },
   "astra63": {
@@ -1063,8 +1076,8 @@
     "cost": 0.41,
     "out": 3.9,
     "reas": 0.2,
-    "speed": 54,
-    "time": 73.1
+    "speed": 53,
+    "time": 73.7
    },
    "medium": {
     "ii": 54,
@@ -1080,8 +1093,8 @@
     "cost": 1.2,
     "out": 9.8,
     "reas": 1.3,
-    "speed": 56,
-    "time": 176.5
+    "speed": 55,
+    "time": 179.6
    },
    "high": {
     "ii": 58,
@@ -1098,7 +1111,7 @@
     "out": 17.1,
     "reas": 3.9,
     "speed": 56,
-    "time": 304.9
+    "time": 304.2
    },
    "xhigh": {
     "ii": 59,
@@ -1115,11 +1128,11 @@
     "out": 23.9,
     "reas": 7.4,
     "speed": 53,
-    "time": 448.5
+    "time": 447.5
    },
    "max": {
     "ii": 61,
-    "brief": 1750,
+    "brief": 1748,
     "omni": 43,
     "auto": 82.4,
     "gdppdf": 47.6,
@@ -1132,7 +1145,7 @@
     "out": 52.6,
     "reas": 26.5,
     "speed": 54,
-    "time": 977.4
+    "time": 975.5
    }
   },
   "sol62": {
@@ -1151,7 +1164,7 @@
     "out": 8.1,
     "reas": 1.7,
     "speed": 64,
-    "time": 126.7
+    "time": 125.8
    },
    "medium": {
     "ii": 48,
@@ -1168,7 +1181,7 @@
     "out": 16.8,
     "reas": 4.9,
     "speed": 68,
-    "time": 246.6
+    "time": 245.4
    },
    "high": {
     "ii": 51,
@@ -1185,7 +1198,7 @@
     "out": 23.9,
     "reas": 8.7,
     "speed": 68,
-    "time": 351.8
+    "time": 350.2
    },
    "xhigh": {
     "ii": 52,
@@ -1201,8 +1214,8 @@
     "cost": 0.73,
     "out": 27.9,
     "reas": 11.4,
-    "speed": 68,
-    "time": 407.9
+    "speed": 70,
+    "time": 401.0
    },
    "max": {
     "ii": 54,
@@ -1218,8 +1231,8 @@
     "cost": 1.14,
     "out": 45.4,
     "reas": 23.5,
-    "speed": 66,
-    "time": 684.9
+    "speed": 67,
+    "time": 677.2
    }
   },
   "terra61": {
@@ -1238,7 +1251,7 @@
     "out": 5.6,
     "reas": 1.2,
     "speed": 59,
-    "time": 95.2
+    "time": 93.7
    },
    "medium": {
     "ii": 34,
@@ -1254,8 +1267,8 @@
     "cost": 0.2,
     "out": 13.7,
     "reas": 4.9,
-    "speed": 55,
-    "time": 248.6
+    "speed": 56,
+    "time": 245.6
    },
    "high": {
     "ii": 38,
@@ -1271,8 +1284,8 @@
     "cost": 0.31,
     "out": 20.5,
     "reas": 8.9,
-    "speed": 58,
-    "time": 355.4
+    "speed": 59,
+    "time": 345.2
    },
    "xhigh": {
     "ii": 41,
@@ -1288,8 +1301,8 @@
     "cost": 0.46,
     "out": 30.2,
     "reas": 15.4,
-    "speed": 57,
-    "time": 528.7
+    "speed": 59,
+    "time": 513.7
    },
    "max": {
     "ii": 47,
@@ -1305,8 +1318,8 @@
     "cost": 1.08,
     "out": 66.4,
     "reas": 41.6,
-    "speed": 59,
-    "time": 1127.7
+    "speed": 61,
+    "time": 1088.3
    }
   },
   "luna": {
@@ -1342,7 +1355,7 @@
     "out": 23.5,
     "reas": 13.0,
     "speed": 129,
-    "time": 183.2
+    "time": 182.9
    },
    "high": {
     "ii": 19,
@@ -1358,8 +1371,8 @@
     "cost": 0.11,
     "out": 40.7,
     "reas": 26.0,
-    "speed": 131,
-    "time": 310.1
+    "speed": 130,
+    "time": 312.6
    },
    "xhigh": {
     "ii": 21,
@@ -1375,8 +1388,8 @@
     "cost": 0.16,
     "out": 52.7,
     "reas": 35.4,
-    "speed": 129,
-    "time": 407.6
+    "speed": 128,
+    "time": 412.1
    },
    "max": {
     "ii": 24,
@@ -1393,7 +1406,7 @@
     "out": 89.5,
     "reas": 66.7,
     "speed": 141,
-    "time": 632.7
+    "time": 635.6
    }
   },
   "neon": {
@@ -1411,8 +1424,8 @@
     "cost": 1.02,
     "out": 25.6,
     "reas": 9.5,
-    "speed": 123,
-    "time": 208.4
+    "speed": 122,
+    "time": 210.3
    },
    "medium": {
     "ii": 51,
@@ -1428,8 +1441,8 @@
     "cost": 2.18,
     "out": 57.0,
     "reas": 24.8,
-    "speed": 128,
-    "time": 444.0
+    "speed": 126,
+    "time": 451.5
    },
    "high": {
     "ii": 57,
@@ -1445,8 +1458,8 @@
     "cost": 4.39,
     "out": 102.8,
     "reas": 47.6,
-    "speed": 127,
-    "time": 809.7
+    "speed": 126,
+    "time": 815.4
    },
    "xhigh": {
     "ii": 59,
@@ -1463,7 +1476,7 @@
     "out": 157.9,
     "reas": 81.2,
     "speed": 130,
-    "time": 1217.6
+    "time": 1218.7
    }
   },
   "carbon": {
@@ -1482,7 +1495,7 @@
     "out": 91.7,
     "reas": 25.6,
     "speed": 79,
-    "time": 1162.0
+    "time": 1157.3
    },
    "medium": {
     "ii": 53,
@@ -1498,8 +1511,8 @@
     "cost": 7.53,
     "out": 114.6,
     "reas": 57.9,
-    "speed": 90,
-    "time": 1269.1
+    "speed": 92,
+    "time": 1252.1
    },
    "high": {
     "ii": 55,
@@ -1515,8 +1528,8 @@
     "cost": 8.8,
     "out": 133.7,
     "reas": 72.3,
-    "speed": 91,
-    "time": 1464.4
+    "speed": 94,
+    "time": 1427.2
    }
   },
   "hydrogen": {
@@ -1534,8 +1547,8 @@
     "cost": 0.41,
     "out": 16.0,
     "reas": 6.4,
-    "speed": 187,
-    "time": 85.2
+    "speed": 188,
+    "time": 84.9
    },
    "medium": {
     "ii": 36,
@@ -1551,8 +1564,8 @@
     "cost": 0.9,
     "out": 44.6,
     "reas": 21.7,
-    "speed": 200,
-    "time": 222.8
+    "speed": 202,
+    "time": 220.3
    },
    "high": {
     "ii": 47,
@@ -1568,8 +1581,8 @@
     "cost": 2.17,
     "out": 96.3,
     "reas": 49.9,
-    "speed": 197,
-    "time": 488.1
+    "speed": 198,
+    "time": 486.5
    },
    "xhigh": {
     "ii": 50,
@@ -1585,8 +1598,8 @@
     "cost": 3.61,
     "out": 168.8,
     "reas": 97.1,
-    "speed": 212,
-    "time": 795.6
+    "speed": 219,
+    "time": 770.9
    }
   },
   "musefull": {
@@ -1623,8 +1636,8 @@
     "cost": 5.21,
     "out": 78.2,
     "reas": 42.5,
-    "speed": 114,
-    "time": 688.6
+    "speed": 106,
+    "time": 739.5
    },
    "max": {
     "ii": 40,
@@ -1640,11 +1653,45 @@
     "cost": 7.83,
     "out": 108.2,
     "reas": 62.8,
-    "speed": 107,
-    "time": 1009.7
+    "speed": 100,
+    "time": 1085.2
    }
   },
   "ember11": {
+   "high": {
+    "ii": 34,
+    "brief": 1432,
+    "omni": 8,
+    "auto": 57.6,
+    "gdppdf": 43.8,
+    "fc": 25.9,
+    "tb4": 41.9,
+    "tbsci": 24.3,
+    "phys": 6.5,
+    "hled": 27.6,
+    "cost": 0.063,
+    "out": 81.7,
+    "reas": 48.3,
+    "speed": null,
+    "time": null
+   },
+   "xhigh": {
+    "ii": 35,
+    "brief": 1465,
+    "omni": 9,
+    "auto": 58.7,
+    "gdppdf": 44.8,
+    "fc": 27.0,
+    "tb4": 44.9,
+    "tbsci": 28.6,
+    "phys": 7.5,
+    "hled": 30.0,
+    "cost": 0.0733,
+    "out": 95.4,
+    "reas": 62.3,
+    "speed": null,
+    "time": null
+   },
    "max": {
     "ii": 37,
     "brief": 1568,
@@ -1659,8 +1706,8 @@
     "cost": 0.0882,
     "out": 108.5,
     "reas": 72.3,
-    "speed": 286,
-    "time": 379.8
+    "speed": 282,
+    "time": 384.7
    }
   },
   "kimi": {
@@ -1678,8 +1725,8 @@
     "cost": 4.59,
     "out": 81.2,
     "reas": 46.3,
-    "speed": 36,
-    "time": 2244.8
+    "speed": 35,
+    "time": 2309.1
    }
   },
   "minimax4": {
@@ -1697,8 +1744,8 @@
     "cost": 1.49,
     "out": 121.1,
     "reas": 82.4,
-    "speed": 81,
-    "time": 1503.9
+    "speed": 82,
+    "time": 1474.4
    },
    "max": {
     "ii": 43,
@@ -1715,7 +1762,7 @@
     "out": 174.4,
     "reas": 120.2,
     "speed": 84,
-    "time": 2080.9
+    "time": 2067.0
    }
   },
   "qwen4": {
@@ -1733,8 +1780,8 @@
     "cost": 3.72,
     "out": 120.1,
     "reas": 77.3,
-    "speed": 88,
-    "time": 1372.2
+    "speed": 87,
+    "time": 1387.5
    }
   },
   "glm54": {
@@ -1752,8 +1799,8 @@
     "cost": 3.47,
     "out": 47.9,
     "reas": 26.1,
-    "speed": 86,
-    "time": 560.1
+    "speed": 87,
+    "time": 552.8
    },
    "max": {
     "ii": 37,
@@ -1769,8 +1816,8 @@
     "cost": 6.62,
     "out": 87.2,
     "reas": 49.1,
-    "speed": 101,
-    "time": 861.7
+    "speed": 103,
+    "time": 847.9
    }
   },
   "deepseek": {
@@ -1793,7 +1840,7 @@
    },
    "max": {
     "ii": 38,
-    "brief": 1634,
+    "brief": 1632,
     "omni": -1,
     "auto": 75.8,
     "gdppdf": 38.8,
@@ -1806,7 +1853,7 @@
     "out": 235.4,
     "reas": 162.3,
     "speed": 240,
-    "time": 982.2
+    "time": 981.8
    }
   },
   "step5": {
@@ -1824,8 +1871,8 @@
     "cost": 1.93,
     "out": 62.1,
     "reas": 32.5,
-    "speed": 159,
-    "time": 391.6
+    "speed": 160,
+    "time": 389.0
    }
   },
   "ergo": {
@@ -1843,8 +1890,8 @@
     "cost": 2.12,
     "out": 186.3,
     "reas": 116.3,
-    "speed": 345,
-    "time": 540.7
+    "speed": 340,
+    "time": 547.5
    }
   },
   "grok": {
@@ -1862,8 +1909,8 @@
     "cost": 4.28,
     "out": 48.7,
     "reas": 23.3,
-    "speed": 74,
-    "time": 654.6
+    "speed": 66,
+    "time": 743.0
    },
    "high": {
     "ii": 33,
@@ -1879,8 +1926,8 @@
     "cost": 11.31,
     "out": 101.2,
     "reas": 62.9,
-    "speed": 84,
-    "time": 1211.9
+    "speed": 77,
+    "time": 1319.1
    },
    "xhigh": {
     "ii": 34,
@@ -1896,8 +1943,8 @@
     "cost": 14.89,
     "out": 118.7,
     "reas": 75.2,
-    "speed": 78,
-    "time": 1518.6
+    "speed": 70,
+    "time": 1698.7
    }
   },
   "hy4": {
@@ -1915,8 +1962,8 @@
     "cost": 1.19,
     "out": 85.7,
     "reas": 57.1,
-    "speed": 98,
-    "time": 870.7
+    "speed": 97,
+    "time": 880.8
    }
   },
   "inkling": {
@@ -1934,8 +1981,8 @@
     "cost": 1.37,
     "out": 198.8,
     "reas": 115.1,
-    "speed": 145,
-    "time": 1367.5
+    "speed": 149,
+    "time": 1330.4
    }
   },
   "mimo": {
@@ -1954,7 +2001,7 @@
     "out": 145.9,
     "reas": 102.9,
     "speed": 50,
-    "time": 2893.8
+    "time": 2934.3
    }
   },
   "mistral": {
@@ -1972,8 +2019,8 @@
     "cost": 2.77,
     "out": 100.6,
     "reas": 64.4,
-    "speed": 112,
-    "time": 901.5
+    "speed": 111,
+    "time": 902.9
    }
   },
   "helium": {
@@ -2061,8 +2108,8 @@
     "cost": 0.99,
     "out": 135.5,
     "reas": 84.0,
-    "speed": 171,
-    "time": 793.6
+    "speed": 156,
+    "time": 867.0
    }
   },
   "mistral5n": {
@@ -2080,8 +2127,8 @@
     "cost": 0.58,
     "out": 136.6,
     "reas": 88.5,
-    "speed": 315,
-    "time": 433.9
+    "speed": 306,
+    "time": 446.6
    }
   },
   "subq": {
@@ -2118,6 +2165,25 @@
     "cost": null,
     "out": 74.5,
     "reas": 39.5,
+    "speed": null,
+    "time": null
+   }
+  },
+  "kimi32f": {
+   "max": {
+    "ii": 43,
+    "brief": 1747,
+    "omni": 16,
+    "auto": 75.7,
+    "gdppdf": 49.0,
+    "fc": 30.3,
+    "tb4": 57.1,
+    "tbsci": 33.3,
+    "phys": 10.4,
+    "hled": 39.3,
+    "cost": null,
+    "out": 276.5,
+    "reas": 158.0,
     "speed": null,
     "time": null
    }

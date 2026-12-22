@@ -20,12 +20,12 @@ def wins(a, b):
 hero = d["hero"]; RULER = d["ruler"]
 
 f52 = R["fable52"]; o56 = R["opus56"]; s56 = R["sonnet56"]; o55 = R["opus55"]; s55 = R["sonnet55"]; a63 = R["astra63"]; neo = R["neon"]; hel = R["helium"]
-bigShift = (f"<span><b>12/16판 이후 바뀐 것 세 가지.</b> ① 12월 21일 나온 <b>Claude Opus 5.6</b>이 AA 지수 {o56['max']['ii']}로 새 1위입니다. Fable 5.2 최대({f52['max']['ii']})와 GPT-6.3 Astra 최대({a63['max']['ii']})보다 높고, "
-            f"과제당 비용은 {money(o56['max']['cost'])}로 Fable 5.2 최대({money(f52['max']['cost'])})의 {pct(o56['max']['cost'], f52['max']['cost'])}%입니다. 가장 낮은 노력 단계({o56['low']['ii']}, {money(o56['low']['cost'])})만으로 Fable 5.2 엑스트라({f52['xhigh']['ii']}, {money(f52['xhigh']['cost'])})와 지수가 같습니다. "
-            f"그래서 5개 업무의 가성비 추천이 모두 Opus 5.6으로 바뀌었습니다. "
-            f"② 같은 날 나온 Claude Sonnet 5.6을 비롯해 Gemini Helium, Mistral 5 Flash·Nano, SubQ Savant 1.5, Muse Glimmer 1.5까지 새 모델 7종이 들어왔습니다. "
-            f"③ Artificial Analysis 지수가 v5.0.2 → v5.1로 바뀌었습니다. CritPt v2가 빠지고 FrontierPhysics가 들어왔고, AutomationBench와 GDP.pdf는 새 버전으로 다시 쟀습니다. "
-            f"모든 모델을 새 기준으로 다시 읽었으며, <b>지난 판의 지수와 직접 비교할 수 없습니다</b>(예: Fable 5.2 최대 65 → {f52['max']['ii']}는 성능 하락이 아니라 시험이 바뀐 것).</span>")
+k32 = R["kimi32f"]["max"]; k31 = R["kimi"]["max"]; e11 = R["ember11"]
+bigShift = (f"<span><b>12/22 첫 판 이후 바뀐 것 세 가지.</b> ① AA가 <b>Claude Opus 5.6과 Sonnet 5.6의 과제당 시간</b>을 처음 쟀습니다. Opus 5.6 낮음은 과제당 {mins(o56['low']['time'])}에 지수 {o56['low']['ii']}로, 지수가 같은 Fable 5.2 엑스트라({mins(f52['xhigh']['time'])})보다 훨씬 빠릅니다. "
+            f"그래서 5개 업무의 속도 추천이 모두 Fable 5.2에서 Sonnet 5.6 또는 Opus 5.6으로 바뀌었습니다. "
+            f"② 12월 21일 나온 <b>Kimi K3.2 Flash</b>가 지수 {k32['ii']}점으로 들어왔습니다. 상위 모델 Kimi K3.1 Pro({k31['ii']})와 같은 지수지만, AA에 과제당 비용과 시간이 아직 없어 비용·속도 추천에서는 빠집니다. "
+            f"③ Muse Ember 1.1에 높음({e11['high']['ii']})과 엑스트라({e11['xhigh']['ii']}) 단계가 추가됐습니다. "
+            f"지수 1위(Opus 5.6 최대, {o56['max']['ii']})와 최고품질·가성비 추천은 그대로입니다. 지수 기준은 v5.1이라 <b>12/16판(v5.0.2)의 숫자와는 직접 비교할 수 없습니다</b>.</span>")
 
 # ---------------- reasons per pick
 def why(scope, tid, k):
@@ -46,11 +46,9 @@ EXTRA = {
  "t5": {"quality": f"엑스트라 이후로는 점수가 거의 안 오릅니다(엑스트라 {s('opus56','xhigh','t5'):.1f} → 최대 {s('opus56','max','t5'):.1f}, 비용 ×{o56['max']['cost']/o56['xhigh']['cost']:.1f}).",
         "value": f"더 싸게 쓰려면 Sonnet 5.6 중간({money(s56['medium']['cost'])})이 최고점의 {pct(s('sonnet56','medium','t5'), topof('t5'))}%를 냅니다."},
 }
-NOTIME = "새로 나온 Opus 5.6·Sonnet 5.6은 AA가 아직 과제당 시간을 재지 않아 속도 후보에서 빠졌습니다."
 reasons = {}
 for tid in T:
-    reasons[tid] = {k: why("claude", tid, k) + (" " + EXTRA[tid][k] if k in EXTRA[tid] else " " if k == "speed" else "") for k in ("quality", "value", "speed")}
-    reasons[tid]["speed"] += NOTIME
+    reasons[tid] = {k: why("claude", tid, k) + (" " + EXTRA[tid][k] if k in EXTRA[tid] else "") for k in ("quality", "value", "speed")}
     reasons[tid]["allValue"] = (why("all", tid, "value") + " " + EXTRA[tid].get("allValue", "")).strip()
 
 # ---------------- findings
@@ -69,11 +67,14 @@ findings = [
  ["v", "검증", f"과제당 1달러대: Opus 5.6 낮음({o56['low']['ii']}, {money(o56['low']['cost'])})이 가장 높고, 그다음이 지수 {sol['max']['ii']}인 GPT-6.2 Sol 최대({money(sol['max']['cost'])})·GPT-6.3 Astra 중간({money(a63['medium']['cost'])})·Sonnet 5.6 높음({money(s56['high']['cost'])})입니다. 1달러 아래에서는 GPT-6.2 Sol 엑스트라({sol['xhigh']['ii']}, {money(sol['xhigh']['cost'])})가 1위입니다."],
  ["v", "검증", f"경량급: Meta Muse Ember 1.1($0.07/$0.35)이 지수 {em['ii']}·과제당 {money(em['cost'])}로 Claude Haiku 5.5 최대({hk['max']['ii']}, {money(hk['max']['cost'])})보다 지수가 높고 비용은 {pct(em['cost'], hk['max']['cost'])}%입니다. 업무 점수는 {w_em[0]}개 우위·{w_em[1]}개 동급·{w_em[2]}개 열위."],
  ["v", "검증", f"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 {kimi['ii']}, {money(kimi['cost'])}), 그다음은 DeepSeek V4.1 Flash({ds['ii']}, {money(ds['cost'])})와 새로 나온 Mistral 5 Flash({m5['ii']}, {money(m5['cost'])})입니다. Kimi는 GDP.pdf {kimi['gdppdf']}%로 전체 1위지만 과제당 {mins(kimi['time'])}이 걸립니다."],
+ ["v", "검증", f"속도: 지수 55 이상 조합 중 과제당 시간이 가장 짧은 것은 Opus 5.6 낮음({mins(o56['low']['time'])}, 지수 {o56['low']['ii']})이고, Opus 5.6 중간({mins(o56['medium']['time'])}, {o56['medium']['ii']})과 GPT-6.3 Astra 높음({mins(a63['high']['time'])}, {a63['high']['ii']})이 뒤를 잇습니다. 최대로 올리면 Opus 5.6도 {mins(o56['max']['time'])}이 걸립니다."],
+ ["v", "검증", f"Kimi K3.2 Flash(12/21): 지수 {k32['ii']}점으로 Kimi K3.1 Pro와 같습니다. AA-Briefcase는 {k32['brief']} vs {k31['brief']}, 환각 억제는 {k32['omni']} vs {k31['omni']}, Terminal-Bench 4.1은 {k32['tb4']}% vs {k31['tb4']}%입니다. 과제당 출력 토큰은 {k32['out']}k로 K3.1 Pro({k31['out']}k)의 {k32['out']/k31['out']:.1f}배입니다."],
+ ["x", "정정", "12/22 첫 판의 속도 추천(Fable 5.2 낮음·중간)은 Opus 5.6과 Sonnet 5.6의 시간이 측정되기 전 결과라 모두 바뀌었습니다."],
  ["x", "정정", f"12/16판의 추천은 대부분 바뀌었습니다. 전 벤더 기준 최고품질 추천이 코딩 3개 업무는 GPT-6.3 Astra에서, 기업분석·리서치는 Fable 5.2에서 모두 Opus 5.6으로 넘어왔습니다. 기업분석·리서치의 업무 점수 1위는 여전히 Fable 5.2 최대지만 차이는 0.1점 이내입니다."],
  ["x", "정정", "AA가 새 기준(v5.1)으로 다시 재지 않은 4종은 뺐습니다: Claude Fable 5.1, Claude Opus 5, Gemini 4 Argon, MiniMax-M3.1-Flash. 옛 기준 점수와 섞으면 비교가 틀리기 때문입니다."],
 ]
 uncert = [
- ["Opus 5.6·Sonnet 5.6은 출시 직후 측정값입니다", "12월 21일 출시 당일의 AA 값이고, 과제당 시간과 출력 속도는 아직 측정되지 않았습니다. 속도 추천은 시간이 측정되면 바뀔 수 있습니다.", "실측 #1–10"],
+ ["Opus 5.6·Sonnet 5.6은 출시 직후 측정값입니다", "12월 21일 출시 직후의 AA 값입니다. 과제당 시간은 12월 22일에 처음 나왔고, AA의 시간·속도는 실시간 값이라 속도 추천은 앞으로 바뀔 수 있습니다.", "실측 #1–10"],
  ["구독 사용량은 API 비용과 다릅니다", "과제당 비용은 AA가 API로 잰 값입니다. 앱에서 쓰면 구독 주간 한도로 소모되고, 그 소모 속도는 API 비용과 비례한다는 보장이 없습니다.", "실측 #1–10 (사용량 체감 칸)"],
  ["업무 매핑은 제 판단입니다", "AA v5의 9개 벤치를 5대 업무에 가중합했습니다. 게임 개발은 직접 대응 벤치가 없어 가장 약하고, 한국어·국내 종목 맥락은 어느 벤치도 재지 않습니다.", "실측 #2·#3·#7·#8·#11·#12"],
  ["리서치 점수의 15%는 새 벤치입니다", f"빠진 CritPt v2 자리를 FrontierPhysics로 그대로 바꿨습니다(가중치 동일). 최고 모델도 {a63['max']['phys']}%에 그치는 어려운 시험이라 모델 간 차이가 크게 벌어집니다. 물리 연구 능력이 일반 리서치를 얼마나 대표하는지는 추정입니다.", "실측 #3·#8·#12"],
@@ -117,6 +118,7 @@ effNotes = {
  "terra61": f"최대에서 지수가 {ter['xhigh']['ii']} → {ter['max']['ii']}로 크게 뛰지만 비용도 ×{ter['max']['cost']/ter['xhigh']['cost']:.1f}입니다.",
  "neon": f"높음→엑스트라는 지수 +{gain('neon','high','xhigh')}에 비용 ×{neo['xhigh']['cost']/neo['high']['cost']:.1f}입니다. 높음이 가성비 지점.",
  "hydrogen": f"중간→높음 구간에서 지수가 {gain('hydrogen','medium','high')}점 올라 가장 크게 뜁니다.",
+ "ember11": f"높음에서 최대까지 지수 +{gain('ember11','high','max')}, 과제당 비용은 모두 {money(e11['max']['cost'])} 이하입니다. 높음과 엑스트라의 시간은 아직 측정되지 않았습니다.",
  "helium": f"낮음→중간 구간에서 지수가 {gain('helium','low','medium')}점 올라 가장 크게 뛰고, 엑스트라까지 꾸준히 오릅니다.",
 }
 AAM = "https://artificialanalysis.ai/models/"
@@ -153,7 +155,7 @@ formula = [
  f"모든 점수는 AA Intelligence Index {RULER} 기준으로 그 모델·노력 조합을 직접 잰 값에서만 나옵니다. 다른 모델 곡선을 빌리거나 보간한 값은 없습니다.",
  "추천: 최고품질 = 최고점의 97% 이상 중 과제당 비용 최소, 가성비 = 90% 이상 중 비용 최소, 속도 = 75% 이상 중 과제당 시간 최소. ‘Claude’ 추천은 Claude 모델만, ‘전 벤더’는 전부를 후보로 씁니다.",
  "과제당 비용·시간은 AA가 지수 전체 과제를 돌릴 때의 평균입니다. 구독 앱의 사용량 소모와 비례한다는 보장은 없습니다.",
- "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.1 값이 있어 비교용으로 실었습니다. 비용이 아직 없는 단계(Muse Ember 1.1 높음·엑스트라)는 뺐습니다.",
+ "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.1 값이 있어 비교용으로 실었습니다. 과제당 비용이 없는 모델(Muse Wonder Full, Muse Glimmer 1.5, Kimi K3.2 Flash)은 점수만 싣고 비용·속도 추천에서 뺐고, 시간이 아직 없는 단계(Muse Ember 1.1 높음·엑스트라)는 속도 추천에서 뺐습니다.",
 ]
 v5note = ("<span><b>왜 12/16판과 숫자가 다른가.</b> Artificial Analysis가 12월에 지수를 v5.0.2에서 v5.1로 바꿨습니다. "
           "빠진 벤치: CritPt v2(Hard). 새로 들어온 벤치: FrontierPhysics(같은 가중치 10%). 새 버전으로 다시 잰 벤치: AutomationBench-AA v1.0.6 → v1.5, GDP.pdf v1.0 → v1.1. 나머지 6개 벤치와 가중치는 그대로입니다. "

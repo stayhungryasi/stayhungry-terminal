@@ -2808,5 +2808,60 @@
 "en": "Both at Medium: Opus 5.6 vs Fable 5.2",
 "es": "Ambos en Medio: Opus 5.6 vs Fable 5.2",
 "ja": "同じ「中」どうし：Opus 5.6 vs Fable 5.2"
+},
+"12/22 첫 판의 속도 추천(Fable 5.2 낮음·중간)은 Opus 5.6과 Sonnet 5.6의 시간이 측정되기 전 결과라 모두 바뀌었습니다.": {
+"en": "The speed picks in the first Dec 22 edition (Fable 5.2 Low and Medium) came before Opus 5.6 and Sonnet 5.6 had measured times, so all of them have changed.",
+"es": "Las opciones de velocidad de la primera edición del 22 dic (Fable 5.2 bajo y medio) eran de antes de que se midiera el tiempo de Opus 5.6 y Sonnet 5.6, así que todas cambiaron.",
+"ja": "12/22の最初の版の速度推奨（Fable 5.2 低・中）は、Opus 5.6とSonnet 5.6の時間が測定される前の結果だったため、すべて変わりました。"
+},
+"12월 21일 출시 직후의 AA 값입니다. 과제당 시간은 12월 22일에 처음 나왔고, AA의 시간·속도는 실시간 값이라 속도 추천은 앞으로 바뀔 수 있습니다.": {
+"en": "These are AA values from just after the December 21 launch. Time per task first appeared on December 22, and AA's time and speed are live values, so the speed picks may still change.",
+"es": "Son valores de AA de justo después del lanzamiento del 21 de diciembre. El tiempo por tarea apareció por primera vez el 22 de diciembre, y el tiempo y la velocidad de AA son valores en vivo, así que las opciones de velocidad aún pueden cambiar.",
+"ja": "12月21日の発売直後のAAの値です。タスク当たり時間は12月22日に初めて出ました。AAの時間・速度はリアルタイムの値なので、速度の推奨は今後変わる可能性があります。"
+},
+"<span><b>12/22 첫 판 이후 바뀐 것 세 가지.</b> ① AA가 <b>Claude Opus 5.6과 Sonnet 5.6의 과제당 시간</b>을 처음 쟀습니다. Opus 5.6 낮음은 과제당 4.2분에 지수 59로, 지수가 같은 Fable 5.2 엑스트라(30분)보다 훨씬 빠릅니다. 그래서 5개 업무의 속도 추천이 모두 Fable 5.2에서 Sonnet 5.6 또는 Opus 5.6으로 바뀌었습니다. ② 12월 21일 나온 <b>Kimi K3.2 Flash</b>가 지수 43점으로 들어왔습니다. 상위 모델 Kimi K3.1 Pro(43)와 같은 지수지만, AA에 과제당 비용과 시간이 아직 없어 비용·속도 추천에서는 빠집니다. ③ Muse Ember 1.1에 높음(34)과 엑스트라(35) 단계가 추가됐습니다. 지수 1위(Opus 5.6 최대, 65)와 최고품질·가성비 추천은 그대로입니다. 지수 기준은 v5.1이라 <b>12/16판(v5.0.2)의 숫자와는 직접 비교할 수 없습니다</b>.</span>": {
+"en": "<span><b>Three changes since the first Dec 22 edition.</b> ① AA measured the <b>time per task of Claude Opus 5.6 and Sonnet 5.6</b> for the first time. Opus 5.6 Low takes 4.2 minutes per task at index 59, far faster than Fable 5.2 Extra (30 minutes), which has the same index. So the speed pick in all 5 work areas moved from Fable 5.2 to Sonnet 5.6 or Opus 5.6. ② <b>Kimi K3.2 Flash</b>, released December 21, came in at index 43. That equals the higher-tier Kimi K3.1 Pro (43), but AA has no cost or time per task for it yet, so it is left out of the cost and speed picks. ③ Muse Ember 1.1 gained the High (34) and Extra (35) levels. The index No. 1 (Opus 5.6 Max, 65) and the top-quality and value picks are unchanged. The index basis is v5.1, so <b>figures cannot be compared directly with the Dec 16 edition (v5.0.2)</b>.</span>",
+"es": "<span><b>Tres cambios desde la primera edición del 22 dic.</b> ① AA midió por primera vez el <b>tiempo por tarea de Claude Opus 5.6 y Sonnet 5.6</b>. Opus 5.6 bajo tarda 4.2 minutos por tarea con índice 59, mucho más rápido que Fable 5.2 extra alto (30 minutos), que tiene el mismo índice. Por eso la opción de velocidad en las 5 áreas pasó de Fable 5.2 a Sonnet 5.6 u Opus 5.6. ② <b>Kimi K3.2 Flash</b>, lanzado el 21 de diciembre, entró con índice 43. Iguala a Kimi K3.1 Pro (43), de gama superior, pero AA aún no tiene su costo ni su tiempo por tarea, así que queda fuera de las opciones de costo y velocidad. ③ Muse Ember 1.1 sumó los niveles alto (34) y extra alto (35). El n.º 1 del índice (Opus 5.6 máximo, 65) y las opciones de máxima calidad y de valor no cambian. La base del índice es v5.1, así que <b>las cifras no se pueden comparar directamente con la edición del 16 dic (v5.0.2)</b>.</span>",
+"ja": "<span><b>12/22の最初の版以降に変わった3つの点。</b> ① AAが<b>Claude Opus 5.6とSonnet 5.6のタスク当たり時間</b>を初めて測定しました。Opus 5.6 低はタスク当たり4.2分で指数59と、同じ指数のFable 5.2 エクストラ（30分）よりはるかに速いです。そのため5業務すべてで速度の推奨がFable 5.2からSonnet 5.6またはOpus 5.6に変わりました。② 12月21日に出た<b>Kimi K3.2 Flash</b>が指数43で加わりました。上位モデルのKimi K3.1 Pro（43）と同じ指数ですが、AAにタスク当たりのコストと時間がまだないため、コスト・速度の推奨からは外れます。③ Muse Ember 1.1に高（34）とエクストラ（35）の段階が加わりました。指数1位（Opus 5.6 最大、65）と最高品質・コスパの推奨は変わりません。指数の基準はv5.1なので、<b>12/16版（v5.0.2）の数字とは直接比較できません</b>。</span>"
+},
+"GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.1 값이 있어 비교용으로 실었습니다. 과제당 비용이 없는 모델(Muse Wonder Full, Muse Glimmer 1.5, Kimi K3.2 Flash)은 점수만 싣고 비용·속도 추천에서 뺐고, 시간이 아직 없는 단계(Muse Ember 1.1 높음·엑스트라)는 속도 추천에서 뺐습니다.": {
+"en": "GPT-6.3 Astra's Persistent mode is left out because it is not an effort level. Claude Opus 5.5 and Sonnet 5.5 are off the AA leaderboard (replaced by their successors), but their model pages carry v5.1 values, so they are kept for comparison. Models without a cost per task (Muse Wonder Full, Muse Glimmer 1.5, Kimi K3.2 Flash) show scores only and are left out of the cost and speed picks, and levels without a time yet (Muse Ember 1.1 High and Extra) are left out of the speed picks.",
+"es": "El modo Persistent de GPT-6.3 Astra se excluye porque no es un nivel de esfuerzo. Claude Opus 5.5 y Sonnet 5.5 ya no están en la clasificación de AA (los reemplazaron sus sucesores), pero sus páginas tienen valores v5.1, así que se mantienen para comparar. Los modelos sin costo por tarea (Muse Wonder Full, Muse Glimmer 1.5, Kimi K3.2 Flash) solo muestran puntuaciones y quedan fuera de las opciones de costo y velocidad, y los niveles que aún no tienen tiempo (Muse Ember 1.1 alto y extra alto) quedan fuera de las opciones de velocidad.",
+"ja": "GPT-6.3 AstraのPersistentモードは思考量の段階ではないため外しました。Claude Opus 5.5・Sonnet 5.5はAAの順位表から外れました（後継モデルに交代）が、モデルページにv5.1の値があるため比較用に載せています。タスク当たりコストがないモデル（Muse Wonder Full、Muse Glimmer 1.5、Kimi K3.2 Flash）はスコアだけを載せてコスト・速度の推奨から外し、時間がまだない段階（Muse Ember 1.1 高・エクストラ）は速度の推奨から外しました。"
+},
+"Kimi K3.2 Flash(12/21): 지수 43점으로 Kimi K3.1 Pro와 같습니다. AA-Briefcase는 1747 vs 1663, 환각 억제는 16 vs 30, Terminal-Bench 4.1은 57.1% vs 68.2%입니다. 과제당 출력 토큰은 276.5k로 K3.1 Pro(81.2k)의 3.4배입니다.": {
+"en": "Kimi K3.2 Flash (Dec 21): index 43, the same as Kimi K3.1 Pro. AA-Briefcase is 1747 vs 1663, hallucination control 16 vs 30, and Terminal-Bench 4.1 57.1% vs 68.2%. It uses 276.5k output tokens per task, 3.4 times K3.1 Pro (81.2k).",
+"es": "Kimi K3.2 Flash (21 dic): índice 43, igual que Kimi K3.1 Pro. AA-Briefcase es 1747 vs 1663, control de alucinaciones 16 vs 30 y Terminal-Bench 4.1 57.1% vs 68.2%. Usa 276.5k tokens de salida por tarea, 3.4 veces K3.1 Pro (81.2k).",
+"ja": "Kimi K3.2 Flash（12/21）：指数43でKimi K3.1 Proと同じです。AA-Briefcaseは1747 vs 1663、幻覚抑制は16 vs 30、Terminal-Bench 4.1は57.1% vs 68.2%です。タスク当たりの出力トークンは276.5kで、K3.1 Pro（81.2k）の3.4倍です。"
+},
+"높음에서 최대까지 지수 +3, 과제당 비용은 모두 $0.09 이하입니다. 높음과 엑스트라의 시간은 아직 측정되지 않았습니다.": {
+"en": "The index gains 3 from High to Max, and cost per task stays at $0.09 or less at every level. Time for High and Extra has not been measured yet.",
+"es": "De alto a máximo el índice sube 3, y el costo por tarea es de $0.09 o menos en todos los niveles. El tiempo de alto y extra alto aún no se ha medido.",
+"ja": "高から最大まで指数は+3で、タスク当たりコストはどの段階も$0.09以下です。高とエクストラの時間はまだ測定されていません。"
+},
+"속도: 지수 55 이상 조합 중 과제당 시간이 가장 짧은 것은 Opus 5.6 낮음(4.2분, 지수 59)이고, Opus 5.6 중간(4.6분, 59)과 GPT-6.3 Astra 높음(5.1분, 58)이 뒤를 잇습니다. 최대로 올리면 Opus 5.6도 26분이 걸립니다.": {
+"en": "Speed: among combinations at index 55 or higher, Opus 5.6 Low has the shortest time per task (4.2 minutes, index 59), followed by Opus 5.6 Medium (4.6 minutes, 59) and GPT-6.3 Astra High (5.1 minutes, 58). At Max, Opus 5.6 also takes 26 minutes.",
+"es": "Velocidad: entre las combinaciones con índice 55 o más, Opus 5.6 bajo tiene el menor tiempo por tarea (4.2 minutos, índice 59), seguido de Opus 5.6 medio (4.6 minutos, 59) y GPT-6.3 Astra alto (5.1 minutos, 58). En máximo, Opus 5.6 también tarda 26 minutos.",
+"ja": "速度：指数55以上の組み合わせでタスク当たり時間が最も短いのはOpus 5.6 低（4.2分、指数59）で、Opus 5.6 中（4.6分、59）とGPT-6.3 Astra 高（5.1分、58）が続きます。最大に上げるとOpus 5.6も26分かかります。"
+},
+"실무 5대 업무 기준 · 현존 주요 모델 34종 × 노력 단계 = 조합 93개 · 한 잣대(AA 지수 v5.1)": {
+"en": "Based on five real work areas · 34 current major models × effort levels = 93 combinations · one yardstick (AA index v5.1)",
+"es": "Según cinco áreas de trabajo reales · 34 modelos principales actuales × niveles de esfuerzo = 93 combinaciones · una sola vara (índice AA v5.1)",
+"ja": "実務5業務基準 · 現行の主要モデル34種 × 思考量 = 93通り · 一つの物差し（AA指数 v5.1）"
+},
+"앱 먼저 공개, API·가중치는 몇 주 내(공식 발표)": {
+"en": "In the apps first; API and weights within weeks (official post)",
+"es": "Primero en las apps; API y pesos en unas semanas (anuncio oficial)",
+"ja": "アプリで先行公開、API・重みは数週間以内（公式発表）"
+},
+"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 43, $4.59), 그다음은 DeepSeek V4.1 Flash(38, $0.97)와 새로 나온 Mistral 5 Flash(37, $0.99)입니다. Kimi는 GDP.pdf 50.6%로 전체 1위지만 과제당 38분이 걸립니다.": {
+"en": "The No. 1 open-weights model is Kimi K3.1 Pro (index 43, $4.59), followed by DeepSeek V4.1 Flash (38, $0.97) and the new Mistral 5 Flash (37, $0.99). Kimi's GDP.pdf of 50.6% is No. 1 overall, but it takes 38 minutes per task.",
+"es": "El n.º 1 de pesos abiertos es Kimi K3.1 Pro (índice 43, $4.59), seguido de DeepSeek V4.1 Flash (38, $0.97) y el nuevo Mistral 5 Flash (37, $0.99). El GDP.pdf de Kimi, 50.6%, es el n.º 1 absoluto, pero tarda 38 minutos por tarea.",
+"ja": "オープンウェイト1位はKimi K3.1 Pro（指数43、$4.59）、次いでDeepSeek V4.1 Flash（38、$0.97）と新しく出たMistral 5 Flash（37、$0.99）です。KimiはGDP.pdf 50.6%で全体1位ですが、タスク当たり38分かかります。"
+},
+"현존 주요 AI 모델 34종 × 노력 단계 = 조합 93개를 Artificial Analysis 지수 v5.1 한 잣대로 실무 5대 업무에 매핑한 대시보드. 기준일 2026-12-22, 새 모델이 나오면 갱신.": {
+"en": "Dashboard mapping 34 current major AI models × effort levels = 93 combinations onto five work areas, all on one yardstick, the Artificial Analysis index v5.1. As of 2026-12-22, updated when new models ship.",
+"es": "Panel que aplica 34 modelos de IA actuales × niveles de esfuerzo = 93 combinaciones a cinco áreas de trabajo con una sola vara, el índice de Artificial Analysis v5.1. Al 2026-12-22, se actualiza cuando salen modelos nuevos.",
+"ja": "現行の主要AIモデル34種 × 思考量 = 93通りを、Artificial Analysis指数 v5.1という一つの物差しで5つの業務に当てはめたダッシュボード。基準日 2026-12-22、新モデルが出れば更新。"
 }
 }

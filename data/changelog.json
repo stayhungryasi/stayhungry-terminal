@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-22",
+      "commit": "HEAD",
+      "message": "AI models: second Dec 22 edition, 34 models × effort levels = 93 combinations. Artificial Analysis has now measured time per task for Claude Opus 5.6 and Sonnet 5.6, so the speed pick in all five work tasks moved from Fable 5.2 to Sonnet 5.6 or Opus 5.6 (Opus 5.6 Low: 4.2 minutes at index 59). New: Kimi K3.2 Flash at index 43 (no cost or time yet) and the High and Extra levels of Muse Ember 1.1. No. 1 and the value picks are unchanged"
+    },
+    {
+      "date": "2026-12-22",
       "commit": "f8c8953",
       "message": "Korea year-end deadlines. Trades executed by Dec 28 (Mon) settle on Dec 30, so that is the last trade date for Dec 31 record-date dividends and the major-shareholder tax test; the ex-dividend date is Dec 29. A new dividend record-date map checks Korea's top 20 companies against original DART filings: 7 will set the date after year-end, Dec 31 is confirmed for 1 (Samsung Electronics), and for 12 no date was found in the filings. Key dates now work out the last trade date and the ex-dividend date by themselves from the record date and the holiday list. Not tax or investment advice"
     },

@@ -233,5 +233,11 @@
   "vendor": "Meta",
   "group": "meta",
   "note": ""
+ },
+ "kimi32f": {
+  "slug": "kimi-k3-2-flash",
+  "vendor": "Moonshot",
+  "group": "other",
+  "note": "앱 먼저 공개, API·가중치는 몇 주 내(공식 발표)"
  }
 }

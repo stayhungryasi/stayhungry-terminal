@@ -60,7 +60,7 @@
     "xhigh": 62.0,
     "max": 64.8
    },
-   "timed": false
+   "timed": true
   },
   "claude-sonnet-5-6": {
    "name": "Claude Sonnet 5.6",
@@ -76,7 +76,7 @@
     "xhigh": 57.4,
     "max": 59.1
    },
-   "timed": false
+   "timed": true
   },
   "command-a-plus": {
    "name": "Command A+",
@@ -313,6 +313,18 @@
    },
    "timed": true
   },
+  "kimi-k3-2-flash": {
+   "name": "Kimi K3.2 Flash",
+   "vendor": "Kimi",
+   "price": [
+    null,
+    null
+   ],
+   "index": {
+    "max": 42.9
+   },
+   "timed": false
+  },
   "ling-3-2-flash": {
    "name": "Ling 3.2 Flash",
    "vendor": "InclusionAI",
@@ -394,9 +406,11 @@
     0.35
    ],
    "index": {
+    "high": 33.6,
+    "xhigh": 35.4,
     "max": 37.1
    },
-   "timed": true
+   "timed": false
   },
   "muse-glimmer-1-5": {
    "name": "Muse Glimmer 1.5",
