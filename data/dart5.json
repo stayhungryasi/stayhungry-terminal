@@ -1,18 +1,18 @@
 {
  "kind": "dart5",
  "schema": 1,
- "generated_kst": "2026-12-22 04:46",
+ "generated_kst": "2026-12-23 02:30",
  "last_run": {
-  "at_kst": "2026-12-22 04:46",
-  "target": "20261222",
+  "at_kst": "2026-12-23 02:30",
+  "target": "20261223",
   "range": [
-   "20261218",
-   "20261222"
+   "20261219",
+   "20261223"
   ],
-  "disclosures": 206,
-  "big": 94,
-  "watch_matched": 0,
-  "flagged": 0
+  "disclosures": 220,
+  "big": 106,
+  "watch_matched": 2,
+  "flagged": 1
  },
  "rule": "Large-holding (5%) reports from the watchlist only; new 5% entries or +1%p or more; the filing's change table is split by transaction type; on-market buy share = on-market buys / gross share increase.",
  "watchlist": [
@@ -134,6 +134,35 @@
   }
  ],
  "items": [
+  {
+   "rcept_no": "20261222000502",
+   "rcept_dt": "20261222",
+   "corp": "라온시큐어",
+   "code": "042510",
+   "filer": "J.P.MORGANSECURITIESPLC",
+   "filer_name": "J.P. Morgan PLC",
+   "filer_desc": "IB 본체 (트레이딩·대차)",
+   "label": "J.P. Morgan",
+   "tier": "tier2",
+   "badge": "mech",
+   "icon": "⚠️",
+   "why": "ib_mech",
+   "comment": "기존보유·대차·파생 물량 위주 — IB 트레이딩북/헤지 성격, 방향성 신호 약함",
+   "ratio_before": 0.0,
+   "ratio_after": 5.09,
+   "ratio_delta": 5.09,
+   "purpose": "단순투자",
+   "reason": "신규보고의무 발생",
+   "quote": "25,300원 (-1.17%)",
+   "key": "장내매수 19.8%, 나머지는 기존보유",
+   "parse_ok": true,
+   "by_type": {
+    "기존보유 편입": 453527,
+    "장내매수": 111735
+   },
+   "onmarket_ratio": 0.1977,
+   "dart": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000502"
+  },
   {
    "rcept_no": "20261210000208",
    "rcept_dt": "20261210",
@@ -2354,7 +2383,7 @@
    "dart": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914000204"
   }
  ],
- "count": 77,
+ "count": 78,
  "schedule": "Weekdays 19:10 KST",
  "source": "OpenDART (Financial Supervisory Service)",
  "telegram": "https://t.me/stayhungryasi",
