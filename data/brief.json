@@ -1,53 +1,33 @@
 {
  "kind": "brief",
  "schema": 1,
- "date": "2026-12-21",
- "generated_kst": "2026-12-21 10:09",
+ "date": "2026-12-22",
+ "generated_kst": "2026-12-22 10:09",
  "editor": "Claude",
  "lines": [
   {
-   "href": "#schedule",
-   "ko": "<a href=\"#schedule\"><b>오늘(12/21 월) 앤트로픽 나스닥100 편입 적용.</b></a> 시가총액 $2조720억으로 세계 7위, 8위 브로드컴($1조8,700억)보다 약 $2,020억 크다.",
-   "en": "<a href=\"#schedule\"><b>Today (Mon 12/21): Anthropic joins the Nasdaq-100.</b></a> At $2.072T it ranks No. 7 worldwide, about $202B above No. 8 Broadcom ($1.870T).",
-   "es": "<a href=\"#schedule\"><b>Hoy (lun 21/12) Anthropic entra al Nasdaq-100.</b></a> Con US$2.072 mil M es la 7.ª del mundo, unos US$202 mil M por encima de Broadcom (8.ª).",
-   "ja": "<a href=\"#schedule\"><b>本日12/21(月)、アンソロピックがナスダック100入り。</b></a>時価総額$2兆720億で世界7位、8位ブロードコム($1兆8,700億)を約$2,020億上回る。"
+   "href": "#library",
+   "ko": "<a href=\"#library\"><b>내일(12/23 수) 22:30, 미국 11월 PCE와 3분기 GDP 확정치.</b></a> 근원 PCE 예상 전년 3.3~3.4%. 3.4%면 연준의 12/9 올해 전망(3.3%)을 웃돈다. GDP는 2차 추정이 4.3%였다.",
+   "en": "<a href=\"#library\"><b>Tomorrow (Wed 12/23, 22:30 KST): US Nov PCE + Q3 GDP.</b></a> Core PCE seen at 3.3–3.4% y/y; 3.4% would top the Fed's 3.3% call. GDP est. was 4.3%.",
+   "es": "<a href=\"#library\"><b>Mañana (mié 23/12, 22:30 KST): PCE de nov. y PIB 3T de EE. UU.</b></a> Subyacente esp. 3,3–3,4% anual; la Fed prevé 3,3%.",
+   "ja": "<a href=\"#library\"><b>明日12/23(水)22:30、米11月PCEと7-9月期GDP確定値。</b></a>コアPCE予想は前年比3.3〜3.4%。3.4%ならFRBの12/9見通し(3.3%)を上回る。GDP改定値は4.3%だった。"
+  },
+  {
+   "href": "#agent",
+   "ko": "<a href=\"#agent\"><b>스타십 Flight 16, 하루 밀려 오늘(12/22) 06:00로 재지정.</b></a> 12/20 지상 장비 문제로 취소됐다. 허브엔 아직 결과가 없고(12/21 회차 기준), 에이전트 확인점은 12/24.",
+   "en": "<a href=\"#agent\"><b>Starship Flight 16 slipped a day to today, 06:00 KST.</b></a> Scrubbed 12/20 (ground equipment). No result in our feeds yet; checkpoint 12/24.",
+   "es": "<a href=\"#agent\"><b>Starship Flight 16 se aplazó un día, a hoy 06:00 KST.</b></a> Cancelado el 20/12 (equipos de tierra). Sin resultado aún en el hub; control: 24/12.",
+   "ja": "<a href=\"#agent\"><b>スターシップFlight 16、1日延びて本日12/22 06:00に再設定。</b></a>12/20は地上設備の問題で中止。ハブにはまだ結果がなく(12/21回時点)、エージェントの確認日は12/24。"
   },
   {
    "href": "#library",
-   "ko": "<a href=\"#library\"><b>산타 랠리, 숫자로 세어 보니 평범했다.</b></a> 2015~2025년 12/24~1/5 창 11번 평균 +0.23%(7번 상승), 아무 7거래일 평균 +0.33%와 차이 없고 최근 3년은 모두 하락. 새 리서치.",
-   "en": "<a href=\"#library\"><b>The Santa rally, counted: ordinary.</b></a> 11 Dec 24–Jan 5 windows (2015–25) averaged +0.23%, vs +0.33% for any 7 sessions; last 3 fell.",
-   "es": "<a href=\"#library\"><b>El rally de Santa, contado: normal.</b></a> 11 ventanas 24/12–5/1 (2015–25): media +0,23%, frente a +0,33% de 7 sesiones cualquiera.",
-   "ja": "<a href=\"#library\"><b>サンタラリーを数えてみたら平凡だった。</b></a>2015〜2025年の12/24〜1/5の11回は平均+0.23%(上昇7回)、任意の7営業日平均+0.33%と差がなく、直近3年はすべて下落。新リサーチ。"
-  },
-  {
-   "href": "#library",
-   "ko": "<a href=\"#library\"><b>D-2, 12/23(수) 22:30 미국 11월 PCE.</b></a> 근원 시장 예상 전년 3.3~3.4%. 10월 근원 3.3%는 연준 12/9 올해 전망 3.3%와 같았다. 추적표에 11월 칸이 채워진다.",
-   "en": "<a href=\"#library\"><b>D-2: US Nov PCE, Wed 12/23 22:30 KST.</b></a> Core consensus 3.3–3.4% y/y. October core (3.3%) matched the Fed's Dec 9 projection of 3.3%.",
-   "es": "<a href=\"#library\"><b>D-2: PCE de nov. en EE. UU., mié 23/12 22:30 KST.</b></a> Consenso subyacente 3,3–3,4% anual; el de octubre (3,3%) igualó la proyección de la Fed.",
-   "ja": "<a href=\"#library\"><b>D-2、12/23(水)22:30 米11月PCE。</b></a>コアの市場予想は前年比3.3〜3.4%。10月のコア3.3%はFRBの12/9見通し3.3%と同じだった。追跡表に11月分が加わる。"
+   "ko": "<a href=\"#library\"><b>D-6, 12/28(월)이 12월 말 기준일의 마지막 체결일.</b></a> 다만 시총 상위 20곳 중 7곳은 결산배당 기준일을 해 넘겨 정한다. 12/31 기준이 확인된 곳은 삼성전자 1곳. 새 리서치.",
+   "en": "<a href=\"#library\"><b>D-6: Mon 12/28 is Korea's last trade date for Dec 31 record dates.</b></a> But 7 of the top 20 set their dividend date after year-end.",
+   "es": "<a href=\"#library\"><b>D-6: el lun 28/12, último día para el registro del 31/12 en Corea.</b></a> Pero 7 de las 20 mayores fijarán la fecha del dividendo ya en 2027.",
+   "ja": "<a href=\"#library\"><b>D-6、12/28(月)が韓国株の12月末基準日に間に合う最終約定日。</b></a>ただし時価総額上位20社のうち7社は期末配当の基準日を年明けに決める。12/31基準の確認はサムスン電子1社。"
   }
  ],
  "checkpoints": [
-  {
-   "d": {
-    "ko": "12/21(월)",
-    "en": "Mon 12/21",
-    "es": "lun 21/12",
-    "ja": "12/21(月)"
-   },
-   "x": {
-    "ko": "앤트로픽 나스닥100 편입 적용",
-    "en": "Anthropic joins Nasdaq-100",
-    "es": "Anthropic entra al Nasdaq-100",
-    "ja": "アンソロピック、ナスダック100採用"
-   },
-   "y": {
-    "ko": "시총 $2조720억, 세계 7위",
-    "en": "$2.072T, No. 7",
-    "es": "US$2.072 mil M, 7.ª",
-    "ja": "時価総額$2兆720億、世界7位"
-   }
-  },
   {
    "d": {
     "ko": "12/23(수)",
@@ -56,10 +36,10 @@
     "ja": "12/23(水)"
    },
    "x": {
-    "ko": "22:30 미국 3분기 GDP 확정치 + 11월 PCE",
-    "en": "22:30 KST US Q3 GDP (third) + Nov PCE",
-    "es": "22:30 KST PIB 3T (final) + PCE nov. de EE. UU.",
-    "ja": "22:30 米7-9月期GDP確定値+11月PCE"
+    "ko": "22:30 미국 11월 PCE + 3분기 GDP 확정치",
+    "en": "22:30 KST US Nov PCE + Q3 GDP (third)",
+    "es": "22:30 KST PCE nov. + PIB 3T (final) de EE. UU.",
+    "ja": "22:30 米11月PCE+7-9月期GDP確定値"
    },
    "y": {
     "ko": "근원 PCE 예상 전년 3.3~3.4%",
@@ -70,37 +50,58 @@
   },
   {
    "d": {
-    "ko": "12/24(목)",
-    "en": "Thu 12/24",
-    "es": "jue 24/12",
-    "ja": "12/24(木)"
+    "ko": "12/25(금)",
+    "en": "Fri 12/25",
+    "es": "vie 25/12",
+    "ja": "12/25(金)"
    },
    "x": {
-    "ko": "산타 랠리 창 시작(~1/5)",
-    "en": "Santa rally window opens (to 1/5)",
-    "es": "Empieza la ventana de Santa (hasta 5/1)",
-    "ja": "サンタラリー期間開始(〜1/5)"
+    "ko": "한국·미국 증시 휴장(성탄절)",
+    "en": "Korea and US markets closed (Christmas)",
+    "es": "Bolsas de Corea y EE. UU. cerradas (Navidad)",
+    "ja": "韓国・米国市場休場(クリスマス)"
    },
    "y": {
-    "ko": "최근 11번 평균 +0.23%",
-    "en": "Last 11: avg +0.23%",
-    "es": "Últimas 11: media +0,23%",
-    "ja": "直近11回 平均+0.23%"
+    "ko": "미국은 12/24 13시(현지) 조기 폐장",
+    "en": "US closes early 12/24, 1 pm local",
+    "es": "EE. UU. cierra antes el 24/12, 13:00 local",
+    "ja": "米国は12/24に現地13時で短縮取引"
+   }
+  },
+  {
+   "d": {
+    "ko": "12/28(월)",
+    "en": "Mon 12/28",
+    "es": "lun 28/12",
+    "ja": "12/28(月)"
+   },
+   "x": {
+    "ko": "한국 12월 말 기준일 마지막 체결일",
+    "en": "Korea: last trade date for Dec 31 record date",
+    "es": "Corea: último día para el registro del 31/12",
+    "ja": "韓国 12月末基準日の最終約定日"
+   },
+   "y": {
+    "ko": "12/30 결제, 배당락일 12/29",
+    "en": "Settles 12/30; ex-dividend 12/29",
+    "es": "Liquida el 30/12; ex-dividendo 29/12",
+    "ja": "12/30受渡、配当落ち日12/29"
    }
   }
  ],
  "why": {
-  "ko": "오늘 실제로 일어나는 일은 앤트로픽 나스닥100 편입 하나라 1순위로 올리고, 오늘 스냅샷 숫자(8위와의 격차)를 새로 붙였다. 둘째는 오늘 새로 올라온 산타 랠리 리서치로, 사흘 뒤 시작하는 창을 숫자로 점검했다. 셋째 PCE는 어제도 썼지만 D-2가 됐고 10월 실제치와 연준 전망 비교를 새로 붙였다. 스타십 Flight 16은 결과가 허브 피드에 아직 없어 뺐고, 위기 근접도(25.6, 29.4에서 −3.8)는 5점 미만 변화라 뺐다. 스페이스X 락업(D-45)은 어제 썼고, 빚투 지표(12/16 기준)는 2일이 넘어 뺐다.",
-  "en": "The one thing actually happening today is Anthropic's Nasdaq-100 entry, so it leads, with today's snapshot gap to No. 8. Second is today's new Santa rally report, checking a window that opens in three days. Third, PCE ran yesterday but is now D-2, with the October actual vs the Fed projection added. Left out: Starship Flight 16 (no result in the hub feeds yet), crisis proximity (25.6, down 3.8 from 29.4, under the 5-point bar), the SpaceX lock-up (D-45, covered yesterday) and leverage data (as of 12/16, over two days old).",
-  "es": "Lo único que ocurre hoy es la entrada de Anthropic al Nasdaq-100, así que va primero, con la distancia a la 8.ª según la foto de hoy. Segundo, el nuevo informe sobre el rally de Santa, ventana que abre en tres días. Tercero, el PCE ya salió ayer, pero ahora es D-2 y suma el dato real de octubre frente a la Fed. Fuera: Starship Flight 16 (sin resultado aún en los feeds), proximidad de crisis (25,6, −3,8 desde 29,4, bajo el umbral de 5), el lock-up de SpaceX (D-45, ayer) y apalancamiento (datos del 16/12, más de dos días).",
-  "ja": "今日実際に起きるのはアンソロピックのナスダック100入りだけなので1番目にし、今日のスナップショットでの8位との差を加えた。2番目は今日掲載のサンタラリーのリサーチで、3日後に始まる期間を数字で点検した。3番目のPCEは昨日も書いたがD-2となり、10月実績とFRB見通しの比較を加えた。スターシップFlight 16はハブのフィードに結果がまだないため、危機接近度(25.6、29.4から−3.8)は5ポイント未満の変化のため、スペースXロックアップ(D-45)は昨日書いたため、信用取引指標(12/16時点)は2日超のため外した。"
+  "ko": "날짜가 확정된 가장 가까운 큰 일정이 내일 PCE라 1순위로 올리고, 연준 전망과의 비교와 GDP 2차 추정치를 붙였다. 둘째는 12/19·12/20에 12/21 06:00로 안내한 스타십 일정이 바뀌어 바로잡은 것이고, 결과는 허브 피드에 없어 그대로 밝혔다. 셋째는 오늘 올라온 연말 마감일·배당기준일 리서치다. AI 모델 비교 새 판은 날짜가 걸린 일이 아니라 뺐고, 위기 근접도(25.6, 29.4에서 −3.8)는 5점 미만 변화라, 스페이스X 락업(D-44)은 12/20에 써서, 빚투 지표(12/17 기준)와 VIX(12/18 기준)는 2일이 넘어 뺐다.",
+  "en": "Tomorrow's PCE is the nearest big event with a confirmed date, so it leads, set against the Fed's projection. Second corrects the Starship time we gave on 12/19 and 12/20 (12/21 06:00 KST); our feeds have no result yet, and we say so. Third is today's research on Korea's year-end deadlines and dividend record dates. Left out: the new AI model comparison (not tied to a date), crisis proximity (25.6, down 3.8 from 29.4, under the 5-point bar), the SpaceX lock-up (D-44, covered 12/20), and leverage (as of 12/17) and VIX (as of 12/18), both over two days old.",
+  "es": "El PCE de mañana es la gran cita confirmada más cercana, así que va primero, comparado con la previsión de la Fed. La segunda línea corrige la hora de Starship que dimos el 19 y el 20/12 (21/12 06:00 KST); aún no hay resultado en nuestros feeds y lo decimos. La tercera es el informe de hoy sobre los plazos de fin de año y las fechas de registro en Corea. Fuera: la nueva comparativa de modelos de IA (sin fecha asociada), la proximidad de crisis (25,6, −3,8 desde 29,4, bajo el umbral de 5), el lock-up de SpaceX (D-44, ya salió el 20/12), y apalancamiento (17/12) y VIX (18/12), con más de dos días.",
+  "ja": "日付が確定した最も近い大きな予定が明日のPCEなので1番目にし、FRB見通しとの比較を加えた。2番目は12/19・12/20に12/21 06:00と案内したスターシップの日程変更の訂正で、結果はハブのフィードにまだないため、その旨を明記した。3番目は今日掲載の韓国株の年末締め切りと配当基準日のリサーチ。AIモデル比較の新版は日付に紐づかないため、危機接近度(25.6、29.4から−3.8)は5ポイント未満の変化のため、スペースXロックアップ(D-44)は12/20に書いたため、信用取引指標(12/17時点)とVIX(12/18時点)は2日超のため外した。"
  },
  "facts": [
-  "Anthropic Nasdaq-100 inclusion effective 2026-12-21 [confirmed]: key dates bot (live/schedule.json)",
-  "Anthropic $2,072B #7, Broadcom $1,870B #8 (gap $202B): univertrix Top-20 snapshot 2026-12-21",
-  "Santa rally window 12/24-1/5; 2015-2025 11 windows avg +0.23%, 7 up; any 7 trading days +0.33%; last 3 years down: research seasonality-01-santa-rally-2026-12 + changelog 2026-12-21",
-  "US Q3 GDP third + Nov PCE 2026-12-23 22:30 KST; core PCE y/y consensus 3.3-3.4%: live/schedule.json us-gdp-q3c cons (previous brief/checkpoint)",
-  "October core PCE 3.3% = Fed Dec 9 projection 3.3%: changelog 2026-12-20 (fed-sep-vs-actual-tracker-2026-12)",
+  "US Nov PCE + Q3 GDP third 2026-12-23 22:30 KST [confirmed]; core PCE y/y consensus 3.3-3.4%: live/schedule.json us-gdp-q3c",
+  "Fed Dec 9 core PCE projection 3.3% for this year; Q3 GDP second estimate 4.3%: research us-nov-pce-checklist-2026-12",
+  "Starship Flight 16 scrubbed 12/20 (ground equipment), NET 2026-12-21 21:00 UTC = 12/22 06:00 KST, no result as of the run, checkpoint 12/24 KST: live/agent-ko.json run 2026-12-21-event (LL2)",
+  "Korea last trade date 12/28, settles 12/30, ex-dividend 12/29 [confirmed]: live/schedule.json kr-yearend-last, kr-yearend-ex",
+  "Top 20: 7 set record date after year-end, 1 confirmed Dec 31 (Samsung Electronics), 12 not found: research korea-dividend-record-date-map-2026-12",
+  "Christmas closures 12/25, US early close 12/24 13:00 local: live/schedule.json",
   "Crisis proximity 25.6 vs previous 29.4: live/crisis.json report 2026-12-21 09:44 (left out)"
  ],
  "x": {
@@ -109,7 +110,7 @@
    2,
    3
   ],
-  "hook": "Anthropic joins the Nasdaq-100 today at $2.072T, No. 7 worldwide. Plus: the Santa rally, counted, looks ordinary."
+  "hook": "US November PCE lands tomorrow: core is seen at 3.3–3.4% y/y, and 3.4% would top the Fed's own 3.3% projection. Plus: Starship Flight 16 slipped a day."
  },
  "credit": "stayhungryasi.com",
  "note": "Picked from the hub's live feeds. Not investment advice.",
