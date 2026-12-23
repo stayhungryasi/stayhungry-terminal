@@ -22,6 +22,7 @@ import hashlib
 import json
 import subprocess
 from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 KST = timezone(timedelta(hours=9))
@@ -162,6 +163,23 @@ def main():
             items.append({"t": tk, "date": d, "hour": hour, "src": "schedule",
                           "name": names_for(tk, name.get(tk, tk))})
             have.add(tk)
+    # clock time: a calendar row only knows the session, and TSMC or ASML report on their own local
+    # clock, not around the US close (2026-12-23: TSMC was shown at 16:00 ET). When the schedule
+    # has an exact time for the same report, pass it on; est = the company has not confirmed the date.
+    for x in items:
+        for e in sched.get("events") or []:
+            if (e.get("cat") != "실적" or x["t"] not in (e.get("tickers") or []) or not e.get("time")
+                    or e.get("approx") or not e.get("date") or not x.get("date")
+                    or abs((date.fromisoformat(e["date"]) - date.fromisoformat(x["date"])).days) > 1):
+                continue
+            at = datetime.fromisoformat(f"{e['date']}T{e['time']}:00+09:00")
+            x["utc"] = at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            if e.get("status") != "confirmed":
+                x["est"] = True
+            ny = at.astimezone(ZoneInfo("America/New_York"))
+            if not x["hour"] and ny.date().isoformat() == x["date"] and (ny.hour, ny.minute) < (9, 30):
+                x["hour"] = "bmo"
+            break
     prev = read(out / "live/earnings.json", {}) or {}
     cut = (now.date() - timedelta(days=KEEP_PAST_DAYS)).isoformat()
     past = {(x["t"], x["date"]): x for x in (prev.get("past") or []) if x.get("date", "") >= cut}
