@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-23",
+      "commit": "f8d77a6",
+      "message": "The first screen shows today's date and the running time in Korea (plus your own time if it differs), and the page counter reads PAGE 1 / 27 instead of LOG 01/27, which looked like a date"
+    },
+    {
+      "date": "2026-12-23",
       "commit": "1033d28",
       "message": "The TODAY countdown now points to the next scheduled release of any kind (economic data, central banks, earnings), not only Top 20 earnings, and moves on by itself once it is out. TSMC and ASML now show their own local release time instead of a default US market close, and an unconfirmed date is marked as an estimate"
     },
