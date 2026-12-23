@@ -9,21 +9,6 @@ X-WR-CALDESC:Schedule information\, not investment advice. stayhungryasi.com
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:spcx-lock180@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T143000Z
-DTEND:20261209T150000Z
-SUMMARY:SpaceX 180-day lock-up expiry\, remaining shares (up to 798M)
-DESCRIPTION:US Dec 9 (Wed)\, tradable from the open (contract expiry Dec 8\
- , Tue\, after the close)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-ed
- gar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count
- =40\nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:우주
-URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
- 12&type=424B4&dateb=&owner=include&count=40
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-quad@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -283,10 +268,11 @@ DTSTAMP:20261222T000000Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 SUMMARY:US Q3 GDP third estimate + November PCE
-DESCRIPTION:US Dec 23 (Wed) 08:30\n22:30 KST\nhttps://www.bea.gov/news/sche
- dule/full\nSchedule information\, not investment advice.\nstayhungryasi.com
+DESCRIPTION:US Dec 23 (Wed) 08:30\n22:30 KST\nhttps://www.bea.gov/news/2026
+ /personal-income-and-outlays-november-2026\nSchedule information\, not inv
+ estment advice.\nstayhungryasi.com
 CATEGORIES:미국 매크로
-URL:https://www.bea.gov/news/schedule/full
+URL:https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

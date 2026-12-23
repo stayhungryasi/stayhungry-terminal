@@ -9,23 +9,6 @@ X-WR-CALDESC:Información de calendario\, no es asesoría de inversión. stayhun
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:spcx-lock180@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T143000Z
-DTEND:20261209T150000Z
-SUMMARY:Fin del lock-up de 180 días de SpaceX\, acciones restantes (hasta 
- 798 M)
-DESCRIPTION:EE. UU.\, 9 dic (mié)\, negociables desde la apertura (vencimi
- ento contractual 8 dic\, mar\, tras el cierre)\n23:30 KST\nhttps://www.sec
- .gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=424B4&date
- b=&owner=include&count=40\nInformación de calendario\, no es asesoría de
-  inversión.\nstayhungryasi.com
-CATEGORIES:우주
-URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
- 12&type=424B4&dateb=&owner=include&count=40
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-quad@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -298,10 +281,10 @@ DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 SUMMARY:PIB de EE. UU. del 3T (tercera estimación) + PCE de noviembre
 DESCRIPTION:EE. UU.\, 23 dic (mié) 08:30\n22:30 KST\nhttps://www.bea.gov/n
- ews/schedule/full\nInformación de calendario\, no es asesoría de inversi
- ón.\nstayhungryasi.com
+ ews/2026/personal-income-and-outlays-november-2026\nInformación de calend
+ ario\, no es asesoría de inversión.\nstayhungryasi.com
 CATEGORIES:미국 매크로
-URL:https://www.bea.gov/news/schedule/full
+URL:https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

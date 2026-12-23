@@ -9,22 +9,6 @@ X-WR-CALDESC:한국시간 기준 일정 정보이며 투자 권유가 아닙니�
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:spcx-lock180@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T143000Z
-DTEND:20261209T150000Z
-SUMMARY:스페이스X 180일 락업 만료 잔여 물량 해제
-DESCRIPTION:미국 12/9(수) 개장부터 거래 가능(계약상 12/8 화 
- 장 마감 후 만료)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-edga
- r?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=4
- 0\n한국시간 기준 일정 정보이며 투자 권유가 아닙니다.\
- nstayhungryasi.com
-CATEGORIES:우주
-URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
- 12&type=424B4&dateb=&owner=include&count=40
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-quad@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -286,11 +270,11 @@ DTSTAMP:20261222T000000Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 SUMMARY:미국 3분기 GDP 확정치 + 11월 PCE
-DESCRIPTION:미국 12/23(수) 08:30\n22:30 KST\nhttps://www.bea.gov/news/sc
- hedule/full\n한국시간 기준 일정 정보이며 투자 권유가 아
- 닙니다.\nstayhungryasi.com
+DESCRIPTION:미국 12/23(수) 08:30\n22:30 KST\nhttps://www.bea.gov/news/20
+ 26/personal-income-and-outlays-november-2026\n한국시간 기준 일정 
+ 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
 CATEGORIES:미국 매크로
-URL:https://www.bea.gov/news/schedule/full
+URL:https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

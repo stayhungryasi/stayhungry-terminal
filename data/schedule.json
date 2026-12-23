@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-23 12:37",
+ "generated_kst": "2026-12-24 07:20",
  "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-22 09:22",
  "next_send": "2026-12-25",
@@ -37,52 +37,8 @@
    "HD현대중공업"
   ]
  },
- "count": 45,
+ "count": 44,
  "events": [
-  {
-   "id": "spcx-lock180",
-   "date": "2026-12-09",
-   "time": "23:30",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/9(수) 개장부터 거래 가능(계약상 12/8 화 장 마감 후 만료)",
-   "title": "스페이스X 180일 락업 만료 잔여 물량 해제",
-   "point": "",
-   "cat": "우주",
-   "tickers": [
-    "SPCX"
-   ],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=40",
-   "updated": "2026-12-06",
-   "change": "투자설명서(424B4) 기준 확정: 12/9 미국장 개장부터, 최대 7.98억주 (기존 추정)",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "SpaceX 180-day lock-up expiry, remaining shares (up to 798M)",
-     "p": "",
-     "l": "US Dec 9 (Wed), tradable from the open (contract expiry Dec 8, Tue, after the close)",
-     "c": "Confirmed from the 424B4 prospectus: from the US open on Dec 9, up to 798M shares (was an estimate)",
-     "r": ""
-    },
-    "es": {
-     "t": "Fin del lock-up de 180 días de SpaceX, acciones restantes (hasta 798 M)",
-     "p": "",
-     "l": "EE. UU., 9 dic (mié), negociables desde la apertura (vencimiento contractual 8 dic, mar, tras el cierre)",
-     "c": "Confirmado con el prospecto 424B4: desde la apertura del 9 dic, hasta 798 M acciones (antes estimado)",
-     "r": ""
-    },
-    "ja": {
-     "t": "スペースX 180日ロックアップ満了 残り株式の解除(最大8.0億株)",
-     "p": "",
-     "l": "米国 12/9(水) 寄り付きから取引可能(契約上 12/8 火 引け後に満了)",
-     "c": "目論見書(424B4)基準で確定:12/9 米国市場寄り付きから、最大7.98億株(従来は推定)",
-     "r": ""
-    }
-   }
-  },
   {
    "id": "kr-quad",
    "date": "2026-12-10",
@@ -882,31 +838,31 @@
    "imp": 1,
    "status": "confirmed",
    "country": "us",
-   "source": "https://www.bea.gov/news/schedule/full",
+   "source": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
    "updated": "2026-10-09",
    "change": "",
-   "result": "",
+   "result": "11월 PCE 전월 +0.1%·전년 3.8%, 근원 전월 +0.2%·전년 3.4%. 3분기 GDP 확정치 연율 4.3%(2차와 같음)",
    "i18n": {
     "en": {
      "t": "US Q3 GDP third estimate + November PCE",
      "p": "",
      "l": "US Dec 23 (Wed) 08:30",
      "c": "",
-     "r": ""
+     "r": "November PCE +0.1% m/m, 3.8% y/y; core +0.2% m/m, 3.4% y/y. Q3 GDP third estimate 4.3% annualized (same as second)"
     },
     "es": {
      "t": "PIB de EE. UU. del 3T (tercera estimación) + PCE de noviembre",
      "p": "",
      "l": "EE. UU., 23 dic (mié) 08:30",
      "c": "",
-     "r": ""
+     "r": "PCE de noviembre +0.1% mensual, 3.8% anual; subyacente +0.2% mensual, 3.4% anual. PIB del 3T, tercera estimación, 4.3% anualizado (igual que la segunda)"
     },
     "ja": {
      "t": "米国 第3四半期GDP確定値 + 11月PCE",
      "p": "",
      "l": "米国 12/23(水) 08:30",
      "c": "",
-     "r": ""
+     "r": "11月PCE 前月比+0.1%・前年比3.8%、コア前月比+0.2%・前年比3.4%。第3四半期GDP確定値 年率4.3%(改定値と同じ)"
     }
    },
    "cons": {
@@ -919,7 +875,7 @@
     "lo": 3.3,
     "hi": 3.4,
     "u": "%",
-    "act": null,
+    "act": 3.4,
     "src": "https://globaleye24.com/news/us-core-pce-seen-near-3-pct-for-november-12-month-rate-at-three-year-high-5641"
    }
   },
@@ -1993,6 +1949,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }

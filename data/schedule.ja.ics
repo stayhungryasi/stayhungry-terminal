@@ -9,23 +9,6 @@ X-WR-CALDESC:日程情報であり、投資助言ではありません。 stayhu
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:spcx-lock180@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T143000Z
-DTEND:20261209T150000Z
-SUMMARY:スペースX 180日ロックアップ満了 残り株式の解除(
- 最大8.0億株)
-DESCRIPTION:米国 12/9(水) 寄り付きから取引可能(契約上 12/8 
- 火 引け後に満了)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-edg
- ar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=
- 40\n日程情報であり、投資助言ではありません。\nstayhung
- ryasi.com
-CATEGORIES:우주
-URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
- 12&type=424B4&dateb=&owner=include&count=40
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-quad@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261210
@@ -292,11 +275,11 @@ DTSTAMP:20261222T000000Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 SUMMARY:米国 第3四半期GDP確定値 + 11月PCE
-DESCRIPTION:米国 12/23(水) 08:30\n22:30 KST\nhttps://www.bea.gov/news/sc
- hedule/full\n日程情報であり、投資助言ではありません。\
- nstayhungryasi.com
+DESCRIPTION:米国 12/23(水) 08:30\n22:30 KST\nhttps://www.bea.gov/news/20
+ 26/personal-income-and-outlays-november-2026\n日程情報であり、投
+ 資助言ではありません。\nstayhungryasi.com
 CATEGORIES:미국 매크로
-URL:https://www.bea.gov/news/schedule/full
+URL:https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
