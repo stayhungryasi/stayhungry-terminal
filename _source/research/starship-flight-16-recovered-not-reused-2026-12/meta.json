@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-23",
+ "asof": "2026-12-22",
+ "category": "sector",
+ "title": {
+  "ko": "스타십 Flight 16 — 두 단을 모두 회수했다, Ship 재사용은 아직 0번",
+  "en": "Starship Flight 16: both stages recovered, but no Ship has been reused yet",
+  "es": "Vuelo 16 de Starship: ambas etapas recuperadas, pero ningún Ship se ha reutilizado",
+  "ja": "スターシップ Flight 16 — 2段とも回収、Shipの再使用はまだ0回"
+ },
+ "dek": {
+  "ko": "Flight 16은 한 비행에서 부스터와 상단(Ship)을 모두 발사탑으로 회수한 첫 비행이다. 다만 회수는 재사용이 아니다. 궤도에서 돌아온 Ship이 다시 난 적은 아직 한 번도 없다.",
+  "en": "Flight 16 is the first flight to bring both the booster and the upper stage (Ship) back to the launch tower. But recovery is not reuse. No Ship that returned from orbit has flown again yet.",
+  "es": "El vuelo 16 es el primero que devuelve a la torre de lanzamiento tanto el propulsor como la etapa superior (Ship). Pero recuperar no es reutilizar. Ningún Ship que haya vuelto de la órbita ha volado otra vez.",
+  "ja": "Flight 16は、1回の飛行でブースターと上段(Ship)の両方を発射塔で回収した初めての飛行だ。ただし回収は再使用ではない。軌道から戻ったShipが再び飛んだことはまだ一度もない。"
+ },
+ "key": {
+  "value": "0",
+  "label": {
+   "ko": "궤도에서 돌아온 Ship이 다시 난 횟수",
+   "en": "Times a Ship back from orbit has flown again",
+   "es": "Veces que un Ship que volvió de la órbita ha volado otra vez",
+   "ja": "軌道から戻ったShipが再び飛んだ回数"
+  }
+ },
+ "points": {
+  "ko": [
+   "두 단 모두 회수, 처음. 12월 21일 21:13 UTC에 발사해 부스터 23은 약 6분 30초 뒤, Ship 43은 22시간 31분 뒤(12월 22일 19:45 UTC) 스타베이스로 돌아왔다. Ship 회수만 보면 11월 14일 Flight 15의 Ship 42가 먼저였다.",
+   "Ship 재비행 0회. 머스크가 두 기체 모두 다시 날 것이라고 말했다는 보도가 있지만 날짜는 나오지 않았다. 부스터는 2025년에 두 번 재비행했다(B14 131일, B15 221일 간격).",
+   "발사 간격이 아직 멀다. 2026년 비행은 5회다. 허브가 보는 2027년 기준은 연 12회 이상이다."
+  ],
+  "en": [
+   "Both stages recovered, a first. It launched at 21:13 UTC on Dec 21. Booster 23 was back at Starbase about 6 minutes 30 seconds later, and Ship 43 after 22 hours 31 minutes (19:45 UTC on Dec 22). The first Ship recovery on its own came earlier: Ship 42 on Flight 15, on Nov 14.",
+   "Ship reflights: 0. Musk is reported to have said both vehicles will fly again, but no date has been given. Boosters flew again twice in 2025 (B14 after 131 days, B15 after 221).",
+   "The flight rate still has far to go. There were 5 flights in 2026. The hub’s benchmark for 2027 is 12 or more a year."
+  ],
+  "es": [
+   "Ambas etapas recuperadas, por primera vez. Despegó a las 21:13 UTC del 21 de diciembre. El propulsor 23 volvió a Starbase unos 6 minutos y 30 segundos después, y el Ship 43 a las 22 horas y 31 minutos (19:45 UTC del 22 de diciembre). La primera recuperación de un Ship fue anterior: el Ship 42 del vuelo 15, el 14 de noviembre.",
+   "Revuelos de Ship: 0. Según la prensa, Musk dijo que ambos vehículos volverán a volar, pero no hay fecha. Los propulsores volvieron a volar dos veces en 2025 (B14 tras 131 días, B15 tras 221).",
+   "Al ritmo de vuelos aún le falta mucho. En 2026 hubo 5 vuelos. La referencia del hub para 2027 es de 12 o más al año."
+  ],
+  "ja": [
+   "2段とも回収、初めて。12月21日21:13 UTCに打ち上げ、ブースター23は約6分30秒後、Ship 43は22時間31分後(12月22日19:45 UTC)にスターベースへ戻った。Shipの回収だけなら、11月14日のFlight 15のShip 42が先だった。",
+   "Shipの再飛行は0回。マスク氏が両機とも再び飛ぶと述べたとの報道はあるが、日付は出ていない。ブースターは2025年に2度再飛行した(B14は131日、B15は221日の間隔)。",
+   "飛行頻度はまだ遠い。2026年の飛行は5回だ。ハブが見る2027年の基準は年12回以上である。"
+  ]
+ },
+ "tickers": [
+  "SPCX"
+ ],
+ "tags": {
+  "ko": [
+   "스타십",
+   "스페이스X",
+   "재사용"
+  ],
+  "en": [
+   "Starship",
+   "SpaceX",
+   "Reuse"
+  ],
+  "es": [
+   "Starship",
+   "SpaceX",
+   "Reutilización"
+  ],
+  "ja": [
+   "スターシップ",
+   "SpaceX",
+   "再使用"
+  ]
+ },
+ "checkpoints": [],
+ "events": [
+  "starship-16"
+ ]
+}

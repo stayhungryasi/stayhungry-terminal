@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-23",
- "count": 48,
+ "count": 50,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,194 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-23",
+   "asof": "2026-12-22",
+   "category": "sector",
+   "title": {
+    "ko": "스타십 재사용 성적표 — 부스터 회수 4회·Ship 회수 2회, Ship 재비행은 아직 0회",
+    "en": "Starship reuse scorecard: 4 booster and 2 Ship recoveries, no Ship has flown twice",
+    "es": "Marcador de reutilización de Starship: 4 propulsores y 2 Ships recuperados, ningún Ship ha volado dos veces",
+    "ja": "スターシップ再使用の成績表 — ブースター回収4回・Ship回収2回、Shipの再飛行はまだ0回"
+   },
+   "dek": {
+    "ko": "비행마다 부스터와 Ship이 어떻게 끝났는지, 다시 난 기체가 있는지, 비행당 연구개발비가 얼마인지 한 표에 쌓는다. 비행이 있을 때마다 한 줄씩 늘어난다.",
+    "en": "One table that tracks how each booster and Ship ended, which vehicles flew again and R&D spending per flight. It gains a row with every flight.",
+    "es": "Una sola tabla con el final de cada propulsor y cada Ship, los vehículos que volvieron a volar y la I+D por vuelo. Suma una fila con cada vuelo.",
+    "ja": "飛行ごとにブースターとShipがどう終わったか、再び飛んだ機体はあるか、1飛行あたりの研究開発費はいくらかを1つの表に積み上げる。飛行のたびに1行ずつ増える。"
+   },
+   "key": {
+    "value": "0/3",
+    "label": {
+     "ko": "같은 Ship 재비행 횟수 / 허브 이정표(2028)",
+     "en": "Reflights of the same Ship / hub milestone (2028)",
+     "es": "Revuelos del mismo Ship / hito del hub (2028)",
+     "ja": "同じShipの再飛行回数 / ハブの目安(2028年)"
+    }
+   },
+   "points": {
+    "ko": [
+     "한 비행에서 부스터와 Ship을 모두 회수한 것은 1회, 2026-12-21에 발사한 Flight 16이다.",
+     "첫 회수에서 첫 재비행까지 팰컨 9은 465일, 스타십 부스터는 226일 걸렸다. Ship은 38일째 세는 중이다.",
+     "비행당 우주부문 연구개발비는 $10.8억(2026년 1~9월)으로 허브 이정표 $1억의 10배가 넘는다. 발사 원가가 아니라 개발비가 포함된 숫자다."
+    ],
+    "en": [
+     "Booster and Ship have been recovered on the same flight once: Flight 16, launched 2026-12-21.",
+     "From first recovery to first reflight took 465 days for Falcon 9 and 226 for the Starship booster. The Ship count is at day 38.",
+     "Space segment R&D per flight is $1.08B (Jan–Sep 2026), more than 10 times the hub milestone of $100M. That figure includes development and is not launch cost."
+    ],
+    "es": [
+     "Propulsor y Ship se recuperaron en un mismo vuelo una vez: el vuelo 16, lanzado el 2026-12-21.",
+     "De la primera recuperación al primer revuelo pasaron 465 días en Falcon 9 y 226 en el propulsor de Starship. La cuenta del Ship va en el día 38.",
+     "La I+D del segmento espacial por vuelo es de 1,077 millones USD (ene.–sep. 2026), más de 10 veces el hito del hub de 100 millones USD. Incluye desarrollo y no es el costo de lanzamiento."
+    ],
+    "ja": [
+     "1回の飛行でブースターとShipの両方を回収したのは1回、2026-12-21に打ち上げたFlight 16だ。",
+     "初回収から初の再飛行まで、ファルコン9は465日、スターシップのブースターは226日かかった。Shipは38日目で、まだ数えている。",
+     "1飛行あたりの宇宙部門研究開発費は10.8億ドル(2026年1〜9月)で、ハブの目安1億ドルの10倍を超える。打ち上げ原価ではなく開発費を含む数字だ。"
+    ]
+   },
+   "tickers": [
+    "SPCX"
+   ],
+   "tags": {
+    "ko": [
+     "스타십",
+     "재사용",
+     "스페이스X"
+    ],
+    "en": [
+     "Starship",
+     "Reuse",
+     "SpaceX"
+    ],
+    "es": [
+     "Starship",
+     "Reutilización",
+     "SpaceX"
+    ],
+    "ja": [
+     "スターシップ",
+     "再使用",
+     "SpaceX"
+    ]
+   },
+   "checkpoints": [],
+   "events": [
+    "starship-17"
+   ],
+   "slug": "starship-reuse-scorecard",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 2,
+   "sources": 10,
+   "url": "https://stayhungryasi.com/r/starship-reuse-scorecard/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/starship-reuse-scorecard/",
+    "en": "https://stayhungryasi.com/r/starship-reuse-scorecard/en/",
+    "es": "https://stayhungryasi.com/r/starship-reuse-scorecard/es/",
+    "ja": "https://stayhungryasi.com/r/starship-reuse-scorecard/ja/"
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "asof": "2026-12-22",
+   "category": "sector",
+   "title": {
+    "ko": "스타십 Flight 16 — 두 단을 모두 회수했다, Ship 재사용은 아직 0번",
+    "en": "Starship Flight 16: both stages recovered, but no Ship has been reused yet",
+    "es": "Vuelo 16 de Starship: ambas etapas recuperadas, pero ningún Ship se ha reutilizado",
+    "ja": "スターシップ Flight 16 — 2段とも回収、Shipの再使用はまだ0回"
+   },
+   "dek": {
+    "ko": "Flight 16은 한 비행에서 부스터와 상단(Ship)을 모두 발사탑으로 회수한 첫 비행이다. 다만 회수는 재사용이 아니다. 궤도에서 돌아온 Ship이 다시 난 적은 아직 한 번도 없다.",
+    "en": "Flight 16 is the first flight to bring both the booster and the upper stage (Ship) back to the launch tower. But recovery is not reuse. No Ship that returned from orbit has flown again yet.",
+    "es": "El vuelo 16 es el primero que devuelve a la torre de lanzamiento tanto el propulsor como la etapa superior (Ship). Pero recuperar no es reutilizar. Ningún Ship que haya vuelto de la órbita ha volado otra vez.",
+    "ja": "Flight 16は、1回の飛行でブースターと上段(Ship)の両方を発射塔で回収した初めての飛行だ。ただし回収は再使用ではない。軌道から戻ったShipが再び飛んだことはまだ一度もない。"
+   },
+   "key": {
+    "value": "0",
+    "label": {
+     "ko": "궤도에서 돌아온 Ship이 다시 난 횟수",
+     "en": "Times a Ship back from orbit has flown again",
+     "es": "Veces que un Ship que volvió de la órbita ha volado otra vez",
+     "ja": "軌道から戻ったShipが再び飛んだ回数"
+    }
+   },
+   "points": {
+    "ko": [
+     "두 단 모두 회수, 처음. 12월 21일 21:13 UTC에 발사해 부스터 23은 약 6분 30초 뒤, Ship 43은 22시간 31분 뒤(12월 22일 19:45 UTC) 스타베이스로 돌아왔다. Ship 회수만 보면 11월 14일 Flight 15의 Ship 42가 먼저였다.",
+     "Ship 재비행 0회. 머스크가 두 기체 모두 다시 날 것이라고 말했다는 보도가 있지만 날짜는 나오지 않았다. 부스터는 2025년에 두 번 재비행했다(B14 131일, B15 221일 간격).",
+     "발사 간격이 아직 멀다. 2026년 비행은 5회다. 허브가 보는 2027년 기준은 연 12회 이상이다."
+    ],
+    "en": [
+     "Both stages recovered, a first. It launched at 21:13 UTC on Dec 21. Booster 23 was back at Starbase about 6 minutes 30 seconds later, and Ship 43 after 22 hours 31 minutes (19:45 UTC on Dec 22). The first Ship recovery on its own came earlier: Ship 42 on Flight 15, on Nov 14.",
+     "Ship reflights: 0. Musk is reported to have said both vehicles will fly again, but no date has been given. Boosters flew again twice in 2025 (B14 after 131 days, B15 after 221).",
+     "The flight rate still has far to go. There were 5 flights in 2026. The hub’s benchmark for 2027 is 12 or more a year."
+    ],
+    "es": [
+     "Ambas etapas recuperadas, por primera vez. Despegó a las 21:13 UTC del 21 de diciembre. El propulsor 23 volvió a Starbase unos 6 minutos y 30 segundos después, y el Ship 43 a las 22 horas y 31 minutos (19:45 UTC del 22 de diciembre). La primera recuperación de un Ship fue anterior: el Ship 42 del vuelo 15, el 14 de noviembre.",
+     "Revuelos de Ship: 0. Según la prensa, Musk dijo que ambos vehículos volverán a volar, pero no hay fecha. Los propulsores volvieron a volar dos veces en 2025 (B14 tras 131 días, B15 tras 221).",
+     "Al ritmo de vuelos aún le falta mucho. En 2026 hubo 5 vuelos. La referencia del hub para 2027 es de 12 o más al año."
+    ],
+    "ja": [
+     "2段とも回収、初めて。12月21日21:13 UTCに打ち上げ、ブースター23は約6分30秒後、Ship 43は22時間31分後(12月22日19:45 UTC)にスターベースへ戻った。Shipの回収だけなら、11月14日のFlight 15のShip 42が先だった。",
+     "Shipの再飛行は0回。マスク氏が両機とも再び飛ぶと述べたとの報道はあるが、日付は出ていない。ブースターは2025年に2度再飛行した(B14は131日、B15は221日の間隔)。",
+     "飛行頻度はまだ遠い。2026年の飛行は5回だ。ハブが見る2027年の基準は年12回以上である。"
+    ]
+   },
+   "tickers": [
+    "SPCX"
+   ],
+   "tags": {
+    "ko": [
+     "스타십",
+     "스페이스X",
+     "재사용"
+    ],
+    "en": [
+     "Starship",
+     "SpaceX",
+     "Reuse"
+    ],
+    "es": [
+     "Starship",
+     "SpaceX",
+     "Reutilización"
+    ],
+    "ja": [
+     "スターシップ",
+     "SpaceX",
+     "再使用"
+    ]
+   },
+   "checkpoints": [],
+   "events": [
+    "starship-16"
+   ],
+   "slug": "starship-flight-16-recovered-not-reused-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 2,
+   "sources": 9,
+   "url": "https://stayhungryasi.com/r/starship-flight-16-recovered-not-reused-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/starship-flight-16-recovered-not-reused-2026-12/",
+    "en": "https://stayhungryasi.com/r/starship-flight-16-recovered-not-reused-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/starship-flight-16-recovered-not-reused-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/starship-flight-16-recovered-not-reused-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-22",
    "asof": "2026-12-22",
