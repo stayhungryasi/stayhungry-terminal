@@ -125,6 +125,7 @@ a.ct:hover{border-color:var(--or)}
 .cd strong{display:block;font-size:clamp(40px,min(7.4vw,10vh),96px);font-weight:900;line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
 .cd div:last-child strong{color:var(--or)}
 .cd small{display:block;margin-top:8px;font-family:var(--mono);font-size:14px;letter-spacing:.2em;color:var(--mute)}
+.nowl{margin:0 0 12px;font-size:clamp(15px,1.7vw,19px);color:var(--ink2);font-variant-numeric:tabular-nums}.nowl b{color:var(--ink)}
 .when{margin-top:14px;font-size:clamp(15px,1.7vw,19px);color:var(--ink2);line-height:1.7}
 
 .summary{margin-top:30px;background:var(--card);border-left:4px solid var(--or);border-radius:0 14px 14px 0;padding:28px 32px}
@@ -1232,6 +1233,7 @@ const SOFTWARE=[{id:'mocapture',no:1,status:'live',maker:{ko:'무광소프트',e
  links:{virustotal:'https://www.virustotal.com/gui/file/f5212e4a6807eacafa44dd914d573b464fb4ffa0d162f67f372c214387ecc56d',changelog:'https://mugwangsoft.com/changelog/',privacy:'https://mugwangsoft.com/privacy/',enterprise:'https://mugwangsoft.com/enterprise/',feedback:'https://mugwangsoft.com/feedback/',contact:'hello@mugwangsoft.com'},
  media:'https://mugwangsoft.com/media/',shots:['tray','masking','editor','window','scroll','textcopy'],built_with:'Claude'}];
 const CHANGELOG=[
+ {"d":"2026-12-23","h":"f8d77a6","m":{"en":"The first screen shows today's date and the running time in Korea (plus your own time if it differs), and the page counter reads PAGE 1 / 27 instead of LOG 01/27, which looked like a date","ko":"첫 화면에 오늘 날짜와 현재 한국시간(다른 시간대라면 내 시간도)을 표시하고, 날짜처럼 보이던 쪽 번호 LOG 01/27을 PAGE 1 / 27로 바꿨습니다","es":"La primera pantalla muestra la fecha de hoy y la hora actual de Corea (y la tuya si es distinta), y el contador dice PAGE 1 / 27 en lugar de LOG 01/27, que parecía una fecha","ja":"最初の画面に今日の日付と現在の韓国時間(時差がある場合はあなたの時刻も)を表示し、日付に見えていたページ番号 LOG 01/27 を PAGE 1 / 27 に変更しました"}},
  {"d":"2026-12-23","h":"4508ecf","m":{"en":"Starship: two new research pages. Flight 16 was the first flight to recover both the booster and the Ship, but no Ship back from orbit has flown again yet. A new Starship reuse scorecard adds a row with every flight: 4 booster and 2 Ship recoveries, 2 booster reflights, 0 Ship reflights, 5 flights in 2026. Starship flights now enter the key dates automatically from launch records","ko":"스타십 리서치 2건. Flight 16은 부스터와 Ship을 한 비행에서 모두 회수한 첫 비행이지만, 궤도에서 돌아온 Ship이 다시 난 적은 아직 없다. 새 '스타십 재사용 성적표'는 비행마다 한 줄씩 쌓인다: 부스터 회수 4회, Ship 회수 2회, 부스터 재비행 2회, Ship 재비행 0회, 2026년 비행 5회. 핵심 일정에 스타십 비행이 발사 기록으로 자동 등재된다","es":"Starship: dos páginas nuevas de investigación. El vuelo 16 fue el primero en recuperar el propulsor y el Ship, pero ningún Ship que volvió de la órbita ha volado otra vez. El nuevo marcador de reutilización suma una fila con cada vuelo: 4 propulsores y 2 Ships recuperados, 2 revuelos de propulsor, 0 de Ship, 5 vuelos en 2026. Los vuelos de Starship entran solos en las fechas clave desde los registros de lanzamiento","ja":"スターシップのリサーチ2本。Flight 16はブースターとShipを1回の飛行で両方回収した初めての飛行だが、軌道から戻ったShipが再び飛んだことはまだない。新しい「スターシップ再使用の成績表」は飛行のたびに1行増える:ブースター回収4回、Ship回収2回、ブースター再飛行2回、Ship再飛行0回、2026年の飛行5回。重要日程にはスターシップの飛行が打ち上げ記録から自動で入る"}},
  {"d":"2026-12-23","h":"1033d28","m":{"en":"The TODAY countdown now points to the next scheduled release of any kind (economic data, central banks, earnings), not only Top 20 earnings, and moves on by itself once it is out. TSMC and ASML now show their own local release time instead of a default US market close, and an unconfirmed date is marked as an estimate","ko":"TODAY 카운트다운이 시총 상위 실적만이 아니라 경제지표·중앙은행·실적을 통틀어 가장 가까운 발표를 가리키고, 발표가 지나면 다음 일정으로 스스로 넘어갑니다. TSMC·ASML은 미국 장 마감 기본값 대신 실제 현지 발표 시각으로 표시하고, 확정되지 않은 날짜는 추정으로 표시합니다","es":"La cuenta regresiva de HOY ahora apunta a la próxima publicación de cualquier tipo (datos económicos, bancos centrales, resultados), no solo a resultados del Top 20, y avanza sola cuando se publica. TSMC y ASML muestran su hora local real en lugar del cierre de EE. UU. por defecto, y una fecha sin confirmar se marca como estimada","ja":"TODAYのカウントダウンは、時価総額上位の決算だけでなく、経済指標・中央銀行・決算を通じて最も近い発表を示し、発表が過ぎると自動で次に進みます。TSMCとASMLは米国市場の引け時刻(初期値)ではなく実際の現地発表時刻で表示し、未確定の日付は推定と表示します"}},
  {"d":"2026-12-22","h":"7ce52aa","m":{"en":"AI models: second Dec 22 edition, 34 models × effort levels = 93 combinations. Artificial Analysis has now measured time per task for Claude Opus 5.6 and Sonnet 5.6, so the speed pick in all five work tasks moved from Fable 5.2 to Sonnet 5.6 or Opus 5.6 (Opus 5.6 Low: 4.2 minutes at index 59). New: Kimi K3.2 Flash at index 43 (no cost or time yet) and the High and Extra levels of Muse Ember 1.1. No. 1 and the value picks are unchanged","ko":"AI 모델 12/22 두 번째 판: 34개 모델 × 노력 단계 = 93개 조합. Artificial Analysis가 Claude Opus 5.6·Sonnet 5.6의 과제당 시간을 재면서 5대 업무의 속도 추천이 모두 Fable 5.2에서 Sonnet 5.6 또는 Opus 5.6으로 바뀜(Opus 5.6 낮음은 4.2분에 지수 59). Kimi K3.2 Flash(지수 43, 비용·시간은 미측정)와 Muse Ember 1.1의 높음·엑스트라 단계 추가. 1위와 가성비 추천은 그대로","es":"Modelos de IA: segunda edición del 22 dic, 34 modelos × niveles de esfuerzo = 93 combinaciones. Artificial Analysis ya midió el tiempo por tarea de Claude Opus 5.6 y Sonnet 5.6, así que la opción de velocidad en las cinco tareas pasó de Fable 5.2 a Sonnet 5.6 u Opus 5.6 (Opus 5.6 bajo: 4.2 minutos con índice 59). Nuevos: Kimi K3.2 Flash con índice 43 (aún sin costo ni tiempo) y los niveles alto y extra alto de Muse Ember 1.1. El n.º 1 y las opciones de valor no cambian","ja":"AIモデル12/22の2つ目の版:34モデル × 思考量 = 93通り。Artificial AnalysisがClaude Opus 5.6・Sonnet 5.6のタスク当たり時間を測定し、5業務すべてで速度の推奨がFable 5.2からSonnet 5.6またはOpus 5.6に変更(Opus 5.6 低は4.2分で指数59)。Kimi K3.2 Flash(指数43、コスト・時間は未測定)とMuse Ember 1.1の高・エクストラ段階を追加。1位とコスパの推奨は変わらず"}},
@@ -1430,7 +1432,7 @@ en:{name:'English',loc:'en-US',
 nav:['TODAY','EARNINGS','RESEARCH','RADAR','RANK','LAB','HUB','TERMINAL'],
 sample:'SAMPLE',src_na:'Not investment advice.',
 today_eb:'TODAY · THE 3-SECOND READ',today_h1:'Next on deck:',today_h2:'{t} earnings',
-when:'<b>{date}</b> · {time} ET{hr} · {st}',local:'Your time: <b>{local}</b>',conf:'confirmed',est:'estimated',
+when:'<b>{date}</b> · {time} ET{hr} · {st}',local:'Your time: <b>{local}</b>',now_kst:'Now: <b>{d}</b> Korea time',now_loc:'yours {d}',conf:'confirmed',est:'estimated',
 u:['DAYS','HRS','MIN','SEC'],
 k_crisis:'CRISIS PROXIMITY',m_crisis:'Calm. Nothing is flashing red.',k_vix:'FEAR GAUGE · VIX',m_vix:'Under 20: traders expect a quiet month.',k_buf:'BUFFETT INDEX',m_buf:'Top 25% of history (about 116%+) = expensive.',
 sum_eb:'3-LINE SUMMARY',sum:['Crisis proximity and the Buffett Index: see the <a href="#radar">radar</a>.','Key dates for the week: see the <a href="#schedule">agenda</a>.','Latest research: see the <a href="#library">library</a>.'],
@@ -1480,7 +1482,7 @@ ko:{name:'한국어',loc:'ko-KR',
 nav:['오늘','실적','리서치','위기','시총','실험실','허브','터미널'],
 sample:'예시',src_na:'투자 권유 아님.',
 today_eb:'TODAY · 3초 요약',today_h1:'다음 발표:',today_h2:'{t} 실적',
-when:'<b>{date}</b> · 미 동부 {time}{hr} · {st}',local:'내 시간: <b>{local}</b>',conf:'확정',est:'추정',
+when:'<b>{date}</b> · 미 동부 {time}{hr} · {st}',local:'내 시간: <b>{local}</b>',now_kst:'지금 <b>{d}</b> 한국시간',now_loc:'내 시간 {d}',conf:'확정',est:'추정',
 u:['일','시간','분','초'],
 k_crisis:'위기 근접도',m_crisis:'평온. 빨간불 켜진 지표 없음.',k_vix:'공포지수 · VIX',m_vix:'20 미만: 조용한 한 달을 예상한다는 뜻.',k_buf:'버핏지수',m_buf:'역사적 상위 25%(약 116% 이상) = 비싼 구간.',
 sum_eb:'3-LINE SUMMARY',sum:['위기 근접도와 버핏지수는 <a href="#radar">레이더</a>에서 확인.','이번 주 핵심 일정은 <a href="#schedule">일정 보드</a>에서.','최신 리서치는 <a href="#library">리서치 라이브러리</a>에서.'],
@@ -1530,7 +1532,7 @@ es:{name:'Español',loc:'es-MX',
 nav:['HOY','RESULTADOS','INVESTIGACIÓN','RADAR','RANKING','LAB','HUB','TERMINAL'],
 sample:'MUESTRA',src_na:'No es asesoramiento de inversión.',
 today_eb:'HOY · LECTURA DE 3 SEGUNDOS',today_h1:'Lo siguiente:',today_h2:'resultados de {t}',
-when:'<b>{date}</b> · {time} ET{hr} · {st}',local:'Tu hora: <b>{local}</b>',conf:'confirmada',est:'estimada',
+when:'<b>{date}</b> · {time} ET{hr} · {st}',local:'Tu hora: <b>{local}</b>',now_kst:'Ahora: <b>{d}</b> hora de Corea',now_loc:'tu hora {d}',conf:'confirmada',est:'estimada',
 u:['DÍAS','HRS','MIN','SEG'],
 k_crisis:'PROXIMIDAD DE CRISIS',m_crisis:'Calma. Ninguna alarma encendida.',k_vix:'MIEDO · VIX',m_vix:'Debajo de 20: se espera un mes tranquilo.',k_buf:'ÍNDICE BUFFETT',m_buf:'25% superior de la historia (≈116% o más) = caro.',
 sum_eb:'RESUMEN EN 3 LÍNEAS',sum:['Proximidad de crisis e Índice Buffett: mira el <a href="#radar">radar</a>.','Fechas clave de la semana: mira la <a href="#schedule">agenda</a>.','Investigación más reciente: mira la <a href="#library">biblioteca</a>.'],
@@ -1580,7 +1582,7 @@ ja:{name:'日本語',loc:'ja-JP',
 nav:['今日','決算','リサーチ','レーダー','ランキング','ラボ','ハブ','ターミナル'],
 sample:'サンプル',src_na:'投資助言ではありません。',
 today_eb:'TODAY · 3秒で読む',today_h1:'次の発表:',today_h2:'{t} 決算',
-when:'<b>{date}</b> · 米東部 {time}{hr} · {st}',local:'あなたの時刻: <b>{local}</b>',conf:'確定',est:'推定',
+when:'<b>{date}</b> · 米東部 {time}{hr} · {st}',local:'あなたの時刻: <b>{local}</b>',now_kst:'現在 <b>{d}</b> 韓国時間',now_loc:'あなたの時刻 {d}',conf:'確定',est:'推定',
 u:['日','時間','分','秒'],
 k_crisis:'危機近接度',m_crisis:'平穏。赤信号はなし。',k_vix:'恐怖指数 · VIX',m_vix:'20未満:静かな1か月を予想。',k_buf:'バフェット指数',m_buf:'歴史的に上位25%(約116%以上)= 割高。',
 sum_eb:'3行サマリー',sum:['危機近接度とバフェット指数は<a href="#radar">レーダー</a>で確認。','今週の重要日程は<a href="#schedule">日程ボード</a>で。','最新リサーチは<a href="#library">リサーチライブラリ</a>で。'],
@@ -2126,18 +2128,22 @@ function nextUp(now){
 const upTitle=(u,t)=>u.ev?scTitle(u.ev):fmt(t.today_h2,{t:u.er.t});
 const upSt=(u,t)=>u.ev?(u.ev.status==='confirmed'?t.conf:u.ev.status==='estimated'?t.est:t.sc_rep):erStL(u.er,t);
 const upApx=u=>u.ev?!!u.ev.approx:u.er.st!=='c';
-const head=(id,eb)=>{const n=PAGES.indexOf(id)+1;return `<div class="loghead"><span class="l"><i></i>STAY HUNGRY.ASI · ${esc(({uvmap:'UNIVERTRIX · MENU',schedule:'KEY DATES',indexcal:'INDEX EVENTS',spcxlock:'LOCK-UP',quote:'MORNING CARD',leverage:'K-LEVERAGE',software:'SOFTWARE',fortune:'FORTUNE DANJI',games:'SUPER MEJU GAMES',models:'AI MODELS × EFFORT',filings:'5% FILINGS',agent:'OVERNIGHT AGENT'})[id]||id.toUpperCase())}</span><span class="n">LOG <b>${String(n).padStart(2,'0')}</b>/${NP}</span></div><p class="eb">${esc(eb)}</p>`;};
+const head=(id,eb)=>{const n=PAGES.indexOf(id)+1;return `<div class="loghead"><span class="l"><i></i>STAY HUNGRY.ASI · ${esc(({uvmap:'UNIVERTRIX · MENU',schedule:'KEY DATES',indexcal:'INDEX EVENTS',spcxlock:'LOCK-UP',quote:'MORNING CARD',leverage:'K-LEVERAGE',software:'SOFTWARE',fortune:'FORTUNE DANJI',games:'SUPER MEJU GAMES',models:'AI MODELS × EFFORT',filings:'5% FILINGS',agent:'OVERNIGHT AGENT'})[id]||id.toUpperCase())}</span><span class="n">PAGE <b>${n}</b> / ${NP}</span></div><p class="eb">${esc(eb)}</p>`;};
 const hd=(a,b,o2=true)=>`<h2 class="h"><span class="w">${a}</span><span class="${o2?'o':'w'}">${b}</span></h2>`;
 const src=(txt,id)=>{const i=PAGES.indexOf(id);return `<div class="spacer"></div><div class="src"><p>${esc(txt)} ${esc(T().src_na)}</p><div class="hset">${socRow()}<a class="handle" href="https://stayhungryasi.com/" target="_blank" rel="noopener">stayhungryasi.com</a>${id==='news'?`<a class="handle hm" href="mailto:${MAIL.thanks[lang]}">✉ ${MAIL.thanks[lang]}</a>`:''}</div></div>${i<NP-1?`<button class="next" data-go="${i+1}">${esc(T().next)}</button>`:''}`;};
 const etD=()=>new Intl.DateTimeFormat(T().loc,{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric'});
 const etT=()=>new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'});
 
 /* ================= READER PAGES ================= */
+/* today's date and the running clock on the first screen: Korea time, plus the visitor's own when it differs */
+function nowHTML(){const t=T(),d=new Date(),o={year:'numeric',month:'short',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit',second:'2-digit'};
+  return fmt(t.now_kst,{d:esc(new Intl.DateTimeFormat(t.loc,{...o,timeZone:'Asia/Seoul'}).format(d))})
+    +(d.getTimezoneOffset()===-540?'':' · '+esc(fmt(t.now_loc,{d:new Intl.DateTimeFormat(t.loc,{month:'short',day:'numeric',weekday:'short',hour:'2-digit',minute:'2-digit'}).format(d)})));}
 function rToday(){
   const t=T(),now=Date.now(),nx=nextUp(now);
   const loc=new Intl.DateTimeFormat(t.loc,{weekday:'short',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
   const when=nx?fmt(t.when,{date:esc(etD().format(new Date(nx.utc))),time:(upApx(nx)?'~':'')+esc(etT().format(new Date(nx.utc))),hr:nx.er&&nx.er.st==='k'?' · '+esc(t.el_hr[nx.er.hr||'x']||''):'',st:esc(upSt(nx,t))})+'<br>'+fmt(t.local,{local:esc(loc.format(new Date(nx.utc)))}):'';
-  $('today').innerHTML=head('today',t.today_eb)+hd(esc(t.today_h1),esc(nx?upTitle(nx,t):scState==='load'?'…':'—'))
+  $('today').innerHTML=head('today',t.today_eb)+`<p class="nowl" data-now>${nowHTML()}</p>`+hd(esc(t.today_h1),esc(nx?upTitle(nx,t):scState==='load'?'…':'—'))
    +`<div class="cd" data-up="1" data-cd="${nx?nx.utc:''}"></div><p class="when">${when}</p>
    <div class="cards3">
      ${CR?`<a class="card" href="#radar" data-crtab="crisis" style="color:inherit;text-decoration:none"><div class="k"><span>${esc(t.k_crisis)}</span>${crRepStale()?`<span class="tagD" title="${esc(t.asof_tip)}">${esc(t.asof_stale)}</span>`:`<span class="tagL">${esc(t.live)}</span>`}</div><div class="v tab" style="color:${crCol(CR.score)}">${crS(CR.score)}<span style="font-size:.45em;color:var(--mute)">/100</span></div><div class="m">${esc(fmt(t.cr_zmsg,{z:t.cr_z[CR.regime]||'',r:crCount()}))}</div><div class="asof">${esc(fmt(t.asof_rep,{d:dayLbl(String(CR.report_kst||CR.sent_kst).slice(0,10))}))}</div></a>
@@ -3171,6 +3177,7 @@ function rChrome(){
 }
 function tick(){
   const t=T(),up=document.querySelector('[data-up]');if(up&&up.dataset.cd&&Date.parse(up.dataset.cd)<=Date.now()){rToday();fit();}
+  document.querySelectorAll('[data-now]').forEach(el=>{el.innerHTML=nowHTML();});
   document.querySelectorAll('[data-cd]').forEach(el=>{if(!el.dataset.cd)return;const sec=Math.floor(Math.max(0,Date.parse(el.dataset.cd)-Date.now())/1000);
     const v=[Math.floor(sec/86400),Math.floor(sec%86400/3600),Math.floor(sec%3600/60),sec%60];
     if(el.classList.contains('cd')){const sg=el.querySelectorAll('strong');if(sg.length===4&&el.dataset.cl===lang)v.forEach((x,i)=>{const s2=String(x).padStart(2,'0');if(sg[i].textContent!==s2)sg[i].textContent=s2;});else{el.dataset.cl=lang;el.innerHTML=v.map((x,i)=>`<div><strong>${String(x).padStart(2,'0')}</strong><small>${esc(t.u[i])}</small></div>`).join('');}}
@@ -3180,7 +3187,7 @@ function wrapPins(){PAGES.forEach(id=>{const s=$(id);if(s.firstElementChild&&s.f
 const FS=[1,1.12,1.25],FIT_MIN=.92;let fsI=+store.get('sha-fs',0);if(!(fsI in FS))fsI=0;
 /* fit: a page may shrink to 92% at most (readability floor); taller pages scroll. FS = the reader's text size (가 button) */
 const fitDirty=new Set(),fitNear=new Set();let fitAll=true,fitMO=null,fitIO=null,fitU=null;
-function fitWatch(){if(fitMO)return;try{fitMO=new MutationObserver(ms=>{let any=false;for(const m of ms){const el=m.target.nodeType===1?m.target:m.target.parentElement;if(!el||el.closest('[data-cd]'))continue;const sec=el.closest('.page');if(sec){fitDirty.add(sec.id);any=true;}}if(any)fit();});
+function fitWatch(){if(fitMO)return;try{fitMO=new MutationObserver(ms=>{let any=false;for(const m of ms){const el=m.target.nodeType===1?m.target:m.target.parentElement;if(!el||el.closest('[data-cd],[data-now]'))continue;const sec=el.closest('.page');if(sec){fitDirty.add(sec.id);any=true;}}if(any)fit();});
   PAGES.forEach(id=>fitMO.observe($(id),{childList:true,subtree:true,characterData:true}));
   fitIO=new IntersectionObserver(es=>{let go=false;es.forEach(e=>{const id=e.target.id;if(e.isIntersecting){fitNear.add(id);if(fitDirty.has(id))go=true;}else fitNear.delete(id);});if(go)fit();},{rootMargin:'120% 0px'});
   PAGES.forEach(id=>fitIO.observe($(id)));}catch(e){fitMO=null;}}

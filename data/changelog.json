@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-23",
+      "commit": "f8d77a6",
+      "message": "The first screen shows today's date and the running time in Korea (plus your own time if it differs), and the page counter reads PAGE 1 / 27 instead of LOG 01/27, which looked like a date"
+    },
+    {
+      "date": "2026-12-23",
       "commit": "4508ecf",
       "message": "Starship: two new research pages. Flight 16 was the first flight to recover both the booster and the Ship, but no Ship back from orbit has flown again yet. A new Starship reuse scorecard adds a row with every flight: 4 booster and 2 Ship recoveries, 2 booster reflights, 0 Ship reflights, 5 flights in 2026. Starship flights now enter the key dates automatically from launch records"
     },
