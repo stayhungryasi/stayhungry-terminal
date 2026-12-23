@@ -26,22 +26,22 @@
  "points": {
   "ko": [
    "연준 12/9 전망 중간값: 올해 성장률 2.9%(9월 2.3%), 실업률 4.1%, PCE 3.7%, 근원 3.3%(9월 3.4%), 연말 금리 4.1%. 2027년 근원 2.7%, 2027년 말 금리 4.6%.",
-   "실제: 근원 PCE 9월 3.1% → 10월 3.3% → 11월 3.4%로 올해 전망(3.3%)을 넘었다. 헤드라인은 10월 3.9%(수정) → 11월 3.8%로 전망(3.7%)보다 0.1%p 위.",
+   "실제: 근원 PCE 9월 3.2%(수정) → 10월 3.3% → 11월 3.4%로 올해 전망(3.3%)을 넘었다. 헤드라인은 10월 3.9%(수정) → 11월 3.8%로 전망(3.7%)보다 0.1%p 위.",
    "11월 실업률 4.0%로 전망(4.1%)보다 낮지만 같은 달 일자리는 −6천 명. 경제활동인구 감소 영향이라는 분석이 있어 낮은 실업률만으로 고용이 강하다고 읽지 않는다."
   ],
   "en": [
    "Fed's Dec 9 medians: this year's growth 2.9% (September 2.3%), unemployment 4.1%, PCE 3.7%, core 3.3% (September 3.4%), year-end rate 4.1%. Core 2.7% in 2027, rate 4.6% at end-2027.",
-   "Actual: core PCE went 3.1% in September → 3.3% in October → 3.4% in November, past this year's projection (3.3%). Headline went 3.9% in October (revised) → 3.8% in November, 0.1 pt above the projection (3.7%).",
+   "Actual: core PCE went 3.2% in September (revised) → 3.3% in October → 3.4% in November, past this year's projection (3.3%). Headline went 3.9% in October (revised) → 3.8% in November, 0.1 pt above the projection (3.7%).",
    "November unemployment of 4.0% is below the projection (4.1%), but payrolls fell 6,000 that month. Some analysis points to a shrinking labor force, so a low rate alone is not read as strong hiring."
   ],
   "es": [
    "Medianas de la Fed del 9 de dic.: crecimiento de este año 2.9% (septiembre 2.3%), desempleo 4.1%, PCE 3.7%, subyacente 3.3% (septiembre 3.4%), tasa a fin de año 4.1%. Subyacente 2.7% en 2027, tasa 4.6% a fines de 2027.",
-   "Real: el PCE subyacente pasó de 3.1% en septiembre a 3.3% en octubre y 3.4% en noviembre, por encima de la proyección del año (3.3%). El general pasó de 3.9% en octubre (revisado) a 3.8% en noviembre, 0.1 pt por encima de la proyección (3.7%).",
+   "Real: el PCE subyacente pasó de 3.2% en septiembre (revisado) a 3.3% en octubre y 3.4% en noviembre, por encima de la proyección del año (3.3%). El general pasó de 3.9% en octubre (revisado) a 3.8% en noviembre, 0.1 pt por encima de la proyección (3.7%).",
    "El desempleo de noviembre, 4.0%, está por debajo de la proyección (4.1%), pero las nóminas cayeron 6,000 ese mes. Algunos análisis apuntan a una fuerza laboral más pequeña, así que una tasa baja por sí sola no se lee como contratación fuerte."
   ],
   "ja": [
    "FRB 12/9見通し中央値:今年の成長率2.9%(9月2.3%)、失業率4.1%、PCE 3.7%、コア3.3%(9月3.4%)、年末金利4.1%。2027年コア2.7%、2027年末金利4.6%。",
-   "実績:コアPCEは9月3.1% → 10月3.3% → 11月3.4%と今年の見通し(3.3%)を超えた。総合は10月3.9%(改定)→ 11月3.8%で見通し(3.7%)より0.1ポイント上。",
+   "実績:コアPCEは9月3.2%(改定)→ 10月3.3% → 11月3.4%と今年の見通し(3.3%)を超えた。総合は10月3.9%(改定)→ 11月3.8%で見通し(3.7%)より0.1ポイント上。",
    "11月失業率4.0%は見通し(4.1%)より低いが、同月の雇用者数は−6千人。労働力人口減少の影響との分析があり、低い失業率だけで雇用が強いとは読まない。"
   ]
  },
@@ -81,10 +81,10 @@
   {
    "date": "2027-01-28",
    "text": {
-    "ko": "12월 PCE 발표 — 근원 3.3% 이하, 헤드라인 3.5% 이하면 올해 전망(3.3%·3.7%)에 맞음",
-    "en": "December PCE release: core of 3.3% or less and headline of 3.5% or less would fit this year's projections (3.3% and 3.7%)",
-    "es": "Dato de PCE de diciembre: un subyacente de 3.3% o menos y un general de 3.5% o menos encajarían con las proyecciones del año (3.3% y 3.7%)",
-    "ja": "12月PCE発表 — コア3.3%以下、総合3.5%以下なら今年の見通し(3.3%・3.7%)に合う"
+    "ko": "12월 PCE 발표 — 헤드라인 전월 +0.17% 이하, 근원 +0.2% 안팎 이하면 올해 전망(3.7%·3.3%)에 맞음",
+    "en": "December PCE release: headline of +0.17% m/m or less and core of about +0.2% or less would fit this year's projections (3.7% and 3.3%)",
+    "es": "Dato de PCE de diciembre: un general de +0.17% mensual o menos y un subyacente de cerca de +0.2% o menos encajarían con las proyecciones del año (3.7% y 3.3%)",
+    "ja": "12月PCE発表 — 総合が前月比+0.17%以下、コアが+0.2%前後以下なら今年の見通し(3.7%・3.3%)に合う"
    }
   }
  ],
