@@ -1,18 +1,18 @@
 {
  "kind": "dart5",
  "schema": 1,
- "generated_kst": "2026-12-23 02:30",
+ "generated_kst": "2026-12-24 02:12",
  "last_run": {
-  "at_kst": "2026-12-23 02:30",
-  "target": "20261223",
+  "at_kst": "2026-12-24 02:12",
+  "target": "20261224",
   "range": [
-   "20261219",
-   "20261223"
+   "20261220",
+   "20261224"
   ],
-  "disclosures": 220,
-  "big": 106,
+  "disclosures": 328,
+  "big": 146,
   "watch_matched": 2,
-  "flagged": 1
+  "flagged": 0
  },
  "rule": "Large-holding (5%) reports from the watchlist only; new 5% entries or +1%p or more; the filing's change table is split by transaction type; on-market buy share = on-market buys / gross share increase.",
  "watchlist": [
