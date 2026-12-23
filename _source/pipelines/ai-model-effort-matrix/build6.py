@@ -21,11 +21,11 @@ hero = d["hero"]; RULER = d["ruler"]
 
 f52 = R["fable52"]; o56 = R["opus56"]; s56 = R["sonnet56"]; o55 = R["opus55"]; s55 = R["sonnet55"]; a63 = R["astra63"]; neo = R["neon"]; hel = R["helium"]
 k32 = R["kimi32f"]["max"]; k31 = R["kimi"]["max"]; e11 = R["ember11"]
-bigShift = (f"<span><b>12/22 첫 판 이후 바뀐 것 세 가지.</b> ① AA가 <b>Claude Opus 5.6과 Sonnet 5.6의 과제당 시간</b>을 처음 쟀습니다. Opus 5.6 낮음은 과제당 {mins(o56['low']['time'])}에 지수 {o56['low']['ii']}로, 지수가 같은 Fable 5.2 엑스트라({mins(f52['xhigh']['time'])})보다 훨씬 빠릅니다. "
-            f"그래서 5개 업무의 속도 추천이 모두 Fable 5.2에서 Sonnet 5.6 또는 Opus 5.6으로 바뀌었습니다. "
-            f"② 12월 21일 나온 <b>Kimi K3.2 Flash</b>가 지수 {k32['ii']}점으로 들어왔습니다. 상위 모델 Kimi K3.1 Pro({k31['ii']})와 같은 지수지만, AA에 과제당 비용과 시간이 아직 없어 비용·속도 추천에서는 빠집니다. "
-            f"③ Muse Ember 1.1에 높음({e11['high']['ii']})과 엑스트라({e11['xhigh']['ii']}) 단계가 추가됐습니다. "
-            f"지수 1위(Opus 5.6 최대, {o56['max']['ii']})와 최고품질·가성비 추천은 그대로입니다. 지수 기준은 v5.1이라 <b>12/16판(v5.0.2)의 숫자와는 직접 비교할 수 없습니다</b>.</span>")
+gl = R["glimmer"]["xhigh"]
+bigShift = (f"<span><b>12/22판 이후 바뀐 것 세 가지.</b> ① AA가 <b>Kimi K3.2 Flash의 과제당 비용</b>을 {money(k32['cost'])}로 공개했습니다. 지수가 같은 상위 모델 Kimi K3.1 Pro({money(k31['cost'])})의 {pct(k32['cost'], k31['cost'])}%입니다. 발표 단가($0.30/$1.20) 기준이며, API는 아직 공개 전이고 과제당 시간은 미측정입니다. "
+            f"② <b>Muse Glimmer 1.5</b>의 비용과 시간이 처음 나왔습니다. 지수 {gl['ii']}에 과제당 {money(gl['cost'])}, {mins(gl['time'])}으로 실린 모델 중 가장 느립니다. "
+            f"③ Muse Ember 1.1의 높음({mins(e11['high']['time'])})과 엑스트라({mins(e11['xhigh']['time'])}) 시간이 측정됐습니다. "
+            f"지수 1위(Opus 5.6 최대, {o56['max']['ii']})와 업무별 최고품질·가성비·속도 추천은 모두 그대로입니다. 지수 기준은 v5.1이라 <b>12/16판(v5.0.2)의 숫자와는 직접 비교할 수 없습니다</b>.</span>")
 
 # ---------------- reasons per pick
 def why(scope, tid, k):
@@ -68,7 +68,8 @@ findings = [
  ["v", "검증", f"경량급: Meta Muse Ember 1.1($0.07/$0.35)이 지수 {em['ii']}·과제당 {money(em['cost'])}로 Claude Haiku 5.5 최대({hk['max']['ii']}, {money(hk['max']['cost'])})보다 지수가 높고 비용은 {pct(em['cost'], hk['max']['cost'])}%입니다. 업무 점수는 {w_em[0]}개 우위·{w_em[1]}개 동급·{w_em[2]}개 열위."],
  ["v", "검증", f"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 {kimi['ii']}, {money(kimi['cost'])}), 그다음은 DeepSeek V4.1 Flash({ds['ii']}, {money(ds['cost'])})와 새로 나온 Mistral 5 Flash({m5['ii']}, {money(m5['cost'])})입니다. Kimi는 GDP.pdf {kimi['gdppdf']}%로 전체 1위지만 과제당 {mins(kimi['time'])}이 걸립니다."],
  ["v", "검증", f"속도: 지수 55 이상 조합 중 과제당 시간이 가장 짧은 것은 Opus 5.6 낮음({mins(o56['low']['time'])}, 지수 {o56['low']['ii']})이고, Opus 5.6 중간({mins(o56['medium']['time'])}, {o56['medium']['ii']})과 GPT-6.3 Astra 높음({mins(a63['high']['time'])}, {a63['high']['ii']})이 뒤를 잇습니다. 최대로 올리면 Opus 5.6도 {mins(o56['max']['time'])}이 걸립니다."],
- ["v", "검증", f"Kimi K3.2 Flash(12/21): 지수 {k32['ii']}점으로 Kimi K3.1 Pro와 같습니다. AA-Briefcase는 {k32['brief']} vs {k31['brief']}, 환각 억제는 {k32['omni']} vs {k31['omni']}, Terminal-Bench 4.1은 {k32['tb4']}% vs {k31['tb4']}%입니다. 과제당 출력 토큰은 {k32['out']}k로 K3.1 Pro({k31['out']}k)의 {k32['out']/k31['out']:.1f}배입니다."],
+ ["v", "검증", f"Kimi K3.2 Flash(12/21): 지수 {k32['ii']}점으로 Kimi K3.1 Pro와 같습니다. AA-Briefcase는 {k32['brief']} vs {k31['brief']}, 환각 억제는 {k32['omni']} vs {k31['omni']}, Terminal-Bench 4.1은 {k32['tb4']}% vs {k31['tb4']}%입니다. 과제당 출력 토큰은 {k32['out']}k로 K3.1 Pro({k31['out']}k)의 {k32['out']/k31['out']:.1f}배지만, 과제당 비용은 {money(k32['cost'])}로 K3.1 Pro({money(k31['cost'])})보다 낮습니다. 이 비용은 발표 단가로 계산한 값이고, API와 가중치는 아직 공개 전입니다."],
+ ["v", "검증", f"Muse Glimmer 1.5(12/18, 오픈 웨이트, $0.30/$1.20): 지수 {gl['ii']}에 과제당 {money(gl['cost'])}, {mins(gl['time'])}입니다. AA가 잰 출력 속도가 초당 {gl['speed']}토큰으로 매우 느립니다. 같은 Meta의 Muse Ember 1.1 최대({em['ii']}, {money(em['cost'])}, {mins(em['time'])})가 지수·비용·시간 모두 앞섭니다."],
  ["x", "정정", "12/22 첫 판의 속도 추천(Fable 5.2 낮음·중간)은 Opus 5.6과 Sonnet 5.6의 시간이 측정되기 전 결과라 모두 바뀌었습니다."],
  ["x", "정정", f"12/16판의 추천은 대부분 바뀌었습니다. 전 벤더 기준 최고품질 추천이 코딩 3개 업무는 GPT-6.3 Astra에서, 기업분석·리서치는 Fable 5.2에서 모두 Opus 5.6으로 넘어왔습니다. 기업분석·리서치의 업무 점수 1위는 여전히 Fable 5.2 최대지만 차이는 0.1점 이내입니다."],
  ["x", "정정", "AA가 새 기준(v5.1)으로 다시 재지 않은 4종은 뺐습니다: Claude Fable 5.1, Claude Opus 5, Gemini 4 Argon, MiniMax-M3.1-Flash. 옛 기준 점수와 섞으면 비교가 틀리기 때문입니다."],
@@ -118,7 +119,7 @@ effNotes = {
  "terra61": f"최대에서 지수가 {ter['xhigh']['ii']} → {ter['max']['ii']}로 크게 뛰지만 비용도 ×{ter['max']['cost']/ter['xhigh']['cost']:.1f}입니다.",
  "neon": f"높음→엑스트라는 지수 +{gain('neon','high','xhigh')}에 비용 ×{neo['xhigh']['cost']/neo['high']['cost']:.1f}입니다. 높음이 가성비 지점.",
  "hydrogen": f"중간→높음 구간에서 지수가 {gain('hydrogen','medium','high')}점 올라 가장 크게 뜁니다.",
- "ember11": f"높음에서 최대까지 지수 +{gain('ember11','high','max')}, 과제당 비용은 모두 {money(e11['max']['cost'])} 이하입니다. 높음과 엑스트라의 시간은 아직 측정되지 않았습니다.",
+ "ember11": f"높음에서 최대까지 지수 +{gain('ember11','high','max')}, 과제당 비용은 모두 {money(e11['max']['cost'])} 이하입니다. 과제당 시간은 높음 {mins(e11['high']['time'])}, 엑스트라 {mins(e11['xhigh']['time'])}, 최대 {mins(e11['max']['time'])}입니다.",
  "helium": f"낮음→중간 구간에서 지수가 {gain('helium','low','medium')}점 올라 가장 크게 뛰고, 엑스트라까지 꾸준히 오릅니다.",
 }
 AAM = "https://artificialanalysis.ai/models/"
@@ -155,7 +156,7 @@ formula = [
  f"모든 점수는 AA Intelligence Index {RULER} 기준으로 그 모델·노력 조합을 직접 잰 값에서만 나옵니다. 다른 모델 곡선을 빌리거나 보간한 값은 없습니다.",
  "추천: 최고품질 = 최고점의 97% 이상 중 과제당 비용 최소, 가성비 = 90% 이상 중 비용 최소, 속도 = 75% 이상 중 과제당 시간 최소. ‘Claude’ 추천은 Claude 모델만, ‘전 벤더’는 전부를 후보로 씁니다.",
  "과제당 비용·시간은 AA가 지수 전체 과제를 돌릴 때의 평균입니다. 구독 앱의 사용량 소모와 비례한다는 보장은 없습니다.",
- "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.1 값이 있어 비교용으로 실었습니다. 과제당 비용이 없는 모델(Muse Wonder Full, Muse Glimmer 1.5, Kimi K3.2 Flash)은 점수만 싣고 비용·속도 추천에서 뺐고, 시간이 아직 없는 단계(Muse Ember 1.1 높음·엑스트라)는 속도 추천에서 뺐습니다.",
+ "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 v5.1 값이 있어 비교용으로 실었습니다. 과제당 비용이 없는 모델(Muse Wonder Full)은 점수만 싣고 비용·속도 추천에서 뺐고, 시간이 아직 없는 모델(Kimi K3.2 Flash)은 속도 추천에서 뺐습니다. Kimi K3.2 Flash의 비용은 AA가 발표 단가로 계산한 값입니다.",
 ]
 v5note = ("<span><b>왜 12/16판과 숫자가 다른가.</b> Artificial Analysis가 12월에 지수를 v5.0.2에서 v5.1로 바꿨습니다. "
           "빠진 벤치: CritPt v2(Hard). 새로 들어온 벤치: FrontierPhysics(같은 가중치 10%). 새 버전으로 다시 잰 벤치: AutomationBench-AA v1.0.6 → v1.5, GDP.pdf v1.0 → v1.1. 나머지 6개 벤치와 가중치는 그대로입니다. "

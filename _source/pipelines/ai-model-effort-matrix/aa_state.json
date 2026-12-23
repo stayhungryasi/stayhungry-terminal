@@ -317,8 +317,8 @@
    "name": "Kimi K3.2 Flash",
    "vendor": "Kimi",
    "price": [
-    null,
-    null
+    0.3,
+    1.2
    ],
    "index": {
     "max": 42.9
@@ -329,8 +329,8 @@
    "name": "Ling 3.2 Flash",
    "vendor": "InclusionAI",
    "price": [
-    0.075,
-    0.22
+    0.3,
+    0.9
    ],
    "index": {
     "max": 29.5
@@ -410,19 +410,19 @@
     "xhigh": 35.4,
     "max": 37.1
    },
-   "timed": false
+   "timed": true
   },
   "muse-glimmer-1-5": {
    "name": "Muse Glimmer 1.5",
    "vendor": "Meta",
    "price": [
-    null,
-    null
+    0.3,
+    1.2
    ],
    "index": {
     "xhigh": 31.0
    },
-   "timed": false
+   "timed": true
   },
   "muse-wonder": {
    "name": "Muse Wonder",

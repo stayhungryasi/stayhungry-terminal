@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-23",
+      "commit": "HEAD",
+      "message": "AI models: Dec 23 edition, 34 models × effort levels = 93 combinations. Artificial Analysis added the cost per task of Kimi K3.2 Flash ($1.54, 34% of Kimi K3.1 Pro at the same index of 43), the first cost and time for Muse Glimmer 1.5 (index 31, $2.77, 249 minutes per task) and times for the High and Extra levels of Muse Ember 1.1. No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-23",
       "commit": "6d88736",
       "message": "On the Korean pages, release times on TODAY and EARNINGS are now always Korea time and labelled that way, and KEY DATES opens in Korea time"
     },
