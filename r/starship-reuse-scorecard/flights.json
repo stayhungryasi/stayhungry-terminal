@@ -1,0 +1,20 @@
+{
+ "asof": "2026-12-22",
+ "flights": [
+  {"n": 12, "date": "2026-05-22", "booster": "B19", "b": "lost", "ship": "S39", "s": "sea", "ll2": "ed83366c-872c-4484-97c1-bc74832304fc"},
+  {"n": 13, "date": "2026-07-24", "booster": "B20", "b": "lost", "ship": "S40", "s": "sea", "ll2": "ac897b9f-44d2-4ff4-8416-1a0a076e98a2"},
+  {"n": 14, "date": "2026-09-28", "booster": "B21", "b": "sea", "ship": "S41", "s": "sea", "ll2": "7d1afb26-6f9c-429b-9ccf-29012fd1e519"},
+  {"n": 15, "date": "2026-11-13", "booster": "B22", "b": "lost", "ship": "S42", "s": "tower", "ship_back": "2026-11-14", "ll2": "0f867f0c-5422-4d44-93b8-d7faaae7019b"},
+  {"n": 16, "date": "2026-12-21", "booster": "B23", "b": "tower", "ship": "S43", "s": "tower", "ship_back": "2026-12-22", "ll2": "82873f6f-dc68-46bd-a3cb-456a3871ed27"}
+ ],
+ "catches_before_2026": ["2024-10-13", "2025-01-16", "2025-03-06"],
+ "booster_reflights": [
+  {"v": "B14", "from": "2025-01-16", "to": "2025-05-27"},
+  {"v": "B15", "from": "2025-03-06", "to": "2025-10-13"}
+ ],
+ "ship_reflights": [],
+ "falcon9": {"first_landing": "2015-12-21", "first_reflight": "2017-03-30"},
+ "targets": {"ship_reflights": 3, "flights_per_year": 12, "rnd_per_flight_musd": 100},
+ "rnd": {"period": "2026-01~09", "musd": 3231, "flights": 3},
+ "next": {"n": 17, "month": "2027-01"}
+}
