@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-23 07:17",
+ "generated_kst": "2026-12-23 12:37",
  "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-22 09:22",
  "next_send": "2026-12-25",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 43,
+ "count": 45,
  "events": [
   {
    "id": "spcx-lock180",
@@ -821,6 +821,50 @@
      "l": "米国 12/21(月) 寄り付き前",
      "c": "新規:ナスダック12/3発表で採用確定",
      "r": "12/21寄り付き前にナスダック100採用が適用(年次入替と同時)"
+    }
+   }
+  },
+  {
+   "id": "starship-16",
+   "date": "2026-12-22",
+   "time": "06:13",
+   "approx": false,
+   "end": null,
+   "local": "미국 동부 12/21(월) 16:13",
+   "title": "스타십 16차 비행",
+   "point": "",
+   "cat": "우주",
+   "tickers": [
+    "SPCX"
+   ],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
+   "updated": "2026-12-23",
+   "change": "",
+   "result": "발사 성공, 부스터 발사장 회수, Ship 발사장 회수",
+   "i18n": {
+    "en": {
+     "t": "Starship Flight 16",
+     "p": "",
+     "l": "Dec 21 16:13 ET",
+     "c": "",
+     "r": "Launch successful, booster recovered at the launch site, Ship recovered at the launch site"
+    },
+    "es": {
+     "t": "Vuelo 16 de Starship",
+     "p": "",
+     "l": "21 dic 16:13 ET",
+     "c": "",
+     "r": "Lanzamiento exitoso, propulsor recuperado en la base, Ship recuperado en la base"
+    },
+    "ja": {
+     "t": "スターシップ 第16回飛行",
+     "p": "",
+     "l": "米国東部 12/21 16:13",
+     "c": "",
+     "r": "打ち上げ成功、ブースターは発射場で回収、Shipは発射場で回収"
     }
    }
   },
@@ -1890,6 +1934,50 @@
      "t": "米国 第4四半期GDP速報値 + 12月PCE",
      "p": "",
      "l": "米国 1/28(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "starship-17",
+   "date": "2027-01-31",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "스타십 17차 비행",
+   "point": "1월 중 목표, 날짜 미정",
+   "cat": "우주",
+   "tickers": [
+    "SPCX"
+   ],
+   "imp": 2,
+   "status": "estimated",
+   "country": "us",
+   "source": "https://ll.thespacedevs.com/2.4.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
+   "updated": "2026-12-23",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Starship Flight 17",
+     "p": "Targeted for Jan, date not set",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Vuelo 17 de Starship",
+     "p": "Previsto para ene, sin fecha",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "スターシップ 第17回飛行",
+     "p": "1月中が目標、日付未定",
+     "l": "",
      "c": "",
      "r": ""
     }

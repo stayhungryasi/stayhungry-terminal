@@ -264,6 +264,20 @@ URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:starship-16@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261221T211300Z
+DTEND:20261221T214300Z
+SUMMARY:Starship Flight 16
+DESCRIPTION:Dec 21 16:13 ET\n06:13 KST\nhttps://ll.thespacedevs.com/2.4.0/l
+ aunches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\nSchedule information\, not 
+ investment advice.\nstayhungryasi.com
+CATEGORIES:우주
+URL:https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a
+ 3871ed27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:us-gdp-q3c@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20261223T133000Z
@@ -577,6 +591,20 @@ DESCRIPTION:US Jan 28 (Thu) 08:30\n22:30 KST\nhttps://www.bea.gov/index.php
  tayhungryasi.com
 CATEGORIES:미국 매크로
 URL:https://www.bea.gov/index.php/news/schedule/next-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:starship-17@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Starship Flight 17 (est.)
+DESCRIPTION:Targeted for Jan\, date not set\nhttps://ll.thespacedevs.com/2.
+ 4.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/\nSchedule information\,
+  not investment advice.\nstayhungryasi.com
+CATEGORIES:우주
+URL:https://ll.thespacedevs.com/2.4.0/launches/edede59d-b2c5-4596-8f5a-7823
+ 0d7aca4b/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

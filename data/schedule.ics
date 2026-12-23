@@ -266,6 +266,21 @@ URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:starship-16@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261221T211300Z
+DTEND:20261221T214300Z
+SUMMARY:스타십 16차 비행
+DESCRIPTION:미국 동부 12/21(월) 16:13\n06:13 KST\nhttps://ll.thespaced
+ evs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/\n한국시간
+  기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.
+ com
+CATEGORIES:우주
+URL:https://ll.thespacedevs.com/2.4.0/launches/82873f6f-dc68-46bd-a3cb-456a
+ 3871ed27/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:us-gdp-q3c@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20261223T133000Z
@@ -587,6 +602,20 @@ DESCRIPTION:미국 1/28(목) 08:30\n22:30 KST\nhttps://www.bea.gov/index.ph
  권유가 아닙니다.\nstayhungryasi.com
 CATEGORIES:미국 매크로
 URL:https://www.bea.gov/index.php/news/schedule/next-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:starship-17@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:스타십 17차 비행 (추정)
+DESCRIPTION:1월 중 목표\, 날짜 미정\nhttps://ll.thespacedevs.com/2.
+ 4.0/launches/edede59d-b2c5-4596-8f5a-78230d7aca4b/\n한국시간 기준 
+ 일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:우주
+URL:https://ll.thespacedevs.com/2.4.0/launches/edede59d-b2c5-4596-8f5a-7823
+ 0d7aca4b/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
