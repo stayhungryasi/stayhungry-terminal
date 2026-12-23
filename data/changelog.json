@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-23",
+      "commit": "1033d28",
+      "message": "The TODAY countdown now points to the next scheduled release of any kind (economic data, central banks, earnings), not only Top 20 earnings, and moves on by itself once it is out. TSMC and ASML now show their own local release time instead of a default US market close, and an unconfirmed date is marked as an estimate"
+    },
+    {
       "date": "2026-12-22",
       "commit": "7ce52aa",
       "message": "AI models: second Dec 22 edition, 34 models × effort levels = 93 combinations. Artificial Analysis has now measured time per task for Claude Opus 5.6 and Sonnet 5.6, so the speed pick in all five work tasks moved from Fable 5.2 to Sonnet 5.6 or Opus 5.6 (Opus 5.6 Low: 4.2 minutes at index 59). New: Kimi K3.2 Flash at index 43 (no cost or time yet) and the High and Extra levels of Muse Ember 1.1. No. 1 and the value picks are unchanged"
@@ -552,7 +557,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
