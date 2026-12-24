@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-25",
-      "commit": "HEAD",
+      "commit": "5fca62d",
       "message": "New KOREA EXPORTS page: total, chips, exports without chips, and the chip share by month since June (November: chips 51.8% of exports, the rest up about 35%), plus the latest 20-day customs flash, with open data at /data/kr-exports.json. New research: Dec 1–20 exports rose 83.5%, about 26% without chips and about 12% without chips and computers, read before the annual figures on Jan 1. The key dates now list Korea's 10-day and 20-day export flashes every month. Not investment advice"
     },
     {
