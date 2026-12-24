@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-25",
+      "commit": "HEAD",
+      "message": "New KOREA EXPORTS page: total, chips, exports without chips, and the chip share by month since June (November: chips 51.8% of exports, the rest up about 35%), plus the latest 20-day customs flash, with open data at /data/kr-exports.json. New research: Dec 1–20 exports rose 83.5%, about 26% without chips and about 12% without chips and computers, read before the annual figures on Jan 1. The key dates now list Korea's 10-day and 20-day export flashes every month. Not investment advice"
+    },
+    {
       "date": "2026-12-24",
       "commit": "1c8e002",
       "message": "TODAY now opens with last night's result: when a scheduled release or earnings report came out in the past 24 hours, one line shows the outcome and whether it was above, in line with or below expectations. New US PRICES page: CPI, PCE and PPI, headline and core, side by side (November core PCE 3.4%, core CPI 2.9%), with open data at /data/us-prices.json. New research: what December PCE must be for the Fed's inflation projection to hold (headline +0.17% m/m or less, core about +0.2%). The Fed tracker's December threshold and its revised August and September PCE figures were corrected too. Not investment advice"

@@ -35,6 +35,7 @@
     "anthropic-lock.json",
     "index-events.json",
     "us-prices.json",
+    "kr-exports.json",
     "research.json",
     "rank.json",
     "spacex-3q26.json",
