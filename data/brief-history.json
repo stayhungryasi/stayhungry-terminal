@@ -1918,5 +1918,37 @@
    "es": "El PCE va primero porque el dato sale esta noche; ayer fue el anticipo y hoy añadimos la previsión mensual y el nivel de octubre. La segunda línea es el resultado de Starship Flight 16, que ayer quedó \"sin resultado\". La primera versión de esta mañana daba Ship 43 por pendiente porque nuestros datos del 22/12 no lo incluían; la corregimos al confirmar la recuperación en el registro de lanzamientos. La tercera es el cambio de horario bursátil desde mañana; nuestro informe del 21/12 halló que la media de la ventana de Santa (+0,23%) apenas difiere de la de 7 sesiones cualesquiera (+0,33%). Fuera: el último día de operación en Corea del 28/12 (salió ayer, queda como cita), la proximidad de crisis (25,6, sin informe nuevo desde el 21/12), el lock-up de SpaceX (D-43, aún lejano) y el apalancamiento (datos del 18/12, más de dos días).",
    "ja": "今夜実際に数字が出るPCEを1番目にした。昨日は予告で、今日は前月比の予想と10月の水準を加えた。2番目は昨日「結果なし」としたスターシップFlight 16の結果。今朝の初版ではハブのフィード(12/22回)にShip 43の結果がなく未定と書いたが、打ち上げ記録で回収を確認して訂正した。3番目は明日から変わる取引時間。サンタラリー期間の平均+0.23%は任意の7営業日の平均(+0.33%)と大差ない、というのが12/21のリサーチの結論だ。12/28の最終約定日は昨日書いたためチェックポイントのみに残し、危機接近度(25.6)は12/21の報告以降新しい値がないため、スペースXロックアップ(D-43)はまだ先のため、信用取引指標(12/18時点)は2日超のため外した。"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "lines": [
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>미국 11월 근원 PCE 3.4%, 연준의 올해 전망을 넘었다.</b></a> 연준이 12/9에 낸 전망은 3.3%. 9월 3.1%, 10월 3.3%에 이어 더 올랐고 예상(3.3~3.4%)의 위쪽 끝이다. 3분기 GDP 확정치는 4.3%로 그대로.",
+    "en": "<a href=\"#library\"><b>US core PCE hit 3.4% in November, above the Fed’s 3.3% call for 2026.</b></a> It was 3.1% in Sep and 3.3% in Oct. Q3 GDP stayed at 4.3%.",
+    "es": "<a href=\"#library\"><b>El PCE subyacente de EE. UU. subió al 3,4% en noviembre.</b></a> Supera el 3,3% que la Fed prevé para 2026; en octubre fue 3,3%. PIB del 3T: 4,3%.",
+    "ja": "<a href=\"#library\"><b>米11月コアPCEは3.4%、FRBの今年の見通しを上回った。</b></a>12/9時点の見通しは3.3%。9月3.1%、10月3.3%からさらに上昇し、予想(3.3〜3.4%)の上端。7-9月期GDP確定値は4.3%で変わらず。"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>오늘 밤 미국 증시는 3시간 일찍, 12/25(금) 03:00에 닫는다.</b></a> 12/25는 한·미 모두 휴장. 12월 말 기준 배당·대주주 판정에 반영되는 한국 거래일은 오늘과 12/28(월), 이틀 남았다.",
+    "en": "<a href=\"#schedule\"><b>US stocks close early today, 1 pm ET; US and Korea shut Fri 12/25.</b></a> Korea has 2 sessions left for Dec 31 dividends: today and Mon 12/28.",
+    "es": "<a href=\"#schedule\"><b>Wall Street cierra hoy a las 13:00 ET; el vie 25/12 no abren EE. UU. ni Corea.</b></a> Corea: 2 sesiones para dividendos al 31/12, hoy y el 28.",
+    "ja": "<a href=\"#schedule\"><b>今夜の米国株は短縮取引、日本時間12/25(金) 03:00に終了。</b></a>12/25は米韓とも休場。韓国で12月末基準の配当・大株主判定に間に合う取引日は、今日と12/28(月)の残り2日。"
+   },
+   {
+    "href": "#rank",
+    "ko": "<a href=\"#rank\"><b>앤트로픽 시총 7위에서 9위로, 메타는 10위에서 7위로.</b></a> 12/23 집계 기준 앤트로픽은 하루 새 $1조9,840억에서 $1조8,420억으로 줄었다. 7위 메타($1조8,710억)와 10위 TSMC의 차이는 $710억.",
+    "en": "<a href=\"#rank\"><b>Anthropic slips from No. 7 to No. 9 by market cap; Meta jumps from 10 to 7.</b></a> Anthropic: $1.984T to $1.842T in a day (Dec 23 snapshot).",
+    "es": "<a href=\"#rank\"><b>Anthropic cae del 7.º al 9.º puesto por capitalización; Meta sube del 10.º al 7.º.</b></a> Anthropic: de US$1.984 mil M a US$1.842 mil M en un día.",
+    "ja": "<a href=\"#rank\"><b>アンソロピックの時価総額は7位から9位へ、メタは10位から7位へ。</b></a>12/23集計でアンソロピックは1日で1兆9,840億ドルから1兆8,420億ドルに減少。7位メタと10位TSMCの差は710億ドル。"
+   }
+  ],
+  "why": {
+   "ko": "어젯밤 나온 PCE가 1순위다. 어제는 예고였고 오늘은 결과다. 다만 연준 전망은 4분기 평균 기준이라 11월 한 달로 빗나갔다고 단정할 수는 없다. 둘째는 오늘 실제로 바뀌는 거래 시간이다. 조기 폐장은 어제도 예고했지만 오늘이 당일이고, 한국은 12/28까지 거래일이 이틀만 남았다. 셋째는 새로 바뀐 순위다. 12/21에 7위로 쓴 앤트로픽이 9위가 됐고, 7~10위는 격차가 작아 다시 바뀔 수 있다. 스타십 Flight 16은 어제 결과를 써서, 산타 랠리(오늘 창 시작)는 어제 숫자와 같아서, 위기 근접도(25.6)는 12/21 보고서 이후 새 값이 없어서, 스페이스X 락업(D-42)은 아직 멀어서, 빚투 지표(12/21 기준)는 2일이 넘어서 뺐다.",
+   "en": "PCE leads: yesterday was the preview, today is the result. One caution: the Fed’s projection is a fourth-quarter figure, so November alone doesn’t prove it wrong. Second is what changes today: we flagged the early close yesterday, but it happens tonight, and Korea has only two sessions left through Dec 28. Third is a fresh change in the rankings: Anthropic, No. 7 in our Dec 21 brief, is now No. 9. Gaps between No. 7 and No. 10 are small, so the order could change again. Left out: Starship Flight 16 (result covered yesterday), the Santa window opening today (same numbers as yesterday), crisis proximity (25.6, no new report since Dec 21), the SpaceX lock-up (D-42, still far off) and Korea leverage data (as of Dec 21, over two days old).",
+   "es": "El PCE va primero: ayer fue el anticipo y hoy está el resultado. Una cautela: la proyección de la Fed se refiere al cuarto trimestre, así que noviembre por sí solo no la desmiente. La segunda línea es lo que cambia hoy: ayer avisamos del cierre anticipado, pero ocurre esta noche, y a Corea le quedan solo dos sesiones hasta el 28/12. La tercera es un cambio nuevo en el ranking: Anthropic, 7.º en nuestro resumen del 21/12, es ahora 9.º. Las diferencias entre el 7.º y el 10.º son pequeñas y el orden puede volver a cambiar. Fuera: Starship Flight 16 (resultado publicado ayer), la ventana de Santa que empieza hoy (mismas cifras que ayer), la proximidad de crisis (25,6, sin informe nuevo desde el 21/12), el lock-up de SpaceX (D-42, aún lejano) y el apalancamiento en Corea (datos del 21/12, más de dos días).",
+   "ja": "昨夜発表のPCEを1番目にした。昨日は予告、今日は結果だ。ただしFRBの見通しは10-12月期ベースなので、11月だけで外れたとは言い切れない。2番目は今日実際に変わる取引時間。短縮取引は昨日も予告したが今夜が当日で、韓国は12/28まで取引日が残り2日しかない。3番目は新しく動いた順位。12/21に7位と書いたアンソロピックが9位になった。7〜10位は差が小さく、また入れ替わる可能性がある。スターシップFlight 16は昨日結果を書いたため、今日始まるサンタラリー期間は昨日と数字が同じため、危機接近度(25.6)は12/21の報告以降新しい値がないため、スペースXロックアップ(D-42)はまだ先のため、韓国の信用取引指標(12/21時点)は2日超のため外した。"
+  }
  }
 ]
