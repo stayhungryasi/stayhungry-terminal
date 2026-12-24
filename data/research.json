@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-24",
- "count": 51,
+ "count": 52,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,109 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-25",
+   "asof": "2026-12-25",
+   "category": "macro",
+   "title": {
+    "ko": "한국 수출 83.5% 증가, 반도체를 빼면 26%, 컴퓨터까지 빼면 12% — 1/1 연간 발표 전에 볼 숫자",
+    "en": "Korean exports up 83.5%: 26% without chips, 12% without computers too. What to know before the annual figures on Jan 1",
+    "es": "Exportaciones de Corea +83.5%: 26% sin chips y 12% sin computadoras tampoco. Qué mirar antes del dato anual del 1 de enero",
+    "ja": "韓国の輸出83.5%増、半導体を除くと26%、コンピューターも除くと12% — 1/1の年間発表の前に見る数字"
+   },
+   "dek": {
+    "ko": "12월 1~20일에 늘어난 수출의 약 77%가 반도체다. 나머지 산업도 늘고 있지만 전체 숫자보다 훨씬 느리다. 연간 총액은 지금 속도면 1조 1,800억 달러 안팎이다.",
+    "en": "Chips made up about 77% of the increase in Dec 1–20 exports. The rest of industry is growing too, but far more slowly than the total. At the current pace the year ends near $1.18 trillion.",
+    "es": "Cerca de 77% del aumento del 1 al 20 de diciembre fueron chips. El resto de la industria también crece, pero mucho más despacio que el total. Al ritmo actual, el año cierra cerca de 1.18 billones de dólares.",
+    "ja": "12月1~20日に増えた輸出の約77%が半導体だ。残りの産業も伸びているが、全体の数字よりずっと遅い。今の速さなら年間総額は1兆1,800億ドル前後になる。"
+   },
+   "key": {
+    "value": "+26%",
+    "label": {
+     "ko": "12월 1~20일 반도체 제외 수출 증가율(허브 계산). 전체는 +83.5%",
+     "en": "Growth in Dec 1–20 exports without chips (our calculation). Total: +83.5%",
+     "es": "Alza de las exportaciones sin chips, 1–20 de diciembre (cálculo propio). Total: +83.5%",
+     "ja": "12月1~20日の半導体を除く輸出の伸び率(ハブ計算)。全体は+83.5%"
+    }
+   },
+   "points": {
+    "ko": [
+     "12월 1~20일 수출 788억 5,800만 달러(+83.5%). 반도체가 392억 7,900만 달러(+237.3%)로 49.8%를 차지했다.",
+     "반도체를 빼면 약 26%, 컴퓨터 주변기기까지 빼면 약 12% 증가. 11월은 각각 약 35%, 약 22%였다.",
+     "1~20일 속도가 이어지면 연간 약 1조 1,795억 달러로 무역협회 추정치 1조 1,800억 달러와 거의 같다. 가정에 따른 계산이며 전망이 아니다."
+    ],
+    "en": [
+     "Dec 1–20 exports: $78.858 billion (+83.5%). Chips were $39.279 billion (+237.3%), 49.8% of the total.",
+     "Growth was about 26% without chips and about 12% without computer peripherals too. In November the figures were about 35% and about 22%.",
+     "If the pace of Dec 1–20 holds, the year comes to about $1.1795T, almost the same as the trade association's $1.18 trillion estimate. This is a calculation, not a forecast."
+    ],
+    "es": [
+     "Exportaciones del 1 al 20 de diciembre: 78,858 millones de dólares (+83.5%). Los chips sumaron 39,279 millones (+237.3%), 49.8% del total.",
+     "El alza fue de cerca de 26% sin chips y de cerca de 12% sin periféricos de computadora tampoco. En noviembre fueron cerca de 35% y cerca de 22%.",
+     "Si sigue el ritmo del 1 al 20, el año suma cerca de 1.1795 billones USD, casi lo mismo que la estimación de KITA, 1.18 billones. Es un cálculo, no una previsión."
+    ],
+    "ja": [
+     "12月1~20日の輸出は788億5,800万ドル(+83.5%)。半導体が392億7,900万ドル(+237.3%)で49.8%を占めた。",
+     "半導体を除くと約26%、コンピューター周辺機器も除くと約12%増。11月はそれぞれ約35%、約22%だった。",
+     "1~20日の速さが続けば年間は約1兆1,795億ドルで、貿易協会の推定値1兆1,800億ドルとほぼ同じ。仮定に基づく計算で、見通しではない。"
+    ]
+   },
+   "tickers": [],
+   "tags": {
+    "ko": [
+     "한국 수출",
+     "반도체",
+     "거시"
+    ],
+    "en": [
+     "Korea exports",
+     "Semiconductors",
+     "Macro"
+    ],
+    "es": [
+     "Exportaciones de Corea",
+     "Semiconductores",
+     "Macro"
+    ],
+    "ja": [
+     "韓国輸出",
+     "半導体",
+     "マクロ"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2027-01-01",
+     "text": {
+      "ko": "12월·연간 수출입동향 — 연간 1조 1,800억 달러 안팎인지, 12월 반도체 비중이 절반을 넘는지 대조",
+      "en": "December and full-year trade data: is the year near $1.18 trillion, and are chips above half of December exports?",
+      "es": "Datos de diciembre y del año: ¿ronda 1.18 billones de dólares y superan los chips la mitad de diciembre?",
+      "ja": "12月・年間輸出入動向 — 年間1兆1,800億ドル前後か、12月の半導体の比率が半分を超えるかを照合"
+     }
+    }
+   ],
+   "events": [
+    "kr-exp-dec",
+    "kr-exp-2612b"
+   ],
+   "slug": "korea-exports-ex-chips-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 10,
+   "url": "https://stayhungryasi.com/r/korea-exports-ex-chips-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/korea-exports-ex-chips-2026-12/",
+    "en": "https://stayhungryasi.com/r/korea-exports-ex-chips-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/korea-exports-ex-chips-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/korea-exports-ex-chips-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-24",
    "asof": "2026-12-24",
@@ -6339,6 +6442,16 @@
     "ja": "ロケットラボのNeutron初打ち上げが年内に実現するか"
    },
    "slug": "ai-uncorrelated-growth"
+  },
+  {
+   "date": "2027-01-01",
+   "text": {
+    "ko": "12월·연간 수출입동향 — 연간 1조 1,800억 달러 안팎인지, 12월 반도체 비중이 절반을 넘는지 대조",
+    "en": "December and full-year trade data: is the year near $1.18 trillion, and are chips above half of December exports?",
+    "es": "Datos de diciembre y del año: ¿ronda 1.18 billones de dólares y superan los chips la mitad de diciembre?",
+    "ja": "12月・年間輸出入動向 — 年間1兆1,800億ドル前後か、12月の半導体の比率が半分を超えるかを照合"
+   },
+   "slug": "korea-exports-ex-chips-2026-12"
   },
   {
    "date": "2027-01-03",

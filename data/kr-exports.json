@@ -1,0 +1,147 @@
+{
+  "note": "Korean exports by month: total, semiconductors and computers (USD 100 million, % change from a year earlier, first releases of the trade ministry) plus the latest 1-10 or 1-20 day customs flash. `calc` is computed by this site from those rounded figures: growth without chips, growth without chips and computers, the chip share now and a year ago, and the chip part of the increase. The figures were read from press reports and search excerpts because the ministry and customs pages could not be opened. Customs flash and ministry months use different item definitions for computers.",
+  "asof": "2026-12-25",
+  "unit": "USD 100 million; yy = % change from a year earlier, as first released",
+  "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "total": {
+    "usd": [
+      1022.5,
+      988.9,
+      982.5,
+      1209.4,
+      1152.8,
+      1216.4
+    ],
+    "yy": [
+      70.9,
+      62.8,
+      68.7,
+      83.5,
+      93.7,
+      100.2
+    ]
+  },
+  "chips": {
+    "usd": [
+      448.2,
+      410.1,
+      466.5,
+      603,
+      564.4,
+      629.8
+    ],
+    "yy": [
+      199.5,
+      178.8,
+      209,
+      262.8,
+      259.4,
+      264.9
+    ]
+  },
+  "computers": {
+    "usd": [
+      54.1,
+      47.9,
+      62.4,
+      70,
+      58.5,
+      71.3
+    ],
+    "yy": [
+      308.8,
+      404,
+      419.5,
+      435.3,
+      496.6,
+      410.3
+    ]
+  },
+  "flash": {
+    "from": "2026-12-01",
+    "to": "2026-12-20",
+    "released": "2026-12-21",
+    "total": [
+      788.58,
+      83.5
+    ],
+    "chips": [
+      392.79,
+      237.3
+    ],
+    "computers": [
+      58.05,
+      382.2
+    ]
+  },
+  "research": "korea-exports-ex-chips-2026-12",
+  "src": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
+  "flash_src": "https://www.customs.go.kr/",
+  "calc": [
+    {
+      "month": "2026-06",
+      "ex_chips": 28,
+      "ex_chips_computers": 19.5,
+      "chip_share": 43.8,
+      "chip_share_year_ago": 25,
+      "chip_part_of_growth": 70.4
+    },
+    {
+      "month": "2026-07",
+      "ex_chips": 25.7,
+      "ex_chips_computers": 17.8,
+      "chip_share": 41.5,
+      "chip_share_year_ago": 24.2,
+      "chip_part_of_growth": 68.9
+    },
+    {
+      "month": "2026-08",
+      "ex_chips": 19.6,
+      "ex_chips_computers": 8.2,
+      "chip_share": 47.5,
+      "chip_share_year_ago": 25.9,
+      "chip_part_of_growth": 78.9
+    },
+    {
+      "month": "2026-09",
+      "ex_chips": 23,
+      "ex_chips_computers": 11.8,
+      "chip_share": 49.9,
+      "chip_share_year_ago": 25.2,
+      "chip_part_of_growth": 79.4
+    },
+    {
+      "month": "2026-10",
+      "ex_chips": 34.3,
+      "ex_chips_computers": 23.7,
+      "chip_share": 49,
+      "chip_share_year_ago": 26.4,
+      "chip_part_of_growth": 73
+    },
+    {
+      "month": "2026-11",
+      "ex_chips": 34.9,
+      "ex_chips_computers": 22.4,
+      "chip_share": 51.8,
+      "chip_share_year_ago": 28.4,
+      "chip_part_of_growth": 75.1
+    }
+  ],
+  "flash_calc": {
+    "ex_chips": 26.3,
+    "ex_chips_computers": 12.1,
+    "chip_share": 49.8,
+    "chip_share_year_ago": 27.1,
+    "chip_part_of_growth": 77
+  },
+  "updated": "2026-12-24",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}
