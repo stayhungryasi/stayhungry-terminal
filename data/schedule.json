@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-25 07:17",
+ "generated_kst": "2026-12-25 07:24",
  "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-22 09:22",
  "next_send": "2026-12-29",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 39,
+ "count": 50,
  "events": [
   {
    "id": "kr-k200-eff",
@@ -162,6 +162,48 @@
      "l": "米国現地日付",
      "c": "",
      "r": "つなぎ予算延長が可決(下院344対74・上院82対14)— 3/19まで、政府閉鎖なし"
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2612a",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 12월 1~10일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "kr",
+   "source": "https://www.dailian.co.kr/news/view/1726184/12%EC%9B%94-110%EC%9D%BC-%EC%88%98%EC%B6%9C-377%EC%96%B5-%EB%8B%AC%EB%9F%AC%EC%A0%84-2026",
+   "updated": "",
+   "change": "",
+   "result": "377억 달러, 전년 대비 +83.4%, 반도체 181억 달러(+243.8%)로 비중 48.1%",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Dec 1–10 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": "$37.7B, +83.4% y/y; chips $18.1B (+243.8%), 48.1% of the total"
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 10 de diciembre (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": "37.7 mil millones de dólares, +83.4% anual; chips 18.1 mil millones (+243.8%), 48.1% del total"
+    },
+    "ja": {
+     "t": "韓国関税庁 12月1~10日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": "377億ドル、前年比+83.4%、半導体181億ドル(+243.8%)で比率48.1%"
     }
    }
   },
@@ -563,6 +605,48 @@
      "l": "米国 12/21(月) 寄り付き前",
      "c": "新規:ナスダック12/3発表で採用確定",
      "r": "12/21寄り付き前にナスダック100採用が適用(年次入替と同時)"
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2612b",
+   "date": "2026-12-21",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 12월 1~20일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "kr",
+   "source": "https://m.sedaily.com/article/20129055",
+   "updated": "",
+   "change": "",
+   "result": "789억 달러, 전년 대비 +83.5%, 반도체 393억 달러(+237.3%)로 비중 49.8%",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Dec 1–20 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": "$78.9B, +83.5% y/y; chips $39.3B (+237.3%), 49.8% of the total"
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 20 de diciembre (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": "78.9 mil millones de dólares, +83.5% anual; chips 39.3 mil millones (+237.3%), 49.8% del total"
+    },
+    "ja": {
+     "t": "韓国関税庁 12月1~20日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": "789億ドル、前年比+83.5%、半導体393億ドル(+237.3%)で比率49.8%"
     }
    }
   },
@@ -1258,6 +1342,48 @@
    }
   },
   {
+   "id": "kr-exp-2701a",
+   "date": "2027-01-11",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 1월 1~10일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.customs.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Jan 1–10 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 10 de enero (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国関税庁 1月1~10日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "us-cpi-dec",
    "date": "2027-01-13",
    "time": "22:30",
@@ -1512,6 +1638,48 @@
    }
   },
   {
+   "id": "kr-exp-2701b",
+   "date": "2027-01-21",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 1월 1~20일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.customs.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Jan 1–20 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 20 de enero (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国関税庁 1月1~20日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "boj-jan",
    "date": "2027-01-22",
    "time": "12:00",
@@ -1719,6 +1887,300 @@
     "ja": {
      "t": "スターシップ 第17回飛行",
      "p": "1月中が目標、日付未定",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2701m",
+   "date": "2027-02-01",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "한국 1월 수출입동향",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.motir.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea January trade data",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Comercio exterior de Corea de enero",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国 1月輸出入動向",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2702a",
+   "date": "2027-02-11",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 2월 1~10일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.customs.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Feb 1–10 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 10 de febrero (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国関税庁 2月1~10日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2702b",
+   "date": "2027-02-22",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 2월 1~20일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.customs.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Feb 1–20 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 20 de febrero (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国関税庁 2月1~20日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2702m",
+   "date": "2027-03-01",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "한국 2월 수출입동향",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.motir.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea February trade data",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Comercio exterior de Corea de febrero",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国 2月輸出入動向",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2703a",
+   "date": "2027-03-11",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 3월 1~10일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.customs.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Mar 1–10 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 10 de marzo (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国関税庁 3月1~10日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2703b",
+   "date": "2027-03-22",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "관세청 3월 1~20일 수출(반도체 포함 속보)",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.customs.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea Customs: Mar 1–20 exports (flash, incl. chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Aduanas de Corea: exportaciones del 1 al 20 de marzo (avance, con chips)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国関税庁 3月1~20日輸出(半導体を含む速報)",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-exp-2703m",
+   "date": "2027-04-01",
+   "time": "09:00",
+   "approx": true,
+   "end": null,
+   "local": "",
+   "title": "한국 3월 수출입동향",
+   "point": "",
+   "cat": "한국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.motir.go.kr/",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea March trade data",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Comercio exterior de Corea de marzo",
+     "p": "",
+     "l": "",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国 3月輸出入動向",
+     "p": "",
      "l": "",
      "c": "",
      "r": ""

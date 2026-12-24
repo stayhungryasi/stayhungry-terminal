@@ -52,6 +52,21 @@ URL:https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-exp-2612a@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:韓国関税庁 12月1~10日輸出(半導体を含む速報)
+DESCRIPTION:≈ 09:00 KST\nhttps://www.dailian.co.kr/news/view/1726184/12%E
+ C%9B%94-110%EC%9D%BC-%EC%88%98%EC%B6%9C-377%EC%96%B5-%EB%8B%AC%EB%9F%AC%EC
+ %A0%84-2026\n日程情報であり、投資助言ではありません。\
+ nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.dailian.co.kr/news/view/1726184/12%EC%9B%94-110%EC%9D%BC-%E
+ C%88%98%EC%B6%9C-377%EC%96%B5-%EB%8B%AC%EB%9F%AC%EC%A0%84-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ndx-recon@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261212
@@ -188,6 +203,18 @@ DESCRIPTION:Fast Entry、年次入替と同日\n米国 12/21(月) 寄り付
 CATEGORIES:지수
 URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
  ex-inclusion-to-coincide-with-annual-december-reconstitution
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2612b@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20261221T000000Z
+DTEND:20261221T003000Z
+SUMMARY:韓国関税庁 12月1~20日輸出(半導体を含む速報)
+DESCRIPTION:≈ 09:00 KST\nhttps://m.sedaily.com/article/20129055\n日程
+ 情報であり、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://m.sedaily.com/article/20129055
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -399,6 +426,19 @@ URL:https://www.jpmorgan.com/about-us/events-conferences/health-care-confer
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-exp-2701a@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270111T000000Z
+DTEND:20270111T003000Z
+SUMMARY:韓国関税庁 1月1~10日輸出(半導体を含む速報) (推定
+ )
+DESCRIPTION:≈ 09:00 KST\nhttps://www.customs.go.kr/\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.customs.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:us-cpi-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270113T133000Z
@@ -482,6 +522,19 @@ URL:https://www.nyse.com/trade/hours-calendars
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-exp-2701b@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270121T000000Z
+DTEND:20270121T003000Z
+SUMMARY:韓国関税庁 1月1~20日輸出(半導体を含む速報) (推定
+ )
+DESCRIPTION:≈ 09:00 KST\nhttps://www.customs.go.kr/\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.customs.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:boj-jan@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270122T030000Z
@@ -545,6 +598,94 @@ DESCRIPTION:1月中が目標、日付未定\nhttps://ll.thespacedevs.com/2.
 CATEGORIES:우주
 URL:https://ll.thespacedevs.com/2.4.0/launches/edede59d-b2c5-4596-8f5a-7823
  0d7aca4b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2701m@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270201T000000Z
+DTEND:20270201T003000Z
+SUMMARY:韓国 1月輸出入動向 (推定)
+DESCRIPTION:≈ 09:00 KST\nhttps://www.motir.go.kr/\n日程情報であり
+ 、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.motir.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2702a@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270211T000000Z
+DTEND:20270211T003000Z
+SUMMARY:韓国関税庁 2月1~10日輸出(半導体を含む速報) (推定
+ )
+DESCRIPTION:≈ 09:00 KST\nhttps://www.customs.go.kr/\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.customs.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2702b@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270222T000000Z
+DTEND:20270222T003000Z
+SUMMARY:韓国関税庁 2月1~20日輸出(半導体を含む速報) (推定
+ )
+DESCRIPTION:≈ 09:00 KST\nhttps://www.customs.go.kr/\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.customs.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2702m@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270301T000000Z
+DTEND:20270301T003000Z
+SUMMARY:韓国 2月輸出入動向 (推定)
+DESCRIPTION:≈ 09:00 KST\nhttps://www.motir.go.kr/\n日程情報であり
+ 、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.motir.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2703a@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270311T000000Z
+DTEND:20270311T003000Z
+SUMMARY:韓国関税庁 3月1~10日輸出(半導体を含む速報) (推定
+ )
+DESCRIPTION:≈ 09:00 KST\nhttps://www.customs.go.kr/\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.customs.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2703b@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270322T000000Z
+DTEND:20270322T003000Z
+SUMMARY:韓国関税庁 3月1~20日輸出(半導体を含む速報) (推定
+ )
+DESCRIPTION:≈ 09:00 KST\nhttps://www.customs.go.kr/\n日程情報であ
+ り、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.customs.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2703m@stayhungryasi.com
+DTSTAMP:20261222T000000Z
+DTSTART:20270401T000000Z
+DTEND:20270401T003000Z
+SUMMARY:韓国 3月輸出入動向 (推定)
+DESCRIPTION:≈ 09:00 KST\nhttps://www.motir.go.kr/\n日程情報であり
+ 、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.motir.go.kr/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
