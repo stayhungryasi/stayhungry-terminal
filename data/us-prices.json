@@ -1,0 +1,148 @@
+{
+  "note": "US inflation on one page: CPI, PCE and PPI, headline and core, % change from a year earlier. October 2026 CPI has no 12-month change because BLS did not collect October 2025 data. PPI months other than those in `revised` are first releases.",
+  "asof": "2026-12-24",
+  "unit": "% change from a year earlier; mm = % change from the previous month (seasonally adjusted), latest month only",
+  "months": [
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "rows": [
+    {
+      "id": "cpi",
+      "core": false,
+      "name": {
+        "ko": "CPI 소비자물가",
+        "en": "CPI, consumer prices",
+        "es": "IPC, precios al consumidor",
+        "ja": "CPI 消費者物価"
+      },
+      "yy": [
+        3.4,
+        3.7,
+        null,
+        3.7
+      ],
+      "revised": [],
+      "mm": -0.1,
+      "src": "https://www.bls.gov/news.release/cpi.htm"
+    },
+    {
+      "id": "pce",
+      "core": false,
+      "name": {
+        "ko": "PCE 개인소비지출 물가",
+        "en": "PCE price index",
+        "es": "Índice de precios PCE",
+        "ja": "PCE 個人消費支出物価"
+      },
+      "yy": [
+        3.5,
+        3.7,
+        3.9,
+        3.8
+      ],
+      "revised": [
+        "2026-08",
+        "2026-09",
+        "2026-10"
+      ],
+      "mm": 0.1,
+      "src": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+    },
+    {
+      "id": "ppi",
+      "core": false,
+      "name": {
+        "ko": "PPI 생산자물가",
+        "en": "PPI, producer prices",
+        "es": "IPP, precios al productor",
+        "ja": "PPI 生産者物価"
+      },
+      "yy": [
+        5.4,
+        6.3,
+        6.3,
+        5.7
+      ],
+      "revised": [
+        "2026-10"
+      ],
+      "mm": -0.1,
+      "src": "https://www.bls.gov/news.release/ppi.htm"
+    },
+    {
+      "id": "cpi",
+      "core": true,
+      "name": {
+        "ko": "근원 CPI",
+        "en": "Core CPI",
+        "es": "IPC subyacente",
+        "ja": "コアCPI"
+      },
+      "yy": [
+        2.4,
+        2.6,
+        null,
+        2.9
+      ],
+      "revised": [],
+      "mm": 0.2,
+      "src": "https://www.bls.gov/news.release/cpi.htm"
+    },
+    {
+      "id": "pce",
+      "core": true,
+      "name": {
+        "ko": "근원 PCE",
+        "en": "Core PCE",
+        "es": "PCE subyacente",
+        "ja": "コアPCE"
+      },
+      "yy": [
+        3.1,
+        3.2,
+        3.3,
+        3.4
+      ],
+      "revised": [
+        "2026-08",
+        "2026-09"
+      ],
+      "mm": 0.2,
+      "src": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy"
+    },
+    {
+      "id": "ppi",
+      "core": true,
+      "name": {
+        "ko": "근원 PPI(식품·에너지·유통 제외)",
+        "en": "Core PPI (ex food, energy, trade)",
+        "es": "IPP subyacente (sin alimentos, energía ni comercio)",
+        "ja": "コアPPI(食品・エネルギー・流通除く)"
+      },
+      "yy": [
+        4.7,
+        5,
+        4.8,
+        4.9
+      ],
+      "revised": [
+        "2026-10"
+      ],
+      "mm": 0.4,
+      "src": "https://www.bls.gov/news.release/ppi.htm"
+    }
+  ],
+  "fed": {
+    "goal": 2,
+    "sep_date": "2026-12-09",
+    "q4_pce": 3.7,
+    "q4_core": 3.3,
+    "research": "fed-pce-projection-december-threshold-2026-12"
+  },
+  "updated": "2026-12-24",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-24",
+ "asof": "2026-12-24",
+ "category": "macro",
+ "title": {
+  "ko": "연준의 올해 물가 전망, 맞으려면 12월이 얼마여야 하나 — 헤드라인 전월 +0.17% 이하, 근원 +0.2% 안팎",
+  "en": "What December must be for the Fed's inflation projection to hold: headline +0.17% m/m or less, core about +0.2%",
+  "es": "Qué diciembre necesita la proyección de inflación de la Fed: general +0.17% mensual o menos, subyacente cerca de +0.2%",
+  "ja": "FRBの今年の物価見通し、合うには12月がいくつならよいか — 総合は前月比+0.17%以下、コアは+0.2%前後"
+ },
+ "dek": {
+  "ko": "연준 전망은 11월이 아니라 4분기 숫자다. 물가지수로 계산하면 헤드라인 3.7%와 근원 3.3% 모두 아직 맞을 수 있다. 더 빠듯한 쪽은 지난 네 달 +0.25~0.32%씩 오른 근원이다.",
+  "en": "The Fed projects the fourth quarter, not November. Worked out from the price indexes, 3.7% headline and 3.3% core can both still be met. The tighter one is core, which rose 0.25–0.32% in each of the past four months.",
+  "es": "La Fed proyecta el cuarto trimestre, no noviembre. Calculado con los índices de precios, aún pueden cumplirse 3.7% general y 3.3% subyacente. El más ajustado es el subyacente, que subió 0.25–0.32% en cada uno de los últimos cuatro meses.",
+  "ja": "FRBの見通しは11月ではなく第4四半期の数字。物価指数で計算すると、総合3.7%もコア3.3%もまだ届く。より厳しいのは、過去4か月に毎月+0.25〜0.32%上がったコア。"
+ },
+ "key": {
+  "value": "+0.17%",
+  "label": {
+   "ko": "12월 헤드라인 PCE 전월비가 이 이하면 연준 전망 3.7%에 맞음(허브 계산)",
+   "en": "December headline PCE m/m at or below this fits the Fed's 3.7% (our calculation)",
+   "es": "Con un PCE general mensual de diciembre igual o menor, se cumple el 3.7% de la Fed (cálculo propio)",
+   "ja": "12月総合PCEの前月比がこれ以下ならFRB見通し3.7%に合う(ハブ計算)"
+  }
+ },
+ "points": {
+  "ko": [
+   "헤드라인: 12월이 전월 +0.17% 이하면 4분기가 전망 3.7%에 맞는다. 전년비로는 약 3.6%다. 11월은 +0.06%였다.",
+   "근원: 전월 +0.2% 안팎 이하(추정)여야 전망 3.3%에 맞는다. 지난 네 달은 +0.25~0.32%였다.",
+   "1월 FOMC 결정(1/28 04:00 한국시간)이 12월 PCE(같은 날 22:30)보다 먼저다. 그 전에 볼 수 있는 큰 물가 지표는 1/13 CPI다."
+  ],
+  "en": [
+   "Headline: a December rise of 0.17% m/m or less brings the fourth quarter in at the projected 3.7%. That is about 3.6% y/y. November was +0.06%.",
+   "Core: about +0.2% m/m or less (an estimate) fits the 3.3% projection. The past four months ran at +0.25–0.32%.",
+   "The January FOMC decision (Jan 28, 04:00 KST) comes before December PCE (22:30 KST the same day). The last major inflation release before it is CPI on Jan 13."
+  ],
+  "es": [
+   "General: un alza de 0.17% mensual o menos en diciembre deja el cuarto trimestre en el 3.7% proyectado. Equivale a cerca de 3.6% anual. Noviembre fue +0.06%.",
+   "Subyacente: cerca de +0.2% mensual o menos (estimación) encaja con la proyección de 3.3%. Los últimos cuatro meses fueron de +0.25–0.32%.",
+   "La decisión del FOMC de enero (28 de ene., 04:00 KST) llega antes que el PCE de diciembre (22:30 KST del mismo día). El último gran dato de inflación previo es el IPC del 13 de ene."
+  ],
+  "ja": [
+   "総合:12月が前月比+0.17%以下なら第4四半期は見通し3.7%に合う。前年比では約3.6%。11月は+0.06%だった。",
+   "コア:前月比+0.2%前後以下(推定)なら見通し3.3%に合う。過去4か月は+0.25〜0.32%だった。",
+   "1月FOMCの決定(1/28 04:00 日本時間)は12月PCE(同日22:30)より先。その前に見られる大きな物価指標は1/13のCPI。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "연준",
+   "PCE",
+   "물가"
+  ],
+  "en": [
+   "Fed",
+   "PCE",
+   "Inflation"
+  ],
+  "es": [
+   "Fed",
+   "PCE",
+   "Inflación"
+  ],
+  "ja": [
+   "FRB",
+   "PCE",
+   "物価"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-13",
+   "text": {
+    "ko": "12월 CPI — 1월 FOMC 전 마지막 큰 물가 지표",
+    "en": "December CPI: the last major inflation release before the January FOMC",
+    "es": "IPC de diciembre: último gran dato de inflación antes del FOMC de enero",
+    "ja": "12月CPI — 1月FOMC前の最後の大きな物価指標"
+   }
+  },
+  {
+   "date": "2027-01-28",
+   "text": {
+    "ko": "12월 PCE — 헤드라인 전월 +0.17% 이하, 근원 +0.2% 안팎 이하인지 대조",
+    "en": "December PCE: check headline against +0.17% m/m and core against about +0.2%",
+    "es": "PCE de diciembre: comparar el general con +0.17% mensual y el subyacente con cerca de +0.2%",
+    "ja": "12月PCE — 総合が前月比+0.17%以下、コアが+0.2%前後以下かを照合"
+   }
+  }
+ ],
+ "events": [
+  "us-gdp-q4a"
+ ]
+}
