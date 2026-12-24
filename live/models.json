@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-23",
- "ruler": "Artificial Analysis Intelligence Index v5.1",
+ "asof": "2026-12-24",
+ "ruler": "Artificial Analysis Intelligence Index v5.1.1",
  "update": "on every new model",
  "page": "https://stayhungryasi.com/p/ai-models/",
  "n_models": 34,
@@ -11,8 +11,8 @@
   "vendor": "Anthropic",
   "level": "max",
   "index": 65,
-  "cost_usd": 11.56,
-  "minutes": 25.7
+  "cost_usd": 11.54,
+  "minutes": 26.1
  },
  "switch": {
   "from": {
@@ -22,7 +22,7 @@
    "level": "high",
    "index": 58,
    "cost_usd": 11.0,
-   "minutes": 18.8
+   "minutes": 18.6
   },
   "to": {
    "id": "opus56",
@@ -31,7 +31,7 @@
    "level": "high",
    "index": 61,
    "cost_usd": 2.2,
-   "minutes": 5.8
+   "minutes": 5.9
   },
   "cost_pct": 20,
   "higher_on_all_tasks": true
@@ -42,8 +42,8 @@
   "vendor": "OpenAI",
   "level": "max",
   "index": 61,
-  "cost_usd": 8.06,
-  "minutes": 16.4
+  "cost_usd": 8.71,
+  "minutes": 17.3
  },
  "cheapest_index_55": {
   "id": "opus56",
@@ -52,7 +52,7 @@
   "level": "low",
   "index": 59,
   "cost_usd": 1.44,
-  "minutes": 4.2
+  "minutes": 4.3
  },
  "open_weights": {
   "id": "kimi",
@@ -60,8 +60,8 @@
   "vendor": "Moonshot",
   "level": "max",
   "index": 43,
-  "cost_usd": 4.59,
-  "minutes": 40.2
+  "cost_usd": 4.55,
+  "minutes": 40.7
  },
  "top": [
   {
@@ -70,8 +70,8 @@
    "vendor": "Anthropic",
    "level": "max",
    "index": 65,
-   "cost_usd": 11.56,
-   "minutes": 25.7
+   "cost_usd": 11.54,
+   "minutes": 26.1
   },
   {
    "id": "fable52",
@@ -79,8 +79,8 @@
    "vendor": "Anthropic",
    "level": "max",
    "index": 62,
-   "cost_usd": 32.63,
-   "minutes": 51.0
+   "cost_usd": 32.67,
+   "minutes": 51.1
   },
   {
    "id": "astra63",
@@ -88,8 +88,8 @@
    "vendor": "OpenAI",
    "level": "max",
    "index": 61,
-   "cost_usd": 8.06,
-   "minutes": 16.4
+   "cost_usd": 8.71,
+   "minutes": 17.3
   },
   {
    "id": "sonnet56",
@@ -97,8 +97,8 @@
    "vendor": "Anthropic",
    "level": "max",
    "index": 59,
-   "cost_usd": 7.89,
-   "minutes": 21.8
+   "cost_usd": 7.96,
+   "minutes": 21.9
   },
   {
    "id": "neon",
@@ -106,8 +106,8 @@
    "vendor": "Google",
    "level": "xhigh",
    "index": 59,
-   "cost_usd": 7.52,
-   "minutes": 19.8
+   "cost_usd": 7.54,
+   "minutes": 20.2
   },
   {
    "id": "opus55",
@@ -116,7 +116,7 @@
    "level": "max",
    "index": 55,
    "cost_usd": 12.22,
-   "minutes": 28.1
+   "minutes": 27.7
   },
   {
    "id": "carbon",
@@ -124,8 +124,8 @@
    "vendor": "Google",
    "level": "high",
    "index": 55,
-   "cost_usd": 8.8,
-   "minutes": 23.9
+   "cost_usd": 8.75,
+   "minutes": 26.0
   },
   {
    "id": "helium",
@@ -134,7 +134,7 @@
    "level": "xhigh",
    "index": 55,
    "cost_usd": 3.8,
-   "minutes": 11.8
+   "minutes": 11.6
   },
   {
    "id": "sol62",
@@ -143,7 +143,7 @@
    "level": "max",
    "index": 54,
    "cost_usd": 1.14,
-   "minutes": 11.4
+   "minutes": 12.0
   },
   {
    "id": "sonnet55",
@@ -151,8 +151,8 @@
    "vendor": "Anthropic",
    "level": "max",
    "index": 52,
-   "cost_usd": 12.25,
-   "minutes": 37.8
+   "cost_usd": 12.24,
+   "minutes": 37.7
   }
  ],
  "tasks": [
@@ -171,8 +171,8 @@
     "vendor": "Anthropic",
     "level": "max",
     "index": 65,
-    "cost_usd": 11.56,
-    "minutes": 25.7,
+    "cost_usd": 11.54,
+    "minutes": 26.1,
     "score": 9.78
    },
    "value_all": {
@@ -182,7 +182,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    },
    "value_claude": {
     "id": "opus56",
@@ -191,7 +191,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    }
   },
   {
@@ -210,8 +210,8 @@
     "vendor": "Anthropic",
     "level": "max",
     "index": 62,
-    "cost_usd": 32.63,
-    "minutes": 51.0,
+    "cost_usd": 32.67,
+    "minutes": 51.1,
     "score": 9.48
    },
    "value_all": {
@@ -221,7 +221,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    },
    "value_claude": {
     "id": "opus56",
@@ -230,7 +230,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    }
   },
   {
@@ -249,8 +249,8 @@
     "vendor": "Anthropic",
     "level": "max",
     "index": 62,
-    "cost_usd": 32.63,
-    "minutes": 51.0,
+    "cost_usd": 32.67,
+    "minutes": 51.1,
     "score": 9.65
    },
    "value_all": {
@@ -260,7 +260,7 @@
     "level": "high",
     "index": 61,
     "cost_usd": 2.2,
-    "minutes": 5.8
+    "minutes": 5.9
    },
    "value_claude": {
     "id": "opus56",
@@ -269,7 +269,7 @@
     "level": "high",
     "index": 61,
     "cost_usd": 2.2,
-    "minutes": 5.8
+    "minutes": 5.9
    }
   },
   {
@@ -286,9 +286,9 @@
     "vendor": "Anthropic",
     "level": "max",
     "index": 65,
-    "cost_usd": 11.56,
-    "minutes": 25.7,
-    "score": 9.59
+    "cost_usd": 11.54,
+    "minutes": 26.1,
+    "score": 9.65
    },
    "value_all": {
     "id": "opus56",
@@ -297,7 +297,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    },
    "value_claude": {
     "id": "opus56",
@@ -306,7 +306,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    }
   },
   {
@@ -323,8 +323,8 @@
     "vendor": "Anthropic",
     "level": "max",
     "index": 65,
-    "cost_usd": 11.56,
-    "minutes": 25.7,
+    "cost_usd": 11.54,
+    "minutes": 26.1,
     "score": 9.75
    },
    "value_all": {
@@ -334,7 +334,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    },
    "value_claude": {
     "id": "opus56",
@@ -343,7 +343,7 @@
     "level": "low",
     "index": 59,
     "cost_usd": 1.44,
-    "minutes": 4.2
+    "minutes": 4.3
    }
   }
  ],

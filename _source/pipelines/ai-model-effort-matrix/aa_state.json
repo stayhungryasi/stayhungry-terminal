@@ -1,5 +1,5 @@
 {
- "ruler": "v5.1",
+ "ruler": "v5.1.1",
  "evaluations": "AA-Briefcase v1.1, AutomationBench-AA v1.5, GDP.pdf v1.1, FrontierCode-AA 2.0, Terminal-Bench 4.1, AA-Omniscience v1.1, HLE-Diamond, FrontierPhysics, and Terminal-Bench-Science 0.1",
  "releases": {
   "amazon-ergo": {
@@ -10,7 +10,7 @@
     3
    ],
    "index": {
-    "max": 34.8
+    "max": 35.1
    },
    "timed": true
   },
@@ -23,10 +23,10 @@
    ],
    "index": {
     "low": 50.6,
-    "medium": 53.5,
+    "medium": 53.6,
     "high": 58.1,
     "xhigh": 59.0,
-    "max": 61.6
+    "max": 61.9
    },
    "timed": true
   },
@@ -42,7 +42,7 @@
     "medium": 22.1,
     "high": 26.3,
     "xhigh": 31.2,
-    "max": 34.1
+    "max": 34.2
    },
    "timed": true
   },
@@ -57,8 +57,8 @@
     "low": 58.7,
     "medium": 58.9,
     "high": 61.2,
-    "xhigh": 62.0,
-    "max": 64.8
+    "xhigh": 62.1,
+    "max": 65.2
    },
    "timed": true
   },
@@ -74,7 +74,7 @@
     "medium": 49.1,
     "high": 54.2,
     "xhigh": 57.4,
-    "max": 59.1
+    "max": 59.3
    },
    "timed": true
   },
@@ -98,8 +98,8 @@
     1.2
    ],
    "index": {
-    "high": 35.6,
-    "max": 37.7
+    "high": 37.4,
+    "max": 39.6
    },
    "timed": true
   },
@@ -123,9 +123,9 @@
     20
    ],
    "index": {
-    "low": 50.2,
-    "medium": 53.4,
-    "high": 55.1
+    "low": 50.3,
+    "medium": 53.5,
+    "high": 55.3
    },
    "timed": true
   },
@@ -138,9 +138,9 @@
    ],
    "index": {
     "low": 22.0,
-    "medium": 36.0,
-    "high": 46.8,
-    "xhigh": 49.9
+    "medium": 36.4,
+    "high": 47.3,
+    "xhigh": 50.9
    },
    "timed": true
   },
@@ -155,7 +155,7 @@
     "low": 38.8,
     "medium": 50.5,
     "high": 56.8,
-    "xhigh": 59.1
+    "xhigh": 59.4
    },
    "timed": true
   },
@@ -169,8 +169,8 @@
    "index": {
     "low": 25.1,
     "medium": 39.9,
-    "high": 49.8,
-    "xhigh": 54.8
+    "high": 50.1,
+    "xhigh": 55.3
    },
    "timed": true
   },
@@ -211,7 +211,7 @@
     "medium": 33.7,
     "high": 37.9,
     "xhigh": 41.1,
-    "max": 47.0
+    "max": 47.1
    },
    "timed": true
   },
@@ -271,9 +271,9 @@
     6
    ],
    "index": {
-    "low": 27.8,
-    "high": 33.3,
-    "xhigh": 34.0
+    "low": 27.9,
+    "high": 33.7,
+    "xhigh": 34.4
    },
    "timed": true
   },
@@ -297,7 +297,7 @@
     1
    ],
    "index": {
-    "max": 27.8
+    "max": 27.9
    },
    "timed": true
   },
@@ -309,7 +309,7 @@
     10
    ],
    "index": {
-    "max": 43.1
+    "max": 43.2
    },
    "timed": true
   },
@@ -321,7 +321,7 @@
     1.2
    ],
    "index": {
-    "max": 42.9
+    "max": 43.7
    },
    "timed": false
   },
@@ -345,7 +345,7 @@
     0.87
    ],
    "index": {
-    "max": 27.4
+    "max": 27.5
    },
    "timed": true
   },
@@ -357,8 +357,8 @@
     3.1
    ],
    "index": {
-    "low": 36.9,
-    "max": 42.7
+    "low": 37.8,
+    "max": 43.4
    },
    "timed": true
   },
@@ -382,7 +382,7 @@
     0.3
    ],
    "index": {
-    "max": 33.3
+    "max": 33.5
    },
    "timed": true
   },
@@ -406,9 +406,9 @@
     0.35
    ],
    "index": {
-    "high": 33.6,
-    "xhigh": 35.4,
-    "max": 37.1
+    "high": 33.8,
+    "xhigh": 35.7,
+    "max": 37.4
    },
    "timed": true
   },
@@ -432,8 +432,8 @@
     20
    ],
    "index": {
-    "high": 36.1,
-    "max": 39.9
+    "high": 36.7,
+    "max": 40.3
    },
    "timed": true
   },
@@ -481,7 +481,7 @@
     0.36
    ],
    "index": {
-    "xhigh": 23.9
+    "xhigh": 24.0
    },
    "timed": true
   },
@@ -493,7 +493,7 @@
     4.5
    ],
    "index": {
-    "max": 39.2
+    "max": 39.4
    },
    "timed": true
   },
@@ -517,7 +517,7 @@
     0.4
    ],
    "index": {
-    "max": 22.7
+    "max": 22.8
    },
    "timed": true
   },
@@ -529,7 +529,7 @@
     2.7
    ],
    "index": {
-    "max": 36.5
+    "max": 36.6
    },
    "timed": true
   },
@@ -541,7 +541,7 @@
     0.5
    ],
    "index": {
-    "max": 37.4
+    "max": 37.5
    },
    "timed": true
   },
