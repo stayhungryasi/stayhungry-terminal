@@ -9,71 +9,6 @@ X-WR-CALDESC:日程情報であり、投資助言ではありません。 stayhu
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kr-quad@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:先物・オプション同時満期(クアドルプル・ウィッ
- チング)
-DESCRIPTION:https://www.krx.co.kr/\n日程情報であり、投資助言で
- はありません。\nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.krx.co.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsmc-rev-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:TSMC 11月月次売上高
-DESCRIPTION:https://investor.tsmc.com/\n日程情報であり、投資助
- 言ではありません。\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fomc-dec@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T193000Z
-SUMMARY:★ FOMC 政策金利決定 + ドットチャート
-DESCRIPTION:AVGO決算と同日\n米国 12/9(水) 14:00\n04:00 KST\nhttps:/
- /www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n日程情報で
- あり、投資助言ではありません。\nstayhungryasi.com
-CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-q@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T210500Z
-DTEND:20261209T213500Z
-SUMMARY:★ ブロードコム FY26第4四半期決算
-DESCRIPTION:AI $21.7B・FY27 $115B・金融エクスポージャー\n米国
-  12/9(水) 引け後\n≈ 06:05 KST\nhttps://www.webull.com/news/155110959
- 37917952\n日程情報であり、投資助言ではありません。\nst
- ayhungryasi.com
-CATEGORIES:실적
-URL:https://www.webull.com/news/15511095937917952
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cpi-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T140000Z
-SUMMARY:★ 米国 11月CPI
-DESCRIPTION:米国 12/10(木) 08:30\n22:30 KST\nhttps://www.bls.gov/schedul
- e/news_release/cpi.htm\n日程情報であり、投資助言ではあり
- ません。\nstayhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -428,11 +363,11 @@ UID:tsmc-rev-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:TSMC 12月月次売上高 (推定)
-DESCRIPTION:https://investor.tsmc.com/\n日程情報であり、投資助
- 言ではありません。\nstayhungryasi.com
+SUMMARY:TSMC 12月月次売上高
+DESCRIPTION:https://investor.tsmc.com/english/financial-calendar\n日程情
+ 報であり、投資助言ではありません。\nstayhungryasi.com
 CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
+URL:https://investor.tsmc.com/english/financial-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -506,12 +441,18 @@ UID:tsmc-q4@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270114T060000Z
 DTEND:20270114T063000Z
-SUMMARY:TSMC 第4四半期決算説明会 (推定)
-DESCRIPTION:台湾 1/14(木) 14:00\n15:00 KST\nhttps://days.to/tsmc-earning
- s/q4-2026\n日程情報であり、投資助言ではありません。\ns
- tayhungryasi.com
+SUMMARY:TSMC 第4四半期決算説明会
+DESCRIPTION:台湾 1/14(木) 14:00\n15:00 KST\nhttps://tw.stock.yahoo.com/n
+ ews/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F
+ %B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%9
+ 8%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B41%E6%9C%8814%E6%97%A5%E5%8F%AC%
+ E9%96%8B-075900031.html\n日程情報であり、投資助言ではあり
+ ません。\nstayhungryasi.com
 CATEGORIES:실적
-URL:https://days.to/tsmc-earnings/q4-2026
+URL:https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E
+ 5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%
+ E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B4
+ 1%E6%9C%8814%E6%97%A5%E5%8F%AC%E9%96%8B-075900031.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

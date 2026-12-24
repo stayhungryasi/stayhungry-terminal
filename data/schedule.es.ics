@@ -9,72 +9,6 @@ X-WR-CALDESC:Información de calendario\, no es asesoría de inversión. stayhun
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kr-quad@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Vencimiento simultáneo de futuros y opciones (cuádruple hora bruj
- a)
-DESCRIPTION:https://www.krx.co.kr/\nInformación de calendario\, no es ases
- oría de inversión.\nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.krx.co.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsmc-rev-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Ingresos mensuales de noviembre de TSMC
-DESCRIPTION:https://investor.tsmc.com/\nInformación de calendario\, no es 
- asesoría de inversión.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fomc-dec@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T193000Z
-SUMMARY:★ Decisión de tasas del FOMC + gráfico de puntos
-DESCRIPTION:Mismo día que los resultados de AVGO\nEE. UU.\, 9 dic (mié) 1
- 4:00\n04:00 KST\nhttps://www.federalreserve.gov/monetarypolicy/fomccalenda
- rs.htm\nInformación de calendario\, no es asesoría de inversión.\nstayh
- ungryasi.com
-CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-q@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T210500Z
-DTEND:20261209T213500Z
-SUMMARY:★ Resultados del 4T FY26 de Broadcom
-DESCRIPTION:IA US$21.7 mil millones · FY27 US$115 mil millones · exposici
- ón financiera\nEE. UU.\, 9 dic (mié)\, tras el cierre\n≈ 06:05 KST\nht
- tps://www.webull.com/news/15511095937917952\nInformación de calendario\, 
- no es asesoría de inversión.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://www.webull.com/news/15511095937917952
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cpi-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T140000Z
-SUMMARY:★ IPC de EE. UU. de noviembre
-DESCRIPTION:EE. UU.\, 10 dic (jue) 08:30\n22:30 KST\nhttps://www.bls.gov/sc
- hedule/news_release/cpi.htm\nInformación de calendario\, no es asesoría 
- de inversión.\nstayhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -436,11 +370,11 @@ UID:tsmc-rev-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Ingresos mensuales de diciembre de TSMC (estimado)
-DESCRIPTION:https://investor.tsmc.com/\nInformación de calendario\, no es 
- asesoría de inversión.\nstayhungryasi.com
+SUMMARY:Ingresos mensuales de diciembre de TSMC
+DESCRIPTION:https://investor.tsmc.com/english/financial-calendar\nInformaci
+ ón de calendario\, no es asesoría de inversión.\nstayhungryasi.com
 CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
+URL:https://investor.tsmc.com/english/financial-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -512,12 +446,18 @@ UID:tsmc-q4@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270114T060000Z
 DTEND:20270114T063000Z
-SUMMARY:Conferencia de resultados del 4T de TSMC (estimado)
-DESCRIPTION:Taiwán\, 14 ene (jue) 14:00\n15:00 KST\nhttps://days.to/tsmc-e
- arnings/q4-2026\nInformación de calendario\, no es asesoría de inversió
- n.\nstayhungryasi.com
+SUMMARY:Conferencia de resultados del 4T de TSMC
+DESCRIPTION:Taiwán\, 14 ene (jue) 14:00\n15:00 KST\nhttps://tw.stock.yahoo
+ .com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC
+ %E5%8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%A
+ A%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B41%E6%9C%8814%E6%97%A5%E5%
+ 8F%AC%E9%96%8B-075900031.html\nInformación de calendario\, no es asesorí
+ a de inversión.\nstayhungryasi.com
 CATEGORIES:실적
-URL:https://days.to/tsmc-earnings/q4-2026
+URL:https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E
+ 5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%
+ E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B4
+ 1%E6%9C%8814%E6%97%A5%E5%8F%AC%E9%96%8B-075900031.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

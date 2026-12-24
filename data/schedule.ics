@@ -9,71 +9,6 @@ X-WR-CALDESC:한국시간 기준 일정 정보이며 투자 권유가 아닙니�
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kr-quad@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:선물옵션 동시만기(쿼드러플 위칭)
-DESCRIPTION:https://www.krx.co.kr/\n한국시간 기준 일정 정보이며
-  투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.krx.co.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsmc-rev-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:TSMC 11월 월매출
-DESCRIPTION:https://investor.tsmc.com/\n한국시간 기준 일정 정보
- 이며 투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fomc-dec@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T193000Z
-SUMMARY:★ FOMC 금리 결정 + 점도표
-DESCRIPTION:AVGO 실적과 같은 날\n미국 12/9(수) 14:00\n04:00 KST\nh
- ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n한국시
- 간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungrya
- si.com
-CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-q@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T210500Z
-DTEND:20261209T213500Z
-SUMMARY:★ 브로드컴 4Q FY26 실적
-DESCRIPTION:AI $21.7B·FY27 $115B·금융 노출\n미국 12/9(수) 장 마
- 감 후\n≈ 06:05 KST\nhttps://www.webull.com/news/15511095937917952\n한
- 국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayh
- ungryasi.com
-CATEGORIES:실적
-URL:https://www.webull.com/news/15511095937917952
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cpi-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T140000Z
-SUMMARY:★ 미국 11월 CPI
-DESCRIPTION:미국 12/10(목) 08:30\n22:30 KST\nhttps://www.bls.gov/schedul
- e/news_release/cpi.htm\n한국시간 기준 일정 정보이며 투자 권
- 유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -425,11 +360,12 @@ UID:tsmc-rev-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:TSMC 12월 월매출 (추정)
-DESCRIPTION:https://investor.tsmc.com/\n한국시간 기준 일정 정보
- 이며 투자 권유가 아닙니다.\nstayhungryasi.com
+SUMMARY:TSMC 12월 월매출
+DESCRIPTION:https://investor.tsmc.com/english/financial-calendar\n한국시
+ 간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungrya
+ si.com
 CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
+URL:https://investor.tsmc.com/english/financial-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -502,12 +438,18 @@ UID:tsmc-q4@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270114T060000Z
 DTEND:20270114T063000Z
-SUMMARY:TSMC 4분기 실적 설명회 (추정)
-DESCRIPTION:대만 1/14(목) 14:00\n15:00 KST\nhttps://days.to/tsmc-earning
- s/q4-2026\n한국시간 기준 일정 정보이며 투자 권유가 아닙
- 니다.\nstayhungryasi.com
+SUMMARY:TSMC 4분기 실적 설명회
+DESCRIPTION:대만 1/14(목) 14:00\n15:00 KST\nhttps://tw.stock.yahoo.com/n
+ ews/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F
+ %B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%9
+ 8%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B41%E6%9C%8814%E6%97%A5%E5%8F%AC%
+ E9%96%8B-075900031.html\n한국시간 기준 일정 정보이며 투자 
+ 권유가 아닙니다.\nstayhungryasi.com
 CATEGORIES:실적
-URL:https://days.to/tsmc-earnings/q4-2026
+URL:https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E
+ 5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%
+ E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B4
+ 1%E6%9C%8814%E6%97%A5%E5%8F%AC%E9%96%8B-075900031.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

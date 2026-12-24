@@ -9,69 +9,6 @@ X-WR-CALDESC:Schedule information\, not investment advice. stayhungryasi.com
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kr-quad@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Futures & options simultaneous expiration (quadruple witching)
-DESCRIPTION:https://www.krx.co.kr/\nSchedule information\, not investment a
- dvice.\nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.krx.co.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsmc-rev-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:TSMC November monthly revenue
-DESCRIPTION:https://investor.tsmc.com/\nSchedule information\, not investme
- nt advice.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fomc-dec@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T193000Z
-SUMMARY:★ FOMC rate decision + dot plot
-DESCRIPTION:Same day as AVGO results\nUS Dec 9 (Wed) 14:00\n04:00 KST\nhttp
- s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\nSchedule info
- rmation\, not investment advice.\nstayhungryasi.com
-CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-q@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261209T210500Z
-DTEND:20261209T213500Z
-SUMMARY:★ Broadcom Q4 FY26 results
-DESCRIPTION:AI $21.7B · FY27 $115B · financial exposure\nUS Dec 9 (Wed)\,
-  after the close\n≈ 06:05 KST\nhttps://www.webull.com/news/1551109593791
- 7952\nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://www.webull.com/news/15511095937917952
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cpi-nov@stayhungryasi.com
-DTSTAMP:20261222T000000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T140000Z
-SUMMARY:★ US November CPI
-DESCRIPTION:US Dec 10 (Thu) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule/
- news_release/cpi.htm\nSchedule information\, not investment advice.\nstayh
- ungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:kr-k200-eff@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20261211
@@ -420,11 +357,11 @@ UID:tsmc-rev-dec@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:TSMC December monthly revenue (est.)
-DESCRIPTION:https://investor.tsmc.com/\nSchedule information\, not investme
- nt advice.\nstayhungryasi.com
+SUMMARY:TSMC December monthly revenue
+DESCRIPTION:https://investor.tsmc.com/english/financial-calendar\nSchedule 
+ information\, not investment advice.\nstayhungryasi.com
 CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
+URL:https://investor.tsmc.com/english/financial-calendar
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -496,12 +433,18 @@ UID:tsmc-q4@stayhungryasi.com
 DTSTAMP:20261222T000000Z
 DTSTART:20270114T060000Z
 DTEND:20270114T063000Z
-SUMMARY:TSMC Q4 earnings call (est.)
-DESCRIPTION:Taiwan Jan 14 (Thu) 14:00\n15:00 KST\nhttps://days.to/tsmc-earn
- ings/q4-2026\nSchedule information\, not investment advice.\nstayhungryasi
- .com
+SUMMARY:TSMC Q4 earnings call
+DESCRIPTION:Taiwan Jan 14 (Thu) 14:00\n15:00 KST\nhttps://tw.stock.yahoo.co
+ m/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5
+ %8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E
+ 6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B41%E6%9C%8814%E6%97%A5%E5%8F%
+ AC%E9%96%8B-075900031.html\nSchedule information\, not investment advice.\
+ nstayhungryasi.com
 CATEGORIES:실적
-URL:https://days.to/tsmc-earnings/q4-2026
+URL:https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E
+ 5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%
+ E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B4
+ 1%E6%9C%8814%E6%97%A5%E5%8F%AC%E9%96%8B-075900031.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

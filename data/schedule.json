@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-24 07:20",
+ "generated_kst": "2026-12-25 07:17",
  "data_updated": "2026-12-22",
  "last_sent_kst": "2026-12-22 09:22",
- "next_send": "2026-12-25",
+ "next_send": "2026-12-29",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -37,222 +37,8 @@
    "HD현대중공업"
   ]
  },
- "count": 44,
+ "count": 39,
  "events": [
-  {
-   "id": "kr-quad",
-   "date": "2026-12-10",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "선물옵션 동시만기(쿼드러플 위칭)",
-   "point": "",
-   "cat": "시장",
-   "tickers": [],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "kr",
-   "source": "https://www.krx.co.kr/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Futures & options simultaneous expiration (quadruple witching)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "Vencimiento simultáneo de futuros y opciones (cuádruple hora bruja)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "先物・オプション同時満期(クアドルプル・ウィッチング)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "tsmc-rev-nov",
-   "date": "2026-12-10",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "TSMC 11월 월매출",
-   "point": "",
-   "cat": "AI·산업",
-   "tickers": [
-    "TSM"
-   ],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "tw",
-   "source": "https://investor.tsmc.com/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "매출 NT$5,619.1억 — 전월 대비 −4.3%, 전년 대비 +63.5% · 1~11월 누적 NT$5조 475억(+45.3%)",
-   "i18n": {
-    "en": {
-     "t": "TSMC November monthly revenue",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "Revenue NT$561.91B, −4.3% m/m, +63.5% y/y; Jan–Nov NT$5,047.52B (+45.3%)"
-    },
-    "es": {
-     "t": "Ingresos mensuales de noviembre de TSMC",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "Ingresos NT$561.910 millones, −4.3% mensual, +63.5% anual; ene–nov NT$5.047.520 millones (+45.3%)"
-    },
-    "ja": {
-     "t": "TSMC 11月月次売上高",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "売上高5,619.1億台湾ドル、前月比−4.3%、前年比+63.5%・1~11月累計5兆475億台湾ドル(+45.3%)"
-    }
-   }
-  },
-  {
-   "id": "fomc-dec",
-   "date": "2026-12-10",
-   "time": "04:00",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/9(수) 14:00",
-   "title": "FOMC 금리 결정 + 점도표",
-   "point": "AVGO 실적과 같은 날",
-   "cat": "연준",
-   "tickers": [],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "0.25%p 인상 → 4.00~4.25%, 12대 0 만장일치",
-   "i18n": {
-    "en": {
-     "t": "FOMC rate decision + dot plot",
-     "p": "Same day as AVGO results",
-     "l": "US Dec 9 (Wed) 14:00",
-     "c": "",
-     "r": "Raised 0.25 pt to 4.00–4.25%, 12-0 vote"
-    },
-    "es": {
-     "t": "Decisión de tasas del FOMC + gráfico de puntos",
-     "p": "Mismo día que los resultados de AVGO",
-     "l": "EE. UU., 9 dic (mié) 14:00",
-     "c": "",
-     "r": "Alza de 0.25 pts a 4.00–4.25%, votación 12-0"
-    },
-    "ja": {
-     "t": "FOMC 政策金利決定 + ドットチャート",
-     "p": "AVGO決算と同日",
-     "l": "米国 12/9(水) 14:00",
-     "c": "",
-     "r": "0.25ポイント引き上げ → 4.00〜4.25%、12対0の全会一致"
-    }
-   }
-  },
-  {
-   "id": "avgo-q",
-   "date": "2026-12-10",
-   "time": "06:05",
-   "approx": true,
-   "end": null,
-   "local": "미국 12/9(수) 장 마감 후",
-   "title": "브로드컴 4Q FY26 실적",
-   "point": "AI $21.7B·FY27 $115B·금융 노출",
-   "cat": "실적",
-   "tickers": [
-    "AVGO"
-   ],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.webull.com/news/15511095937917952",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "매출 $354.4억(가이던스 약 $348억)·AI 반도체 $223억(약 $217억) 모두 상회, 다음 분기 AI 가이던스 $260억",
-   "i18n": {
-    "en": {
-     "t": "Broadcom Q4 FY26 results",
-     "p": "AI $21.7B · FY27 $115B · financial exposure",
-     "l": "US Dec 9 (Wed), after the close",
-     "c": "",
-     "r": "Revenue $35.44B (guide ~$34.8B), AI semis $22.3B (~$21.7B), both above; next-quarter AI guide $26.0B"
-    },
-    "es": {
-     "t": "Resultados del 4T FY26 de Broadcom",
-     "p": "IA US$21.7 mil millones · FY27 US$115 mil millones · exposición financiera",
-     "l": "EE. UU., 9 dic (mié), tras el cierre",
-     "c": "",
-     "r": "Ingresos US$35.44 mil millones (guía ~US$34.8 mil millones), IA US$22.3 mil millones (~US$21.7 mil millones), ambos por encima; guía de IA del siguiente trimestre US$26.0 mil millones"
-    },
-    "ja": {
-     "t": "ブロードコム FY26第4四半期決算",
-     "p": "AI $21.7B・FY27 $115B・金融エクスポージャー",
-     "l": "米国 12/9(水) 引け後",
-     "c": "",
-     "r": "売上354.4億ドル(ガイダンス約348億ドル)・AI半導体223億ドル(約217億ドル)いずれも上回る、次四半期AIガイダンス260億ドル"
-    }
-   }
-  },
-  {
-   "id": "us-cpi-nov",
-   "date": "2026-12-10",
-   "time": "22:30",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/10(목) 08:30",
-   "title": "미국 11월 CPI",
-   "point": "",
-   "cat": "미국 매크로",
-   "tickers": [],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "전월 대비 −0.1%, 전년 대비 3.7%, 근원 전년 대비 2.9%",
-   "i18n": {
-    "en": {
-     "t": "US November CPI",
-     "p": "",
-     "l": "US Dec 10 (Thu) 08:30",
-     "c": "",
-     "r": "−0.1% m/m, 3.7% y/y; core 2.9% y/y"
-    },
-    "es": {
-     "t": "IPC de EE. UU. de noviembre",
-     "p": "",
-     "l": "EE. UU., 10 dic (jue) 08:30",
-     "c": "",
-     "r": "−0.1% mensual, 3.7% anual; subyacente 2.9% anual"
-    },
-    "ja": {
-     "t": "米国 11月CPI",
-     "p": "",
-     "l": "米国 12/10(木) 08:30",
-     "c": "",
-     "r": "前月比−0.1%、前年比3.7%、コア前年比2.9%"
-    }
-   }
-  },
   {
    "id": "kr-k200-eff",
    "date": "2026-12-11",
@@ -1357,9 +1143,9 @@
     "TSM"
    ],
    "imp": 1,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "tw",
-   "source": "https://investor.tsmc.com/",
+   "source": "https://investor.tsmc.com/english/financial-calendar",
    "updated": "2026-10-09",
    "change": "",
    "result": "",
@@ -1611,9 +1397,9 @@
     "TSM"
    ],
    "imp": 2,
-   "status": "estimated",
+   "status": "confirmed",
    "country": "tw",
-   "source": "https://days.to/tsmc-earnings/q4-2026",
+   "source": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8115%E5%B9%B4%E7%AC%AC%E5%9B%9B%E5%AD%A3%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83%E5%B0%87%E6%96%BC116%E5%B9%B41%E6%9C%8814%E6%97%A5%E5%8F%AC%E9%96%8B-075900031.html",
    "updated": "2026-10-09",
    "change": "",
    "result": "",
@@ -1949,6 +1735,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
