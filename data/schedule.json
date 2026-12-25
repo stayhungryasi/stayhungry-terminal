@@ -1,9 +1,9 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-25 07:24",
- "data_updated": "2026-12-22",
- "last_sent_kst": "2026-12-22 09:22",
+ "generated_kst": "2026-12-25 09:23",
+ "data_updated": "2026-12-25",
+ "last_sent_kst": "2026-12-25 09:23",
  "next_send": "2026-12-29",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 50,
+ "count": 58,
  "events": [
   {
    "id": "kr-k200-eff",
@@ -1172,6 +1172,50 @@
    }
   },
   {
+   "id": "anth-lock2",
+   "date": "2027-01-05",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 현지 날짜",
+   "title": "앤트로픽 두 번째 기한형 락업 해제",
+   "point": "최대 3.03억 주",
+   "cat": "IPO",
+   "tickers": [
+    "ANT"
+   ],
+   "imp": 2,
+   "status": "report",
+   "country": "us",
+   "source": "https://finance.yahoo.com/markets/stocks/articles/anthropic-next-stock-lockup-tranche-210216396.html",
+   "updated": "2026-12-25",
+   "change": "신규: 해제일·최대 물량 보도",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Anthropic's second dated lock-up release",
+     "p": "Up to 303M shares",
+     "l": "US local date",
+     "c": "New: release date and maximum size per press reports",
+     "r": ""
+    },
+    "es": {
+     "t": "Segunda liberación fechada del lock-up de Anthropic",
+     "p": "Hasta 303M acciones",
+     "l": "fecha local de EE. UU.",
+     "c": "Nuevo: fecha y volumen máximo según reportes",
+     "r": ""
+    },
+    "ja": {
+     "t": "アンソロピック 2回目の期日型ロックアップ解除",
+     "p": "最大3.03億株",
+     "l": "米国現地日付",
+     "c": "新規:解除日と最大株数の報道",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "ces27",
    "date": "2027-01-06",
    "time": null,
@@ -1596,6 +1640,48 @@
    }
   },
   {
+   "id": "us-ppi-dec",
+   "date": "2027-01-15",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 1/15(금) 08:30",
+   "title": "미국 12월 PPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 1,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/",
+   "updated": "2026-12-25",
+   "change": "신규: BLS 2027년 일정표로 확정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US December PPI",
+     "p": "",
+     "l": "US Jan 15 (Fri) 08:30",
+     "c": "New: confirmed by the BLS 2027 schedule",
+     "r": ""
+    },
+    "es": {
+     "t": "PPI de EE. UU. de diciembre",
+     "p": "",
+     "l": "EE. UU., 15 ene (vie) 08:30",
+     "c": "Nuevo: confirmado por el calendario 2027 de BLS",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 12月PPI",
+     "p": "",
+     "l": "米国 1/15(金) 08:30",
+     "c": "新規:BLS 2027年公表日程で確定",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "us-hol-mlk",
    "date": "2027-01-18",
    "time": null,
@@ -1633,6 +1719,50 @@
      "p": "",
      "l": "米国現地日付",
      "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "anth-lock3",
+   "date": "2027-01-19",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 현지 날짜",
+   "title": "앤트로픽 세 번째 기한형 락업 해제",
+   "point": "최대 3.53억 주",
+   "cat": "IPO",
+   "tickers": [
+    "ANT"
+   ],
+   "imp": 2,
+   "status": "report",
+   "country": "us",
+   "source": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-lock-up-expiry-january-february-2027",
+   "updated": "2026-12-25",
+   "change": "신규: 해제일·최대 물량 보도",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Anthropic's third dated lock-up release",
+     "p": "Up to 353M shares",
+     "l": "US local date",
+     "c": "New: release date and maximum size per press reports",
+     "r": ""
+    },
+    "es": {
+     "t": "Tercera liberación fechada del lock-up de Anthropic",
+     "p": "Hasta 353M acciones",
+     "l": "fecha local de EE. UU.",
+     "c": "Nuevo: fecha y volumen máximo según reportes",
+     "r": ""
+    },
+    "ja": {
+     "t": "アンソロピック 3回目の期日型ロックアップ解除",
+     "p": "最大3.53億株",
+     "l": "米国現地日付",
+     "c": "新規:解除日と最大株数の報道",
      "r": ""
     }
    }
@@ -1761,6 +1891,50 @@
      "p": "",
      "l": "欧州 1/27(水) 07:00",
      "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "gev-q4",
+   "date": "2027-01-27",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 1/27(수) 07:30 ET 웹캐스트",
+   "title": "GE 버노바 4분기 실적",
+   "point": "",
+   "cat": "실적",
+   "tickers": [
+    "GEV"
+   ],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.gevernova.com/investors/events/4th-quarter-2026-earnings-webcast",
+   "updated": "2026-12-25",
+   "change": "신규: 회사 IR 행사 페이지로 확정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "GE Vernova Q4 results",
+     "p": "",
+     "l": "US Jan 27 (Wed) 07:30 ET webcast",
+     "c": "New: confirmed on the company IR event page",
+     "r": ""
+    },
+    "es": {
+     "t": "Resultados del 4T de GE Vernova",
+     "p": "",
+     "l": "EE. UU., 27 ene (mié), webcast 07:30 ET",
+     "c": "Nuevo: confirmado en la página de eventos de RI de la empresa",
+     "r": ""
+    },
+    "ja": {
+     "t": "GEベルノバ 第4四半期決算",
+     "p": "",
+     "l": "米国 1/27(水) 07:30 ET ウェブキャスト",
+     "c": "新規:会社IRイベントページで確定",
      "r": ""
     }
    }
@@ -1936,6 +2110,92 @@
    }
   },
   {
+   "id": "anth-lock4",
+   "date": "2027-02-02",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 현지 날짜",
+   "title": "앤트로픽 네 번째 기한형 락업 해제",
+   "point": "최대 3.53억 주",
+   "cat": "IPO",
+   "tickers": [
+    "ANT"
+   ],
+   "imp": 2,
+   "status": "report",
+   "country": "us",
+   "source": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-lock-up-expiry-january-february-2027",
+   "updated": "2026-12-25",
+   "change": "신규: 해제일·최대 물량 보도",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Anthropic's fourth dated lock-up release",
+     "p": "Up to 353M shares",
+     "l": "US local date",
+     "c": "New: release date and maximum size per press reports",
+     "r": ""
+    },
+    "es": {
+     "t": "Cuarta liberación fechada del lock-up de Anthropic",
+     "p": "Hasta 353M acciones",
+     "l": "fecha local de EE. UU.",
+     "c": "Nuevo: fecha y volumen máximo según reportes",
+     "r": ""
+    },
+    "ja": {
+     "t": "アンソロピック 4回目の期日型ロックアップ解除",
+     "p": "最大3.53億株",
+     "l": "米国現地日付",
+     "c": "新規:解除日と最大株数の報道",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-jobs-jan",
+   "date": "2027-02-05",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 2/5(금) 08:30",
+   "title": "미국 1월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/02_sched.htm",
+   "updated": "2026-12-25",
+   "change": "신규: BLS 2027년 일정표로 확정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US January jobs report",
+     "p": "",
+     "l": "US Feb 5 (Fri) 08:30",
+     "c": "New: confirmed by the BLS 2027 schedule",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de enero",
+     "p": "",
+     "l": "EE. UU., 5 feb (vie) 08:30",
+     "c": "Nuevo: confirmado por el calendario 2027 de BLS",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 1月雇用統計",
+     "p": "",
+     "l": "米国 2/5(金) 08:30",
+     "c": "新規:BLS 2027年公表日程で確定",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2702a",
    "date": "2027-02-11",
    "time": "09:00",
@@ -1973,6 +2233,48 @@
      "p": "",
      "l": "",
      "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-jan",
+   "date": "2027-02-11",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 2/11(목) 08:30",
+   "title": "미국 1월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/02_sched.htm",
+   "updated": "2026-12-25",
+   "change": "신규: BLS 2027년 일정표로 확정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US January CPI",
+     "p": "",
+     "l": "US Feb 11 (Thu) 08:30",
+     "c": "New: confirmed by the BLS 2027 schedule",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de enero",
+     "p": "",
+     "l": "EE. UU., 11 feb (jue) 08:30",
+     "c": "Nuevo: confirmado por el calendario 2027 de BLS",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 1月CPI",
+     "p": "",
+     "l": "米国 2/11(木) 08:30",
+     "c": "新規:BLS 2027年公表日程で確定",
      "r": ""
     }
    }
@@ -2099,6 +2401,48 @@
      "p": "",
      "l": "",
      "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cr-mar",
+   "date": "2027-03-19",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 현지 날짜",
+   "title": "미국 임시예산(CR) 만료",
+   "point": "셧다운 시한",
+   "cat": "정치",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://nlihc.org/resource/congress-passes-continuing-resolution-extending-federal-funding-through-march-19-and",
+   "updated": "2026-12-25",
+   "change": "신규: 12월 임시예산 연장으로 새 시한 3/19",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US continuing resolution (CR) expires",
+     "p": "Government shutdown deadline",
+     "l": "US local date",
+     "c": "New: December extension moved the deadline to Mar 19",
+     "r": ""
+    },
+    "es": {
+     "t": "Vence la resolución de financiamiento temporal (CR) de EE. UU.",
+     "p": "Fecha límite para evitar el cierre del gobierno",
+     "l": "fecha local de EE. UU.",
+     "c": "Nuevo: la prórroga de diciembre movió el límite al 19 de marzo",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 つなぎ予算(CR)失効",
+     "p": "政府閉鎖の期限",
+     "l": "米国現地日付",
+     "c": "新規:12月のつなぎ予算延長で新期限は3/19",
      "r": ""
     }
    }
