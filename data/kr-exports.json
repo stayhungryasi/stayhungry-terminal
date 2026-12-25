@@ -1,5 +1,5 @@
 {
-  "note": "Korean exports by month: total, semiconductors and computers (USD 100 million, % change from a year earlier, first releases of the trade ministry) plus the latest 1-10 or 1-20 day customs flash. `calc` is computed by this site from those rounded figures: growth without chips, growth without chips and computers, the chip share now and a year ago, and the chip part of the increase. The figures were read from press reports and search excerpts because the ministry and customs pages could not be opened. Customs flash and ministry months use different item definitions for computers.",
+  "note": "Korean exports by month: total, semiconductors and computers (USD 100 million, % change from a year earlier, first releases of the trade ministry) plus the latest 1-10 or 1-20 day customs flash. `calc` is computed by this site from those rounded figures: growth without chips, growth without chips and computers, the chip share now and a year ago, and the chip part of the increase. Checked against the original ministry and customs releases. Customs flash and ministry months use different item definitions for computers.",
   "asof": "2026-12-25",
   "unit": "USD 100 million; yy = % change from a year earlier, as first released",
   "months": [
@@ -83,7 +83,7 @@
   },
   "research": "korea-exports-ex-chips-2026-12",
   "src": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
-  "flash_src": "https://www.customs.go.kr/",
+  "flash_src": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794646",
   "calc": [
     {
       "month": "2026-06",
@@ -141,7 +141,7 @@
     "chip_share_year_ago": 27.1,
     "chip_part_of_growth": 77
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
