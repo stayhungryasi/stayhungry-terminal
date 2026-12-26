@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-26",
- "count": 52,
+ "count": 54,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,219 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-26",
+   "asof": "2026-12-26",
+   "category": "macro",
+   "title": {
+    "ko": "'대부분'에서 '거의 전원'으로 — 12/31 새벽 FOMC 의사록에서 볼 단어 하나",
+    "en": "From \"most\" to \"almost all\": the one word to look for in the Dec 30 FOMC minutes",
+    "es": "De \"la mayoría\" a \"casi todos\": la palabra por buscar en las minutas del FOMC del 30 de dic.",
+    "ja": "「大半」から「ほぼ全員」へ — 12/31未明のFOMC議事要旨で見る一つの単語"
+   },
+   "dek": {
+    "ko": "연준 의사록에서 추가 인상을 본 참석자는 9월 '대부분', 10월 '거의 전원'이었고 12월에 실제로 올렸다. 이번에는 2027년 추가 인상에 어떤 단어가 붙는지가 새 정보다. 발표일의 S&P 500은 보통 날보다 덜 움직였다.",
+    "en": "Those seeing another hike as appropriate went from \"most\" in September to \"almost all\" in October, and the Fed hiked in December. What is new this time is the word on further hikes in 2027. The S&P 500 has moved less than usual on minutes days.",
+    "es": "Quienes veían apropiada otra alza pasaron de \"la mayoría\" en septiembre a \"casi todos\" en octubre, y la Fed subió en diciembre. Lo nuevo ahora es la palabra sobre más alzas en 2027. El S&P 500 se ha movido menos de lo normal en los días de minutas.",
+    "ja": "追加利上げが適切とみた参加者は9月「大半」、10月「ほぼ全員」で、12月に実際に利上げした。今回新しいのは、2027年の追加利上げに付く単語である。公表日のS&P500の動きは普段の日より小さかった。"
+   },
+   "key": {
+    "value": "0.33%",
+    "label": {
+     "ko": "의사록 발표일 S&P 500 변동폭 중앙값(2025년 이후 16번). 나머지 날은 0.52%",
+     "en": "Median S&P 500 move on minutes days (16 since 2025); 0.52% on other days",
+     "es": "Movimiento mediano del S&P 500 en días de minutas (16 desde 2025); 0.52% los demás días",
+     "ja": "議事要旨の公表日のS&P500変動幅の中央値(2025年以降16回)。ほかの日は0.52%"
+    }
+   },
+   "points": {
+    "ko": [
+     "9월 '대부분'이 연말까지 한 번 더, 10월 '거의 전원'이 몇 달 안의 추가 인상을 적절하다고 봤다. 12/9에 12대 0으로 4.00~4.25%까지 올렸다.",
+     "2027년 말 금리 전망 중간값은 9월 4.1%에서 12월 4.6%로 높아졌다. 이번 의사록에서 그만큼의 추가 인상에 '거의 전원'이 붙는지, '다수'로 내려가는지를 본다.",
+     "의사록 발표일 S&P 500 변동폭은 중앙값 0.33%로 나머지 날(0.52%)보다 작았다. 과거 16번의 기록일 뿐이다."
+    ],
+    "en": [
+     "In September \"most\" saw one more hike by year end; in October \"almost all\" saw further hikes in the months ahead. On Dec 9 the Fed raised rates to 4.00–4.25% by 12–0.",
+     "The median rate for end-2027 rose from 4.1% in September to 4.6% in December. The question is whether further hikes on that scale still get \"almost all\", or slip to \"many\".",
+     "The median S&P 500 move on minutes days was 0.33%, below 0.52% on other days. It is a record of 16 past releases, nothing more."
+    ],
+    "es": [
+     "En septiembre \"la mayoría\" veía un alza más antes de fin de año; en octubre \"casi todos\" veían más alzas en los próximos meses. El 9 de dic. la Fed subió a 4.00–4.25% por 12 a 0.",
+     "La mediana de la tasa para fines de 2027 subió de 4.1% en septiembre a 4.6% en diciembre. La duda es si más alzas de esa magnitud conservan el \"casi todos\" o bajan a \"muchos\".",
+     "El movimiento mediano del S&P 500 en días de minutas fue 0.33%, menor que el 0.52% de los demás días. Es solo el registro de 16 publicaciones."
+    ],
+    "ja": [
+     "9月は「大半」が年末までにもう一度、10月は「ほぼ全員」が今後数か月の追加利上げを適切とみた。12/9に12対0で4.00〜4.25%へ引き上げた。",
+     "2027年末の金利見通し中央値は9月の4.1%から12月は4.6%へ上がった。その分の追加利上げに「ほぼ全員」が付くのか、「多く」に下がるのかを見る。",
+     "議事要旨の公表日のS&P500変動幅は中央値0.33%で、ほかの日(0.52%)より小さかった。過去16回の記録にすぎない。"
+    ]
+   },
+   "tickers": [],
+   "tags": {
+    "ko": [
+     "연준",
+     "FOMC",
+     "의사록"
+    ],
+    "en": [
+     "Fed",
+     "FOMC",
+     "Minutes"
+    ],
+    "es": [
+     "Fed",
+     "FOMC",
+     "Minutas"
+    ],
+    "ja": [
+     "FRB",
+     "FOMC",
+     "議事要旨"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-31",
+     "text": {
+      "ko": "12월 회의 의사록(04:00 한국시간) — 2027년 추가 인상에 붙은 단어 확인",
+      "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): check the word on further hikes in 2027",
+      "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): ver la palabra sobre más alzas en 2027",
+      "ja": "12月会合の議事要旨(04:00 日本時間) — 2027年の追加利上げに付いた単語を確認"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "text": {
+      "ko": "1월 FOMC 결정(04:00 한국시간)",
+      "en": "January FOMC decision (Jan 27, 2:00 p.m. ET)",
+      "es": "Decisión del FOMC de enero (27 de ene., 14:00 ET)",
+      "ja": "1月FOMCの決定(04:00 日本時間)"
+     }
+    }
+   ],
+   "events": [
+    "fomc-min-dec"
+   ],
+   "slug": "fomc-minutes-next-hike-word-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 3,
+   "sources": 8,
+   "url": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/",
+    "en": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/ja/"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "asof": "2026-12-26",
+   "category": "macro",
+   "title": {
+    "ko": "연준 의사록 단어 추적표 — 추가 인상에 붙은 말, 1월 '몇몇'에서 10월 '거의 전원'으로",
+    "en": "Fed minutes wording tracker: support for further hikes, from \"several\" in January to \"almost all\" in October",
+    "es": "Rastreador de palabras de las minutas de la Fed: más alzas, de \"varios\" en enero a \"casi todos\" en octubre",
+    "ja": "FRB議事要旨の単語トラッカー — 追加利上げに付いた言葉、1月「数名」から10月「ほぼ全員」へ"
+   },
+   "dek": {
+    "ko": "연준은 의견을 사람 수 대신 단어로 적는다. 2026년 의사록 7건의 원문에서 추가 인상, 물가 위험, 고용 위험에 붙은 단어를 회의별로 옮겼다. 의사록이 나올 때마다 한 줄씩 는다.",
+    "en": "The Fed reports views in words, not head counts. From the original text of seven 2026 minutes, this lists the word attached to further hikes, inflation risk and employment risk at each meeting. A row is added with every release.",
+    "es": "La Fed expresa las opiniones con palabras, no con conteos. A partir del texto original de siete minutas de 2026, esta tabla recoge la palabra asociada a más alzas, al riesgo de inflación y al de empleo en cada reunión. Se añade una fila con cada publicación.",
+    "ja": "FRBは意見を人数ではなく単語で書く。2026年の議事要旨7回分の原文から、追加利上げ・物価リスク・雇用リスクに付いた単語を会合ごとに書き写した。公表のたびに1行増える。"
+   },
+   "key": {
+    "value": "Almost all",
+    "label": {
+     "ko": "10월 회의 의사록이 추가 인상에 붙인 단어('거의 전원')",
+     "en": "The word the October minutes attached to further hikes",
+     "es": "La palabra que las minutas de octubre asociaron a más alzas (\"casi todos\")",
+     "ja": "10月会合の議事要旨が追加利上げに付けた単語(「ほぼ全員」)"
+    }
+   },
+   "points": {
+    "ko": [
+     "추가 인상 표현: 1월 몇몇 → 3월 일부 → 4월 과반 → 6·7월 다수 → 9월 대부분 → 10월 거의 전원.",
+     "고용 위험은 3월 '압도적 다수가 하방'에서 9월 '거의 전원이 대체로 균형'으로 바뀌었다. 물가 위험은 1년 내내 위쪽이었다.",
+     "문장의 조건이 회의마다 달라 단어만 일대일로 비교할 수 없다. 12월 회의 줄은 12/31 04:00(한국시간) 발표 뒤 채운다."
+    ],
+    "en": [
+     "Wording on further hikes: several (Jan), some (Mar), a majority (Apr), many (Jun and Jul), most (Sep), almost all (Oct).",
+     "Employment risk went from \"vast majority: downside\" in March to \"almost all: broadly balanced\" in September. Inflation risk pointed up all year.",
+     "Conditions differ by meeting, so the words cannot be compared one to one. The December row is filled after the Dec 30, 2:00 p.m. ET release."
+    ],
+    "es": [
+     "Expresiones sobre más alzas: varios (ene.), algunos (mar.), más de la mitad (abr.), muchos (jun. y jul.), la mayoría (sep.), casi todos (oct.).",
+     "El riesgo de empleo pasó de \"la gran mayoría: a la baja\" en marzo a \"casi todos: equilibrado en general\" en septiembre. El de inflación apuntó al alza todo el año.",
+     "Las condiciones cambian en cada reunión, así que las palabras no se comparan una a una. La fila de diciembre se completa tras la publicación del 30 de dic., 14:00 ET."
+    ],
+    "ja": [
+     "追加利上げの表現:1月 数名 → 3月 一部 → 4月 過半数 → 6・7月 多く → 9月 大半 → 10月 ほぼ全員。",
+     "雇用リスクは3月「圧倒的多数が下振れ」から9月「ほぼ全員がおおむね均衡」に変わった。物価リスクは一年中、上振れ方向だった。",
+     "文の条件が会合ごとに違うため、単語だけを一対一で比べることはできない。12月会合の行は12/31 04:00(日本時間)の公表後に埋める。"
+    ]
+   },
+   "tickers": [],
+   "tags": {
+    "ko": [
+     "연준",
+     "FOMC",
+     "의사록"
+    ],
+    "en": [
+     "Fed",
+     "FOMC",
+     "Minutes"
+    ],
+    "es": [
+     "Fed",
+     "FOMC",
+     "Minutas"
+    ],
+    "ja": [
+     "FRB",
+     "FOMC",
+     "議事要旨"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-31",
+     "text": {
+      "ko": "12월 회의 의사록(04:00 한국시간) — 마지막 줄 채우기",
+      "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): fill the last row",
+      "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): completar la última fila",
+      "ja": "12月会合の議事要旨(04:00 日本時間) — 最後の行を埋める"
+     }
+    }
+   ],
+   "events": [
+    "fomc-jan"
+   ],
+   "slug": "fed-minutes-wording-tracker",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 2,
+   "sources": 9,
+   "url": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/",
+    "en": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/en/",
+    "es": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/es/",
+    "ja": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/ja/"
+   }
+  },
   {
    "date": "2026-12-25",
    "asof": "2026-12-25",
@@ -6436,6 +6649,26 @@
   {
    "date": "2026-12-31",
    "text": {
+    "ko": "12월 회의 의사록(04:00 한국시간) — 2027년 추가 인상에 붙은 단어 확인",
+    "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): check the word on further hikes in 2027",
+    "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): ver la palabra sobre más alzas en 2027",
+    "ja": "12月会合の議事要旨(04:00 日本時間) — 2027年の追加利上げに付いた単語を確認"
+   },
+   "slug": "fomc-minutes-next-hike-word-2026-12"
+  },
+  {
+   "date": "2026-12-31",
+   "text": {
+    "ko": "12월 회의 의사록(04:00 한국시간) — 마지막 줄 채우기",
+    "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): fill the last row",
+    "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): completar la última fila",
+    "ja": "12月会合の議事要旨(04:00 日本時間) — 最後の行を埋める"
+   },
+   "slug": "fed-minutes-wording-tracker"
+  },
+  {
+   "date": "2026-12-31",
+   "text": {
     "ko": "로켓랩 Neutron 첫 발사의 연내 성사 여부",
     "en": "Whether Rocket Lab's first Neutron launch happens within the year",
     "es": "Si el primer lanzamiento del Neutron de Rocket Lab ocurre dentro del año",
@@ -6552,6 +6785,16 @@
     "ja": "FOMC決定"
    },
    "slug": "ai-shock-fact-check"
+  },
+  {
+   "date": "2027-01-28",
+   "text": {
+    "ko": "1월 FOMC 결정(04:00 한국시간)",
+    "en": "January FOMC decision (Jan 27, 2:00 p.m. ET)",
+    "es": "Decisión del FOMC de enero (27 de ene., 14:00 ET)",
+    "ja": "1月FOMCの決定(04:00 日本時間)"
+   },
+   "slug": "fomc-minutes-next-hike-word-2026-12"
   },
   {
    "date": "2027-01-28",

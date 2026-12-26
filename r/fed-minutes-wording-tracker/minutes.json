@@ -1,0 +1,539 @@
+{
+ "asof": "2026-12-26",
+ "words": {
+  "several": {
+   "ko": "몇몇",
+   "en": "Several",
+   "es": "Varios",
+   "ja": "数名"
+  },
+  "some": {
+   "ko": "일부",
+   "en": "Some",
+   "es": "Algunos",
+   "ja": "一部"
+  },
+  "many": {
+   "ko": "다수",
+   "en": "Many",
+   "es": "Muchos",
+   "ja": "多く"
+  },
+  "majority": {
+   "ko": "과반",
+   "en": "A majority",
+   "es": "Más de la mitad",
+   "ja": "過半数"
+  },
+  "most": {
+   "ko": "대부분",
+   "en": "Most",
+   "es": "La mayoría",
+   "ja": "大半"
+  },
+  "almost_all": {
+   "ko": "거의 전원",
+   "en": "Almost all",
+   "es": "Casi todos",
+   "ja": "ほぼ全員"
+  }
+ },
+ "act": {
+  "hold": {
+   "ko": "동결",
+   "en": "Hold",
+   "es": "Sin cambio",
+   "ja": "据え置き"
+  },
+  "hike": {
+   "ko": "인상",
+   "en": "Hike",
+   "es": "Alza",
+   "ja": "利上げ"
+  }
+ },
+ "meetings": [
+  {
+   "id": "20260128",
+   "short": {
+    "ko": "1월",
+    "en": "Jan",
+    "es": "ene.",
+    "ja": "1月"
+   },
+   "act": "hold",
+   "vote": "10–2",
+   "w": "several",
+   "cond": {
+    "ko": "인상 가능성도 함께 적는 양방향 문구를 지지했을 것",
+    "en": "Would have supported two-sided wording that also allowed for hikes",
+    "es": "Habrían apoyado un texto en ambos sentidos que también contemplara alzas",
+    "ja": "利上げの可能性も併記する双方向の文言を支持したはず"
+   },
+   "infl": {
+    "ko": "대부분: 물가가 목표를 계속 웃돌 위험이 의미 있는 수준",
+    "en": "Most: a meaningful risk of inflation staying above target",
+    "es": "La mayoría: riesgo relevante de que la inflación siga sobre la meta",
+    "ja": "大半:物価が目標を上回り続けるリスクは無視できない"
+   },
+   "labor": {
+    "ko": "압도적 다수: 고용 하방 위험이 줄었다",
+    "en": "Vast majority: downside risks had diminished",
+    "es": "La gran mayoría: los riesgos a la baja habían disminuido",
+    "ja": "圧倒的多数:雇用の下振れリスクは低下"
+   }
+  },
+  {
+   "id": "20260318",
+   "short": {
+    "ko": "3월",
+    "en": "Mar",
+    "es": "mar.",
+    "ja": "3月"
+   },
+   "act": "hold",
+   "vote": "11–1",
+   "w": "some",
+   "cond": {
+    "ko": "양방향 문구를 넣을 근거가 강하다",
+    "en": "Saw a strong case for two-sided wording in the statement",
+    "es": "Veían argumentos sólidos para un texto en ambos sentidos",
+    "ja": "双方向の文言を入れる根拠は強い"
+   },
+   "infl": {
+    "ko": "압도적 다수: 위험이 커졌다",
+    "en": "Vast majority: the risk had increased",
+    "es": "La gran mayoría: el riesgo había aumentado",
+    "ja": "圧倒的多数:リスクは高まった"
+   },
+   "labor": {
+    "ko": "압도적 다수: 하방으로 기울었다",
+    "en": "Vast majority: skewed to the downside",
+    "es": "La gran mayoría: sesgados a la baja",
+    "ja": "圧倒的多数:下振れ方向に偏る"
+   }
+  },
+  {
+   "id": "20260429",
+   "short": {
+    "ko": "4월",
+    "en": "Apr",
+    "es": "abr.",
+    "ja": "4月"
+   },
+   "act": "hold",
+   "vote": "8–4",
+   "w": "majority",
+   "cond": {
+    "ko": "물가가 2%를 계속 웃돌면 어느 정도의 긴축이 적절해질 것",
+    "en": "Some firming would likely become appropriate if inflation kept running above 2%",
+    "es": "Cierto endurecimiento sería apropiado si la inflación seguía sobre 2%",
+    "ja": "物価が2%を上回り続ければ、ある程度の引き締めが適切になりそう"
+   },
+   "infl": {
+    "ko": "참석자(수량 표현 없음): 상방 위험이 여전히 크다",
+    "en": "Participants (no quantifier): upside risks still elevated",
+    "es": "Participantes (sin cuantificador): riesgos al alza aún elevados",
+    "ja": "参加者(数量表現なし):上振れリスクは依然高い"
+   },
+   "labor": {
+    "ko": "대부분: 하방으로 기울었다",
+    "en": "Most: tilted to the downside",
+    "es": "La mayoría: inclinados a la baja",
+    "ja": "大半:下振れ方向に傾く"
+   }
+  },
+  {
+   "id": "20260617",
+   "short": {
+    "ko": "6월",
+    "en": "Jun",
+    "es": "jun.",
+    "ja": "6月"
+   },
+   "act": "hold",
+   "vote": "12–0",
+   "w": "many",
+   "cond": {
+    "ko": "연말 적정 금리가 당시 범위보다 높다. 또 다른 다수는 범위 안이나 약간 아래로 봤다",
+    "en": "Saw the right year-end rate above the range at the time; many others saw it within or slightly below",
+    "es": "Veían la tasa adecuada de fin de año sobre el rango de entonces; muchos otros, dentro o algo por debajo",
+    "ja": "年末の適正金利は当時のレンジより上。別の多くはレンジ内かやや下とみた"
+   },
+   "infl": {
+    "ko": "참석자(수량 표현 없음): 여전히 위쪽으로 기울었다",
+    "en": "Participants (no quantifier): still tilted to the upside",
+    "es": "Participantes (sin cuantificador): aún inclinados al alza",
+    "ja": "参加者(数量表現なし):依然として上振れ方向"
+   },
+   "labor": {
+    "ko": "대체로: 하방 위험이 조금 줄었다",
+    "en": "Generally: downside risks had moderated a bit",
+    "es": "En general: los riesgos a la baja se moderaron un poco",
+    "ja": "おおむね:下振れリスクはやや和らいだ"
+   }
+  },
+  {
+   "id": "20260729",
+   "short": {
+    "ko": "7월",
+    "en": "Jul",
+    "es": "jul.",
+    "ja": "7月"
+   },
+   "act": "hold",
+   "vote": "9–3",
+   "w": "many",
+   "cond": {
+    "ko": "물가가 내려가지 않으면 긴축이 필요할 것",
+    "en": "Tightening would likely be necessary if inflation did not decline",
+    "es": "Sería necesario endurecer si la inflación no bajaba",
+    "ja": "物価が下がらなければ引き締めが必要になりそう"
+   },
+   "infl": {
+    "ko": "참석자(수량 표현 없음): 위쪽으로 쏠렸다",
+    "en": "Participants (no quantifier): skewed to the upside",
+    "es": "Participantes (sin cuantificador): sesgados al alza",
+    "ja": "参加者(数量表現なし):上振れ方向に偏る"
+   },
+   "labor": {
+    "ko": "위험의 균형에 대한 표현 없음. 고용 여건은 안정적",
+    "en": "No wording on the balance of risks; conditions stable",
+    "es": "Sin mención del balance de riesgos; condiciones estables",
+    "ja": "リスクのバランスへの言及なし。雇用環境は安定"
+   }
+  },
+  {
+   "id": "20260916",
+   "short": {
+    "ko": "9월",
+    "en": "Sep",
+    "es": "sep.",
+    "ja": "9月"
+   },
+   "act": "hike",
+   "vote": "12–0",
+   "w": "most",
+   "cond": {
+    "ko": "연말까지 한 번 더 인상이 적절할 것",
+    "en": "Another increase would likely be appropriate by year end",
+    "es": "Otra alza sería apropiada antes de fin de año",
+    "ja": "年末までにもう一度の利上げが適切になりそう"
+   },
+   "infl": {
+    "ko": "거의 전원: 위쪽으로 기울었다",
+    "en": "Almost all: tilted to the upside",
+    "es": "Casi todos: inclinados al alza",
+    "ja": "ほぼ全員:上振れ方向"
+   },
+   "labor": {
+    "ko": "거의 전원: 위험이 줄어 대체로 균형",
+    "en": "Almost all: risks had diminished, now broadly balanced",
+    "es": "Casi todos: disminuyeron y ya están equilibrados en general",
+    "ja": "ほぼ全員:リスクは低下し、おおむね均衡"
+   }
+  },
+  {
+   "id": "20261028",
+   "short": {
+    "ko": "10월",
+    "en": "Oct",
+    "es": "oct.",
+    "ja": "10月"
+   },
+   "act": "hold",
+   "vote": "10–2",
+   "w": "almost_all",
+   "cond": {
+    "ko": "앞으로 몇 달 안에 9월 전망과 대체로 맞는 추가 인상이 적절할 것",
+    "en": "Further hikes, broadly in line with the September projections, would likely be appropriate in the months ahead",
+    "es": "En los próximos meses serían apropiadas más alzas, en línea general con las proyecciones de septiembre",
+    "ja": "今後数か月に、9月見通しとおおむね整合的な追加利上げが適切になりそう"
+   },
+   "infl": {
+    "ko": "압도적 다수: 위쪽 위험이 있다",
+    "en": "Vast majority: saw upside risks",
+    "es": "La gran mayoría: veía riesgos al alza",
+    "ja": "圧倒的多数:上振れリスクがある"
+   },
+   "labor": {
+    "ko": "대체로: 균형",
+    "en": "Generally: broadly balanced",
+    "es": "En general: equilibrados",
+    "ja": "おおむね:均衡"
+   }
+  },
+  {
+   "id": "20261209",
+   "short": {
+    "ko": "12월",
+    "en": "Dec",
+    "es": "dic.",
+    "ja": "12月"
+   },
+   "act": "hike",
+   "vote": "12–0",
+   "w": null,
+   "cond": null,
+   "infl": null,
+   "labor": null
+  }
+ ],
+ "text": {
+  "ko": {
+   "asof": "기준일 {asof} · 출처: 연준 FOMC 의사록 원문 7건(2026년 1~10월 회의), 12/9 결정문. 단어 번역과 순서는 허브가 정했다",
+   "h_verdict": "한 줄 결론",
+   "verdict": "추가 인상에 붙은 단어는 1월 '몇몇'에서 10월 '거의 전원'까지 올라왔고, 그 사이 연준은 9월과 12월에 금리를 올렸다. 12월 회의 의사록은 12/31(목) 04:00(한국시간)에 나온다. 발표되면 마지막 줄을 채운다.",
+   "h_chart": "추가 인상에 붙은 단어 (2026년)",
+   "chart_note": "위로 갈수록 많은 참석자를 뜻한다. 의사록은 각 단어가 몇 명인지 밝히지 않으며, 순서는 흔히 읽는 방식을 따랐다. 4월 '과반'에서 6월 '다수'로 내려간 것처럼 보이지만 문장의 조건이 달라, 의견이 약해졌다고 단정할 수 없다.",
+   "h_main": "회의별 추가 인상 표현",
+   "main_cols": [
+    "회의",
+    "결정 · 표결",
+    "단어",
+    "무엇에 대한 말인가"
+   ],
+   "main_note": "표결은 투표권자 12명, 단어는 투표권이 없는 총재까지 포함한 참석자 전체를 센 것이라 서로 다른 숫자다. 표결의 반대표는 1·3월에는 인하 주장, 7·10월에는 인상 주장이었다. 4월은 4명 중 1명이 인하를, 3명은 완화 쪽 문구를 빼자고 주장했다.",
+   "due": "12/31 04:00(한국시간) 공개",
+   "h_risk": "물가 위험과 고용 위험에 붙은 단어",
+   "risk_cols": [
+    "회의",
+    "물가 위험",
+    "고용 위험"
+   ],
+   "risk_note": "고용 쪽이 더 크게 바뀌었다. 3월에는 압도적 다수가 하방 위험을 봤지만 9월에는 거의 전원이 대체로 균형이라고 봤다. 물가 위험은 1년 내내 위쪽이었다.",
+   "h_rule": "갱신 규칙",
+   "rule": [
+    "의사록은 회의 3주 뒤에 나온다. 나올 때마다 한 줄을 추가한다.",
+    "'통화정책 전망' 문단에서 추가 인상에 붙은 단어를 옮기고, 조건도 함께 적는다.",
+    "연준 원문에서 확인한 표현만 쓴다."
+   ],
+   "h_limit": "한계",
+   "limit": [
+    "1·3월 표현은 '인상도 가능하다는 문구를 넣자'는 뜻이고, 9·10월은 '인상이 적절할 것'이라는 뜻이다. 같은 단어라도 세기가 다르다.",
+    "한 문단에 여러 의견이 함께 나온다. 여기서는 추가 인상 쪽 표현만 골랐다. 3월에는 다수가 물가가 내려가면 인하가 적절하다고 봤다.",
+    "의사록은 3주 전 대화이고 그 뒤 나온 지표는 담겨 있지 않다. 단어가 다음 결정을 예고한다고 볼 수 없다.",
+    "이 리포트는 Anthropic의 AI(Claude)로 작성했다. 투자 권유가 아니다."
+   ],
+   "h_more": "함께 볼 글",
+   "h_src": "출처"
+  },
+  "en": {
+   "asof": "As of {asof} · Sources: the original FOMC minutes for seven 2026 meetings (January to October) and the Dec 9 statement. The order of the words is ours",
+   "h_verdict": "Bottom line",
+   "verdict": "The word attached to further rate increases climbed from \"several\" in January to \"almost all\" in October, and the Fed raised rates in September and December along the way. Minutes of the December meeting are due Dec 30 at 2:00 p.m. ET. The last row will be filled then.",
+   "h_chart": "The word attached to further increases (2026)",
+   "chart_note": "Higher means more participants. The minutes do not say how many people each word stands for; the order follows the usual reading. April's \"a majority\" to June's \"many\" looks like a step down, but the sentences carry different conditions, so it does not show that support weakened.",
+   "h_main": "Wording on further increases, by meeting",
+   "main_cols": [
+    "Meeting",
+    "Decision · vote",
+    "Word",
+    "What it was about"
+   ],
+   "main_note": "Votes count the 12 voters. The words count all participants, including Reserve Bank presidents without a vote, so the two are different numbers. Dissents were for a cut in January and March and for a hike in July and October. In April, one of four dissenters wanted a cut and three objected to the easing bias in the statement.",
+   "due": "Due Dec 30, 2:00 p.m. ET",
+   "h_risk": "Wording on inflation and employment risks",
+   "risk_cols": [
+    "Meeting",
+    "Inflation risk",
+    "Employment risk"
+   ],
+   "risk_note": "Employment changed more. In March the vast majority saw downside risks; by September almost all saw them as broadly balanced. Inflation risks pointed up all year.",
+   "h_rule": "Update rules",
+   "rule": [
+    "Minutes come out three weeks after each meeting. A row is added each time.",
+    "We take the word attached to further increases from the paragraph on the policy outlook, together with its condition.",
+    "Only wording checked against the Fed's original text is used."
+   ],
+   "h_limit": "Limits",
+   "limit": [
+    "In January and March the wording was about allowing for hikes in the statement; in September and October it was that hikes would likely be appropriate. The strength differs even when the word is similar.",
+    "One paragraph holds several views, and only the side on further increases is shown here. In March, many participants still saw cuts as appropriate if inflation declined.",
+    "Minutes record a conversation from three weeks earlier and leave out later data. The word cannot be read as a forecast of the next decision.",
+    "This report was written with Anthropic's AI (Claude). It is not investment advice."
+   ],
+   "h_more": "Related reports",
+   "h_src": "Sources"
+  },
+  "es": {
+   "asof": "Al {asof} · Fuentes: minutas originales del FOMC de siete reuniones de 2026 (enero a octubre) y el comunicado del 9 de dic. La traducción y el orden de las palabras son nuestros",
+   "h_verdict": "Conclusión en una línea",
+   "verdict": "La palabra asociada a más alzas de tasas pasó de \"varios\" en enero a \"casi todos\" en octubre, y en ese camino la Fed subió las tasas en septiembre y diciembre. Las minutas de diciembre salen el 30 de dic. a las 14:00 ET. Entonces se completará la última fila.",
+   "h_chart": "La palabra asociada a más alzas (2026)",
+   "chart_note": "Más arriba significa más participantes. Las minutas no dicen a cuántas personas equivale cada palabra; el orden sigue la lectura habitual. De \"más de la mitad\" en abril a \"muchos\" en junio parece haber un descenso, pero las frases tienen condiciones distintas y no prueban que el apoyo se debilitara.",
+   "h_main": "Expresiones sobre más alzas, por reunión",
+   "main_cols": [
+    "Reunión",
+    "Decisión · voto",
+    "Palabra",
+    "De qué se hablaba"
+   ],
+   "main_note": "El voto cuenta a los 12 votantes. Las palabras cuentan a todos los participantes, incluidos los presidentes de bancos regionales sin voto, así que son cifras distintas. Los disidentes pedían un recorte en enero y marzo, y un alza en julio y octubre. En abril, uno de los cuatro pedía un recorte y tres objetaban el sesgo de relajación del comunicado.",
+   "due": "Sale el 30 de dic., 14:00 ET",
+   "h_risk": "Expresiones sobre los riesgos de inflación y empleo",
+   "risk_cols": [
+    "Reunión",
+    "Riesgo de inflación",
+    "Riesgo de empleo"
+   ],
+   "risk_note": "El empleo cambió más. En marzo la gran mayoría veía riesgos a la baja; en septiembre casi todos los veían equilibrados en general. Los riesgos de inflación apuntaron al alza todo el año.",
+   "h_rule": "Reglas de actualización",
+   "rule": [
+    "Las minutas salen tres semanas después de cada reunión. Cada vez se añade una fila.",
+    "Se toma la palabra asociada a más alzas en el párrafo sobre las perspectivas de política, junto con su condición.",
+    "Solo se usan expresiones verificadas en el texto original de la Fed."
+   ],
+   "h_limit": "Límites",
+   "limit": [
+    "En enero y marzo se hablaba de contemplar alzas en el comunicado; en septiembre y octubre, de que las alzas serían apropiadas. La fuerza es distinta aunque la palabra se parezca.",
+    "Un mismo párrafo reúne varias opiniones y aquí solo se muestra la parte sobre más alzas. En marzo, muchos aún veían apropiado recortar si la inflación bajaba.",
+    "Las minutas recogen una conversación de tres semanas antes y no incluyen datos posteriores. La palabra no anticipa la próxima decisión.",
+    "Este informe se elaboró con la IA de Anthropic (Claude). No es asesoría de inversión."
+   ],
+   "h_more": "Informes relacionados",
+   "h_src": "Fuentes"
+  },
+  "ja": {
+   "asof": "基準日 {asof} · 出典:FRBのFOMC議事要旨の原文7回分(2026年1〜10月会合)、12/9の声明文。単語の訳と順序は当サイトによる",
+   "h_verdict": "ひと言で結論",
+   "verdict": "追加利上げに付いた単語は、1月の「数名」から10月の「ほぼ全員」まで上がり、その間にFRBは9月と12月に利上げした。12月会合の議事要旨は12/31(木)04:00(日本時間)に公表される。公表後に最後の行を埋める。",
+   "h_chart": "追加利上げに付いた単語(2026年)",
+   "chart_note": "上に行くほど多くの参加者を意味する。議事要旨は各単語が何人かを示しておらず、順序は一般的な読み方に従った。4月の「過半数」から6月の「多く」へ下がったように見えるが、文の条件が違うため、支持が弱まったとは言い切れない。",
+   "h_main": "会合ごとの追加利上げの表現",
+   "main_cols": [
+    "会合",
+    "決定・票決",
+    "単語",
+    "何についての表現か"
+   ],
+   "main_note": "票決は投票権者12人、単語は投票権のない地区連銀総裁も含む参加者全体を数えたもので、別の数字である。反対票は1・3月が利下げ、7・10月が利上げの主張だった。4月は4人のうち1人が利下げを主張し、3人は声明文の緩和寄りの文言に反対した。",
+   "due": "12/31 04:00(日本時間)公表",
+   "h_risk": "物価リスクと雇用リスクに付いた単語",
+   "risk_cols": [
+    "会合",
+    "物価リスク",
+    "雇用リスク"
+   ],
+   "risk_note": "大きく変わったのは雇用の方だ。3月には圧倒的多数が下振れリスクをみていたが、9月にはほぼ全員がおおむね均衡とみた。物価リスクは一年を通じて上振れ方向だった。",
+   "h_rule": "更新ルール",
+   "rule": [
+    "議事要旨は会合の3週間後に出る。出るたびに1行追加する。",
+    "金融政策の見通しの段落から、追加利上げに付いた単語を条件とともに書き写す。",
+    "FRBの原文で確認した表現だけを使う。"
+   ],
+   "h_limit": "限界",
+   "limit": [
+    "1・3月は「利上げもありうるという文言を入れる」話、9・10月は「利上げが適切になりそう」という話である。似た単語でも強さが違う。",
+    "一つの段落に複数の意見が並ぶ。ここでは追加利上げ側の表現だけを取り上げた。3月には、物価が下がれば利下げが適切とみる参加者も多かった。",
+    "議事要旨は3週間前の議論で、その後の指標は含まれない。単語が次の決定を予告するとは言えない。",
+    "このレポートはAnthropicのAI(Claude)で作成した。投資助言ではない。"
+   ],
+   "h_more": "あわせて読む",
+   "h_src": "出典"
+  }
+ },
+ "more": [
+  [
+   "fomc-minutes-next-hike-word-2026-12",
+   {
+    "ko": "12/31 FOMC 의사록에서 볼 단어 하나",
+    "en": "One word to look for in the Dec 30 FOMC minutes",
+    "es": "Una palabra por buscar en las minutas del FOMC del 30 de dic.",
+    "ja": "12/31のFOMC議事要旨で見る一つの単語"
+   }
+  ],
+  [
+   "fed-sep-vs-actual-tracker-2026-12",
+   {
+    "ko": "연준 전망 vs 실제 추적표",
+    "en": "Fed projections vs actual tracker",
+    "es": "Proyecciones de la Fed vs datos reales",
+    "ja": "FRB見通しvs実績トラッカー"
+   }
+  ]
+ ],
+ "sources": [
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260128.htm",
+   {
+    "ko": "연준, 1월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Jan 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de ene. de 2026",
+    "ja": "FRB、2026年1月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260318.htm",
+   {
+    "ko": "연준, 3월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Mar 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de mar. de 2026",
+    "ja": "FRB、2026年3月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260429.htm",
+   {
+    "ko": "연준, 4월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Apr 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de abr. de 2026",
+    "ja": "FRB、2026年4月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
+   {
+    "ko": "연준, 6월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Jun 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de jun. de 2026",
+    "ja": "FRB、2026年6月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260729.htm",
+   {
+    "ko": "연준, 7월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Jul 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de jul. de 2026",
+    "ja": "FRB、2026年7月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+   {
+    "ko": "연준, 9월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Sep 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de sep. de 2026",
+    "ja": "FRB、2026年9月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+   {
+    "ko": "연준, 10월 회의 의사록",
+    "en": "Federal Reserve, minutes of the Oct 2026 meeting",
+    "es": "Reserva Federal, minutas de la reunión de oct. de 2026",
+    "ja": "FRB、2026年10月会合の議事要旨"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   {
+    "ko": "연준, 12/9 결정문",
+    "en": "Federal Reserve, Dec 9 statement",
+    "es": "Reserva Federal, comunicado del 9 de dic.",
+    "ja": "FRB、12/9の声明文"
+   }
+  ],
+  [
+   "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   {
+    "ko": "연준, 회의·의사록 일정",
+    "en": "Federal Reserve, meeting and minutes calendar",
+    "es": "Reserva Federal, calendario de reuniones y minutas",
+    "ja": "FRB、会合・議事要旨の日程"
+   }
+  ]
+ ]
+}
