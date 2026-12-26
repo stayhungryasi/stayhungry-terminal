@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-27",
-      "commit": "HEAD",
+      "commit": "c965f67",
       "message": "New VIX SPIKES page: all 22 times since 1990 that the VIX closed at 30 or higher, with the sessions it took to halve, how high it went in the next three months and what the S&P 500 did (from 2015). It updates itself after every US session, with open data at /data/vix-spikes.json. The fear radar now shows the gap between the VIX and the market's actual recent volatility (−5.8 on Dec 24). New research: the VIX halved in 19 sessions after Nov 20, against a past median of 68. Past records, not forecasts"
     },
     {
