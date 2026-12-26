@@ -238,6 +238,12 @@
   "slug": "kimi-k3-2-flash",
   "vendor": "Moonshot",
   "group": "other",
-  "note": "앱 먼저 공개, API·가중치는 몇 주 내(공식 발표)"
+  "note": "앱 먼저 공개, 가중치는 몇 주 내(공식 발표)"
+ },
+ "ling-3-3-flash": {
+  "slug": "ling-3-3-flash",
+  "vendor": "InclusionAI",
+  "group": "other",
+  "note": "오픈 웨이트(MIT). AA에 단가·비용·시간 없음"
  }
 }

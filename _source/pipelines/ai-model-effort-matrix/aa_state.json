@@ -337,6 +337,18 @@
    },
    "timed": true
   },
+  "ling-3-3-flash": {
+   "name": "Ling 3.3 Flash",
+   "vendor": "InclusionAI",
+   "price": [
+    null,
+    null
+   ],
+   "index": {
+    "max": 41.1
+   },
+   "timed": false
+  },
   "mimo-v2-6-pro": {
    "name": "MiMo-V2.6-Pro",
    "vendor": "Xiaomi",

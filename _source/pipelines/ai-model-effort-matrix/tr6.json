@@ -2973,5 +2973,60 @@
 "en": "The No. 1 open-weights model is Kimi K3.1 Pro (index 43, $4.55), followed by DeepSeek V4.1 Flash (40, $1.17), Mistral 5 Flash (37, $0.97) and GLM-5.4 (37, $6.57). AA has newly classified GLM-5.4 as open weights (with conditions on commercial use). Kimi's GDP.pdf of 50.6% is No. 1 overall, but it takes 41 minutes per task.",
 "es": "El n.º 1 de pesos abiertos es Kimi K3.1 Pro (índice 43, $4.55), seguido de DeepSeek V4.1 Flash (40, $1.17), Mistral 5 Flash (37, $0.97) y GLM-5.4 (37, $6.57). AA acaba de clasificar GLM-5.4 como modelo de pesos abiertos (con condiciones para el uso comercial). El GDP.pdf de Kimi, 50.6%, es el n.º 1 absoluto, pero tarda 41 minutos por tarea.",
 "ja": "オープンウェイト1位はKimi K3.1 Pro（指数43、$4.55）、次いでDeepSeek V4.1 Flash（40、$1.17）、Mistral 5 Flash（37、$0.97）、GLM-5.4（37、$6.57）です。GLM-5.4はAAが今回新たにオープンウェイトに分類しました（商用利用に条件あり）。KimiはGDP.pdf 50.6%で全体1位ですが、タスク当たり41分かかります。"
+},
+"12/23판에서 Muse Glimmer 1.5를 과제당 249분으로 가장 느린 모델이라고 썼지만, 지금 AA 값은 11분(출력 초당 110토큰)입니다. 12/24판에서는 17분이었습니다. AA의 속도와 시간은 실시간 값이라 제공사에 따라 크게 달라집니다. 지금 가장 오래 걸리는 조합은 Fable 5.2 최대(52분)입니다.": {
+"en": "The Dec 23 edition said Muse Glimmer 1.5 was the slowest model at 249 minutes per task, but AA now shows 11 minutes (110 output tokens per second). The Dec 24 edition showed 17 minutes. AA's speed and time figures are live values and vary widely by provider. The combination that takes longest now is Fable 5.2 Max (52 minutes).",
+"es": "La edición del 23 dic decía que Muse Glimmer 1.5 era el modelo más lento, con 249 minutos por tarea, pero AA muestra ahora 11 minutos (110 tokens de salida por segundo). En la edición del 24 dic eran 17 minutos. Las cifras de velocidad y tiempo de AA son valores en vivo y cambian mucho según el proveedor. La combinación que más tarda ahora es Fable 5.2 máximo (52 minutos).",
+"ja": "12/23版ではMuse Glimmer 1.5をタスク当たり249分で最も遅いモデルと書きましたが、現在のAAの値は11分（出力 毎秒110トークン）です。12/24版では17分でした。AAの速度と時間はリアルタイムの値で、提供会社によって大きく変わります。いま最も時間がかかる組み合わせはFable 5.2 最大（52分）です。"
+},
+"<span><b>12/24판 이후 바뀐 것 세 가지.</b> ① 12월 25일 나온 오픈 웨이트 모델 <b>Ling 3.3 Flash</b>(InclusionAI)가 지수 41로 들어왔습니다. 오픈 웨이트 중 Kimi K3.1 Pro(43) 다음입니다. ② AA에 Ling 3.3 Flash의 단가와 과제당 비용·시간이 아직 없어 <b>비용·속도 추천에서는 빠집니다</b>. 업무 점수만 비교할 수 있습니다. ③ 나머지 93개 조합의 지수와 과제당 비용은 12/24판과 같습니다. 과제당 시간은 실시간 값이라 조금씩 달라졌지만, 지수 1위(Opus 5.6 최대, 65)와 업무별 추천은 모두 그대로입니다.</span>": {
+"en": "<span><b>Three changes since the Dec 24 edition.</b> ① <b>Ling 3.3 Flash</b> (InclusionAI), an open-weights model released December 25, came in at index 41. Among open-weights models it is second to Kimi K3.1 Pro (43). ② AA has no token price, cost per task or time per task for Ling 3.3 Flash yet, so it is <b>left out of the cost and speed picks</b>. Only its work scores can be compared. ③ The index and cost per task of the other 93 combinations are the same as in the Dec 24 edition. Time per task is a live value and shifted a little, but the index No. 1 (Opus 5.6 Max, 65) and the picks in every work area are unchanged.</span>",
+"es": "<span><b>Tres cambios desde la edición del 24 dic.</b> ① <b>Ling 3.3 Flash</b> (InclusionAI), un modelo de pesos abiertos lanzado el 25 de diciembre, entró con índice 41. Entre los de pesos abiertos va segundo, detrás de Kimi K3.1 Pro (43). ② AA aún no tiene precio por token, costo por tarea ni tiempo por tarea de Ling 3.3 Flash, así que <b>queda fuera de las opciones de costo y velocidad</b>. Solo se pueden comparar sus puntuaciones por área. ③ El índice y el costo por tarea de las otras 93 combinaciones son iguales a los de la edición del 24 dic. El tiempo por tarea es un valor en vivo y varió un poco, pero el n.º 1 del índice (Opus 5.6 máximo, 65) y las opciones de cada área no cambian.</span>",
+"ja": "<span><b>12/24版以降に変わった3つの点。</b> ① 12月25日に出たオープンウェイトモデル<b>Ling 3.3 Flash</b>（InclusionAI）が指数41で加わりました。オープンウェイトの中ではKimi K3.1 Pro（43）に次ぐ2位です。② AAにLing 3.3 Flashの単価とタスク当たりのコスト・時間がまだないため、<b>コスト・速度の推奨からは外れます</b>。比較できるのは業務スコアだけです。③ 残り93通りの指数とタスク当たりコストは12/24版と同じです。タスク当たり時間はリアルタイムの値なので少し変わりましたが、指数1位（Opus 5.6 最大、65）と業務別の推奨はすべて変わりません。</span>"
+},
+"GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 값이 있어 비교용으로 실었습니다. 과제당 비용이 없는 모델(Muse Wonder Full, Ling 3.3 Flash)은 점수만 싣고 비용·속도 추천에서 뺐고, 시간이 아직 없는 모델(Kimi K3.2 Flash)은 속도 추천에서 뺐습니다. Kimi K3.2 Flash의 비용은 AA가 발표 단가로 계산한 값입니다.": {
+"en": "GPT-6.3 Astra's Persistent mode is left out because it is not an effort level. Claude Opus 5.5 and Sonnet 5.5 are off the AA leaderboard (replaced by their successors), but their model pages still carry values, so they are kept for comparison. Models without a cost per task (Muse Wonder Full, Ling 3.3 Flash) show scores only and are left out of the cost and speed picks, and a model without a time yet (Kimi K3.2 Flash) is left out of the speed picks. AA calculated Kimi K3.2 Flash's cost from the announced price.",
+"es": "El modo Persistent de GPT-6.3 Astra se excluye porque no es un nivel de esfuerzo. Claude Opus 5.5 y Sonnet 5.5 ya no están en la clasificación de AA (los reemplazaron sus sucesores), pero sus páginas aún tienen valores, así que se mantienen para comparar. Los modelos sin costo por tarea (Muse Wonder Full, Ling 3.3 Flash) solo muestran puntuaciones y quedan fuera de las opciones de costo y velocidad, y el que aún no tiene tiempo (Kimi K3.2 Flash) queda fuera de las opciones de velocidad. AA calculó el costo de Kimi K3.2 Flash con el precio anunciado.",
+"ja": "GPT-6.3 AstraのPersistentモードは思考量の段階ではないため外しました。Claude Opus 5.5・Sonnet 5.5はAAの順位表から外れました（後継モデルに交代）が、モデルページに値があるため比較用に載せています。タスク当たりコストがないモデル（Muse Wonder Full、Ling 3.3 Flash）はスコアだけを載せてコスト・速度の推奨から外し、時間がまだないモデル（Kimi K3.2 Flash）は速度の推奨から外しました。Kimi K3.2 FlashのコストはAAが発表単価で計算した値です。"
+},
+"Kimi K3.2 Flash(12/21): 지수 44점으로 Kimi K3.1 Pro(43)보다 1점 높습니다. AA-Briefcase는 1747 vs 1662, 환각 억제는 16 vs 30, Terminal-Bench 4.1은 58.6% vs 69.2%입니다. 과제당 출력 토큰은 296.9k로 K3.1 Pro(79.8k)의 3.7배지만, 과제당 비용은 $1.64로 K3.1 Pro($4.55)보다 낮습니다. 이 비용은 발표 단가로 계산한 값입니다. 가중치는 아직 공개 전이고, 과제당 시간은 미측정입니다.": {
+"en": "Kimi K3.2 Flash (Dec 21): index 44, 1 point above Kimi K3.1 Pro (43). AA-Briefcase is 1747 vs 1662, hallucination control 16 vs 30, and Terminal-Bench 4.1 58.6% vs 69.2%. It uses 296.9k output tokens per task, 3.7 times K3.1 Pro (79.8k), yet costs less per task: $1.64 vs $4.55. This cost is calculated from the announced price. The weights are not public yet, and time per task has not been measured.",
+"es": "Kimi K3.2 Flash (21 dic): índice 44, 1 punto por encima de Kimi K3.1 Pro (43). AA-Briefcase es 1747 vs 1662, control de alucinaciones 16 vs 30 y Terminal-Bench 4.1 58.6% vs 69.2%. Usa 296.9k tokens de salida por tarea, 3.7 veces K3.1 Pro (79.8k), pero cuesta menos por tarea: $1.64 vs $4.55. Este costo se calcula con el precio anunciado. Los pesos aún no son públicos y el tiempo por tarea no se ha medido.",
+"ja": "Kimi K3.2 Flash（12/21）：指数44で、Kimi K3.1 Pro（43）より1点高いです。AA-Briefcaseは1747 vs 1662、幻覚抑制は16 vs 30、Terminal-Bench 4.1は58.6% vs 69.2%です。タスク当たりの出力トークンは296.9kでK3.1 Pro（79.8k）の3.7倍ですが、タスク当たりコストは$1.64とK3.1 Pro（$4.55）より低いです。このコストは発表単価で計算した値です。重みはまだ公開前で、タスク当たり時間は未測定です。"
+},
+"Ling 3.3 Flash(12/25, 오픈 웨이트, MIT): 지수 41로 DeepSeek V4.1 Flash 최대(40)보다 1점 높습니다. 환각 억제 20 vs -1, Terminal-Bench 4.1 61.1% vs 55.6%, AutomationBench 78.7% vs 75.8%는 앞서고, FrontierCode 2.0 23.9% vs 28.4%, Terminal-Bench-Science 39.0% vs 41.4%는 뒤집니다. 전체 파라미터는 5,600억 개, 한 번에 쓰는 것은 250억 개입니다. 과제당 비용과 시간은 미측정입니다.": {
+"en": "Ling 3.3 Flash (Dec 25, open weights, MIT): index 41, 1 point above DeepSeek V4.1 Flash Max (40). It leads on hallucination control 20 vs -1, Terminal-Bench 4.1 61.1% vs 55.6% and AutomationBench 78.7% vs 75.8%, and trails on FrontierCode 2.0 23.9% vs 28.4% and Terminal-Bench-Science 39.0% vs 41.4%. It has 560 billion parameters in total, 25 billion active at a time. Cost and time per task have not been measured.",
+"es": "Ling 3.3 Flash (25 dic, pesos abiertos, MIT): índice 41, 1 punto por encima de DeepSeek V4.1 Flash máximo (40). Gana en control de alucinaciones 20 vs -1, Terminal-Bench 4.1 61.1% vs 55.6% y AutomationBench 78.7% vs 75.8%, y pierde en FrontierCode 2.0 23.9% vs 28.4% y Terminal-Bench-Science 39.0% vs 41.4%. Tiene 560 mil millones de parámetros en total y usa 25 mil millones a la vez. El costo y el tiempo por tarea no se han medido.",
+"ja": "Ling 3.3 Flash（12/25、オープンウェイト、MIT）：指数41で、DeepSeek V4.1 Flash 最大（40）より1点高いです。幻覚抑制 20 vs -1、Terminal-Bench 4.1 61.1% vs 55.6%、AutomationBench 78.7% vs 75.8%では上回り、FrontierCode 2.0 23.9% vs 28.4%、Terminal-Bench-Science 39.0% vs 41.4%では下回ります。パラメーターは全体で5,600億、一度に使うのは250億です。タスク当たりのコストと時間は未測定です。"
+},
+"Muse Glimmer 1.5(12/18, 오픈 웨이트, $0.30/$1.20): 지수 31에 과제당 $2.77, 11분입니다. 같은 Meta의 Muse Ember 1.1 최대(37, $0.09, 6.8분)가 지수·비용·시간 모두 앞섭니다.": {
+"en": "Muse Glimmer 1.5 (Dec 18, open weights, $0.30/$1.20): index 31 at $2.77 and 11 minutes per task. Meta's own Muse Ember 1.1 Max (37, $0.09, 6.8 minutes) is ahead on index, cost and time.",
+"es": "Muse Glimmer 1.5 (18 dic, pesos abiertos, $0.30/$1.20): índice 31 a $2.77 y 11 minutos por tarea. Muse Ember 1.1 máximo, también de Meta (37, $0.09, 6.8 minutos), lo supera en índice, costo y tiempo.",
+"ja": "Muse Glimmer 1.5（12/18、オープンウェイト、$0.30/$1.20）：指数31でタスク当たり$2.77、11分です。同じMetaのMuse Ember 1.1 最大（37、$0.09、6.8分）が指数・コスト・時間のすべてで上回ります。"
+},
+"실무 5대 업무 기준 · 현존 주요 모델 35종 × 노력 단계 = 조합 94개 · 한 잣대(AA 지수 v5.1.1)": {
+"en": "Based on five real work areas · 35 current major models × effort levels = 94 combinations · one yardstick (AA index v5.1.1)",
+"es": "Según cinco áreas de trabajo reales · 35 modelos principales actuales × niveles de esfuerzo = 94 combinaciones · una sola vara (índice AA v5.1.1)",
+"ja": "実務5業務基準 · 現行の主要モデル35種 × 思考量 = 94通り · 一つの物差し（AA指数 v5.1.1）"
+},
+"앱 먼저 공개, 가중치는 몇 주 내(공식 발표)": {
+"en": "In the apps first; weights within weeks (official post)",
+"es": "Primero en las apps; pesos en unas semanas (anuncio oficial)",
+"ja": "アプリで先行公開、重みは数週間以内（公式発表）"
+},
+"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 43, $4.55), 그다음은 Ling 3.3 Flash(41, 비용 미측정), DeepSeek V4.1 Flash(40, $1.17), Mistral 5 Flash(37, $0.97), GLM-5.4(37, $6.57)입니다. GLM-5.4는 상업 이용에 조건이 있습니다. Kimi는 GDP.pdf 50.6%로 전체 1위지만 과제당 41분이 걸립니다.": {
+"en": "The No. 1 open-weights model is Kimi K3.1 Pro (index 43, $4.55), followed by Ling 3.3 Flash (41, cost not measured), DeepSeek V4.1 Flash (40, $1.17), Mistral 5 Flash (37, $0.97) and GLM-5.4 (37, $6.57). GLM-5.4 comes with conditions on commercial use. Kimi's GDP.pdf of 50.6% is No. 1 overall, but it takes 41 minutes per task.",
+"es": "El n.º 1 de pesos abiertos es Kimi K3.1 Pro (índice 43, $4.55), seguido de Ling 3.3 Flash (41, costo sin medir), DeepSeek V4.1 Flash (40, $1.17), Mistral 5 Flash (37, $0.97) y GLM-5.4 (37, $6.57). GLM-5.4 tiene condiciones para el uso comercial. El GDP.pdf de Kimi, 50.6%, es el n.º 1 absoluto, pero tarda 41 minutos por tarea.",
+"ja": "オープンウェイト1位はKimi K3.1 Pro（指数43、$4.55）、次いでLing 3.3 Flash（41、コスト未測定）、DeepSeek V4.1 Flash（40、$1.17）、Mistral 5 Flash（37、$0.97）、GLM-5.4（37、$6.57）です。GLM-5.4は商用利用に条件があります。KimiはGDP.pdf 50.6%で全体1位ですが、タスク当たり41分かかります。"
+},
+"오픈 웨이트(MIT). AA에 단가·비용·시간 없음": {
+"en": "Open weights (MIT). No price, cost or time on AA",
+"es": "Pesos abiertos (MIT). Sin precio, costo ni tiempo en AA",
+"ja": "オープンウェイト（MIT）。AAに単価・コスト・時間なし"
+},
+"현존 주요 AI 모델 35종 × 노력 단계 = 조합 94개를 Artificial Analysis 지수 v5.1.1 한 잣대로 실무 5대 업무에 매핑한 대시보드. 기준일 2026-12-26, 새 모델이 나오면 갱신.": {
+"en": "Dashboard mapping 35 current major AI models × effort levels = 94 combinations onto five work areas, all on one yardstick, the Artificial Analysis index v5.1.1. As of 2026-12-26, updated when new models ship.",
+"es": "Panel que aplica 35 modelos de IA actuales × niveles de esfuerzo = 94 combinaciones a cinco áreas de trabajo con una sola vara, el índice de Artificial Analysis v5.1.1. Al 2026-12-26, se actualiza cuando salen modelos nuevos.",
+"ja": "現行の主要AIモデル35種 × 思考量 = 94通りを、Artificial Analysis指数 v5.1.1という一つの物差しで5つの業務に当てはめたダッシュボード。基準日 2026-12-26、新モデルが出れば更新。"
 }
 }

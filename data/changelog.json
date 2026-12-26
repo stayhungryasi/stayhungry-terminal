@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-26",
+      "commit": "HEAD",
+      "message": "AI models: Dec 26 edition, 35 models × effort levels = 94 combinations. New: Ling 3.3 Flash (InclusionAI, open weights, Dec 25) enters at 41 on the Artificial Analysis index v5.1.1, second among open-weights models after Kimi K3.1 Pro (43). Its cost and time per task are not measured yet, so it is left out of the cost and speed picks. No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
       "date": "2026-12-25",
       "commit": "5fca62d",
       "message": "New KOREA EXPORTS page: total, chips, exports without chips, and the chip share by month since June (November: chips 51.8% of exports, the rest up about 35%), plus the latest 20-day customs flash, with open data at /data/kr-exports.json. New research: Dec 1–20 exports rose 83.5%, about 26% without chips and about 12% without chips and computers, read before the annual figures on Jan 1. The key dates now list Korea's 10-day and 20-day export flashes every month. Not investment advice"
@@ -592,7 +597,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
