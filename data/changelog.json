@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-26",
-      "commit": "HEAD",
+      "commit": "ec8956a",
       "message": "Key dates now show the usual size of the S&P 500 move next to upcoming FOMC decisions, FOMC minutes, CPI, jobs and PCE: the median since 2025 with the number of times (a past record, not a forecast). Two new research pages, checked against the Fed's original text: the one word to look for in the Dec 30 FOMC minutes, and a tracker of the wording on further hikes, inflation risk and employment risk in every 2026 minutes. The projections tracker is now checked against the Fed's own table and has the September rate median (4.1%)"
     },
     {
