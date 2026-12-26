@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-26",
- "count": 54,
+ "count": 55,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,117 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-27",
+   "asof": "2026-12-24",
+   "category": "macro",
+   "title": {
+    "ko": "공포지수가 한 달 만에 절반 아래로 — 과거 21번은 그 뒤 어땠나",
+    "en": "The VIX halved within a month: what happened after the 21 earlier times",
+    "es": "El VIX bajó a la mitad en un mes: qué pasó después de las 21 veces anteriores",
+    "ja": "恐怖指数が1か月で半分以下に — 過去21回はその後どうなったか"
+   },
+   "dek": {
+    "ko": "VIX는 11/20 35.89에서 19거래일 만에 절반 아래로 내려왔다(과거 중앙값 68거래일). 빠른 편이지만, 20 아래로 가라앉은 10번 중 5번은 63거래일 안에 25를 다시 넘었다.",
+    "en": "The VIX fell from 35.89 on Nov 20 to less than half in 19 sessions; the past median is 68. That is quick, but in 5 of the 10 spikes that settled below 20 it closed above 25 again within 63 sessions.",
+    "es": "El VIX pasó de 35.89 el 20 de nov. a menos de la mitad en 19 sesiones; la mediana histórica es 68. Fue rápido, pero en 5 de los 10 picos que bajaron de 20 volvió a cerrar sobre 25 en 63 sesiones.",
+    "ja": "VIXは11/20の35.89から19営業日で半分未満に下がった(過去の中央値は68営業日)。早い方だが、20未満に落ち着いた10回のうち5回は63営業日以内に25を再び超えた。"
+   },
+   "key": {
+    "value": "19 vs 68",
+    "label": {
+     "ko": "VIX가 고점의 절반이 되기까지 걸린 거래일. 이번 19, 과거 21번의 중앙값 68",
+     "en": "Sessions for the VIX to halve from its peak: 19 this time, median 68 over 21 past spikes",
+     "es": "Sesiones hasta que el VIX bajó a la mitad: 19 esta vez, mediana de 68 en 21 picos pasados",
+     "ja": "VIXがピークの半分になるまでの営業日数。今回19、過去21回の中央値は68"
+    }
+   },
+   "points": {
+    "ko": [
+     "절반까지 19거래일. 과거 21번의 중앙값은 68거래일이고, 19거래일 안에 끝난 것은 6번이다.",
+     "절반이 된 뒤 S&P 500은 3개월 뒤 10번 중 8번 올랐지만(중앙값 +4.4%) 모든 날의 기록(74%, +3.8%)과 비슷하다. 기준을 바꾸면 순서가 뒤집힌다.",
+     "VIX 14.82는 최근 실제 변동성 20.6%보다 5.8포인트 낮다. 이만큼 낮은 날은 2015년 이후 4.7%. 과거 기록일 뿐이다."
+    ],
+    "en": [
+     "It took 19 sessions to halve. The median of 21 past spikes is 68, and only 6 were done within 19.",
+     "Three months after the VIX halved, the S&P 500 was up in 8 of 10 cases (median +4.4%), close to the record of all days (74%, +3.8%). A different rule flips the order.",
+     "At 14.82 the VIX is 5.8 points below recent realized volatility of 20.6%. Only 4.7% of days since 2015 were this low. It is a past record, nothing more."
+    ],
+    "es": [
+     "Tardó 19 sesiones en bajar a la mitad. La mediana de 21 picos pasados es 68 y solo 6 lo hicieron en 19 o menos.",
+     "Tres meses después, el S&P 500 había subido en 8 de 10 casos (mediana +4.4%), parecido al registro de todos los días (74%, +3.8%). Con otra regla el orden se invierte.",
+     "Con 14.82, el VIX está 5.8 puntos por debajo de la volatilidad real reciente, 20.6%. Solo 4.7% de los días desde 2015 fue así de bajo. Es solo un registro del pasado."
+    ],
+    "ja": [
+     "半分まで19営業日。過去21回の中央値は68営業日で、19営業日以内に終わったのは6回である。",
+     "半分になった後、S&P 500は3か月後に10回中8回上昇したが(中央値+4.4%)、すべての日の記録(74%、+3.8%)に近い。基準を変えると順序が逆になる。",
+     "VIX 14.82は直近の実際の変動率20.6%より5.8ポイント低い。これほど低い日は2015年以降4.7%。過去の記録にすぎない。"
+    ]
+   },
+   "tickers": [],
+   "tags": {
+    "ko": [
+     "VIX",
+     "공포지수",
+     "S&P 500"
+    ],
+    "en": [
+     "VIX",
+     "Volatility",
+     "S&P 500"
+    ],
+    "es": [
+     "VIX",
+     "Volatilidad",
+     "S&P 500"
+    ],
+    "ja": [
+     "VIX",
+     "恐怖指数",
+     "S&P 500"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2027-01-13",
+     "text": {
+      "ko": "미국 12월 CPI(22:30 한국시간). 그 전에 12/31 의사록, 1/8 고용",
+      "en": "US December CPI (8:30 a.m. ET), after the Dec 30 minutes and the Jan 8 jobs report",
+      "es": "IPC de diciembre de EE. UU. (8:30 ET), tras las minutas del 30 de dic. y el empleo del 8 de ene.",
+      "ja": "米12月CPI(22:30 日本時間)。その前に12/31の議事要旨、1/8の雇用統計"
+     }
+    },
+    {
+     "date": "2027-03-23",
+     "text": {
+      "ko": "절반이 된 날부터 63거래일째. VIX가 20과 25를 다시 넘었는지 결과 대조",
+      "en": "63rd session after the half day: check whether the VIX went back above 20 and 25",
+      "es": "Sesión 63 tras llegar a la mitad: ver si el VIX volvió a superar 20 y 25",
+      "ja": "半分になった日から63営業日目。VIXが20と25を再び超えたかを確認"
+     }
+    }
+   ],
+   "events": [
+    "us-cpi-dec"
+   ],
+   "slug": "vix-halved-after-spike-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 7,
+   "url": "https://stayhungryasi.com/r/vix-halved-after-spike-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/vix-halved-after-spike-2026-12/",
+    "en": "https://stayhungryasi.com/r/vix-halved-after-spike-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/vix-halved-after-spike-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/vix-halved-after-spike-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-26",
    "asof": "2026-12-26",
@@ -6749,6 +6860,16 @@
   {
    "date": "2027-01-13",
    "text": {
+    "ko": "미국 12월 CPI(22:30 한국시간). 그 전에 12/31 의사록, 1/8 고용",
+    "en": "US December CPI (8:30 a.m. ET), after the Dec 30 minutes and the Jan 8 jobs report",
+    "es": "IPC de diciembre de EE. UU. (8:30 ET), tras las minutas del 30 de dic. y el empleo del 8 de ene.",
+    "ja": "米12月CPI(22:30 日本時間)。その前に12/31の議事要旨、1/8の雇用統計"
+   },
+   "slug": "vix-halved-after-spike-2026-12"
+  },
+  {
+   "date": "2027-01-13",
+   "text": {
     "ko": "12월 CPI — 1월 FOMC 전 마지막 큰 물가 지표",
     "en": "December CPI: the last major inflation release before the January FOMC",
     "es": "IPC de diciembre: último gran dato de inflación antes del FOMC de enero",
@@ -6815,6 +6936,16 @@
     "ja": "12月PCE発表 — 総合が前月比+0.17%以下、コアが+0.2%前後以下なら今年の見通し(3.7%・3.3%)に合う"
    },
    "slug": "fed-sep-vs-actual-tracker-2026-12"
+  },
+  {
+   "date": "2027-03-23",
+   "text": {
+    "ko": "절반이 된 날부터 63거래일째. VIX가 20과 25를 다시 넘었는지 결과 대조",
+    "en": "63rd session after the half day: check whether the VIX went back above 20 and 25",
+    "es": "Sesión 63 tras llegar a la mitad: ver si el VIX volvió a superar 20 y 25",
+    "ja": "半分になった日から63営業日目。VIXが20と25を再び超えたかを確認"
+   },
+   "slug": "vix-halved-after-spike-2026-12"
   },
   {
    "date": "2027-04-19",
