@@ -1982,5 +1982,37 @@
    "es": "Con los dos mercados cerrados hoy, lo primero es la próxima sesión. Ayer ya mencionamos el 28/12, pero ahora es la única sesión que queda antes del límite. Segundo, el estudio publicado hoy: hay mucha distancia entre el alza total de las exportaciones y el alza sin chips. Las cifras del 1 al 20 de diciembre son datos aduaneros preliminares y la fecha del 1/1 sigue siendo estimada. Tercero, las fechas del lock-up de Anthropic, añadidas hoy al calendario. Las acciones son máximos según la prensa, no ventas reales. Fuera: el PCE subyacente (3,4%, publicado ayer), la proximidad de crisis (25,6, sin informe nuevo desde el 21/12), el lock-up de SpaceX (D-41, aún lejano) y el apalancamiento en Corea (datos del 22/12, más de dos días).",
    "ja": "今日は両市場とも休みなので、次の取引日に起きることを1番目にした。12/28は昨日も触れたが、残る取引日はその1日だけになった。2番目は今日公開した新しいリサーチ。全体の伸び率と半導体を除いた伸び率の差が大きい。1〜20日の数字は通関ベースの速報値で、1/1の発表日はまだ推定だ。3番目は今日カレンダーに加わったアンソロピックのロックアップ解除日。株数は報道による最大値で、実際の売却量ではない。コアPCE(3.4%)は昨日書いたため、危機接近度(25.6)は12/21の報告以降新しい値がないため、スペースXロックアップ(D-41)はまだ先のため、韓国の信用取引指標(12/22時点)は2日超のため外した。"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>다음 주 한국 증시는 12/28~30, 사흘만 연다.</b></a> 월요일(12/28)이 12월 말 기준 배당·대주주 판정의 마지막 체결일, 화요일이 배당락일이다. 12/31과 1/1은 휴장, 새해 첫 거래는 1/4(월) 10시.",
+    "en": "<a href=\"#schedule\"><b>Korea’s market opens only three days next week, Dec 28–30.</b></a> Monday is the last trade date for Dec 31 dividends. 2027 trading starts Jan 4.",
+    "es": "<a href=\"#schedule\"><b>Corea solo abre tres días la próxima semana: 28–30/12.</b></a> El lunes, último día para dividendos con registro 31/12. Reabre el 4/1.",
+    "ja": "<a href=\"#schedule\"><b>来週の韓国市場は12/28〜30の3日間だけ。</b></a>月曜(12/28)が12月末基準の配当・大株主判定の最終約定日、火曜が配当落ち日。12/31と1/1は休場、新年の初取引は1/4(月)10時。"
+   },
+   {
+    "href": "#buffett",
+    "ko": "<a href=\"#buffett\"><b>VIX 14.82, 9/22 이후 가장 낮다.</b></a> 11/20 종가 35.89에서 한 달여 만에 절반 아래로 내려왔다(12/24 종가). 같은 때 버핏지수는 229.08%(12/23 기준 추정치)로 역사적 상위권이다.",
+    "en": "<a href=\"#buffett\"><b>VIX closed at 14.82 on Dec 24, its lowest since Sep 22.</b></a> It was 35.89 on Nov 20. The Buffett Index is still about 229% (estimate).",
+    "es": "<a href=\"#buffett\"><b>VIX: 14,82 el 24/12, su cierre más bajo desde el 22/9.</b></a> El 20/11 estaba en 35,89. El índice Buffett sigue en torno al 229% (estimado).",
+    "ja": "<a href=\"#buffett\"><b>VIXは14.82、9/22以来の低さ。</b></a>11/20終値の35.89から1か月余りで半分以下になった(12/24終値)。一方、バフェット指数は229.08%(12/23時点の推定値)と歴史的な高水準。"
+   },
+   {
+    "href": "#rank",
+    "ko": "<a href=\"#rank\"><b>스페이스X와 앤트로픽, 시총 차이가 약 80억 달러로 줄었다.</b></a> 12/25 집계에서 6위 스페이스X $2조1,070억, 7위 앤트로픽 $2조990억. 이틀 전 집계의 차이는 약 1,990억 달러였다.",
+    "en": "<a href=\"#rank\"><b>Anthropic is about $8B behind SpaceX in market cap.</b></a> No. 6 SpaceX $2.107T, No. 7 Anthropic $2.099T. The gap was about $199B two days earlier.",
+    "es": "<a href=\"#rank\"><b>Anthropic, a unos US$8 mil M de SpaceX en valor bursátil.</b></a> Son 7.ª y 6.ª. Dos días antes: unos US$199 mil M.",
+    "ja": "<a href=\"#rank\"><b>スペースXとアンソロピックの時価総額差が約80億ドルに縮小。</b></a>12/25集計で6位スペースXは2兆1,070億ドル、7位アンソロピックは2兆990億ドル。2日前の集計では約1,990億ドル差だった。"
+   }
+  ],
+  "why": {
+   "ko": "주말이라 오늘 열리는 시장이 없어 다음 주 거래일 수를 1순위로 뒀다. 12/28 체결일은 어제도 썼지만 오늘은 사흘뿐인 거래 주간과 새해 개장 시각까지 묶었다. 둘째는 12/24 종가로 새로 나온 VIX다. 9/22(14.21) 이후 가장 낮다. 버핏지수는 추정치다. 셋째는 시총 6위와 7위의 간격이다. 십억 달러 단위로 반올림한 집계의 차이라 실제 값은 조금 다를 수 있다. 스페이스X 애리조나 데이터센터 승인에 이의 4건이 들어온 소식은 심리 결정이 아직 없어 뺐다. 위기 근접도(25.6)는 직전과 같아서, 스페이스X 락업(D-40)은 아직 멀어서, 빚투 지표(12/23 기준)는 2일이 넘어서 뺐다.",
+   "en": "It is the weekend and no market is open, so next week’s short Korean calendar leads. We covered the Dec 28 trade date yesterday; today adds the three-day week and the 2027 opening. Second is the VIX close from Dec 24, the lowest since Sep 22 (14.21). The Buffett Index is an estimate. Third is the gap between No. 6 and No. 7 by market cap; it comes from figures rounded to $1B, so the true gap may differ slightly. Left out: four objections to SpaceX’s Arizona data center approval (no hearing decision yet), crisis proximity (25.6, unchanged), the SpaceX lock-up (D-40, still far off) and Korea leverage data (as of Dec 23, over two days old).",
+   "es": "Es fin de semana y no abre ningún mercado, así que lo primero es la semana corta en Corea. Ayer ya publicamos la fecha del 28/12; hoy añadimos que solo habrá tres sesiones y cuándo reabre en 2027. Segundo, el cierre del VIX del 24/12, el más bajo desde el 22/9 (14,21). El índice Buffett es una estimación. Tercero, la distancia entre la 6.ª y la 7.ª empresa por valor de mercado; sale de cifras redondeadas a US$1 mil M, así que la real puede variar un poco. Fuera: cuatro objeciones a la aprobación del centro de datos de SpaceX en Arizona (aún sin decisión), la proximidad de crisis (25,6, sin cambios), el lock-up de SpaceX (D-40, aún lejano) y el apalancamiento en Corea (datos del 23/12, más de dos días).",
+   "ja": "週末で開いている市場がないため、来週の韓国市場の短い日程を1番目にした。12/28の約定日は昨日も書いたが、今日は3日間だけの取引週と新年の取引開始時刻を加えた。2番目は12/24終値のVIX。9/22(14.21)以来の低さだ。バフェット指数は推定値。3番目は時価総額6位と7位の差。10億ドル単位に丸めた集計の差なので、実際の値は少し異なる可能性がある。スペースXのアリゾナ州データセンター承認に4件の異議が出た件は、審理の決定がまだないため外した。危機接近度(25.6)は前回と同じため、スペースXロックアップ(D-40)はまだ先のため、韓国の信用取引指標(12/23時点)は2日超のため外した。"
+  }
  }
 ]
