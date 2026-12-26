@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-26",
-      "commit": "HEAD",
+      "commit": "e162a00",
       "message": "AI models: Dec 26 edition, 35 models × effort levels = 94 combinations. New: Ling 3.3 Flash (InclusionAI, open weights, Dec 25) enters at 41 on the Artificial Analysis index v5.1.1, second among open-weights models after Kimi K3.1 Pro (43). Its cost and time per task are not measured yet, so it is left out of the cost and speed picks. No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
     },
     {
