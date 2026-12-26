@@ -71,6 +71,11 @@
       "max_age_days": 5
     },
     {
+      "feed": "vix-spikes",
+      "live": "https://stayhungryasi.com/live/vix-spikes.json",
+      "max_age_days": 5
+    },
+    {
       "feed": "vix-history",
       "live": "https://stayhungryasi.com/live/vix-history.json",
       "max_age_days": 700
