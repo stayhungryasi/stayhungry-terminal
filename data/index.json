@@ -1,6 +1,7 @@
 {
   "name": "Stayhungry.ASI open data",
   "base": "https://stayhungryasi.com/data/",
+  "guide": "https://stayhungryasi.com/en/#opendata",
   "contact": {
     "hello": "foolish@stayhungryasi.com",
     "builders_and_ideas": "commit@stayhungryasi.com",
@@ -30,6 +31,7 @@
     "fear.json",
     "spx.json",
     "vix-spikes.json",
+    "spx-months.json",
     "vix-history.json",
     "schedule.json",
     "spcx-lock.json",
@@ -45,7 +47,7 @@
     "status.json",
     "changelog.json"
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

@@ -1,6 +1,7 @@
 # Stayhungry.ASI open data
 
 Every number on the site, as JSON. Free to use; credit stayhungryasi.com. Not investment advice.
+Readable list in 4 languages, with the last update of each file: https://stayhungryasi.com/en/#opendata
 
 Base URL: https://stayhungryasi.com/data/
 
@@ -10,6 +11,7 @@ Base URL: https://stayhungryasi.com/data/
 | index-events.json | yearly review cycle of the major indexes (Nasdaq-100, S&P 500, Russell, KOSPI 200, MSCI) with sources; upcoming dated index events are in live/schedule.json (category 지수 + quadruple witching) |
 | us-prices.json | US inflation on one page: CPI, PCE and PPI, headline and core, % change from a year earlier by month, revised months and the Fed's goal and projections |
 | vix-spikes.json | every VIX spike since 1990 (close of 30 or higher until half of the peak): sessions to half, highest VIX in the next 63 sessions, S&P 500 change after 1, 3 and 6 months (from 2015), and the gap between the VIX and the realized volatility of the last 21 sessions; written by the market bot after each US session |
+| spx-months.json | S&P 500 by calendar month since February 2015: years up, average, median, best and worst year, every monthly change and the month in progress (not counted); written by the market bot after each US session |
 | kr-exports.json | Korean exports by month: total, semiconductors, computers (USD 100 million and % y/y, first releases), the latest customs flash, and this site's calculation of growth without chips and the chip share |
 | spcx-lock.json | SpaceX (SPCX) lock-up radar: next unlock, full ladder with trading dates, tradable vs locked shares (maximum eligible to sell), close series and the Telegram cards (written every morning by the lock-up bot) |
 | anthropic-lock.json | Anthropic (ANT) lock-up ladder: dated and earnings-linked releases, maximum shares (up to), from a press summary of the 424(b)(4) |

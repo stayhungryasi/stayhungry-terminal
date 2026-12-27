@@ -76,6 +76,11 @@
       "max_age_days": 5
     },
     {
+      "feed": "spx-months",
+      "live": "https://stayhungryasi.com/live/spx-months.json",
+      "max_age_days": 5
+    },
+    {
       "feed": "vix-history",
       "live": "https://stayhungryasi.com/live/vix-history.json",
       "max_age_days": 700
@@ -96,7 +101,7 @@
       "max_age_days": 35
     }
   ],
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
