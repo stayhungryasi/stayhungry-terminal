@@ -2014,5 +2014,37 @@
    "es": "Es fin de semana y no abre ningún mercado, así que lo primero es la semana corta en Corea. Ayer ya publicamos la fecha del 28/12; hoy añadimos que solo habrá tres sesiones y cuándo reabre en 2027. Segundo, el cierre del VIX del 24/12, el más bajo desde el 22/9 (14,21). El índice Buffett es una estimación. Tercero, la distancia entre la 6.ª y la 7.ª empresa por valor de mercado; sale de cifras redondeadas a US$1 mil M, así que la real puede variar un poco. Fuera: cuatro objeciones a la aprobación del centro de datos de SpaceX en Arizona (aún sin decisión), la proximidad de crisis (25,6, sin cambios), el lock-up de SpaceX (D-40, aún lejano) y el apalancamiento en Corea (datos del 23/12, más de dos días).",
    "ja": "週末で開いている市場がないため、来週の韓国市場の短い日程を1番目にした。12/28の約定日は昨日も書いたが、今日は3日間だけの取引週と新年の取引開始時刻を加えた。2番目は12/24終値のVIX。9/22(14.21)以来の低さだ。バフェット指数は推定値。3番目は時価総額6位と7位の差。10億ドル単位に丸めた集計の差なので、実際の値は少し異なる可能性がある。スペースXのアリゾナ州データセンター承認に4件の異議が出た件は、審理の決定がまだないため外した。危機接近度(25.6)は前回と同じため、スペースXロックアップ(D-40)はまだ先のため、韓国の信用取引指標(12/23時点)は2日超のため外した。"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>내일(12/28)이 12월 말 기준 배당의 마지막 체결일.</b></a> 배당락일은 12/29. 다만 시총 상위 20곳 중 12/31 기준이 확인된 곳은 삼성전자 1곳(정관 보도 기준), 7곳은 해를 넘겨 정한다(12/22 확인).",
+    "en": "<a href=\"#schedule\"><b>Tomorrow is Korea’s last trade date for Dec 31 dividends.</b></a> Of the top 20, only Samsung is confirmed on that date (press, Dec 22).",
+    "es": "<a href=\"#schedule\"><b>Corea: mañana, último día para dividendos con registro 31/12.</b></a> De las 20 mayores, solo Samsung la tiene confirmada (prensa, al 22/12).",
+    "ja": "<a href=\"#schedule\"><b>明日(12/28)が韓国の12月末基準配当の最終約定日。</b></a>配当落ち日は12/29。ただし時価総額上位20社のうち、12/31基準を確認できたのはサムスン電子1社(定款の報道による)、7社は年明けに決める(12/22確認)。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>12/31(목) 04:00 FOMC 의사록, 볼 것은 단어 하나.</b></a> 추가 인상에 붙은 말이 9월 ‘대부분’, 10월 ‘거의 전원’으로 세졌고 12/9에 4.00~4.25%로 올렸다. 이번엔 2027년 인상에 붙는 말이다.",
+    "en": "<a href=\"#library\"><b>Fed minutes land Wed, Dec 30, 2 pm ET. Watch one word.</b></a> Backing for more hikes went from “most” in Sept to “almost all” in Oct. Now: 2027.",
+    "es": "<a href=\"#library\"><b>Minutas de la Fed, 30/12, 14:00 ET: ojo a una palabra.</b></a> El apoyo a más alzas pasó de “la mayoría” a “casi todos”. Ahora toca 2027.",
+    "ja": "<a href=\"#library\"><b>12/31(木)04:00のFOMC議事要旨、見るのは一つの単語。</b></a>追加利上げに付く言葉は9月「大半」、10月「ほぼ全員」と強まり、12/9に4.00〜4.25%へ利上げ。今回は2027年の利上げに付く言葉だ。"
+   },
+   {
+    "href": "#radar",
+    "ko": "<a href=\"#radar\"><b>VIX가 절반이 되기까지 19거래일, 과거 중앙값은 68거래일.</b></a> 11/20 고점 35.89부터 셌고 비교 대상은 1990년 이후 21번이다. 절반이 된 날 20 아래였던 10번 중 5번은 63거래일 안에 25를 다시 넘었다.",
+    "en": "<a href=\"#radar\"><b>The VIX halved in 19 sessions; the past median is 68.</b></a> In 5 of 10 past cases that halved to below 20, it topped 25 again within 63 sessions.",
+    "es": "<a href=\"#radar\"><b>El VIX bajó a la mitad en 19 sesiones; la mediana es 68.</b></a> En 5 de los 10 casos que cayeron bajo 20, volvió a superar 25 en 63 sesiones.",
+    "ja": "<a href=\"#radar\"><b>VIXが半分になるまで19営業日、過去の中央値は68営業日。</b></a>11/20の高値35.89から数え、1990年以降の21回と比べた。半分になった日に20未満だった10回のうち5回は、63営業日以内に25を再び超えた。"
+   }
+  ],
+  "why": {
+   "ko": "일요일이라 새로 나온 종가가 없어 내일과 이번 주 일정, 새 리서치에서 골랐다. 첫째는 내일이 마지막 날인 일정이다. 사흘째 다루는 날짜지만 오늘은 어느 기업이 실제로 해당하는지를 더했다. 나머지 12곳은 공시에서 기준일을 찾지 못했다. 둘째는 연준 의사록으로, 어제 나온 리서치가 9월·10월 원문을 비교했다. 셋째는 어제 쓴 VIX 수준이 아니라 오늘 나온 과거 비교다. 10번 중 5번은 VIX가 15~20이던 모든 날의 37%보다 높지만, 표본이 작은 과거 기록이며 예측이 아니다. 시총 6·7위 간격은 어제와 같은 숫자라서, 위기 근접도(25.6, 12/25 기준)는 변화가 없어서, 스페이스X 락업(D-39)은 아직 멀어서, 빚투 지표(12/23 기준)는 2일이 넘어서 뺐다.",
+   "en": "It is Sunday and there are no new closes, so the picks come from tomorrow, the week ahead and new research. First is the date that runs out tomorrow. It is our third day on it, but today adds which companies it actually applies to: seven of the top 20 set their date next year, and for 12 we found none in filings. Second is the Fed minutes, where yesterday’s research compared the September and October texts. Third is not the VIX level we ran yesterday but today’s comparison with past spikes; 5 in 10 is above the 37% for all days with the VIX at 15–20, but it is a small sample and a past record, not a forecast. Left out: the gap between No. 6 and No. 7 by market cap (same figures as yesterday), crisis proximity (25.6 as of Dec 25, unchanged), the SpaceX lock-up (D-39, still far off) and Korea leverage data (as of Dec 23, over two days old).",
+   "es": "Es domingo y no hay cierres nuevos, así que elegimos entre lo de mañana, la semana que empieza y los análisis nuevos. Primero, la fecha que vence mañana. Es el tercer día que la tratamos, pero hoy añadimos a qué empresas se aplica de verdad: siete de las 20 mayores fijan su fecha el año que viene y en 12 no la encontramos en los avisos oficiales. Segundo, las minutas de la Fed: el análisis de ayer comparó los textos de septiembre y octubre. Tercero, no el nivel del VIX de ayer, sino la comparación con picos pasados publicada hoy; 5 de 10 supera el 37% de todos los días con el VIX entre 15 y 20, pero son pocos casos y es un registro del pasado, no un pronóstico. Fuera: la distancia entre la 6.ª y la 7.ª empresa por valor de mercado (mismas cifras que ayer), la proximidad de crisis (25,6 al 25/12, sin cambios), el lock-up de SpaceX (D-39, aún lejano) y el apalancamiento en Corea (datos del 23/12, más de dos días).",
+   "ja": "日曜で新しい終値がないため、明日と今週の日程、新しいリサーチから選んだ。1番目は明日が期限の日程。この日付は3日連続になるが、今日は実際にどの企業が該当するかを加えた。残る12社は開示から基準日を見つけられなかった。2番目はFRBの議事要旨で、昨日のリサーチが9月と10月の原文を比べた。3番目は昨日書いたVIXの水準ではなく、今日公開した過去との比較。10回中5回はVIXが15〜20だったすべての日の37%より高いが、件数の少ない過去の記録で、予測ではない。時価総額6位と7位の差は昨日と同じ数字のため、危機接近度(25.6、12/25時点)は変化がないため、スペースXロックアップ(D-39)はまだ先のため、韓国の信用取引指標(12/23時点)は2日超のため外した。"
+  }
  }
 ]
