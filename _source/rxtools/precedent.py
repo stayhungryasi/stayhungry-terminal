@@ -91,7 +91,7 @@ def chart_svg(P, c):
     y = lambda v: Tp + (hi - v) / (hi - lo) * (Hh - Tp - B)
     bw = (W - L - R) / len(rows)
     out = [f'<svg viewBox="0 0 {W} {Hh}" role="img" aria-label="{E(tx(C["title"], c))}" style="width:100%;max-width:{W}px;height:auto;display:block;margin:8px 0 4px;font-family:system-ui,sans-serif">']
-    step = 1 if hi - lo < 6 else 2
+    step = 1 if hi - lo < 6 else 2 if hi - lo < 24 else 10
     import math
     for g in range(math.ceil(lo / step), math.floor(hi / step) + 1):
         v = g * step
