@@ -1,7 +1,7 @@
 {
  "kind": "quote",
  "schema": 1,
- "generated_kst": "2026-12-27 08:00",
+ "generated_kst": "2026-12-27 20:17",
  "anchor": "2026-10-19",
  "send_kst": "08:00",
  "rule": "Weekday picks the theme (0 = Monday). From fresh.from on, a quote is never sent twice: each weekday moves one quote forward per week from fresh.start, and new quotes are only appended. Before that date: index = floor((date - anchor) / 7 days) mod fresh.start. calendar lists the quote id for each day (last 7 days to next 14); use it rather than recomputing. Same rule as quote_card.py slot().",
@@ -40,9 +40,9 @@
   "2027-01-07": "3-8",
   "2027-01-08": "4-8",
   "2027-01-09": "5-8",
-  "2027-01-10": "6-0"
+  "2027-01-10": "6-9"
  },
- "runway_days": 14,
+ "runway_days": 21,
  "themes": {
   "0": {
    "tag": "MONDAY · WAR ROOM",
@@ -468,6 +468,42 @@
       "order": "自分が解任され後任が来たら初日に何をやめるかを書き出し、今日それを自分の手で始めてください。"
      }
     }
+   },
+   {
+    "id": "0-9",
+    "ko": "이번 시도에 어떤 비난이나 잘못이 따른다면, 그것은 오직 나 한 사람의 것이다.",
+    "hl": "오직 나 한 사람의 것",
+    "en": "If any blame or fault attaches to the attempt it is mine alone.",
+    "who": "드와이트 D. 아이젠하워",
+    "ctx": "1944년 6월 5일경, 노르망디 상륙 실패에 대비해 쓴 메모",
+    "story": "상륙작전 전날 무렵, 아이젠하워는 실패했을 때 발표할 글을 손으로 미리 썼습니다. 초고의 '부대가 철수했다'를 '내가 부대를 철수시켰다'로 고쳤고, 날짜는 6월을 7월로 잘못 적었습니다. 메모는 발표되지 않은 채 지갑에 있다가 7월 11일 부관 해리 부처에게 건네져 남았습니다.",
+    "order": "이번 주 가장 큰 결정 하나를 골라 실패했을 때의 책임 문장을 '내가'로 시작해 먼저 쓰고, 실행하십시오.",
+    "i18n": {
+     "en": {
+      "text": "If any blame or fault attaches to the attempt it is mine alone.",
+      "hl": "it is mine alone",
+      "who": "Dwight D. Eisenhower",
+      "ctx": "Note written around June 5, 1944, in case the Normandy landings failed",
+      "story": "Around the eve of D-Day, Eisenhower handwrote the statement he would release if it failed. He changed \"the troops have been withdrawn\" to \"I have withdrawn the troops,\" and misdated it July 5. Never released, it stayed in his wallet until July 11, when his aide Harry Butcher asked to keep it.",
+      "order": "Pick this week's biggest decision. Write the sentence you would own if it fails, starting with \"I,\" then act."
+     },
+     "es": {
+      "text": "Si alguna culpa o error se atribuye a este intento, es solo mía.",
+      "hl": "es solo mía",
+      "who": "Dwight D. Eisenhower",
+      "ctx": "Nota escrita hacia el 5 de junio de 1944, por si fracasaba el desembarco de Normandía",
+      "story": "En vísperas del Día D, Eisenhower escribió a mano el comunicado que publicaría si todo fallaba. Cambió «las tropas han sido retiradas» por «he retirado las tropas» y lo fechó por error el 5 de julio. Nunca se publicó: quedó en su cartera hasta el 11 de julio, cuando su ayudante Harry Butcher pidió conservarlo.",
+      "order": "Elige la mayor decisión de esta semana. Escribe primero, empezando por «yo», la frase con la que asumirías el fracaso, y actúa."
+     },
+     "ja": {
+      "text": "この試みに何らかの非難や過失があるとすれば、それは私一人のものである。",
+      "hl": "私一人のもの",
+      "who": "ドワイト・D・アイゼンハワー",
+      "ctx": "1944年6月5日ごろ、ノルマンディー上陸の失敗に備えて書いたメモ",
+      "story": "上陸作戦の前日ごろ、アイゼンハワーは失敗した場合に発表する文を手書きで用意しました。「部隊は撤退した」を「私が部隊を撤退させた」に直し、日付は誤って7月5日と書きました。発表されないまま財布に残り、7月11日に副官ハリー・ブッチャーが願い出て保存されました。",
+      "order": "今週いちばん大きな決断を一つ選び、失敗したときの責任の一文を「私が」で始めて先に書き、実行してください。"
+     }
+    }
    }
   ],
   "1": [
@@ -756,6 +792,42 @@
       "ctx": "1991年、ゲイツ家との集まり・バフェットが後のインタビューで回想",
       "story": "1991年、ビル・ゲイツは母親に勧められ、しぶしぶバフェットに会いに行きました。その場でゲイツの父が「これまで一番役に立ったもの」を一語で書くよう求めると、のちに世界一の富豪の座を分け合う二人は同じ言葉を書きました。",
       "order": "今日のやることから一つだけに丸をつけ、それが終わるまで他のものを開かないでください。"
+     }
+    }
+   },
+   {
+    "id": "1-8",
+    "ko": "전략의 본질은 무엇을 하지 않을지 고르는 것이다.",
+    "hl": "무엇을 하지 않을지",
+    "en": "The essence of strategy is choosing what not to do.",
+    "who": "마이클 포터",
+    "ctx": "「전략이란 무엇인가」, 하버드 비즈니스 리뷰 1996년 11-12월호",
+    "story": "포터는 이 글에서 사우스웨스트항공을 대표 사례로 들었습니다. 콘티넨털항공은 기존 서비스를 그대로 둔 채 저가 노선 '콘티넨털 라이트'로 사우스웨스트를 따라 했습니다. 둘 다 하려던 시도는 큰 손실을 남겼고, 1995년 라이트는 문을 닫았습니다.",
+    "order": "지금 벌여 둔 일 중 '둘 다 하려는 것' 하나를 찾아, 오늘 그중 하나를 명단에서 지우십시오.",
+    "i18n": {
+     "en": {
+      "text": "The essence of strategy is choosing what not to do.",
+      "hl": "choosing what not to do",
+      "who": "Michael Porter",
+      "ctx": "\"What Is Strategy?\", Harvard Business Review, November–December 1996",
+      "story": "Porter's main example was Southwest Airlines. Continental tried to copy it with a no-frills service, Continental Lite, while keeping its full-service airline. Trying to be both left heavy losses, and Lite was shut down in 1995.",
+      "order": "Find one place where you are trying to do both. Cross one of the two off your list today."
+     },
+     "es": {
+      "text": "La esencia de la estrategia es elegir qué no hacer.",
+      "hl": "elegir qué no hacer",
+      "who": "Michael Porter",
+      "ctx": "«What Is Strategy?», Harvard Business Review, noviembre-diciembre de 1996",
+      "story": "El gran ejemplo de Porter fue Southwest Airlines. Continental quiso imitarla con un servicio de bajo coste, Continental Lite, sin dejar su aerolínea de servicio completo. Intentar ser ambas cosas dejó grandes pérdidas, y Lite cerró en 1995.",
+      "order": "Busca un punto en el que intentas hacer las dos cosas. Tacha hoy una de las dos de tu lista."
+     },
+     "ja": {
+      "text": "戦略の本質は、何をしないかを選ぶことである。",
+      "hl": "何をしないか",
+      "who": "マイケル・ポーター",
+      "ctx": "「戦略とは何か」『ハーバード・ビジネス・レビュー』1996年11-12月号",
+      "story": "ポーターが代表例に挙げたのはサウスウエスト航空です。コンチネンタル航空は従来のサービスを続けたまま、格安の「コンチネンタル・ライト」でサウスウエストをまねました。両方を狙った試みは大きな損失を残し、ライトは1995年に幕を閉じました。",
+      "order": "「両方やろうとしていること」を一つ見つけ、今日そのうち片方をリストから消してください。"
      }
     }
    }
@@ -1084,6 +1156,42 @@
       "order": "いちばん避けたい問題を一つ書き出し、今日の最初の30分をそれに使ってください。"
      }
     }
+   },
+   {
+    "id": "2-9",
+    "ko": "제대로 되기까지 시제품을 5,127개 만들었다. 실패가 5,126번이었다. 하지만 나는 그 하나하나에서 배웠다.",
+    "hl": "실패가 5,126번",
+    "en": "I made 5,127 prototypes of my vacuum before I got it right. There were 5,126 failures. But I learned from each one.",
+    "who": "제임스 다이슨",
+    "ctx": "2007년 5월 〈패스트 컴퍼니〉 인터뷰 \"Failure Doesn't Suck\"",
+    "story": "먼지봉투 없는 진공청소기를 만들며 다이슨이 직접 밝힌 숫자입니다. 5,126번이 실패였고 5,127번째가 답이었습니다. 자신의 이름을 단 듀얼 사이클론 청소기 DC01이 매장에 나온 것은 1993년, 개발을 시작한 지 약 15년 만이었습니다.",
+    "order": "최근 실패 하나에 번호를 붙이고 배운 점 한 줄을 적으십시오. 그리고 오늘 다음 번호를 시도하십시오.",
+    "i18n": {
+     "en": {
+      "text": "I made 5,127 prototypes of my vacuum before I got it right. There were 5,126 failures. But I learned from each one.",
+      "hl": "There were 5,126 failures",
+      "who": "James Dyson",
+      "ctx": "\"Failure Doesn't Suck,\" Fast Company interview, May 2007",
+      "story": "These are Dyson's own numbers for his bagless vacuum: 5,126 failures, and the answer on number 5,127. The DC01, the Dual Cyclone cleaner sold under his own name, reached stores in 1993, after about 15 years of development.",
+      "order": "Give your latest failure a number and write one line on what it taught you. Then try the next number today."
+     },
+     "es": {
+      "text": "Hice 5.127 prototipos de mi aspiradora antes de acertar. Hubo 5.126 fracasos. Pero aprendí de cada uno.",
+      "hl": "Hubo 5.126 fracasos",
+      "who": "James Dyson",
+      "ctx": "«Failure Doesn't Suck», entrevista en Fast Company, mayo de 2007",
+      "story": "Son las cifras que da el propio Dyson sobre su aspiradora sin bolsa: 5.126 fracasos y la respuesta en el número 5.127. La DC01, el modelo Dual Cyclone con su propio nombre, llegó a las tiendas en 1993, tras unos 15 años de desarrollo.",
+      "order": "Ponle número a tu último fracaso y escribe en una línea qué te enseñó. Después, intenta hoy el número siguiente."
+     },
+     "ja": {
+      "text": "うまくいくまでに掃除機の試作品を5,127台作った。5,126回は失敗だった。だが、その一つひとつから学んだ。",
+      "hl": "5,126回は失敗",
+      "who": "ジェームズ・ダイソン",
+      "ctx": "2007年5月『ファスト・カンパニー』インタビュー「Failure Doesn't Suck」",
+      "story": "紙パックのいらない掃除機について、ダイソン本人が語った数字です。5,126回が失敗で、5,127台目が答えでした。自分の名を冠したデュアルサイクロン掃除機DC01が店頭に並んだのは1993年、開発開始から約15年後でした。",
+      "order": "最近の失敗に番号をつけ、学んだことを一行書いてください。そして今日、次の番号に挑んでください。"
+     }
+    }
    }
   ],
   "3": [
@@ -1408,6 +1516,42 @@
       "ctx": "バークシャー・ハサウェイ2007年株主への手紙(2008年2月公表)",
       "story": "1993年、バフェットはデクスター・シューを現金ではなくバークシャーA株25,203株(当時約4億3,300万ドル)で買いました。会社はほどなく価値を失い、彼は「素晴らしい会社の1.6%を差し出して価値のない会社を買った」とし、株主の負担は4億ドルではなく35億ドルだと書きました。",
       "order": "保有銘柄を一つ選び「今の値段でも最初から買うか」を問い、答えを一行で書いてください。"
+     }
+    }
+   },
+   {
+    "id": "3-9",
+    "ko": "세상의 지혜는 가르친다. 평판을 위해서는 관례를 깨고 성공하느니 관례대로 실패하는 편이 낫다고.",
+    "hl": "관례대로 실패하는 편",
+    "en": "Worldly wisdom teaches that it is better for reputation to fail conventionally than to succeed unconventionally.",
+    "who": "존 메이너드 케인스",
+    "ctx": "『고용, 이자 및 화폐의 일반이론』(1936) 12장",
+    "story": "군중을 따라가는 투자 세계를 꼬집은 말입니다. 케인스는 케임브리지 킹스 칼리지의 기금을 직접 굴렸습니다. 1929년 폭락을 예측하지 못한 뒤 사서 오래 보유하는 방식으로 바꿨고, 그의 재량 포트폴리오는 1922~1946년 연평균 약 16%로 시장지수 10.4%를 앞섰습니다.",
+    "order": "보유 종목 중 '남들도 사니까' 산 것을 하나 골라, 나만의 매수 이유를 한 줄로 쓰십시오. 못 쓰면 다시 검토하십시오.",
+    "i18n": {
+     "en": {
+      "text": "Worldly wisdom teaches that it is better for reputation to fail conventionally than to succeed unconventionally.",
+      "hl": "fail conventionally",
+      "who": "John Maynard Keynes",
+      "ctx": "The General Theory of Employment, Interest and Money (1936), chapter 12",
+      "story": "A jab at investors who follow the crowd. Keynes ran money himself for King's College, Cambridge. After failing to foresee the 1929 crash he switched to buying and holding, and his discretionary portfolio averaged about 16% a year in 1922–1946, against 10.4% for a market index.",
+      "order": "Pick one holding you bought because others did. Write your own reason in one line. If you can't, review it."
+     },
+     "es": {
+      "text": "La sabiduría mundana enseña que, para la reputación, es mejor fracasar de forma convencional que triunfar de forma poco convencional.",
+      "hl": "fracasar de forma convencional",
+      "who": "John Maynard Keynes",
+      "ctx": "Teoría general de la ocupación, el interés y el dinero (1936), capítulo 12",
+      "story": "Una pulla a los inversores que siguen al rebaño. Keynes gestionó él mismo fondos del King's College de Cambridge. Tras no prever el crac de 1929 pasó a comprar y mantener, y su cartera discrecional rindió de media cerca del 16% anual en 1922-1946, frente al 10,4% de un índice de mercado.",
+      "order": "Elige una posición que compraste porque otros lo hacían. Escribe tu propia razón en una línea. Si no puedes, revísala."
+     },
+     "ja": {
+      "text": "世間の知恵は教える。評判のためには、型破りに成功するより型どおりに失敗するほうがよい、と。",
+      "hl": "型どおりに失敗する",
+      "who": "ジョン・メイナード・ケインズ",
+      "ctx": "『雇用、利子および貨幣の一般理論』(1936) 第12章",
+      "story": "群衆に従う投資の世界への皮肉です。ケインズはケンブリッジ大学キングス・カレッジの基金を自ら運用しました。1929年の暴落を予測できなかった後、買って長く持つ方式に変え、裁量ポートフォリオは1922~1946年に年平均約16%と、市場指数の10.4%を上回りました。",
+      "order": "「みんなが買うから」買った銘柄を一つ選び、自分だけの理由を一行で書いてください。書けなければ見直してください。"
      }
     }
    }
@@ -1736,6 +1880,42 @@
       "order": "今週の予定から意味のない約束を一つ外し、その時間をいちばん大切な人に使ってください。"
      }
     }
+   },
+   {
+    "id": "4-9",
+    "ko": "남은 몇 달을 어떻게 살아낼지 고르는 일은 이제 내게 달려 있다.",
+    "hl": "이제 내게 달려 있다",
+    "en": "It is up to me now to choose how to live out the months that remain to me.",
+    "who": "올리버 색스",
+    "ctx": "2015년 2월 19일 〈뉴욕 타임스〉 기고 「나의 생애」",
+    "story": "신경과 의사이자 작가 올리버 색스는 81세에 암이 간으로 번졌고 막을 수 없다는 사실을 알았습니다. 몇 주 뒤 그는 이 글을 신문에 실어 남은 시간을 어떻게 쓸지 밝혔습니다. 그리고 그해 8월 30일, 82세로 뉴욕 자택에서 눈을 감았습니다.",
+    "order": "남은 시간이 여섯 달이라면 계속할 일 하나와 그만둘 일 하나를 적고, 그만둘 일을 오늘 멈추십시오.",
+    "i18n": {
+     "en": {
+      "text": "It is up to me now to choose how to live out the months that remain to me.",
+      "hl": "It is up to me now",
+      "who": "Oliver Sacks",
+      "ctx": "\"My Own Life,\" The New York Times, February 19, 2015",
+      "story": "At 81, the neurologist and writer Oliver Sacks learned that his cancer had spread to his liver and could not be halted. A few weeks later he published this essay on how he would use the time left. He died at home in New York on August 30 that year, aged 82.",
+      "order": "If you had six months left, name one thing you would keep and one you would quit. Stop the second one today."
+     },
+     "es": {
+      "text": "Ahora depende de mí elegir cómo vivir los meses que me quedan.",
+      "hl": "Ahora depende de mí",
+      "who": "Oliver Sacks",
+      "ctx": "«My Own Life», The New York Times, 19 de febrero de 2015",
+      "story": "A los 81 años, el neurólogo y escritor Oliver Sacks supo que su cáncer se había extendido al hígado y no podía detenerse. Unas semanas después publicó este ensayo sobre cómo usaría el tiempo restante. Murió en su casa de Nueva York el 30 de agosto de ese año, a los 82.",
+      "order": "Si te quedaran seis meses, escribe algo que seguirías haciendo y algo que dejarías. Deja hoy lo segundo."
+     },
+     "ja": {
+      "text": "残された数か月をどう生き抜くか、それを選ぶのは今や私自身だ。",
+      "hl": "選ぶのは今や私自身",
+      "who": "オリバー・サックス",
+      "ctx": "2015年2月19日『ニューヨーク・タイムズ』寄稿「My Own Life」",
+      "story": "神経科医で作家のオリバー・サックスは81歳で、がんが肝臓に転移し、もう止められないと知りました。数週間後、残りの時間をどう使うかをこの文章で新聞に発表しました。同年8月30日、ニューヨークの自宅で82歳で亡くなりました。",
+      "order": "残り時間が半年なら続けることを一つ、やめることを一つ書き、やめることを今日やめてください。"
+     }
+    }
    }
   ],
   "5": [
@@ -2060,6 +2240,42 @@
       "ctx": "2014年10月グレース・ホッパー・カンファレンスでの発言後、マイクロソフト全社員へのメール",
       "story": "CEO就任8か月目の2014年10月、ナデラは「昇給を求めない女性には良いカルマが返ってくる」と発言し、強い批判を浴びました。彼はすぐに失言を認め、メールで「昇給に値すると思うなら、ただ求めればいい」と言い直しました。",
       "order": "最近間違えた判断を一つ見つけ、関係者に今日自分から「私が間違っていた」と伝えてください。"
+     }
+    }
+   },
+   {
+    "id": "5-9",
+    "ko": "(무료) 운영체제를 만들고 있습니다. 그냥 취미이고, GNU처럼 크고 전문적인 것은 되지 않을 겁니다.",
+    "hl": "그냥 취미",
+    "en": "I'm doing a (free) operating system (just a hobby, won't be big and professional like gnu) …",
+    "who": "리누스 토르발스",
+    "ctx": "1991년 8월 25일, 유즈넷 comp.os.minix 게시글",
+    "story": "핀란드의 21세 대학생이 뉴스그룹에 올린 글입니다. 첫 커널은 그해 9월에 공개됐고, 이 '취미'가 리눅스가 됐습니다. 2017년 11월에는 세계 500대 슈퍼컴퓨터가 전부 리눅스 계열로 돌아갔습니다. 거인의 시작은 변명 섞인 게시글 하나였습니다.",
+    "order": "완성되지 않아 숨겨 둔 작업 하나를 꺼내, 오늘 한 사람에게라도 '만들고 있다'고 공개하십시오.",
+    "i18n": {
+     "en": {
+      "text": "I'm doing a (free) operating system (just a hobby, won't be big and professional like gnu) …",
+      "hl": "just a hobby",
+      "who": "Linus Torvalds",
+      "ctx": "Usenet post to comp.os.minix, August 25, 1991",
+      "story": "A 21-year-old student in Finland posted this to a newsgroup. The first kernel came out that September, and the \"hobby\" became Linux. By November 2017, all 500 of the world's top supercomputers ran on it. A giant began with one apologetic post.",
+      "order": "Take out one unfinished project you have been hiding and tell at least one person today that you are building it."
+     },
+     "es": {
+      "text": "Estoy haciendo un sistema operativo (gratuito) (solo es un hobby, no será grande ni profesional como gnu) …",
+      "hl": "solo es un hobby",
+      "who": "Linus Torvalds",
+      "ctx": "Mensaje en el grupo de Usenet comp.os.minix, 25 de agosto de 1991",
+      "story": "Lo publicó en un grupo de noticias un estudiante de 21 años en Finlandia. El primer núcleo salió ese septiembre, y el «hobby» se convirtió en Linux. En noviembre de 2017, los 500 mayores superordenadores del mundo funcionaban con él. Un gigante empezó con un mensaje casi de disculpa.",
+      "order": "Saca un proyecto inacabado que tengas escondido y cuéntale hoy al menos a una persona que lo estás construyendo."
+     },
+     "ja": {
+      "text": "(無料の)OSを作っています。ただの趣味で、GNUのように大きくて本格的なものにはなりません。",
+      "hl": "ただの趣味",
+      "who": "リーナス・トーバルズ",
+      "ctx": "1991年8月25日、Usenet comp.os.minixへの投稿",
+      "story": "フィンランドの21歳の大学生がニュースグループに載せた投稿です。最初のカーネルは同年9月に公開され、この「趣味」がLinuxになりました。2017年11月には世界上位500台のスーパーコンピューターすべてがLinux系で動いていました。巨人の始まりは、控えめな投稿一つでした。",
+      "order": "未完成で隠している仕事を一つ取り出し、今日、誰か一人に「作っている」と公開してください。"
      }
     }
    }
@@ -2388,19 +2604,55 @@
       "order": "寝る前に曾子の三つの問いに一行ずつ答えてください。いちばん弱い答えが来週の宿題です。"
      }
     }
+   },
+   {
+    "id": "6-9",
+    "ko": "죽는 날까지 하늘을 우러러 한 점 부끄럼이 없기를.",
+    "hl": "한 점 부끄럼이 없기를",
+    "en": "",
+    "who": "윤동주",
+    "ctx": "「서시」, 1941년 11월 20일",
+    "story": "윤동주는 연희전문 졸업을 기념해 시 19편을 손으로 써 시집 3부를 만들었고, 이 시를 맨 앞에 두었습니다. 일제 검열을 걱정한 스승의 만류로 출간은 미뤄졌습니다. 그는 1945년 2월 후쿠오카 형무소에서 옥사했고, 시집은 후배 정병욱이 간직한 원고를 바탕으로 1948년에 나왔습니다.",
+    "order": "이번 주 스스로 부끄러웠던 일 하나를 적고, 바로잡을 연락이나 행동 하나를 오늘 안에 끝내십시오.",
+    "i18n": {
+     "en": {
+      "text": "Until the day I die, may I look up to the heavens without a speck of shame.",
+      "hl": "without a speck of shame",
+      "who": "Yun Dong-ju",
+      "ctx": "\"Prologue\" (Seosi), November 20, 1941",
+      "story": "To mark his college graduation, Yun hand-copied 19 poems into three books and put this one first. His teacher, fearing Japanese censors, advised against publishing. Yun died in Fukuoka Prison in February 1945. The book came out in 1948, drawing on the copy his friend Jeong Byeong-uk had kept.",
+      "order": "Write down one thing you were ashamed of this week, and finish one call or act today that puts it right."
+     },
+     "es": {
+      "text": "Hasta el día de mi muerte, que pueda alzar la vista al cielo sin una sombra de vergüenza.",
+      "hl": "sin una sombra de vergüenza",
+      "who": "Yun Dong-ju",
+      "ctx": "«Prólogo» (Seosi), 20 de noviembre de 1941",
+      "story": "Para celebrar su graduación, Yun copió a mano 19 poemas en tres ejemplares y puso este al principio. Su profesor, temiendo la censura japonesa, le aconsejó no publicarlos. Murió en la prisión de Fukuoka en febrero de 1945. El libro salió en 1948, gracias a la copia que guardó su amigo Jeong Byeong-uk.",
+      "order": "Escribe algo que te haya avergonzado esta semana y termina hoy una llamada o un acto que lo corrija."
+     },
+     "ja": {
+      "text": "死ぬ日まで天を仰ぎ、一点の恥もなきことを。",
+      "hl": "一点の恥もなきことを",
+      "who": "尹東柱",
+      "ctx": "「序詩」1941年11月20日",
+      "story": "尹東柱は延禧専門学校の卒業を記念し、19編の詩を手書きして3部の詩集を作り、この詩を冒頭に置きました。日本の検閲を案じた師の勧めで出版は見送られました。1945年2月に福岡刑務所で獄死し、詩集は後輩の鄭炳昱が守った原稿をもとに1948年に世に出ました。",
+      "order": "今週恥ずかしかったことを一つ書き、それを正す連絡か行動を一つ、今日中に終えてください。"
+     }
+    }
    }
   ]
  },
- "count": 62,
+ "count": 69,
  "today": {
   "date": "2026-12-27",
   "id": "6-7"
  },
  "last_run": {
   "sent_date": "2026-12-27",
-  "run_at_kst": "2026-12-27 08:00:37",
-  "trigger": "workflow_dispatch",
-  "status": "success"
+  "run_at_kst": "2026-12-27 11:46:52",
+  "trigger": "schedule",
+  "status": "skipped (already sent today)"
  },
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
