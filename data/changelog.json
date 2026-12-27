@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-28",
-      "commit": "HEAD",
+      "commit": "d5d9269",
       "message": "Two new pages. BY MONTH: how the S&P 500 did in each calendar month since 2015, with years up, average, median, best and worst year, and every month of every year; it updates itself after each US session, with open data at /data/spx-months.json. OPEN DATA: all 33 JSON files behind the site in one readable list, with what each holds, when it was last updated and a button to open it. File addresses are unchanged"
     },
     {
