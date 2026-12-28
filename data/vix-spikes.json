@@ -2,7 +2,7 @@
  "kind": "vix-spikes",
  "schema": 1,
  "start": "1990-01-02",
- "asof": "2026-12-24",
+ "asof": "2026-12-28",
  "spx_start": "2015-01-02",
  "rows": [
   {
@@ -456,7 +456,7 @@
     17.39
    ],
    "days": 19,
-   "after_days": 4,
+   "after_days": 5,
    "after_max": [
     "2026-12-22",
     17.35
@@ -485,7 +485,7 @@
     "n": 10,
     "up": 7,
     "median": 2.6,
-    "all_up": 66.5,
+    "all_up": 66.6,
     "all_median": 1.5
    },
    "m3": {
@@ -505,16 +505,16 @@
   }
  },
  "gap": {
-  "asof": "2026-12-24",
-  "vix": 14.82,
+  "asof": "2026-12-28",
+  "vix": 15.43,
   "realized": 20.6,
-  "gap": -5.8,
-  "share": 4.7,
+  "gap": -5.1,
+  "share": 5.1,
   "below": 15.8,
   "median_gap": 3.9,
   "window": 21,
   "since": "2015-02-03",
-  "n": 2992
+  "n": 2993
  },
  "rule": {
   "fear": 30,
@@ -525,6 +525,6 @@
  "method": "A spike starts when the VIX closes at 30 or higher; its peak is the highest close until the first close at or below half of that peak. `days` = sessions from peak to half; `after_max` = highest VIX close in the next 63 sessions; `spx` = S&P 500 change (%) 21, 63 and 126 sessions after the half day (data from spx_start). `summary` leaves out spikes not yet followed for 63 sessions. `gap` = VIX minus the annualized standard deviation of the last 21 daily S&P 500 log returns; `share` = % of days since `since` with a gap this low or lower. The 30 and one-half thresholds are this site's choice. Past record only, not a forecast or a warning signal.",
  "source": "FRED VIXCLS, Yahoo Finance ^VIX for the latest day, Yahoo Finance ^GSPC",
  "credit": "stayhungryasi.com",
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "live": "https://stayhungryasi.com/live/vix-spikes.json"
 }
