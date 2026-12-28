@@ -1,51 +1,51 @@
 {
  "kind": "brief",
  "schema": 1,
- "date": "2026-12-27",
- "generated_kst": "2026-12-27 10:10",
+ "date": "2026-12-28",
+ "generated_kst": "2026-12-28 10:09",
  "editor": "Claude",
  "lines": [
   {
    "href": "#schedule",
-   "ko": "<a href=\"#schedule\"><b>내일(12/28)이 12월 말 기준 배당의 마지막 체결일.</b></a> 배당락일은 12/29. 다만 시총 상위 20곳 중 12/31 기준이 확인된 곳은 삼성전자 1곳(정관 보도 기준), 7곳은 해를 넘겨 정한다(12/22 확인).",
-   "en": "<a href=\"#schedule\"><b>Tomorrow is Korea’s last trade date for Dec 31 dividends.</b></a> Of the top 20, only Samsung is confirmed on that date (press, Dec 22).",
-   "es": "<a href=\"#schedule\"><b>Corea: mañana, último día para dividendos con registro 31/12.</b></a> De las 20 mayores, solo Samsung la tiene confirmada (prensa, al 22/12).",
-   "ja": "<a href=\"#schedule\"><b>明日(12/28)が韓国の12月末基準配当の最終約定日。</b></a>配当落ち日は12/29。ただし時価総額上位20社のうち、12/31基準を確認できたのはサムスン電子1社(定款の報道による)、7社は年明けに決める(12/22確認)。"
+   "ko": "<a href=\"#schedule\"><b>오늘(12/28)이 12월 말 기준 배당·대주주 판정의 마지막 체결일.</b></a> 오늘 체결분이 12/30(수)에 결제된다. 내일은 기준일이 12/31인 종목의 배당락일, 12/30은 올해 한국 증시의 마지막 거래일이다.",
+   "en": "<a href=\"#schedule\"><b>Today is Korea’s last trade date for Dec 31 dividends.</b></a> Trades settle Wed, Dec 30, also the year’s last session. Ex-dividend is tomorrow.",
+   "es": "<a href=\"#schedule\"><b>Corea: hoy, último día para dividendos con registro 31/12.</b></a> Se liquida el mié 30/12, última sesión del año. Mañana, ex-dividendo.",
+   "ja": "<a href=\"#schedule\"><b>今日(12/28)が韓国の12月末基準の配当・大株主判定の最終約定日。</b></a>今日の約定分は12/30(水)に受渡。明日は基準日が12/31の銘柄の配当落ち日、12/30は韓国市場の年内最終取引日だ。"
   },
   {
-   "href": "#library",
-   "ko": "<a href=\"#library\"><b>12/31(목) 04:00 FOMC 의사록, 볼 것은 단어 하나.</b></a> 추가 인상에 붙은 말이 9월 ‘대부분’, 10월 ‘거의 전원’으로 세졌고 12/9에 4.00~4.25%로 올렸다. 이번엔 2027년 인상에 붙는 말이다.",
-   "en": "<a href=\"#library\"><b>Fed minutes land Wed, Dec 30, 2 pm ET. Watch one word.</b></a> Backing for more hikes went from “most” in Sept to “almost all” in Oct. Now: 2027.",
-   "es": "<a href=\"#library\"><b>Minutas de la Fed, 30/12, 14:00 ET: ojo a una palabra.</b></a> El apoyo a más alzas pasó de “la mayoría” a “casi todos”. Ahora toca 2027.",
-   "ja": "<a href=\"#library\"><b>12/31(木)04:00のFOMC議事要旨、見るのは一つの単語。</b></a>追加利上げに付く言葉は9月「大半」、10月「ほぼ全員」と強まり、12/9に4.00〜4.25%へ利上げ。今回は2027年の利上げに付く言葉だ。"
+   "href": "#agent",
+   "ko": "<a href=\"#agent\"><b>스타십 우주선 회수, 두 번째로 인정.</b></a> 12/22 발사한 16차 비행의 Ship 43이 22시간 궤도 비행 뒤 발사탑 팔에 내려앉았다(로이터). 허브 에이전트의 시나리오 확률 30/50/20은 그대로다.",
+   "en": "<a href=\"#agent\"><b>Starship’s second ship catch is now confirmed in our log.</b></a> Ship 43 landed on the tower arms after 22 hours in orbit (Reuters).",
+   "es": "<a href=\"#agent\"><b>Segunda captura de una nave Starship, ya confirmada.</b></a> La Ship 43 se posó en los brazos de la torre tras 22 horas en órbita (Reuters).",
+   "ja": "<a href=\"#agent\"><b>スターシップ宇宙船の回収、2回目を認定。</b></a>12/22に打ち上げた16回目の飛行のShip 43が、22時間の軌道飛行後に発射塔のアームに着地した(ロイター)。ハブのエージェントのシナリオ確率30/50/20は変わらず。"
   },
   {
-   "href": "#radar",
-   "ko": "<a href=\"#radar\"><b>VIX가 절반이 되기까지 19거래일, 과거 중앙값은 68거래일.</b></a> 11/20 고점 35.89부터 셌고 비교 대상은 1990년 이후 21번이다. 절반이 된 날 20 아래였던 10번 중 5번은 63거래일 안에 25를 다시 넘었다.",
-   "en": "<a href=\"#radar\"><b>The VIX halved in 19 sessions; the past median is 68.</b></a> In 5 of 10 past cases that halved to below 20, it topped 25 again within 63 sessions.",
-   "es": "<a href=\"#radar\"><b>El VIX bajó a la mitad en 19 sesiones; la mediana es 68.</b></a> En 5 de los 10 casos que cayeron bajo 20, volvió a superar 25 en 63 sesiones.",
-   "ja": "<a href=\"#radar\"><b>VIXが半分になるまで19営業日、過去の中央値は68営業日。</b></a>11/20の高値35.89から数え、1990年以降の21回と比べた。半分になった日に20未満だった10回のうち5回は、63営業日以内に25を再び超えた。"
+   "href": "#news",
+   "ko": "<a href=\"#news\"><b>S&P 500, 석 달 내리고 12월은 +1.17%.</b></a> 12/24까지 18거래일 기록이고, 올해 남은 거래일은 오늘 밤부터 나흘. 11월은 −3.1%로 2015년 이후 가장 나쁜 11월이었다. 12월은 과거 11번 중 6번 올랐다.",
+   "en": "<a href=\"#news\"><b>The S&P 500 is up 1.17% in December after three down months.</b></a> Four sessions are left. December rose in 6 of the past 11 years.",
+   "es": "<a href=\"#news\"><b>El S&P 500 sube 1,17% en diciembre tras tres meses de caídas.</b></a> Quedan cuatro sesiones. Diciembre subió en 6 de los últimos 11 años.",
+   "ja": "<a href=\"#news\"><b>S&P500、3か月続落の後、12月は+1.17%。</b></a>12/24までの18営業日の記録で、年内の取引は今夜から残り4日。11月は−3.1%と2015年以降で最も悪い11月だった。12月は過去11回中6回上昇。"
   }
  ],
  "checkpoints": [
   {
    "d": {
-    "ko": "12/28(월)",
-    "en": "Mon 12/28",
-    "es": "lun 28/12",
-    "ja": "12/28(月)"
+    "ko": "12/30(수)",
+    "en": "Wed 12/30",
+    "es": "mié 30/12",
+    "ja": "12/30(水)"
    },
    "x": {
-    "ko": "한국 12월 말 기준일 배당·대주주 판정 마지막 체결일",
-    "en": "Korea: last trade date for Dec 31 dividends and the major-shareholder test",
-    "es": "Corea: último día para dividendos con registro 31/12 y la prueba de gran accionista",
-    "ja": "韓国 12月末基準の配当・大株主判定の最終約定日"
+    "ko": "한국 증시 올해 마지막 거래일",
+    "en": "Korea: last trading day of 2026",
+    "es": "Corea: última sesión bursátil de 2026",
+    "ja": "韓国市場 年内最終取引日"
    },
    "y": {
-    "ko": "12/30(수) 결제, 배당락일은 12/29(화)",
-    "en": "Settles Wed 12/30; ex-dividend Tue 12/29",
-    "es": "Liquida el mié 30/12; ex-dividendo el mar 29/12",
-    "ja": "12/30(水)受渡、配当落ち日は12/29(火)"
+    "ko": "12/31·1/1 휴장, 새해 첫 거래는 1/4(월) 10시",
+    "en": "Closed 12/31 and 1/1; 2027 opens Mon 1/4 at 10:00 KST",
+    "es": "Cierra 31/12 y 1/1; 2027 abre el lun 4/1 a las 10:00 KST",
+    "ja": "12/31と1/1は休場、新年の取引は1/4(月)10時から"
    }
   },
   {
@@ -70,47 +70,46 @@
   },
   {
    "d": {
-    "ko": "1/1(금)",
-    "en": "Fri 1/1",
-    "es": "vie 1/1",
-    "ja": "1/1(金)"
+    "ko": "1/5(화)",
+    "en": "Tue 1/5",
+    "es": "mar 5/1",
+    "ja": "1/5(火)"
    },
    "x": {
-    "ko": "09:00 한국 12월·연간 수출입동향(추정)",
-    "en": "09:00 KST Korea December & full-year trade data (estimated)",
-    "es": "09:00 KST Comercio exterior de Corea, diciembre y año (estimado)",
-    "ja": "09:00 韓国 12月・年間輸出入動向(推定)"
+    "ko": "앤트로픽 두 번째 기한형 락업 해제(보도 기준)",
+    "en": "Anthropic’s second dated lock-up release (per press)",
+    "es": "Segunda liberación fechada del lock-up de Anthropic (según prensa)",
+    "ja": "アンソロピック 2回目の期日型ロックアップ解除(報道による)"
    },
    "y": {
-    "ko": "11월 반도체 비중 51.8%, 12월에도 절반을 넘는지",
-    "en": "Chips were 51.8% of November exports; above half again?",
-    "es": "Los chips fueron el 51,8% en noviembre; ¿otra vez más de la mitad?",
-    "ja": "11月の半導体比率は51.8%、12月も半分を超えるか"
+    "ko": "미국 날짜, 최대 3.03억 주",
+    "en": "US date; up to 303M shares",
+    "es": "Fecha de EE. UU.; hasta 303 M de acciones",
+    "ja": "米国日付、最大3.03億株"
    }
   }
  ],
  "why": {
-  "ko": "일요일이라 새로 나온 종가가 없어 내일과 이번 주 일정, 새 리서치에서 골랐다. 첫째는 내일이 마지막 날인 일정이다. 사흘째 다루는 날짜지만 오늘은 어느 기업이 실제로 해당하는지를 더했다. 나머지 12곳은 공시에서 기준일을 찾지 못했다. 둘째는 연준 의사록으로, 어제 나온 리서치가 9월·10월 원문을 비교했다. 셋째는 어제 쓴 VIX 수준이 아니라 오늘 나온 과거 비교다. 10번 중 5번은 VIX가 15~20이던 모든 날의 37%보다 높지만, 표본이 작은 과거 기록이며 예측이 아니다. 시총 6·7위 간격은 어제와 같은 숫자라서, 위기 근접도(25.6, 12/25 기준)는 변화가 없어서, 스페이스X 락업(D-39)은 아직 멀어서, 빚투 지표(12/23 기준)는 2일이 넘어서 뺐다.",
-  "en": "It is Sunday and there are no new closes, so the picks come from tomorrow, the week ahead and new research. First is the date that runs out tomorrow. It is our third day on it, but today adds which companies it actually applies to: seven of the top 20 set their date next year, and for 12 we found none in filings. Second is the Fed minutes, where yesterday’s research compared the September and October texts. Third is not the VIX level we ran yesterday but today’s comparison with past spikes; 5 in 10 is above the 37% for all days with the VIX at 15–20, but it is a small sample and a past record, not a forecast. Left out: the gap between No. 6 and No. 7 by market cap (same figures as yesterday), crisis proximity (25.6 as of Dec 25, unchanged), the SpaceX lock-up (D-39, still far off) and Korea leverage data (as of Dec 23, over two days old).",
-  "es": "Es domingo y no hay cierres nuevos, así que elegimos entre lo de mañana, la semana que empieza y los análisis nuevos. Primero, la fecha que vence mañana. Es el tercer día que la tratamos, pero hoy añadimos a qué empresas se aplica de verdad: siete de las 20 mayores fijan su fecha el año que viene y en 12 no la encontramos en los avisos oficiales. Segundo, las minutas de la Fed: el análisis de ayer comparó los textos de septiembre y octubre. Tercero, no el nivel del VIX de ayer, sino la comparación con picos pasados publicada hoy; 5 de 10 supera el 37% de todos los días con el VIX entre 15 y 20, pero son pocos casos y es un registro del pasado, no un pronóstico. Fuera: la distancia entre la 6.ª y la 7.ª empresa por valor de mercado (mismas cifras que ayer), la proximidad de crisis (25,6 al 25/12, sin cambios), el lock-up de SpaceX (D-39, aún lejano) y el apalancamiento en Corea (datos del 23/12, más de dos días).",
-  "ja": "日曜で新しい終値がないため、明日と今週の日程、新しいリサーチから選んだ。1番目は明日が期限の日程。この日付は3日連続になるが、今日は実際にどの企業が該当するかを加えた。残る12社は開示から基準日を見つけられなかった。2番目はFRBの議事要旨で、昨日のリサーチが9月と10月の原文を比べた。3番目は昨日書いたVIXの水準ではなく、今日公開した過去との比較。10回中5回はVIXが15〜20だったすべての日の37%より高いが、件数の少ない過去の記録で、予測ではない。時価総額6位と7位の差は昨日と同じ数字のため、危機接近度(25.6、12/25時点)は変化がないため、スペースXロックアップ(D-39)はまだ先のため、韓国の信用取引指標(12/23時点)は2日超のため外した。"
+  "ko": "오늘 실제로 끝나는 일정을 맨 앞에 뒀다. 나흘째 다루는 날짜지만 오늘이 마지막 날이라 다시 썼다. 둘째는 오늘 새로 바뀐 판정이다. 비행 자체는 지난주 일이지만, 허브 에이전트가 두 번째 주요 언론 보도를 확인해 회수 횟수를 1회에서 2회로 올렸다. 확률과 이정표 판정은 바뀌지 않았다. 셋째는 오늘 새로 연 월별 성적표에서 골랐다. 12월은 아직 끝나지 않은 달이고, 과거 11번은 표본이 작은 기록이며 예측이 아니다. FOMC 의사록(12/31 04:00)은 어제와 새로 달라진 내용이 없어 체크포인트로 옮겼다. 위기 근접도(25.6, 12/25 기준)와 VIX(14.82, 12/24 종가)는 새 숫자가 없어서, 스페이스X 락업(D-38)은 아직 멀어서, 빚투 지표(12/23 기준)는 2일이 넘어서 뺐다.",
+  "en": "First is the date that actually runs out today. It is our fourth day on it, but this is the last one. Second is a call that changed today: the flight was last week, but the hub’s agent matched a second major news report and moved its count of ship recoveries from one to two. Its scenario odds (30/50/20) and milestone verdicts did not change. Third comes from the monthly scorecard that opened today. December is not over, and 11 past years is a small sample and a past record, not a forecast; this November (−3.1%) was the worst since 2015. The Fed minutes (Dec 30, 2 pm ET) moved to the checkpoints because nothing is new since yesterday. Left out: crisis proximity (25.6 as of Dec 25) and the VIX (14.82, Dec 24 close), with no new figures; the SpaceX lock-up (D-38, still far off); and Korea leverage data (as of Dec 23, over two days old).",
+  "es": "Primero, la fecha que vence hoy de verdad. Es el cuarto día que la tratamos, pero también el último. Segundo, un dato que cambió hoy: el vuelo fue la semana pasada, pero el agente del hub contrastó una segunda noticia de un gran medio y subió de una a dos las naves recuperadas. Las probabilidades de sus escenarios (30/50/20) y los hitos no cambian. Tercero, la nueva tabla mensual que abrimos hoy. Diciembre no ha terminado, y 11 años son pocos casos: es un registro del pasado, no un pronóstico. Este noviembre (−3,1%) fue el peor desde 2015. Las minutas de la Fed (30/12, 14:00 ET) pasan a la agenda porque no hay novedades desde ayer. Fuera: la proximidad de crisis (25,6 al 25/12) y el VIX (14,82 al cierre del 24/12), sin cifras nuevas; el lock-up de SpaceX (D-38, aún lejano) y el apalancamiento en Corea (datos del 23/12, más de dos días).",
+  "ja": "実際に今日で終わる日程を先頭に置いた。4日連続で扱う日付だが、今日が最終日なので改めて書いた。2番目は今日変わった判定。飛行自体は先週だが、ハブのエージェントが2本目の主要メディア報道を確認し、回収回数を1回から2回に引き上げた。確率とマイルストーンの判定は変わっていない。3番目は今日公開した月別成績表から選んだ。12月はまだ終わっておらず、過去11回は件数の少ない記録で、予測ではない。FOMC議事要旨(12/31 04:00)は昨日から新しい内容がないためチェックポイントに移した。危機接近度(25.6、12/25時点)とVIX(14.82、12/24終値)は新しい数字がないため、スペースXロックアップ(D-38)はまだ先のため、韓国の信用取引指標(12/23時点)は2日超のため外した。"
  },
  "facts": [
-  "Last trade date 12/28, ex-dividend 12/29 [confirmed]: live/schedule.json kr-yearend-last, kr-yearend-ex",
-  "Korea top 20 by market cap: 1 confirmed Dec 31 dividend record date (Samsung Electronics, from press on its articles of incorporation, no separate DART filing), 7 decide next year, 12 not found in filings: research korea-dividend-record-date-map-2026-12",
-  "FOMC minutes 12/31 04:00 KST (12/30 14:00 ET) [confirmed]: live/schedule.json fomc-min-dec",
-  "\"most\" (Sept), \"almost all\" (Oct), hike to 4.00-4.25% on 12/9: research fomc-minutes-next-hike-word-2026-12",
-  "VIX 35.89 (11/20) halved in 19 sessions (12/18, 17.39); median 68 over 21 past spikes since 1990; 5 of 10 (since-below-20 cases) closed above 25 within 63 sessions: research vix-halved-after-spike-2026-12, data/vix-spikes.json",
-  "Korea Dec & full-year trade data 1/1 09:00 KST [estimated]; chip share of November exports 51.8%: live/schedule.json kr-exp-dec, KOREA EXPORTS page",
-  "Left out: crisis 25.6 (previous 25.6, report 2026-12-25), SpaceX lock-up D-39, SPCX 2107 vs ANT 2099 (same as 12/26 brief), leverage (as of 2026-12-23)"
+  "Last trade date 12/28, settles 12/30; ex-dividend 12/29 for Dec 31 record-date stocks; last KRX session 12/30, 2027 opens 1/4 10:00 [confirmed]: live/schedule.json kr-yearend-last, kr-yearend-ex, kr-close",
+  "Ship 43 recovery recognised, count 1 -> 2, 22-hour orbital flight, Reuters 12/22; probabilities 30/50/20 (bull/base/bear) and milestone verdicts unchanged: live/agent-ko.json run 2026-12-28-event. Flight 16 launch date 12/22 KST (12/21 16:13 ET): live/schedule.json",
+  "S&P 500 December +1.17% over 18 sessions through 12/24; Sep -0.45, Oct -0.93, Nov -3.1 (worst November since 2015); December up 6 of 11 (2015-2025): data/spx-months.json. Four US sessions left (12/28-12/31): hub count, US market holiday is 1/1 in live/schedule.json",
+  "FOMC minutes 12/31 04:00 KST [confirmed]: live/schedule.json fomc-min-dec",
+  "Anthropic second dated lock-up release 1/5 US date, up to 303M shares [press report]: live/schedule.json anth-lock2",
+  "Left out: crisis 25.6 (report 2026-12-25), VIX 14.82 (2026-12-24), SpaceX lock-up D-38, leverage (as of 2026-12-23)"
  ],
  "x": {
   "order": [
-   3,
    2,
+   3,
    1
   ],
-  "hook": "The VIX took 19 sessions to halve from its Nov 20 peak; the median of 21 past spikes is 68. Next up: Fed minutes on Wednesday, Dec 30, and one word to watch."
+  "hook": "Starship has now had two ships caught by the launch tower. Ship 43 came back after 22 hours in orbit."
  },
  "credit": "stayhungryasi.com",
  "note": "Picked from the hub's live feeds. Not investment advice.",
