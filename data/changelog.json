@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-30",
+      "commit": "50a17d9",
+      "message": "New MONTH CALENDAR page: every key date of a month on one screen, with estimated dates marked, and a one-tap image to save. The next month opens by itself in the last days of each month. EARNINGS and KEY DATES now show what the market expects, as a range with its as-of date (Samsung, TSMC, ASML, GE Vernova first), and a result badge once the numbers are out. New research: Samsung's Q4 preliminary results, two yardsticks of 127 and 125 trillion won"
+    },
+    {
       "date": "2026-12-29",
       "commit": "f462989",
       "message": "AI models: Dec 29 edition, 35 models × effort levels = 99 combinations. Kimi K3.2 Flash now has all five effort levels on the Artificial Analysis index v5.1.1 (28 at Low to 44 at Max, $0.35 to $1.64 per task) and its first time per task (36 minutes at Max). DeepSeek V4.1 Flash gains a Low level (35, $0.77). AA changed the cost per task of some models, for example Gemini 4 Neon Extra $7.54 → $10.81 and Qwen4 Max $3.65 → $2.38. No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
