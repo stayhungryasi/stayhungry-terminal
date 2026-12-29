@@ -1788,13 +1788,19 @@
    "slug": "rates-fx-gold-banks-map-2026-12",
    "kind": "doc",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "es",
+    "ja"
    ],
    "minutes": 2,
    "sources": 0,
    "url": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/",
    "urls": {
-    "ko": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/"
+    "ko": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/",
+    "en": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/ja/"
    }
   },
   {
