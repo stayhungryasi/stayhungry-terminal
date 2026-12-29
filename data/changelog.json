@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-29",
+      "commit": "HEAD",
+      "message": "New research: the US chip export law expected to take effect on Jan 1, and the dates that matter for the Samsung and SK hynix fabs in China. KEY DATES: a ＋ on every upcoming date saves just that one to Google Calendar or as an .ics file. 5% FILINGS: the update time now says what really happens (scheduled for weekday evenings, usually lands early the next morning, Korea time)"
+    },
+    {
       "date": "2026-12-28",
       "commit": "d5d9269",
       "message": "Two new pages. BY MONTH: how the S&P 500 did in each calendar month since 2015, with years up, average, median, best and worst year, and every month of every year; it updates itself after each US session, with open data at /data/spx-months.json. OPEN DATA: all 33 JSON files behind the site in one readable list, with what each holds, when it was last updated and a button to open it. File addresses are unchanged"
@@ -612,7 +617,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
