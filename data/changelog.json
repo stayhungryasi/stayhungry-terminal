@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-30",
-      "commit": "HEAD",
+      "commit": "50a17d9",
       "message": "New MONTH CALENDAR page: every key date of a month on one screen, with estimated dates marked, and a one-tap image to save. The next month opens by itself in the last days of each month. EARNINGS and KEY DATES now show what the market expects, as a range with its as-of date (Samsung, TSMC, ASML, GE Vernova first), and a result badge once the numbers are out. New research: Samsung's Q4 preliminary results, two yardsticks of 127 and 125 trillion won"
     },
     {
