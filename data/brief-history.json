@@ -2078,5 +2078,37 @@
    "es": "Primero, la fecha que vence hoy de verdad. Es el cuarto día que la tratamos, pero también el último. Segundo, un dato que cambió hoy: el vuelo fue la semana pasada, pero el agente del hub contrastó una segunda noticia de un gran medio y subió de una a dos las naves recuperadas. Las probabilidades de sus escenarios (30/50/20) y los hitos no cambian. Tercero, la nueva tabla mensual que abrimos hoy. Diciembre no ha terminado, y 11 años son pocos casos: es un registro del pasado, no un pronóstico. Este noviembre (−3,1%) fue el peor desde 2015. Las minutas de la Fed (30/12, 14:00 ET) pasan a la agenda porque no hay novedades desde ayer. Fuera: la proximidad de crisis (25,6 al 25/12) y el VIX (14,82 al cierre del 24/12), sin cifras nuevas; el lock-up de SpaceX (D-38, aún lejano) y el apalancamiento en Corea (datos del 23/12, más de dos días).",
    "ja": "実際に今日で終わる日程を先頭に置いた。4日連続で扱う日付だが、今日が最終日なので改めて書いた。2番目は今日変わった判定。飛行自体は先週だが、ハブのエージェントが2本目の主要メディア報道を確認し、回収回数を1回から2回に引き上げた。確率とマイルストーンの判定は変わっていない。3番目は今日公開した月別成績表から選んだ。12月はまだ終わっておらず、過去11回は件数の少ない記録で、予測ではない。FOMC議事要旨(12/31 04:00)は昨日から新しい内容がないためチェックポイントに移した。危機接近度(25.6、12/25時点)とVIX(14.82、12/24終値)は新しい数字がないため、スペースXロックアップ(D-38)はまだ先のため、韓国の信用取引指標(12/23時点)は2日超のため外した。"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>오늘은 배당락일, 내일(12/30)은 한국 증시 올해 마지막 거래일.</b></a> 배당락은 기준일이 12/31인 종목만 해당한다. 12/31과 1/1은 휴장이고, 새해 첫 거래는 1/4(월) 평소보다 늦은 10시에 연다.",
+    "en": "<a href=\"#schedule\"><b>Korea’s last trading day of 2026 is tomorrow, Dec 30.</b></a> Today is ex-dividend for Dec 31 record dates. Trading resumes Mon, Jan 4 at 10:00 KST.",
+    "es": "<a href=\"#schedule\"><b>Corea: mañana, 30/12, última sesión bursátil de 2026.</b></a> Hoy, ex-dividendo para registros del 31/12. Reabre el lun 4/1 a las 10:00 KST.",
+    "ja": "<a href=\"#schedule\"><b>今日は配当落ち日、明日(12/30)は韓国市場の年内最終取引日。</b></a>配当落ちは基準日が12/31の銘柄のみ。12/31と1/1は休場で、新年の取引は1/4(月)、通常より遅い10時に始まる。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>삼성·SK하이닉스 중국 공장의 장비 반입 승인, 12/31에 끝난다.</b></a> 2027년분이 나왔다는 보도는 오늘까지 찾지 못했다. 미국의 새 수출통제법은 1/1 서명 없이 법률이 될 전망이다(보도 기준).",
+    "en": "<a href=\"#library\"><b>US tool approvals for Samsung and SK hynix’s China fabs end Dec 31.</b></a> We found no report of 2027 renewals. A new export law is due Jan 1.",
+    "es": "<a href=\"#library\"><b>Samsung y SK hynix: el 31/12 vencen los permisos de equipos en China.</b></a> Sin noticias de permisos para 2027. Nueva ley, prevista el 1/1.",
+    "ja": "<a href=\"#library\"><b>サムスン・SKハイニックス中国工場の装置搬入承認、12/31に期限切れ。</b></a>2027年分が出たとの報道は今日まで見つかっていない。米国の新しい輸出規制法は1/1に署名なしで成立する見通し(報道による)。"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>FOMC 의사록 12/31(목) 04:00, 공개일 시장은 대체로 조용했다.</b></a> 2025년 이후 16번의 S&P 500 등락폭 중앙값은 0.33%로, 주요 발표가 없던 날의 0.51%보다 작았다. 과거 기록이다.",
+    "en": "<a href=\"#schedule\"><b>Fed minutes land Wed, Dec 30, 2 pm ET, usually a quiet day.</b></a> Median S&P 500 move on the last 16: 0.33%, vs 0.51% on days with no big release.",
+    "es": "<a href=\"#schedule\"><b>Minutas de la Fed: mié 30/12, 14:00 ET.</b></a> En las últimas 16, el S&P 500 se movió 0,33% (mediana), frente a 0,51% en días sin grandes datos.",
+    "ja": "<a href=\"#schedule\"><b>FOMC議事要旨は12/31(木)04:00、公表日の市場はおおむね静かだった。</b></a>2025年以降16回のS&P500の変動幅は中央値0.33%で、主要発表のない日の0.51%より小さい。過去の記録だ。"
+   }
+  ],
+  "why": {
+   "ko": "오늘과 내일 실제로 있는 일정을 맨 앞에 뒀다. 어제는 마지막 체결일을 다뤘고, 오늘은 배당락과 내일의 마지막 거래로 넘어갔다. 둘째는 오늘 올린 리서치에서 골랐다. 새 법보다 승인 만료가 먼저 온다. 만료일과 법률이 되는 날은 언론 보도 기준이고, 법률이 되는 날을 1/2로 본 보도도 있다. 셋째는 이번 주 일정이다. 의사록은 12/27에도 다뤘지만, 오늘은 공개일에 시장이 얼마나 움직였는지를 새로 넣었다. 16번은 작은 표본이고 예측이 아니다. S&P 500의 12월 상승률은 12/28 종가까지 +1.01%로 어제 쓴 +1.17%보다 조금 줄었지만 변화가 작아 뺐다. 위기 근접도(25.6)는 그대로여서, 버핏지수·VIX와 빚투 지표(모두 12/24 기준)는 2일이 넘어서, 스페이스X 락업(D-37)은 아직 멀어서 뺐다.",
+   "en": "First are the dates that fall today and tomorrow. Yesterday’s line covered the last trade date; today it moves on to ex-dividend and the final session. Second comes from the research published today: the approvals run out before the new law arrives. Both dates rest on press reports, and some put the law at Jan 2. Third is this week’s Fed release. We covered the minutes on Dec 27; what is new here is how much the market moved on past release days. Sixteen cases is a small sample and a past record, not a forecast. Left out: the S&P 500’s December gain, now +1.01% through Dec 28 against the +1.17% we ran yesterday, a small change; crisis proximity, unchanged at 25.6; the Buffett Index, VIX and Korea leverage data, all as of Dec 24 and over two days old; and the SpaceX lock-up, still 37 days away.",
+   "es": "Primero, lo que ocurre hoy y mañana. Ayer tratamos el último día para operar con derecho a dividendo; hoy tocan el ex-dividendo y la última sesión. Segundo, el informe publicado hoy: los permisos vencen antes de que llegue la nueva ley. Ambas fechas se basan en la prensa, y algunos medios sitúan la ley en el 2/1. Tercero, la cita de la Fed de esta semana. Ya hablamos de las minutas el 27/12; lo nuevo es cuánto se movió el mercado en publicaciones anteriores. Dieciséis casos son pocos: es un registro del pasado, no un pronóstico. Fuera: el alza del S&P 500 en diciembre, +1,01% al 28/12 frente al +1,17% de ayer, un cambio pequeño; la proximidad de crisis, sin cambios en 25,6; el índice Buffett, el VIX y el apalancamiento en Corea, todos al 24/12, con más de dos días; y el lock-up de SpaceX, a 37 días.",
+   "ja": "今日と明日に実際にある日程を先頭に置いた。昨日は最終約定日を扱い、今日は配当落ちと明日の最終取引に移った。2番目は今日公開したリサーチから選んだ。新法より先に承認の期限が来る。期限と成立日は報道に基づくもので、成立日を1/2とする報道もある。3番目は今週の日程。議事要旨は12/27にも扱ったが、今回は公表日に市場がどれだけ動いたかを新たに加えた。16回は件数が少なく、予測ではない。S&P500の12月の上昇率は12/28終値までで+1.01%と、昨日の+1.17%からやや縮んだが、変化が小さいため外した。危機接近度(25.6)は変わらず、バフェット指数・VIXと韓国の信用取引指標(いずれも12/24時点)は2日超のため、スペースXロックアップ(D-37)はまだ先のため外した。"
+  }
  }
 ]
