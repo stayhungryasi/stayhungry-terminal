@@ -9,6 +9,276 @@ X-WR-CALDESC:Información de calendario\, no es asesoría de inversión. stayhun
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:reinvent@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent (Las Vegas)
+DESCRIPTION:Trainium\nfecha local de EE. UU.\nhttps://aws.amazon.com/events
+ /reinvent/\nInformación de calendario\, no es asesoría de inversión.\ns
+ tayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://aws.amazon.com/events/reinvent/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T000000Z
+DTEND:20261201T003000Z
+SUMMARY:Comercio exterior de Corea de noviembre (estimado)
+DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\nInformación de calendario
+ \, no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.motie.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtcdc@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T190000Z
+DTEND:20261201T193000Z
+SUMMARY:NVIDIA GTC DC: conferencia magistral de Jensen Huang
+DESCRIPTION:EE. UU.\, 1 dic (mar) 14:00\n04:00 KST\nhttps://www.nvidia.com/
+ en-us/gtc-dc/attend/\nInformación de calendario\, no es asesoría de inve
+ rsión.\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://www.nvidia.com/en-us/gtc-dc/attend/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crdo-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T210500Z
+DTEND:20261201T213500Z
+SUMMARY:★ Resultados del FQ2 de Credo
+DESCRIPTION:EE. UU.\, 1 dic (mar)\, tras el cierre\n≈ 06:05 KST\nhttps://
+ s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fis
+ cal-Year-2027-Financial-Results-Conference-Call-2026.pdf\nInformación de 
+ calendario\, no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-
+ Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mrvl-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T213000Z
+DTEND:20261201T220000Z
+SUMMARY:Resultados del FQ3 de Marvell
+DESCRIPTION:Silicio personalizado\nEE. UU.\, 1 dic (mar)\, tras el cierre\;
+  llamada 13:30 PT\n≈ 06:30 KST\nhttps://investor.marvell.com/news-events
+ /press-releases/detail/1041/marvell-technology-inc-announces-conference-ca
+ ll-to-review-third-quarter-of-fiscal-year-2027-financial-results\nInformac
+ ión de calendario\, no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://investor.marvell.com/news-events/press-releases/detail/1041/mar
+ vell-technology-inc-announces-conference-call-to-review-third-quarter-of-f
+ iscal-year-2027-financial-results
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-rebal-ann@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Anuncio del rebalanceo trimestral de S&P (tras el cierre)
+DESCRIPTION:fecha local de EE. UU.\nhttps://press.spglobal.com/2026-12-04-C
+ heniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P
+ -MidCap-400-and-S-P-SmallCap-600\nInformación de calendario\, no es aseso
+ ría de inversión.\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
+ ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsla-agm-2026@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261203T210000Z
+DTEND:20261203T213000Z
+SUMMARY:Junta anual de accionistas de Tesla
+DESCRIPTION:Elección de tres consejeros\, voto consultivo sobre retribuci
+ ón\, ratificación del auditor\nEE. UU.\, 3 dic (jue)\, 15:00 CT\n06:00 K
+ ST\nhttps://www.votetesla.com/annual-meeting-details/\nInformación de cal
+ endario\, no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:공시
+URL:https://www.votetesla.com/annual-meeting-details/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-jobs-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261204T133000Z
+DTEND:20261204T140000Z
+SUMMARY:★ Informe de empleo de EE. UU. de noviembre
+DESCRIPTION:EE. UU.\, 4 dic (vie) 08:30\n22:30 KST\nhttps://www.bls.gov/sch
+ edule/news_release/empsit.htm\nInformación de calendario\, no es asesorí
+ a de inversión.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/news_release/empsit.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-lock180@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T143000Z
+DTEND:20261209T150000Z
+SUMMARY:Fin del lock-up de 180 días de SpaceX\, acciones restantes (hasta 
+ 798 M)
+DESCRIPTION:EE. UU.\, 9 dic (mié)\, negociables desde la apertura (vencimi
+ ento contractual 8 dic\, mar\, tras el cierre)\n23:30 KST\nhttps://www.sec
+ .gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=424B4&date
+ b=&owner=include&count=40\nInformación de calendario\, no es asesoría de
+  inversión.\nstayhungryasi.com
+CATEGORIES:우주
+URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
+ 12&type=424B4&dateb=&owner=include&count=40
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-quad@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Vencimiento simultáneo de futuros y opciones (cuádruple hora bruj
+ a)
+DESCRIPTION:https://www.krx.co.kr/\nInformación de calendario\, no es ases
+ oría de inversión.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.krx.co.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-rev-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Ingresos mensuales de noviembre de TSMC
+DESCRIPTION:https://investor.tsmc.com/\nInformación de calendario\, no es 
+ asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://investor.tsmc.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-dec@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+SUMMARY:★ Decisión de tasas del FOMC + gráfico de puntos
+DESCRIPTION:Mismo día que los resultados de AVGO\nEE. UU.\, 9 dic (mié) 1
+ 4:00\n04:00 KST\nhttps://www.federalreserve.gov/monetarypolicy/fomccalenda
+ rs.htm\nInformación de calendario\, no es asesoría de inversión.\nstayh
+ ungryasi.com
+CATEGORIES:연준
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avgo-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T210500Z
+DTEND:20261209T213500Z
+SUMMARY:★ Resultados del 4T FY26 de Broadcom
+DESCRIPTION:IA US$21.7 mil millones · FY27 US$115 mil millones · exposici
+ ón financiera\nEE. UU.\, 9 dic (mié)\, tras el cierre\n≈ 06:05 KST\nht
+ tps://www.webull.com/news/15511095937917952\nInformación de calendario\, 
+ no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://www.webull.com/news/15511095937917952
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:★ IPC de EE. UU. de noviembre
+DESCRIPTION:EE. UU.\, 10 dic (jue) 08:30\n22:30 KST\nhttps://www.bls.gov/sc
+ hedule/news_release/cpi.htm\nInformación de calendario\, no es asesoría 
+ de inversión.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/news_release/cpi.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-k200-eff@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150
+DESCRIPTION:Confirmado por KRX el 18 nov: KOSPI 200 incorpora 11 y excluye 
+ 12 (entran Hyosung\, Daeduck Electronics\, Seoul Guarantee Insurance\, ent
+ re otras)\; KOSDAQ 150 cambia 16\nhttps://news.mtn.co.kr/article/202611181
+ 6262536506\nInformación de calendario\, no es asesoría de inversión.\ns
+ tayhungryasi.com
+CATEGORIES:지수
+URL:https://news.mtn.co.kr/article/2026111816262536506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-dec@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Entra en vigor la reconstitución de diciembre de Russell (tras el 
+ cierre)
+DESCRIPTION:fecha local de EE. UU.\nhttps://mondovisione.com/media-and-reso
+ urces/news/ftse-russell-announces-december-2026-russell-us-indexes-reconst
+ itution-schedule-202691\nInformación de calendario\, no es asesoría de i
+ nversión.\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://mondovisione.com/media-and-resources/news/ftse-russell-announce
+ s-december-2026-russell-us-indexes-reconstitution-schedule-202691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cr@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Vence la resolución continua (CR) de EE. UU.
+DESCRIPTION:Fecha límite para el cierre del gobierno\nfecha local de EE. U
+ U.\nhttps://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/\nInformaci
+ ón de calendario\, no es asesoría de inversión.\nstayhungryasi.com
+CATEGORIES:정치
+URL:https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2612a@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:Aduanas de Corea: exportaciones del 1 al 10 de diciembre (avance\, 
+ con chips)
+DESCRIPTION:09:00 KST\nhttps://www.korea.kr/briefing/pressReleaseView.do?ne
+ wsId=156793319\nInformación de calendario\, no es asesoría de inversión
+ .\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndx-recon@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:★ Anuncio de la reconstitución anual del Nasdaq-100 (vigente ant
+ es de la apertura del 21 dic)
+DESCRIPTION:Anthropic ya confirmada el 3 dic\; demás altas y bajas\nEE. UU
+ . 11 dic (vie) tras el cierre\nhttps://finviz.com/news/430081/anthropic-pb
+ c-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-
+ reconstitution\nInformación de calendario\, no es asesoría de inversión
+ .\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
+ ex-inclusion-to-coincide-with-annual-december-reconstitution
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:anth-lock1@stayhungryasi.com
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261215

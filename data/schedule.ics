@@ -9,6 +9,269 @@ X-WR-CALDESC:한국시간 기준 일정 정보이며 투자 권유가 아닙니�
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:reinvent@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent(라스베이거스)
+DESCRIPTION:Trainium\n미국 현지 날짜\nhttps://aws.amazon.com/events/r
+ einvent/\n한국시간 기준 일정 정보이며 투자 권유가 아닙
+ 니다.\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://aws.amazon.com/events/reinvent/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T000000Z
+DTEND:20261201T003000Z
+SUMMARY:한국 11월 수출입동향 (추정)
+DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\n한국시간 기준 일정
+  정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.motie.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtcdc@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T190000Z
+DTEND:20261201T193000Z
+SUMMARY:엔비디아 GTC DC 젠슨 황 기조연설
+DESCRIPTION:미국 12/1(화) 14:00\n04:00 KST\nhttps://www.nvidia.com/en-us
+ /gtc-dc/attend/\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://www.nvidia.com/en-us/gtc-dc/attend/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crdo-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T210500Z
+DTEND:20261201T213500Z
+SUMMARY:★ 크레도 FQ2 실적
+DESCRIPTION:미국 12/1(화) 장 마감 후\n≈ 06:05 KST\nhttps://s205.q4
+ cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fiscal-Yea
+ r-2027-Financial-Results-Conference-Call-2026.pdf\n한국시간 기준 일
+ 정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-
+ Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mrvl-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T213000Z
+DTEND:20261201T220000Z
+SUMMARY:마벨 FQ3 실적
+DESCRIPTION:커스텀 실리콘\n미국 12/1(화) 장 마감 후\, 콜 13:3
+ 0 PT\n≈ 06:30 KST\nhttps://investor.marvell.com/news-events/press-releas
+ es/detail/1041/marvell-technology-inc-announces-conference-call-to-review-
+ third-quarter-of-fiscal-year-2027-financial-results\n한국시간 기준 
+ 일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://investor.marvell.com/news-events/press-releases/detail/1041/mar
+ vell-technology-inc-announces-conference-call-to-review-third-quarter-of-f
+ iscal-year-2027-financial-results
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-rebal-ann@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:S&P 분기 리밸런싱 발표(장 마감 후)
+DESCRIPTION:미국 현지 날짜\nhttps://press.spglobal.com/2026-12-04-Che
+ niere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-M
+ idCap-400-and-S-P-SmallCap-600\n한국시간 기준 일정 정보이며 
+ 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
+ ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsla-agm-2026@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261203T210000Z
+DTEND:20261203T213000Z
+SUMMARY:테슬라 정기 주주총회
+DESCRIPTION:이사 3인 선임·보수 자문 투표·감사인 승인\n미
+ 국 12/3(목) 15:00 CT\n06:00 KST\nhttps://www.votetesla.com/annual-meetin
+ g-details/\n한국시간 기준 일정 정보이며 투자 권유가 아
+ 닙니다.\nstayhungryasi.com
+CATEGORIES:공시
+URL:https://www.votetesla.com/annual-meeting-details/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-jobs-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261204T133000Z
+DTEND:20261204T140000Z
+SUMMARY:★ 미국 11월 고용보고서
+DESCRIPTION:미국 12/4(금) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule
+ /news_release/empsit.htm\n한국시간 기준 일정 정보이며 투자 
+ 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/news_release/empsit.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-lock180@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T143000Z
+DTEND:20261209T150000Z
+SUMMARY:스페이스X 180일 락업 만료 잔여 물량 해제
+DESCRIPTION:미국 12/9(수) 개장부터 거래 가능(계약상 12/8 화 
+ 장 마감 후 만료)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-edga
+ r?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=4
+ 0\n한국시간 기준 일정 정보이며 투자 권유가 아닙니다.\
+ nstayhungryasi.com
+CATEGORIES:우주
+URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
+ 12&type=424B4&dateb=&owner=include&count=40
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-quad@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:선물옵션 동시만기(쿼드러플 위칭)
+DESCRIPTION:https://www.krx.co.kr/\n한국시간 기준 일정 정보이며
+  투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.krx.co.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-rev-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:TSMC 11월 월매출
+DESCRIPTION:https://investor.tsmc.com/\n한국시간 기준 일정 정보
+ 이며 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://investor.tsmc.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-dec@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+SUMMARY:★ FOMC 금리 결정 + 점도표
+DESCRIPTION:AVGO 실적과 같은 날\n미국 12/9(수) 14:00\n04:00 KST\nh
+ ttps://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n한국시
+ 간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungrya
+ si.com
+CATEGORIES:연준
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avgo-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T210500Z
+DTEND:20261209T213500Z
+SUMMARY:★ 브로드컴 4Q FY26 실적
+DESCRIPTION:AI $21.7B·FY27 $115B·금융 노출\n미국 12/9(수) 장 마
+ 감 후\n≈ 06:05 KST\nhttps://www.webull.com/news/15511095937917952\n한
+ 국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayh
+ ungryasi.com
+CATEGORIES:실적
+URL:https://www.webull.com/news/15511095937917952
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:★ 미국 11월 CPI
+DESCRIPTION:미국 12/10(목) 08:30\n22:30 KST\nhttps://www.bls.gov/schedul
+ e/news_release/cpi.htm\n한국시간 기준 일정 정보이며 투자 권
+ 유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/news_release/cpi.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-k200-eff@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:코스피200·코스닥150 정기변경 적용
+DESCRIPTION:https://news.mtn.co.kr/article/2026111816262536506\n한국시
+ 간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungrya
+ si.com
+CATEGORIES:지수
+URL:https://news.mtn.co.kr/article/2026111816262536506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-dec@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:러셀 12월 재구성 적용(장 마감 후)
+DESCRIPTION:미국 현지 날짜\nhttps://mondovisione.com/media-and-resour
+ ces/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstit
+ ution-schedule-202691\n한국시간 기준 일정 정보이며 투자 권
+ 유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://mondovisione.com/media-and-resources/news/ftse-russell-announce
+ s-december-2026-russell-us-indexes-reconstitution-schedule-202691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cr@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:미국 임시예산(CR) 만료
+DESCRIPTION:셧다운 시한\n미국 현지 날짜\nhttps://cra.org/govaffa
+ irs/blog/2026/09/fy2027-sept-update/\n한국시간 기준 일정 정보이
+ 며 투자 권유가 아닙니다.\nstayhungryasi.com
+CATEGORIES:정치
+URL:https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2612a@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:관세청 12월 1~10일 수출(반도체 포함 속보)
+DESCRIPTION:09:00 KST\nhttps://www.korea.kr/briefing/pressReleaseView.do?ne
+ wsId=156793319\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndx-recon@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:★ 나스닥100 연간 재구성 발표
+DESCRIPTION:앤트로픽은 12/3 편입 확정\, 나머지 편입·편출\n
+ 미국 12/11(금) 장 마감 후\nhttps://finviz.com/news/430081/anthropic
+ -pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-decemb
+ er-reconstitution\n한국시간 기준 일정 정보이며 투자 권유
+ 가 아닙니다.\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
+ ex-inclusion-to-coincide-with-annual-december-reconstitution
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:anth-lock1@stayhungryasi.com
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261215

@@ -9,6 +9,273 @@ X-WR-CALDESC:日程情報であり、投資助言ではありません。 stayhu
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:reinvent@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent(ラスベガス)
+DESCRIPTION:Trainium\n米国現地日付\nhttps://aws.amazon.com/events/rei
+ nvent/\n日程情報であり、投資助言ではありません。\nstay
+ hungryasi.com
+CATEGORIES:AI·산업
+URL:https://aws.amazon.com/events/reinvent/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T000000Z
+DTEND:20261201T003000Z
+SUMMARY:韓国 11月輸出入動向 (推定)
+DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\n日程情報であり、
+ 投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.motie.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gtcdc@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T190000Z
+DTEND:20261201T193000Z
+SUMMARY:エヌビディア GTC DC ジェンスン・フアン基調講演
+DESCRIPTION:米国 12/1(火) 14:00\n04:00 KST\nhttps://www.nvidia.com/en-us
+ /gtc-dc/attend/\n日程情報であり、投資助言ではありません
+ 。\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://www.nvidia.com/en-us/gtc-dc/attend/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:crdo-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T210500Z
+DTEND:20261201T213500Z
+SUMMARY:★ クレド FQ2決算
+DESCRIPTION:米国 12/1(火) 引け後\n≈ 06:05 KST\nhttps://s205.q4cdn.c
+ om/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fiscal-Year-202
+ 7-Financial-Results-Conference-Call-2026.pdf\n日程情報であり、投
+ 資助言ではありません。\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-
+ Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mrvl-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261201T213000Z
+DTEND:20261201T220000Z
+SUMMARY:マーベル FQ3決算
+DESCRIPTION:カスタムシリコン\n米国 12/1(火) 引け後、電話
+ 会議 13:30 PT\n≈ 06:30 KST\nhttps://investor.marvell.com/news-events/p
+ ress-releases/detail/1041/marvell-technology-inc-announces-conference-call
+ -to-review-third-quarter-of-fiscal-year-2027-financial-results\n日程情
+ 報であり、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:실적
+URL:https://investor.marvell.com/news-events/press-releases/detail/1041/mar
+ vell-technology-inc-announces-conference-call-to-review-third-quarter-of-f
+ iscal-year-2027-financial-results
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sp-rebal-ann@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:S&P 四半期リバランス発表(引け後)
+DESCRIPTION:米国現地日付\nhttps://press.spglobal.com/2026-12-04-Cheni
+ ere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-Mid
+ Cap-400-and-S-P-SmallCap-600\n日程情報であり、投資助言では
+ ありません。\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
+ ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsla-agm-2026@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261203T210000Z
+DTEND:20261203T213000Z
+SUMMARY:テスラ 定時株主総会
+DESCRIPTION:取締役3名の選任、報酬に関する勧告的決議、
+ 監査人の承認\n米国 12/3(木) 15:00 CT\n06:00 KST\nhttps://www.vote
+ tesla.com/annual-meeting-details/\n日程情報であり、投資助言で
+ はありません。\nstayhungryasi.com
+CATEGORIES:공시
+URL:https://www.votetesla.com/annual-meeting-details/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-jobs-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261204T133000Z
+DTEND:20261204T140000Z
+SUMMARY:★ 米国 11月雇用統計
+DESCRIPTION:米国 12/4(金) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule
+ /news_release/empsit.htm\n日程情報であり、投資助言ではあり
+ ません。\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/news_release/empsit.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spcx-lock180@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T143000Z
+DTEND:20261209T150000Z
+SUMMARY:スペースX 180日ロックアップ満了 残り株式の解除(
+ 最大8.0億株)
+DESCRIPTION:米国 12/9(水) 寄り付きから取引可能(契約上 12/8 
+ 火 引け後に満了)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-edg
+ ar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count=
+ 40\n日程情報であり、投資助言ではありません。\nstayhung
+ ryasi.com
+CATEGORIES:우주
+URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
+ 12&type=424B4&dateb=&owner=include&count=40
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-quad@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:先物・オプション同時満期(クアドルプル・ウィッ
+ チング)
+DESCRIPTION:https://www.krx.co.kr/\n日程情報であり、投資助言で
+ はありません。\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.krx.co.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-rev-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:TSMC 11月月次売上高
+DESCRIPTION:https://investor.tsmc.com/\n日程情報であり、投資助
+ 言ではありません。\nstayhungryasi.com
+CATEGORIES:AI·산업
+URL:https://investor.tsmc.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-dec@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T190000Z
+DTEND:20261209T193000Z
+SUMMARY:★ FOMC 政策金利決定 + ドットチャート
+DESCRIPTION:AVGO決算と同日\n米国 12/9(水) 14:00\n04:00 KST\nhttps:/
+ /www.federalreserve.gov/monetarypolicy/fomccalendars.htm\n日程情報で
+ あり、投資助言ではありません。\nstayhungryasi.com
+CATEGORIES:연준
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:avgo-q@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261209T210500Z
+DTEND:20261209T213500Z
+SUMMARY:★ ブロードコム FY26第4四半期決算
+DESCRIPTION:AI $21.7B・FY27 $115B・金融エクスポージャー\n米国
+  12/9(水) 引け後\n≈ 06:05 KST\nhttps://www.webull.com/news/155110959
+ 37917952\n日程情報であり、投資助言ではありません。\nst
+ ayhungryasi.com
+CATEGORIES:실적
+URL:https://www.webull.com/news/15511095937917952
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-nov@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261210T133000Z
+DTEND:20261210T140000Z
+SUMMARY:★ 米国 11月CPI
+DESCRIPTION:米国 12/10(木) 08:30\n22:30 KST\nhttps://www.bls.gov/schedul
+ e/news_release/cpi.htm\n日程情報であり、投資助言ではあり
+ ません。\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/news_release/cpi.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-k200-eff@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:KOSPI200・KOSDAQ150 定期変更適用
+DESCRIPTION:韓国取引所が11/18確定:KOSPI200は11銘柄採用・12銘
+ 柄除外(暁星・大徳電子・ソウル保証保険など採用)、KOS
+ DAQ150は16銘柄入替\nhttps://news.mtn.co.kr/article/202611181626253650
+ 6\n日程情報であり、投資助言ではありません。\nstayhungr
+ yasi.com
+CATEGORIES:지수
+URL:https://news.mtn.co.kr/article/2026111816262536506
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:russell-dec@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ラッセル 12月銘柄入替 適用(引け後)
+DESCRIPTION:米国現地日付\nhttps://mondovisione.com/media-and-resource
+ s/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstitut
+ ion-schedule-202691\n日程情報であり、投資助言ではありま
+ せん。\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://mondovisione.com/media-and-resources/news/ftse-russell-announce
+ s-december-2026-russell-us-indexes-reconstitution-schedule-202691
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cr@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:米国 つなぎ予算(CR)期限切れ
+DESCRIPTION:政府閉鎖の期限\n米国現地日付\nhttps://cra.org/gova
+ ffairs/blog/2026/09/fy2027-sept-update/\n日程情報であり、投資助
+ 言ではありません。\nstayhungryasi.com
+CATEGORIES:정치
+URL:https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-exp-2612a@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261211T000000Z
+DTEND:20261211T003000Z
+SUMMARY:韓国関税庁 12月1~10日輸出(半導体を含む速報)
+DESCRIPTION:09:00 KST\nhttps://www.korea.kr/briefing/pressReleaseView.do?ne
+ wsId=156793319\n日程情報であり、投資助言ではありません
+ 。\nstayhungryasi.com
+CATEGORIES:한국 매크로
+URL:https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ndx-recon@stayhungryasi.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:★ ナスダック100 年次銘柄入替発表(12/21寄り付き
+ 前適用)
+DESCRIPTION:アンソロピックは12/3に採用確定、その他の採
+ 用・除外\n米国 12/11(金) 引け後\nhttps://finviz.com/news/430081/
+ anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annu
+ al-december-reconstitution\n日程情報であり、投資助言ではあ
+ りません。\nstayhungryasi.com
+CATEGORIES:지수
+URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
+ ex-inclusion-to-coincide-with-annual-december-reconstitution
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:anth-lock1@stayhungryasi.com
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261215
