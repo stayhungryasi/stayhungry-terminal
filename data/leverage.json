@@ -1,9 +1,9 @@
 {
  "kind": "leverage",
  "schema": 1,
- "generated_kst": "2026-12-29 06:06",
+ "generated_kst": "2026-12-30 03:16",
  "asof": "2026-12-24",
- "asof_market": "2026-12-24",
+ "asof_market": "2026-12-28",
  "source": "Korea Financial Investment Association (KOFIA) FreeSIS: STATSCU0100000070BO credit balance, 060BO investor funds & forced liquidation, 020BO/030BO KOSPI·KOSDAQ. Values for day T are published on T+1.",
  "units": "credit, unpaid, deposit, collat, debt_all = trillion KRW (조원); forced = 100 million KRW (억원); p_* = 10-year percentile",
  "regime": {
@@ -107,10 +107,10 @@
   "p_unpaid": 80.8,
   "deposit": 85.757,
   "dep20": 0.8,
-  "kospi": 5246.43,
-  "kospi_dd1y": -42.4,
-  "kospi_date": "2026-12-24",
-  "kosdaq": 737.23
+  "kospi": 5139.09,
+  "kospi_dd1y": -43.6,
+  "kospi_date": "2026-12-28",
+  "kosdaq": 737.7
  },
  "detail": {
   "credit_ks": 19.908,
