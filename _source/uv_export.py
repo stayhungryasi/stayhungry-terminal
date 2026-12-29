@@ -147,12 +147,16 @@ def main():
     # EARNINGS page at 0 upcoming. Fill the companies it misses from the hub's own schedule
     # (data/schedule.json, from schedule-bot). Those times are KST: a US release before noon KST
     # is the prior US day after the close.
+    # The schedule writes Korean tickers bare ("005930"), the ranking with the exchange ("005930.KS").
+    def ranked(tk):
+        return next((t for t in (tk, f"{tk}.KS", f"{tk}.KQ") if t in ever), tk)
+
     have = {x["t"] for x in items if (x.get("date") or "") >= today}
     sched = read(out / "data/schedule.json", {}) or {}
     for e in sched.get("events") or []:
         if e.get("cat") != "실적" or not e.get("date"):
             continue
-        for tk in e.get("tickers") or []:
+        for tk in map(ranked, e.get("tickers") or []):
             if tk not in ever or tk in have:
                 continue
             d, hour = e["date"], ""
@@ -160,15 +164,21 @@ def main():
                 d, hour = (date.fromisoformat(d) - timedelta(days=1)).isoformat(), "amc"
             if d < today:
                 continue
-            items.append({"t": tk, "date": d, "hour": hour, "src": "schedule",
-                          "name": names_for(tk, name.get(tk, tk))})
+            row = {"t": tk, "date": d, "hour": hour, "src": "schedule", "name": names_for(tk, name.get(tk, tk))}
+            if e.get("country") == "kr" and (not e.get("time") or e.get("approx")):
+                # no confirmed clock time: without one the page would assume the US close, a day late
+                # in Korea. Use 09:00 KST and mark it as an estimate.
+                at = datetime.fromisoformat(f"{d}T{e.get('time') or '09:00'}:00+09:00")
+                row["utc"] = at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                row["est"] = True
+            items.append(row)
             have.add(tk)
     # clock time: a calendar row only knows the session, and TSMC or ASML report on their own local
     # clock, not around the US close (2026-12-23: TSMC was shown at 16:00 ET). When the schedule
     # has an exact time for the same report, pass it on; est = the company has not confirmed the date.
     for x in items:
         for e in sched.get("events") or []:
-            if (e.get("cat") != "실적" or x["t"] not in (e.get("tickers") or []) or not e.get("time")
+            if (e.get("cat") != "실적" or x["t"] not in map(ranked, e.get("tickers") or []) or not e.get("time")
                     or e.get("approx") or not e.get("date") or not x.get("date")
                     or abs((date.fromisoformat(e["date"]) - date.fromisoformat(x["date"])).days) > 1):
                 continue
