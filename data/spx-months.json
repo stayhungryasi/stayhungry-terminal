@@ -3,7 +3,7 @@
  "schema": 1,
  "start": "2015-02",
  "through": "2026-11",
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "months": [
   {
    "m": 1,
@@ -412,12 +412,12 @@
  ],
  "now": {
   "month": "2026-12",
-  "change": 1.01,
-  "sessions": 19
+  "change": 0.66,
+  "sessions": 20
  },
  "method": "Monthly change = last close of the previous month to last close of the month (%), price index without dividends. `n` = number of years counted, `up` = years the month rose, `rank` = order by average, `best`/`worst` = [year, change]. `years` = [year, [Jan..Dec]]. `now` = the month in progress, not counted. Only 11-12 cases per month, so one year can move an average a lot. Past record only, not a forecast.",
  "source": "Yahoo Finance ^GSPC daily close (breaking_bot data/cache/IDX_GSPC.csv)",
  "credit": "stayhungryasi.com",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "live": "https://stayhungryasi.com/live/spx-months.json"
 }
