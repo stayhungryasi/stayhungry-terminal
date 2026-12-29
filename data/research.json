@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-29",
- "count": 56,
+ "count": 57,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,110 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-30",
+   "asof": "2026-12-30",
+   "category": "ai",
+   "title": {
+    "ko": "삼성전자 4분기 잠정실적, 127조 원과 125조 원 중 어느 기준으로 볼까",
+    "en": "Samsung Q4 preliminary results: judge them against 127 trillion won, or 125?",
+    "es": "Preliminares del 4T de Samsung: ¿la vara son 127 billones de wones o 125?",
+    "ja": "サムスン電子の第4四半期暫定決算、127兆ウォンと125兆ウォンのどちらで測るか"
+   },
+   "dek": {
+    "ko": "증권사 20곳 평균은 영업이익 127.0조 원, 12/17 이후 나온 다섯 곳 평균은 125.1조 원이다. 1/8(추정) 발표 전에 볼 기준과 순서를 정리했다.",
+    "en": "Twenty brokers average KRW 127.0 trillion in operating profit; the five that published since 12/17 average 125.1 trillion. Which yardsticks to use, and in what order, before the 1/8 (estimated) release.",
+    "es": "Veinte casas promedian 127.0 billones de wones de utilidad operativa; las cinco que publicaron desde el 12/17, 125.1 billones. Qué varas usar y en qué orden antes del dato, estimado para el 1/8 (8 de enero).",
+    "ja": "証券会社20社の平均は営業利益127.0兆ウォン、12/17以降の5社平均は125.1兆ウォン。1/8(推定)の発表前に、見る基準と順番を整理した。"
+   },
+   "key": {
+    "value": "127.0 vs 125.1",
+    "label": {
+     "ko": "4분기 영업이익 예상(조 원): 20곳 평균과 12/17 이후 다섯 곳 평균",
+     "en": "Expected Q4 operating profit (KRW trillion): average of 20 brokers vs the five since 12/17",
+     "es": "Utilidad operativa esperada del 4T (billones de wones): 20 casas y las cinco desde el 12/17",
+     "ja": "第4四半期の営業利益予想(兆ウォン):20社平均と12/17以降の5社平均"
+    }
+   },
+   "points": {
+    "ko": [
+     "기준이 두 개다. 최근 두 달 20곳 평균은 매출 218.5조 원, 영업이익 127.0조 원이다. 12월에 새로 나온 여섯 곳은 123.0조~126.3조 원으로 모두 그 아래다.",
+     "그래도 사상 최대다. 3분기 확정치는 매출 195.3조 원, 영업이익 107.4조 원이다. 12월 추정치 중 가장 낮은 123.0조 원이 나와도 3분기보다 14.5% 많다(허브 계산).",
+     "발표 당일에는 부문별 숫자가 나오지 않는다. 잠정실적은 회사 전체의 매출과 영업이익만 알려 준다. 3분기 영업이익의 99.2%(106.5조 원)가 반도체였다. 반도체와 스마트폰을 나눠 보려면 1월 말 확정 실적을 기다려야 한다."
+    ],
+    "en": [
+     "There are two yardsticks. The two-month average of 20 brokers is revenue of KRW 218.5 trillion and operating profit of 127.0 trillion. The six estimates published in December run from 123.0 to 126.3 trillion, all below it.",
+     "It would still be a record. Final Q3 figures were revenue of KRW 195.3 trillion and operating profit of 107.4 trillion. Even the lowest December estimate, 123.0 trillion, is 14.5% above Q3 (our calculation).",
+     "No division figures come out on the day. Preliminary results give only company-wide revenue and operating profit. Chips made 99.2% of Q3 operating profit (KRW 106.5 trillion). Splitting chips from phones has to wait for the final results in late January."
+    ],
+    "es": [
+     "Hay dos varas. El promedio de dos meses de 20 casas es de 218.5 billones de wones en ingresos y 127.0 billones en utilidad operativa. Las seis estimaciones publicadas en diciembre van de 123.0 a 126.3 billones, todas por debajo.",
+     "Aun así sería récord. Las cifras finales del 3T fueron 195.3 billones de wones en ingresos y 107.4 billones en utilidad operativa. Incluso la estimación más baja de diciembre, 123.0 billones, supera al 3T en 14.5% (cálculo nuestro).",
+     "Ese día no habrá cifras por división. Los resultados preliminares solo dan ingresos y utilidad operativa de toda la empresa. Los chips aportaron el 99.2% de la utilidad operativa del 3T (106.5 billones). Para separar chips y teléfonos hay que esperar a los resultados finales de fines de enero."
+    ],
+    "ja": [
+     "基準が二つある。 直近2か月の20社平均は売上高218.5兆ウォン、営業利益127.0兆ウォン。12月に新しく出た6社は123.0兆〜126.3兆ウォンで、すべてそれを下回る。",
+     "それでも過去最高だ。 第3四半期の確定値は売上高195.3兆ウォン、営業利益107.4兆ウォン。12月の予想で最も低い123.0兆ウォンでも第3四半期を14.5%上回る(当サイト計算)。",
+     "発表当日に部門別の数字は出ない。 暫定決算で分かるのは会社全体の売上高と営業利益だけだ。第3四半期の営業利益の99.2%(106.5兆ウォン)が半導体だった。半導体とスマートフォンを分けて見るには1月末の確定決算を待つ必要がある。"
+    ]
+   },
+   "tickers": [
+    "005930"
+   ],
+   "tags": {
+    "ko": [
+     "삼성전자",
+     "실적",
+     "메모리"
+    ],
+    "en": [
+     "Samsung",
+     "Earnings",
+     "Memory"
+    ],
+    "es": [
+     "Samsung",
+     "Resultados",
+     "Memoria"
+    ],
+    "ja": [
+     "サムスン電子",
+     "決算",
+     "メモリー"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2027-01-08",
+     "text": {
+      "ko": "삼성전자 4분기 잠정실적(추정일)",
+      "en": "Samsung Q4 preliminary results (estimated date)",
+      "es": "Preliminares del 4T de Samsung (fecha estimada)",
+      "ja": "サムスン電子 第4四半期暫定決算(推定日)"
+     }
+    }
+   ],
+   "events": [
+    "sec-q4p"
+   ],
+   "slug": "samsung-q4-preliminary-checklist-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 14,
+   "url": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/",
+    "en": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-29",
    "asof": "2026-12-29",
@@ -6971,6 +7075,16 @@
     "ja": "サンタラリーの結果:12/23 → 1/5終値のS&P500騰落率を直近11回の平均(+0.23%)と照合"
    },
    "slug": "seasonality-01-santa-rally-2026-12"
+  },
+  {
+   "date": "2027-01-08",
+   "text": {
+    "ko": "삼성전자 4분기 잠정실적(추정일)",
+    "en": "Samsung Q4 preliminary results (estimated date)",
+    "es": "Preliminares del 4T de Samsung (fecha estimada)",
+    "ja": "サムスン電子 第4四半期暫定決算(推定日)"
+   },
+   "slug": "samsung-q4-preliminary-checklist-2026-12"
   },
   {
    "date": "2027-01-08",
