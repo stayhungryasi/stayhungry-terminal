@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-29",
+      "commit": "HEAD",
+      "message": "AI models: Dec 29 edition, 35 models × effort levels = 99 combinations. Kimi K3.2 Flash now has all five effort levels on the Artificial Analysis index v5.1.1 (28 at Low to 44 at Max, $0.35 to $1.64 per task) and its first time per task (36 minutes at Max). DeepSeek V4.1 Flash gains a Low level (35, $0.77). AA changed the cost per task of some models, for example Gemini 4 Neon Extra $7.54 → $10.81 and Qwen4 Max $3.65 → $2.38. No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-29",
       "commit": "6d5ebce",
       "message": "New research: the US chip export law expected to take effect on Jan 1, and the dates that matter for the Samsung and SK hynix fabs in China. KEY DATES: a ＋ on every upcoming date saves just that one to Google Calendar or as an .ics file. 5% FILINGS: the update time now says what really happens (scheduled for weekday evenings, usually lands early the next morning, Korea time)"
     },

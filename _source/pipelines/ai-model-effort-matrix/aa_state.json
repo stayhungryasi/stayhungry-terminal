@@ -98,10 +98,11 @@
     1.2
    ],
    "index": {
+    "low": 35.4,
     "high": 37.4,
     "max": 39.6
    },
-   "timed": true
+   "timed": false
   },
   "ernie-5-5-flash": {
    "name": "ERNIE 5.5 Flash Preview",
@@ -321,19 +322,11 @@
     1.2
    ],
    "index": {
+    "low": 27.9,
+    "medium": 33.1,
+    "high": 39.5,
+    "xhigh": 40.7,
     "max": 43.7
-   },
-   "timed": false
-  },
-  "ling-3-2-flash": {
-   "name": "Ling 3.2 Flash",
-   "vendor": "InclusionAI",
-   "price": [
-    0.3,
-    0.9
-   ],
-   "index": {
-    "max": 29.5
    },
    "timed": true
   },
@@ -513,7 +506,7 @@
    "name": "Beam 1.0",
    "vendor": "Reflection",
    "price": [
-    0.35,
+    0.33,
     1.1
    ],
    "index": {

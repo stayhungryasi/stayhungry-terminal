@@ -3028,5 +3028,70 @@
 "en": "Dashboard mapping 35 current major AI models × effort levels = 94 combinations onto five work areas, all on one yardstick, the Artificial Analysis index v5.1.1. As of 2026-12-26, updated when new models ship.",
 "es": "Panel que aplica 35 modelos de IA actuales × niveles de esfuerzo = 94 combinaciones a cinco áreas de trabajo con una sola vara, el índice de Artificial Analysis v5.1.1. Al 2026-12-26, se actualiza cuando salen modelos nuevos.",
 "ja": "現行の主要AIモデル35種 × 思考量 = 94通りを、Artificial Analysis指数 v5.1.1という一つの物差しで5つの業務に当てはめたダッシュボード。基準日 2026-12-26、新モデルが出れば更新。"
+},
+"실무 5대 업무 기준 · 현존 주요 모델 35종 × 노력 단계 = 조합 99개 · 한 잣대(AA 지수 v5.1.1)": {
+"en": "Based on five real work areas · 35 current major models × effort levels = 99 combinations · one yardstick (AA index v5.1.1)",
+"es": "Según cinco áreas de trabajo reales · 35 modelos principales actuales × niveles de esfuerzo = 99 combinaciones · una sola vara (índice AA v5.1.1)",
+"ja": "実務5業務基準 · 現行の主要モデル35種 × 思考量 = 99通り · 一つの物差し（AA指数 v5.1.1）"
+},
+"현존 주요 AI 모델 35종 × 노력 단계 = 조합 99개를 Artificial Analysis 지수 v5.1.1 한 잣대로 실무 5대 업무에 매핑한 대시보드. 기준일 2026-12-29, 새 모델이 나오면 갱신.": {
+"en": "Dashboard mapping 35 current major AI models × effort levels = 99 combinations onto five work areas, all on one yardstick, the Artificial Analysis index v5.1.1. As of 2026-12-29, updated when new models ship.",
+"es": "Panel que aplica 35 modelos de IA actuales × niveles de esfuerzo = 99 combinaciones a cinco áreas de trabajo con una sola vara, el índice de Artificial Analysis v5.1.1. Al 2026-12-29, se actualiza cuando salen modelos nuevos.",
+"ja": "現行の主要AIモデル35種 × 思考量 = 99通りを、Artificial Analysis指数 v5.1.1という一つの物差しで5つの業務に当てはめたダッシュボード。基準日 2026-12-29、新モデルが出れば更新。"
+},
+"구글 신작 Gemini Helium(12/18, $1.50/$7.50): 엑스트라 지수 55·과제당 $3.80로 같은 단가의 Gemini 4 Hydrogen(51, $3.74)보다 높습니다. 구글 최상위는 여전히 Gemini 4 Neon(59, $10.81).": {
+"en": "Google's new Gemini Helium (Dec 18, $1.50/$7.50): index 55 at $3.80 per task at Extra, above Gemini 4 Hydrogen (51, $3.74) at the same token price. Google's top model is still Gemini 4 Neon (59, $10.81).",
+"es": "El nuevo Gemini Helium de Google (18 dic, $1.50/$7.50): índice 55 a $3.80 por tarea en extra alto, por encima de Gemini 4 Hydrogen (51, $3.74) con el mismo precio por token. El mejor de Google sigue siendo Gemini 4 Neon (59, $10.81).",
+"ja": "Googleの新作Gemini Helium（12/18、$1.50/$7.50）：エクストラで指数55・タスク当たり$3.80と、同じ単価のGemini 4 Hydrogen（51、$3.74）より高い。Googleの最上位は今もGemini 4 Neon（59、$10.81）。"
+},
+"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 43, $4.55), 그다음은 Ling 3.3 Flash(41, 비용 미측정), DeepSeek V4.1 Flash(40, $1.17), Mistral 5 Flash(37, $0.97), GLM-5.4(37, $9.25)입니다. GLM-5.4는 상업 이용에 조건이 있습니다. Kimi는 GDP.pdf 50.6%로 전체 1위지만 과제당 38분이 걸립니다.": {
+"en": "The No. 1 open-weights model is Kimi K3.1 Pro (index 43, $4.55), followed by Ling 3.3 Flash (41, cost not measured), DeepSeek V4.1 Flash (40, $1.17), Mistral 5 Flash (37, $0.97) and GLM-5.4 (37, $9.25). GLM-5.4 comes with conditions on commercial use. Kimi's GDP.pdf of 50.6% is No. 1 overall, but it takes 38 minutes per task.",
+"es": "El n.º 1 de pesos abiertos es Kimi K3.1 Pro (índice 43, $4.55), seguido de Ling 3.3 Flash (41, costo sin medir), DeepSeek V4.1 Flash (40, $1.17), Mistral 5 Flash (37, $0.97) y GLM-5.4 (37, $9.25). GLM-5.4 tiene condiciones para el uso comercial. El GDP.pdf de Kimi, 50.6%, es el n.º 1 absoluto, pero tarda 38 minutos por tarea.",
+"ja": "オープンウェイト1位はKimi K3.1 Pro（指数43、$4.55）、次いでLing 3.3 Flash（41、コスト未測定）、DeepSeek V4.1 Flash（40、$1.17）、Mistral 5 Flash（37、$0.97）、GLM-5.4（37、$9.25）です。GLM-5.4は商用利用に条件があります。KimiはGDP.pdf 50.6%で全体1位ですが、タスク当たり38分かかります。"
+},
+"12/23판에서 Muse Glimmer 1.5를 과제당 249분으로 가장 느린 모델이라고 썼지만, 지금 AA 값은 6.3분(출력 초당 197토큰)입니다. 12/24판에서는 17분, 12/26판에서는 11분이었습니다. AA의 속도와 시간은 실시간 값이라 제공사에 따라 크게 달라집니다. 지금 가장 오래 걸리는 조합은 Fable 5.2 최대(51분)입니다.": {
+"en": "The Dec 23 edition said Muse Glimmer 1.5 was the slowest model at 249 minutes per task, but AA now shows 6.3 minutes (197 output tokens per second). The Dec 24 edition showed 17 minutes and the Dec 26 edition 11 minutes. AA's speed and time figures are live values and vary widely by provider. The combination that takes longest now is Fable 5.2 Max (51 minutes).",
+"es": "La edición del 23 dic decía que Muse Glimmer 1.5 era el modelo más lento, con 249 minutos por tarea, pero AA muestra ahora 6.3 minutos (197 tokens de salida por segundo). En la edición del 24 dic eran 17 minutos y en la del 26 dic, 11 minutos. Las cifras de velocidad y tiempo de AA son valores en vivo y cambian mucho según el proveedor. La combinación que más tarda ahora es Fable 5.2 máximo (51 minutos).",
+"ja": "12/23版ではMuse Glimmer 1.5をタスク当たり249分で最も遅いモデルと書きましたが、現在のAAの値は6.3分（出力 毎秒197トークン）です。12/24版では17分、12/26版では11分でした。AAの速度と時間はリアルタイムの値で、提供会社によって大きく変わります。いま最も時間がかかる組み合わせはFable 5.2 最大（51分）です。"
+},
+"GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 값이 있어 비교용으로 실었습니다. 과제당 비용이 없는 모델(Muse Wonder Full, Ling 3.3 Flash)은 점수만 싣고 비용·속도 추천에서 뺐고, 시간이 아직 없는 단계(DeepSeek V4.1 Flash 낮음)는 속도 추천에서 뺐습니다.": {
+"en": "GPT-6.3 Astra's Persistent mode is left out because it is not an effort level. Claude Opus 5.5 and Sonnet 5.5 are off the AA leaderboard (replaced by their successors), but their model pages still carry values, so they are kept for comparison. Models without a cost per task (Muse Wonder Full, Ling 3.3 Flash) show scores only and are left out of the cost and speed picks, and a level without a time yet (DeepSeek V4.1 Flash Low) is left out of the speed picks.",
+"es": "El modo Persistent de GPT-6.3 Astra se excluye porque no es un nivel de esfuerzo. Claude Opus 5.5 y Sonnet 5.5 ya no están en la clasificación de AA (los reemplazaron sus sucesores), pero sus páginas aún tienen valores, así que se mantienen para comparar. Los modelos sin costo por tarea (Muse Wonder Full, Ling 3.3 Flash) solo muestran puntuaciones y quedan fuera de las opciones de costo y velocidad, y el nivel que aún no tiene tiempo (DeepSeek V4.1 Flash bajo) queda fuera de las opciones de velocidad.",
+"ja": "GPT-6.3 AstraのPersistentモードは思考量の段階ではないため外しました。Claude Opus 5.5・Sonnet 5.5はAAの順位表から外れました（後継モデルに交代）が、モデルページに値があるため比較用に載せています。タスク当たりコストがないモデル（Muse Wonder Full、Ling 3.3 Flash）はスコアだけを載せてコスト・速度の推奨から外し、時間がまだない段階（DeepSeek V4.1 Flash 低）は速度の推奨から外しました。"
+},
+"Muse Glimmer 1.5(12/18, 오픈 웨이트, $0.30/$1.20): 지수 31에 과제당 $2.77, 6.3분입니다. 같은 Meta의 Muse Ember 1.1 최대(37, $0.09, 6.6분)가 지수와 비용에서 크게 앞서고 시간은 비슷합니다.": {
+"en": "Muse Glimmer 1.5 (Dec 18, open weights, $0.30/$1.20): index 31 at $2.77 and 6.3 minutes per task. Meta's own Muse Ember 1.1 Max (37, $0.09, 6.6 minutes) is well ahead on index and cost, and about the same on time.",
+"es": "Muse Glimmer 1.5 (18 dic, pesos abiertos, $0.30/$1.20): índice 31 a $2.77 y 6.3 minutos por tarea. Muse Ember 1.1 máximo, también de Meta (37, $0.09, 6.6 minutos), lo supera con claridad en índice y costo, con un tiempo parecido.",
+"ja": "Muse Glimmer 1.5（12/18、オープンウェイト、$0.30/$1.20）：指数31でタスク当たり$2.77、6.3分です。同じMetaのMuse Ember 1.1 最大（37、$0.09、6.6分）が指数とコストで大きく上回り、時間は同程度です。"
+},
+"과제당 1달러대: Opus 5.6 낮음($1.44)과 중간($1.62)이 지수 59로 가장 높고, 그다음이 지수 54인 GPT-6.2 Sol 최대($1.14)·GPT-6.3 Astra 중간($1.20)·Sonnet 5.6 높음($1.42)입니다. 1달러 아래에서는 GPT-6.2 Sol 엑스트라(52, $0.73)가 1위입니다.": {
+"en": "In the $1–2 per task range, Opus 5.6 Low ($1.44) and Medium ($1.62) are highest at index 59, followed at index 54 by GPT-6.2 Sol Max ($1.14), GPT-6.3 Astra Medium ($1.20) and Sonnet 5.6 High ($1.42). Under $1, GPT-6.2 Sol Extra (52, $0.73) is No. 1.",
+"es": "En el rango de $1–2 por tarea, Opus 5.6 bajo ($1.44) y medio ($1.62) son los más altos con índice 59, seguidos con índice 54 por GPT-6.2 Sol máximo ($1.14), GPT-6.3 Astra medio ($1.20) y Sonnet 5.6 alto ($1.42). Por debajo de $1, GPT-6.2 Sol extra alto (52, $0.73) es el n.º 1.",
+"ja": "タスク当たり1ドル台では、Opus 5.6 低（$1.44）と中（$1.62）が指数59で最も高く、次が指数54のGPT-6.2 Sol 最大（$1.14）・GPT-6.3 Astra 中（$1.20）・Sonnet 5.6 高（$1.42）です。1ドル未満ではGPT-6.2 Sol エクストラ（52、$0.73）が1位です。"
+},
+"<span><b>12/26판 이후 바뀐 것 세 가지.</b> ① <b>Kimi K3.2 Flash</b>에 낮음(28)·중간(33)·높음(39)·엑스트라(41) 단계가 추가되고 과제당 시간도 처음 나왔습니다. 최대(44)는 과제당 36분으로 느린 편입니다. ② DeepSeek V4.1 Flash에 낮음 단계(지수 35, $0.77)가 추가됐습니다. ③ AA가 일부 모델의 <b>과제당 비용을 바꿨습니다</b>. Gemini 4 Neon 엑스트라는 $7.54 → $10.81, GLM-5.4 최대는 $6.57 → $9.25로 올랐고, Qwen4 Max는 $3.65 → $2.38로 내렸습니다. 지수 1위(Opus 5.6 최대, 65)와 업무별 추천은 모두 그대로입니다.</span>": {
+"en": "<span><b>Three changes since the Dec 26 edition.</b> ① <b>Kimi K3.2 Flash</b> gained the Low (28), Medium (33), High (39) and Extra (41) levels, and its time per task appeared for the first time. Max (44) is on the slow side at 36 minutes per task. ② DeepSeek V4.1 Flash gained a Low level (index 35, $0.77). ③ AA <b>changed the cost per task</b> of some models. Gemini 4 Neon Extra rose from $7.54 → $10.81 and GLM-5.4 Max from $6.57 → $9.25, while Qwen4 Max fell from $3.65 → $2.38. The index No. 1 (Opus 5.6 Max, 65) and the picks in every work area are unchanged.</span>",
+"es": "<span><b>Tres cambios desde la edición del 26 dic.</b> ① <b>Kimi K3.2 Flash</b> sumó los niveles bajo (28), medio (33), alto (39) y extra alto (41), y apareció por primera vez su tiempo por tarea. Máximo (44) es más bien lento, con 36 minutos por tarea. ② DeepSeek V4.1 Flash sumó el nivel bajo (índice 35, $0.77). ③ AA <b>cambió el costo por tarea</b> de algunos modelos. Gemini 4 Neon extra alto subió de $7.54 → $10.81 y GLM-5.4 máximo de $6.57 → $9.25, mientras que Qwen4 Max bajó de $3.65 → $2.38. El n.º 1 del índice (Opus 5.6 máximo, 65) y las opciones de cada área no cambian.</span>",
+"ja": "<span><b>12/26版以降に変わった3つの点。</b> ① <b>Kimi K3.2 Flash</b>に低（28）・中（33）・高（39）・エクストラ（41）の段階が加わり、タスク当たり時間も初めて出ました。最大（44）はタスク当たり36分と遅めです。② DeepSeek V4.1 Flashに低の段階（指数35、$0.77）が加わりました。③ AAが一部モデルの<b>タスク当たりコストを変更しました</b>。Gemini 4 Neon エクストラは$7.54 → $10.81、GLM-5.4 最大は$6.57 → $9.25に上がり、Qwen4 Maxは$3.65 → $2.38に下がりました。指数1位（Opus 5.6 最大、65）と業務別の推奨はすべて変わりません。</span>"
+},
+"AA가 바꾼 과제당 비용(12/26판 → 이번 판): Gemini 4 Neon 중간 $2.18 → $3.58, 엑스트라 $7.54 → $10.81. GLM-5.4 낮음 $3.43 → $8.42, 최대 $6.57 → $9.25. Qwen4 Max $3.65 → $2.38. Mistral Large 4 $2.77 → $1.79. Gemini Helium 낮음 $0.21 → $0.27. 토큰 단가와 출력 토큰 수는 그대로라 입력 쪽 비용이 바뀐 것으로 보입니다(추정). AA가 밝힌 이유는 확인하지 못했습니다.": {
+"en": "Costs per task that AA changed (Dec 26 edition → this one): Gemini 4 Neon Medium $2.18 → $3.58, Extra $7.54 → $10.81. GLM-5.4 Low $3.43 → $8.42, Max $6.57 → $9.25. Qwen4 Max $3.65 → $2.38. Mistral Large 4 $2.77 → $1.79. Gemini Helium Low $0.21 → $0.27. Token prices and output token counts are the same, so the input side of the cost seems to have changed (estimate). We could not confirm a reason given by AA.",
+"es": "Costos por tarea que AA cambió (edición del 26 dic → esta): Gemini 4 Neon medio $2.18 → $3.58, extra alto $7.54 → $10.81. GLM-5.4 bajo $3.43 → $8.42, máximo $6.57 → $9.25. Qwen4 Max $3.65 → $2.38. Mistral Large 4 $2.77 → $1.79. Gemini Helium bajo $0.21 → $0.27. Los precios por token y los tokens de salida son los mismos, así que parece haber cambiado el costo de entrada (estimación). No pudimos confirmar un motivo dado por AA.",
+"ja": "AAが変更したタスク当たりコスト（12/26版 → 今回の版）：Gemini 4 Neon 中 $2.18 → $3.58、エクストラ $7.54 → $10.81。GLM-5.4 低 $3.43 → $8.42、最大 $6.57 → $9.25。Qwen4 Max $3.65 → $2.38。Mistral Large 4 $2.77 → $1.79。Gemini Helium 低 $0.21 → $0.27。トークン単価と出力トークン数は同じなので、入力側のコストが変わったとみられます（推定）。AAが示した理由は確認できませんでした。"
+},
+"Kimi K3.2 Flash(12/21, $0.30/$1.20): AA 지수 28 → 33 → 39 → 41 → 44(낮음 → 최대), 과제당 $0.35 → $0.59 → $0.80 → $0.96 → $1.64. 최대는 Kimi K3.1 Pro(43, $4.55)보다 지수가 1점 높고 비용은 36%입니다. 다만 환각 억제는 16 vs 30, Terminal-Bench 4.1은 58.6% vs 69.2%로 뒤집니다. 출력 토큰이 과제당 296.9k로 많아 초당 138토큰의 속도에도 36분이 걸립니다. 가중치는 아직 공개 전입니다.": {
+"en": "Kimi K3.2 Flash (Dec 21, $0.30/$1.20): AA index 28 → 33 → 39 → 41 → 44 (Low → Max), at $0.35 → $0.59 → $0.80 → $0.96 → $1.64 per task. Max is 1 point above Kimi K3.1 Pro (43, $4.55) on the index at 36% of the cost. But it trails on hallucination control, 16 vs 30, and Terminal-Bench 4.1, 58.6% vs 69.2%. It writes a lot, 296.9k output tokens per task, so it takes 36 minutes even at 138 tokens per second. The weights are not public yet.",
+"es": "Kimi K3.2 Flash (21 dic, $0.30/$1.20): índice AA 28 → 33 → 39 → 41 → 44 (bajo → máximo), a $0.35 → $0.59 → $0.80 → $0.96 → $1.64 por tarea. Máximo supera por 1 punto de índice a Kimi K3.1 Pro (43, $4.55) con el 36% del costo. Pero queda por detrás en control de alucinaciones, 16 vs 30, y en Terminal-Bench 4.1, 58.6% vs 69.2%. Escribe mucho, 296.9k tokens de salida por tarea, así que tarda 36 minutos incluso a 138 tokens por segundo. Los pesos aún no son públicos.",
+"ja": "Kimi K3.2 Flash（12/21、$0.30/$1.20）：AA指数28 → 33 → 39 → 41 → 44（低 → 最大）、タスク当たり$0.35 → $0.59 → $0.80 → $0.96 → $1.64。最大はKimi K3.1 Pro（43、$4.55）より指数が1点高く、コストは36%です。ただし幻覚抑制は16 vs 30、Terminal-Bench 4.1は58.6% vs 69.2%で下回ります。出力がタスク当たり296.9kトークンと多く、毎秒138トークンの速度でも36分かかります。重みはまだ公開前です。"
+},
+"낮음→높음에서 지수가 11점 오르고, 엑스트라→최대는 +3점에 비용 ×1.7입니다. 환각 억제는 최대(16)에서만 0을 넘습니다.": {
+"en": "Low → High adds 11 points to the index, and Extra → Max adds +3 at ×1.7 the cost. Hallucination control is above 0 only at Max (16).",
+"es": "De bajo → alto el índice sube 11 puntos, y de extra alto → máximo sube +3 con un costo ×1.7. El control de alucinaciones solo supera 0 en máximo (16).",
+"ja": "低→高で指数が11点上がり、エクストラ→最大は+3点でコスト ×1.7です。幻覚抑制が0を超えるのは最大（16）だけです。"
+},
+"낮음에서 최대까지 지수 +5, 비용 ×1.5입니다. 낮음은 과제당 시간이 아직 미측정입니다.": {
+"en": "From Low to Max the index rises +5 at ×1.5 the cost. Time per task at Low has not been measured yet.",
+"es": "De bajo a máximo el índice sube +5 con un costo ×1.5. El tiempo por tarea en bajo aún no se ha medido.",
+"ja": "低から最大まで指数 +5、コスト ×1.5です。低のタスク当たり時間はまだ未測定です。"
 }
 }
