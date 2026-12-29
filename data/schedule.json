@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-25 09:58",
- "data_updated": "2026-12-25",
- "last_sent_kst": "2026-12-25 09:23",
- "next_send": "2026-12-29",
+ "generated_kst": "2026-12-29 09:23",
+ "data_updated": "2026-12-29",
+ "last_sent_kst": "2026-12-29 09:22",
+ "next_send": "2027-01-01",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -37,218 +37,8 @@
    "HD현대중공업"
   ]
  },
- "count": 58,
+ "count": 55,
  "events": [
-  {
-   "id": "kr-k200-eff",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "코스피200·코스닥150 정기변경 적용",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "kr",
-   "source": "https://news.mtn.co.kr/article/2026111816262536506",
-   "updated": "2026-12-11",
-   "change": "거래소 11/18 확정 반영: 추정 → 확정",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "KOSPI 200 / KOSDAQ 150 periodic rebalancing effective",
-     "p": "Confirmed by KRX on Nov 18: KOSPI 200 adds 11, drops 12 (incl. Hyosung, Daeduck Electronics, Seoul Guarantee Insurance in); KOSDAQ 150 swaps 16",
-     "l": "",
-     "c": "Confirmed by KRX on Nov 18: estimated → confirmed",
-     "r": ""
-    },
-    "es": {
-     "t": "Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150",
-     "p": "Confirmado por KRX el 18 nov: KOSPI 200 incorpora 11 y excluye 12 (entran Hyosung, Daeduck Electronics, Seoul Guarantee Insurance, entre otras); KOSDAQ 150 cambia 16",
-     "l": "",
-     "c": "Confirmado por KRX el 18 nov: estimado → confirmado",
-     "r": ""
-    },
-    "ja": {
-     "t": "KOSPI200・KOSDAQ150 定期変更適用",
-     "p": "韓国取引所が11/18確定:KOSPI200は11銘柄採用・12銘柄除外(暁星・大徳電子・ソウル保証保険など採用)、KOSDAQ150は16銘柄入替",
-     "l": "",
-     "c": "韓国取引所11/18確定を反映:推定 → 確定",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "russell-dec",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "러셀 12월 재구성 적용(장 마감 후)",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://mondovisione.com/media-and-resources/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-schedule-202691",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Russell December reconstitution effective (after the close)",
-     "p": "",
-     "l": "US local date",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "Entra en vigor la reconstitución de diciembre de Russell (tras el cierre)",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "ラッセル 12月銘柄入替 適用(引け後)",
-     "p": "",
-     "l": "米国現地日付",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "us-cr",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "미국 임시예산(CR) 만료",
-   "point": "셧다운 시한",
-   "cat": "정치",
-   "tickers": [],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "임시예산 연장 통과(하원 344대 74·상원 82대 14) — 3/19까지, 셧다운 없음",
-   "i18n": {
-    "en": {
-     "t": "US continuing resolution (CR) expires",
-     "p": "Shutdown deadline",
-     "l": "US local date",
-     "c": "",
-     "r": "Stopgap extension passed (House 344–74, Senate 82–14) — through Mar 19, no shutdown"
-    },
-    "es": {
-     "t": "Vence la resolución continua (CR) de EE. UU.",
-     "p": "Fecha límite para el cierre del gobierno",
-     "l": "fecha local de EE. UU.",
-     "c": "",
-     "r": "Prórroga presupuestaria aprobada (Cámara 344–74, Senado 82–14) — hasta el 19 mar, sin cierre"
-    },
-    "ja": {
-     "t": "米国 つなぎ予算(CR)期限切れ",
-     "p": "政府閉鎖の期限",
-     "l": "米国現地日付",
-     "c": "",
-     "r": "つなぎ予算延長が可決(下院344対74・上院82対14)— 3/19まで、政府閉鎖なし"
-    }
-   }
-  },
-  {
-   "id": "kr-exp-2612a",
-   "date": "2026-12-11",
-   "time": "09:00",
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "관세청 12월 1~10일 수출(반도체 포함 속보)",
-   "point": "",
-   "cat": "한국 매크로",
-   "tickers": [],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "kr",
-   "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319",
-   "updated": "",
-   "change": "",
-   "result": "377억 달러, 전년 대비 +83.4%, 반도체 181억 달러(+243.8%)로 비중 48.1%",
-   "i18n": {
-    "en": {
-     "t": "Korea Customs: Dec 1–10 exports (flash, incl. chips)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "$37.7B, +83.4% y/y; chips $18.1B (+243.8%), 48.1% of the total"
-    },
-    "es": {
-     "t": "Aduanas de Corea: exportaciones del 1 al 10 de diciembre (avance, con chips)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "37.7 mil millones de dólares, +83.4% anual; chips 18.1 mil millones (+243.8%), 48.1% del total"
-    },
-    "ja": {
-     "t": "韓国関税庁 12月1~10日輸出(半導体を含む速報)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "377億ドル、前年比+83.4%、半導体181億ドル(+243.8%)で比率48.1%"
-    }
-   }
-  },
-  {
-   "id": "ndx-recon",
-   "date": "2026-12-12",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 12/11(금) 장 마감 후",
-   "title": "나스닥100 연간 재구성 발표",
-   "point": "앤트로픽은 12/3 편입 확정, 나머지 편입·편출",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
-   "updated": "2026-12-09",
-   "change": "나스닥 12/3 공지로 확정: 추정 → 확정, 발표 12/11(미국) 장 마감 후 = 한국 12/12",
-   "result": "편입 ANT·GM·HLT·KMB·MDLN, 편출 ALNY·CRWV·DXCM·MCHP·ODFL — 12/21 장 전 적용",
-   "i18n": {
-    "en": {
-     "t": "Nasdaq-100 annual reconstitution announcement (effective before the open Dec 21)",
-     "p": "Anthropic already confirmed on Dec 3; other additions and removals",
-     "l": "US Dec 11 (Fri) after close",
-     "c": "Confirmed by Nasdaq's Dec 3 notice: estimated → confirmed, announced after the US close on Dec 11 (Dec 12 KST)",
-     "r": "Added ANT, GM, HLT, KMB, MDLN; removed ALNY, CRWV, DXCM, MCHP, ODFL; effective before the open Dec 21"
-    },
-    "es": {
-     "t": "Anuncio de la reconstitución anual del Nasdaq-100 (vigente antes de la apertura del 21 dic)",
-     "p": "Anthropic ya confirmada el 3 dic; demás altas y bajas",
-     "l": "EE. UU. 11 dic (vie) tras el cierre",
-     "c": "Confirmado por el aviso de Nasdaq del 3 dic: estimado → confirmado, anuncio tras el cierre del 11 dic en EE. UU. (12 dic KST)",
-     "r": "Altas: ANT, GM, HLT, KMB, MDLN; bajas: ALNY, CRWV, DXCM, MCHP, ODFL; vigente antes de la apertura del 21 dic"
-    },
-    "ja": {
-     "t": "ナスダック100 年次銘柄入替発表(12/21寄り付き前適用)",
-     "p": "アンソロピックは12/3に採用確定、その他の採用・除外",
-     "l": "米国 12/11(金) 引け後",
-     "c": "ナスダック12/3発表で確定:推定 → 確定、米国12/11引け後発表(日本時間12/12)",
-     "r": "採用 ANT・GM・HLT・KMB・MDLN、除外 ALNY・CRWV・DXCM・MCHP・ODFL(12/21寄り付き前適用)"
-    }
-   }
-  },
   {
    "id": "anth-lock1",
    "date": "2026-12-15",
@@ -1090,8 +880,8 @@
   {
    "id": "kr-exp-dec",
    "date": "2027-01-01",
-   "time": "09:00",
-   "approx": false,
+   "time": "11:00",
+   "approx": true,
    "end": null,
    "local": "",
    "title": "한국 12월·연간 수출입동향",
@@ -1099,32 +889,32 @@
    "cat": "한국 매크로",
    "tickers": [],
    "imp": 2,
-   "status": "estimated",
+   "status": "report",
    "country": "kr",
-   "source": "https://www.motie.go.kr/",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://www.news1.kr/economy/trend/6399257",
+   "updated": "2026-12-29",
+   "change": "1/1 발표 계획 보도, 시각 09:00 → 11:00경(전년 기준)",
    "result": "",
    "i18n": {
     "en": {
      "t": "Korea December & full-year trade data",
      "p": "",
      "l": "",
-     "c": "",
+     "c": "Estimated → reported: Jan 1 release per press; time moved 09:00 → about 11:00 on last year's release time",
      "r": ""
     },
     "es": {
      "t": "Comercio exterior de Corea de diciembre y anual",
      "p": "",
      "l": "",
-     "c": "",
+     "c": "De estimado a reportado: publicación el 1 ene según prensa; hora 09:00 → aprox. 11:00 según el año pasado",
      "r": ""
     },
     "ja": {
      "t": "韓国 12月・年間輸出入動向",
      "p": "",
      "l": "",
-     "c": "",
+     "c": "推定→報道:1/1発表と報道、時刻は前年の発表時刻を基準に09:00→11:00頃",
      "r": ""
     }
    }
@@ -1253,6 +1043,94 @@
      "p": "",
      "l": "米国現地日付",
      "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "nvda-ces27",
+   "date": "2027-01-06",
+   "time": "05:00",
+   "approx": true,
+   "end": null,
+   "local": "미국 1/5(화) 12:00 PT",
+   "title": "엔비디아 젠슨 황 CES 연설",
+   "point": "초청 행사, 회사 공식 발표 전",
+   "cat": "AI·산업",
+   "tickers": [
+    "NVDA"
+   ],
+   "imp": 2,
+   "status": "report",
+   "country": "us",
+   "source": "https://mbiz.heraldcorp.com/article/10970793",
+   "updated": "2026-12-29",
+   "change": "신규: 1/5(현지) 연설 보도",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Nvidia CEO Jensen Huang's CES talk",
+     "p": "Invitation-only; not yet announced by the company",
+     "l": "US Jan 5 (Tue) 12:00 PT",
+     "c": "New: Jan 5 (local) talk per press reports",
+     "r": ""
+    },
+    "es": {
+     "t": "Charla de Jensen Huang (Nvidia) en CES",
+     "p": "Solo con invitación; la empresa aún no la anuncia",
+     "l": "EE. UU., 5 ene (mar) 12:00 PT",
+     "c": "Nuevo: charla el 5 ene (hora local) según prensa",
+     "r": ""
+    },
+    "ja": {
+     "t": "エヌビディア ジェンスン・フアンCEOのCES講演",
+     "p": "招待制、会社の公式発表前",
+     "l": "米国 1/5(火) 12:00 PT",
+     "c": "新規:1/5(現地)講演の報道",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "sec-q4p",
+   "date": "2027-01-08",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "삼성전자 4분기 잠정실적",
+   "point": "",
+   "cat": "실적",
+   "tickers": [
+    "005930"
+   ],
+   "imp": 3,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.knowingasset.com/app/calendar/13581",
+   "updated": "2026-12-29",
+   "change": "신규: 전년 관례 기준 추정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Samsung Electronics Q4 preliminary results",
+     "p": "",
+     "l": "",
+     "c": "New: estimate based on last year's timing",
+     "r": ""
+    },
+    "es": {
+     "t": "Resultados preliminares del 4T de Samsung Electronics",
+     "p": "",
+     "l": "",
+     "c": "Nuevo: estimación según la fecha del año pasado",
+     "r": ""
+    },
+    "ja": {
+     "t": "サムスン電子 第4四半期暫定決算",
+     "p": "",
+     "l": "",
+     "c": "新規:前年の日程に基づく推定",
      "r": ""
     }
    }
@@ -2541,6 +2419,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
