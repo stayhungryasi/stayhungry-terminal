@@ -2110,5 +2110,37 @@
    "es": "Primero, lo que ocurre hoy y mañana. Ayer tratamos el último día para operar con derecho a dividendo; hoy tocan el ex-dividendo y la última sesión. Segundo, el informe publicado hoy: los permisos vencen antes de que llegue la nueva ley. Ambas fechas se basan en la prensa, y algunos medios sitúan la ley en el 2/1. Tercero, la cita de la Fed de esta semana. Ya hablamos de las minutas el 27/12; lo nuevo es cuánto se movió el mercado en publicaciones anteriores. Dieciséis casos son pocos: es un registro del pasado, no un pronóstico. Fuera: el alza del S&P 500 en diciembre, +1,01% al 28/12 frente al +1,17% de ayer, un cambio pequeño; la proximidad de crisis, sin cambios en 25,6; el índice Buffett, el VIX y el apalancamiento en Corea, todos al 24/12, con más de dos días; y el lock-up de SpaceX, a 37 días.",
    "ja": "今日と明日に実際にある日程を先頭に置いた。昨日は最終約定日を扱い、今日は配当落ちと明日の最終取引に移った。2番目は今日公開したリサーチから選んだ。新法より先に承認の期限が来る。期限と成立日は報道に基づくもので、成立日を1/2とする報道もある。3番目は今週の日程。議事要旨は12/27にも扱ったが、今回は公表日に市場がどれだけ動いたかを新たに加えた。16回は件数が少なく、予測ではない。S&P500の12月の上昇率は12/28終値までで+1.01%と、昨日の+1.17%からやや縮んだが、変化が小さいため外した。危機接近度(25.6)は変わらず、バフェット指数・VIXと韓国の信用取引指標(いずれも12/24時点)は2日超のため、スペースXロックアップ(D-37)はまだ先のため外した。"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>오늘(12/30)이 한국 증시 올해 마지막 거래일.</b></a> 다음 거래는 1/4(월) 10시. 쉬는 사이 FOMC 의사록(12/31 04:00)과 12월·연간 수출입(1/1 11시경, 보도 기준)이 나온다.",
+    "en": "<a href=\"#schedule\"><b>Korea’s last trading day of 2026 is today.</b></a> It reopens Jan 4, 10:00 KST. In between: Fed minutes (today, 2 pm ET), Korea trade data (Jan 1).",
+    "es": "<a href=\"#schedule\"><b>Corea cierra hoy su año bursátil.</b></a> Reabre el 4/1 a las 10:00 KST. Antes: minutas de la Fed (hoy, 14:00 ET) y comercio coreano (1/1).",
+    "ja": "<a href=\"#schedule\"><b>今日(12/30)は韓国市場の年内最終取引日。</b></a>次の取引は1/4(月)10時。休場中にFOMC議事要旨(12/31 04:00)と韓国の12月・年間輸出入(1/1 11時頃、報道)が出る。"
+   },
+   {
+    "href": "#spcxlock",
+    "ko": "<a href=\"#spcxlock\"><b>1/5(미국 날짜), 앤트로픽 락업 해제와 젠슨 황 CES 연설이 겹친다.</b></a> 해제 물량은 최대 3.03억 주, 연설은 한국 시각 1/6 05:00경. 둘 다 보도 기준이고 연설은 회사 발표 전이다.",
+    "en": "<a href=\"#spcxlock\"><b>Jan 5: Anthropic’s lock-up release and Jensen Huang’s CES talk.</b></a> Up to 303M shares; talk ~12:00 PT. Per press; Nvidia hasn’t announced it.",
+    "es": "<a href=\"#spcxlock\"><b>5/1: lock-up de Anthropic y charla de Jensen Huang en CES.</b></a> Hasta 303 M de acciones; charla ~12:00 PT. Según prensa, sin anuncio de Nvidia.",
+    "ja": "<a href=\"#spcxlock\"><b>1/5(米国日付)、アンソロピックのロックアップ解除とフアン氏のCES講演が重なる。</b></a>解除は最大3.03億株、講演は日本時間1/6 05:00頃。いずれも報道ベースで、講演は会社発表前。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>삼성전자 4분기 영업이익, 기준은 127.0조인가 125.1조인가.</b></a> 앞은 증권사 20곳 평균, 뒤는 12/17 이후 다섯 곳 평균. 3분기는 107.4조 원이었다. 발표일은 1/8(추정).",
+    "en": "<a href=\"#library\"><b>Samsung Q4 operating profit: is the bar ₩127.0T or ₩125.1T?</b></a> Average of 20 brokers vs five since Dec 17. Q3: ₩107.4T. Due Jan 8 (est.).",
+    "es": "<a href=\"#library\"><b>Samsung, utilidad operativa del 4T: ¿127.0 o 125.1 billones de wones?</b></a> Media de 20 casas o de 5 desde el 17/12. 3T: 107.4. El 8/1 (est.).",
+    "ja": "<a href=\"#library\"><b>サムスン電子の第4四半期営業利益、基準は127.0兆か125.1兆ウォンか。</b></a>前者は証券20社平均、後者は12/17以降の5社平均。第3四半期は107.4兆ウォン。発表は1/8(推定)。"
+   }
+  ],
+  "why": {
+   "ko": "오늘 실제로 있는 한국 증시 마지막 거래를 맨 앞에 두고, 휴장 중에 나오는 의사록과 수출입을 함께 묶었습니다. 두 번째는 다음 주 화요일(미국 날짜)입니다. 앤트로픽 해제는 12/25에도 다뤘지만, 젠슨 황 연설 보도가 새로 나와 같은 날로 겹쳤습니다. 세 번째는 오늘 올라온 삼성전자 리서치이고, 발표일이 추정이라 뒤에 두었습니다. 어제 다룬 중국 공장 장비 승인(12/31 만료)은 새로 확인된 내용이 없어 뺐습니다. 위기 근접도(25.6)는 그대로이고, VIX(15.43)는 보통 구간이며, 한국 신용 지표는 12/24 기준이라 2일이 넘었습니다. 스페이스X 락업(D-36)은 아직 멉니다.",
+   "en": "Korea’s final session is happening today, so it leads, together with the Fed minutes and trade data that arrive while the market is closed. Second is next Tuesday: we covered the Anthropic release on Dec 25, but the newly reported Jensen Huang talk now falls on the same day. Third is today’s new Samsung research, placed last because the release date is an estimate. Left out: the China fab tool approvals ending Dec 31 (covered yesterday, nothing new confirmed), crisis proximity (unchanged at 25.6), the VIX (15.43, normal range), Korean margin data (as of Dec 24, more than two days old) and the SpaceX lock-up (36 days away).",
+   "es": "La última sesión coreana es hoy, por eso va primero, junto con las minutas de la Fed y los datos de comercio que salen con el mercado cerrado. Segundo, el próximo martes: ya tratamos la liberación de Anthropic el 25/12, pero la charla de Jensen Huang, recién reportada, cae el mismo día. Tercero, el nuevo informe sobre Samsung, al final porque la fecha es estimada. Quedan fuera: los permisos de equipos en China que vencen el 31/12 (tratados ayer, sin novedades confirmadas), la proximidad de crisis (sin cambios en 25.6), el VIX (15.43, rango normal), los datos de crédito bursátil de Corea (al 24/12, más de dos días) y el lock-up de SpaceX (faltan 36 días).",
+   "ja": "今日実際にある韓国市場の最終取引を先頭に置き、休場中に出る議事要旨と輸出入をまとめた。2番目は来週火曜(米国日付)。アンソロピックの解除は12/25にも扱ったが、フアン氏の講演が新たに報じられ、同じ日に重なった。3番目は今日公開したサムスン電子のリサーチで、発表日が推定のため最後に置いた。昨日扱った中国工場の装置承認(12/31期限)は新たに確認できた内容がなく外した。危機接近度(25.6)は変わらず、VIX(15.43)は通常の範囲、韓国の信用取引指標は12/24時点で2日超。スペースXのロックアップ(D-36)はまだ先。"
+  }
  }
 ]
