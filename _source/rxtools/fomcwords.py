@@ -10,7 +10,7 @@ meta.json is written by hand (title, key number, checkpoints); og images: og_tit
 
 After each minutes release (8 a year, three weeks after the meeting) fill the last row: "w" = the word attached to
 further rate increases in the paragraph "With regard to the outlook for monetary policy", then "cond" (what the sentence says), "infl" and "labor" (the word on
-each risk), and move "asof". Update "text" where it names the latest meeting. Take wording only from the Fed's page; a row whose "w" is null is shown as not released yet. No reading of what the Fed will do next, no buy/sell wording.
+each risk), and move "asof". Update "text" where it names the latest meeting. Take wording only from the Fed's page; a row whose "w" is null is shown as not released yet. For the next meeting add a row with "act": "tbd" and "vote": "—"; it stays off the chart until the decision is filled in. No reading of what the Fed will do next, no buy/sell wording.
 stayhungryasi.com
 """
 import html, json, os
@@ -26,7 +26,7 @@ RUNGS = ['several', 'some', 'many', 'majority', 'most', 'almost_all']
 
 def ladder(M, c):
     """Step chart: meetings left to right, the word on further increases bottom to top."""
-    W, rows = M['words'], M['meetings']
+    W, rows = M['words'], [r for r in M['meetings'] if r['act'] != 'tbd']  # a meeting not held yet is only in the table
     x0, dx, y0, dy = 210, 100, 40, 40
     y = lambda w: y0 + (len(RUNGS) - 1 - RUNGS.index(w)) * dy
     o = []

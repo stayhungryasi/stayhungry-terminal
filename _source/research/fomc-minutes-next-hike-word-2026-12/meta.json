@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "asof": "2026-12-26",
+ "asof": "2026-12-31",
  "category": "macro",
  "title": {
   "ko": "'대부분'에서 '거의 전원'으로 — 12/31 새벽 FOMC 의사록에서 볼 단어 하나",
@@ -9,10 +9,10 @@
   "ja": "「大半」から「ほぼ全員」へ — 12/31未明のFOMC議事要旨で見る一つの単語"
  },
  "dek": {
-  "ko": "연준 의사록에서 추가 인상을 본 참석자는 9월 '대부분', 10월 '거의 전원'이었고 12월에 실제로 올렸다. 이번에는 2027년 추가 인상에 어떤 단어가 붙는지가 새 정보다. 발표일의 S&P 500은 보통 날보다 덜 움직였다.",
-  "en": "Those seeing another hike as appropriate went from \"most\" in September to \"almost all\" in October, and the Fed hiked in December. What is new this time is the word on further hikes in 2027. The S&P 500 has moved less than usual on minutes days.",
-  "es": "Quienes veían apropiada otra alza pasaron de \"la mayoría\" en septiembre a \"casi todos\" en octubre, y la Fed subió en diciembre. Lo nuevo ahora es la palabra sobre más alzas en 2027. El S&P 500 se ha movido menos de lo normal en los días de minutas.",
-  "ja": "追加利上げが適切とみた参加者は9月「大半」、10月「ほぼ全員」で、12月に実際に利上げした。今回新しいのは、2027年の追加利上げに付く単語である。公表日のS&P500の動きは普段の日より小さかった。"
+  "ko": "결과(12/31): 추가 인상에 붙은 단어는 '거의 전원'으로 10월과 같았고, 시기는 적지 않았다. 연준 의사록에서 추가 인상을 본 참석자는 9월 '대부분', 10월 '거의 전원'이었고 12월에 실제로 올렸다. 이번에는 2027년 추가 인상에 어떤 단어가 붙는지가 새 정보다. 발표일의 S&P 500은 보통 날보다 덜 움직였다.",
+  "en": "Result (Dec 30): the word on further hikes stayed at \"almost all\", as in October, with no timing given. Those seeing another hike as appropriate went from \"most\" in September to \"almost all\" in October, and the Fed hiked in December. What is new this time is the word on further hikes in 2027. The S&P 500 has moved less than usual on minutes days.",
+  "es": "Resultado (30 de dic.): la palabra sobre más alzas siguió en \"casi todos\", como en octubre, sin plazo. Quienes veían apropiada otra alza pasaron de \"la mayoría\" en septiembre a \"casi todos\" en octubre, y la Fed subió en diciembre. Lo nuevo ahora es la palabra sobre más alzas en 2027. El S&P 500 se ha movido menos de lo normal en los días de minutas.",
+  "ja": "結果(12/31):追加利上げに付いた単語は10月と同じ「ほぼ全員」で、時期の記載はなかった。追加利上げが適切とみた参加者は9月「大半」、10月「ほぼ全員」で、12月に実際に利上げした。今回新しいのは、2027年の追加利上げに付く単語である。公表日のS&P500の動きは普段の日より小さかった。"
  },
  "key": {
   "value": "0.33%",
@@ -69,15 +69,6 @@
   ]
  },
  "checkpoints": [
-  {
-   "date": "2026-12-31",
-   "text": {
-    "ko": "12월 회의 의사록(04:00 한국시간) — 2027년 추가 인상에 붙은 단어 확인",
-    "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): check the word on further hikes in 2027",
-    "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): ver la palabra sobre más alzas en 2027",
-    "ja": "12月会合の議事要旨(04:00 日本時間) — 2027年の追加利上げに付いた単語を確認"
-   }
-  },
   {
    "date": "2027-01-28",
    "text": {
