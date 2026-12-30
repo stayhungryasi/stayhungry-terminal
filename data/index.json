@@ -38,6 +38,7 @@
     "anthropic-lock.json",
     "index-events.json",
     "us-prices.json",
+    "us-jobs.json",
     "kr-exports.json",
     "research.json",
     "rank.json",

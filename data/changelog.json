@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-31",
+      "commit": "HEAD",
+      "message": "New US JOBS page: monthly payrolls from first release to latest revision, the three-month average (+47K through November) set against three published breakeven estimates for 2026, and the jobless rate (4.0%) next to the Fed's Q4 projection (4.1%). Open data at /data/us-jobs.json. KEY DATES: the official 2027 dates for FOMC decisions, US jobs, CPI and GDP/PCE are now filled in, so the list no longer thins out after mid-February"
+    },
+    {
       "date": "2026-12-30",
       "commit": "a5260e3",
       "message": "AI models: Dec 30 edition, 35 models × effort levels = 99 combinations on the Artificial Analysis index v5.1.1. Ling 3.3 Flash (41) gets its token price ($0.35/$1.40) and its first cost and time per task: $4.58 and 16 minutes, 3.9 times the cost of DeepSeek V4.1 Flash Max (40, $1.17). DeepSeek V4.1 Flash Low gets its first time (13 minutes). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
