@@ -1,0 +1,85 @@
+{
+ "date": "2027-01-05",
+ "asof": "2027-01-05",
+ "category": "macro",
+ "title": {
+  "ko": "미국 일자리가 줄었는데 실업률은 내려갔다: 1/8 고용보고서는 0이 아니라 '손익분기'와 비교",
+  "en": "US jobs fell, yet unemployment did too: judge the Jan 8 report against breakeven, not zero",
+  "es": "Cayó el empleo en EE. UU. y también el desempleo: el informe del 8 de enero se mide contra el umbral de equilibrio, no contra cero",
+  "ja": "米国の雇用は減ったのに失業率も下がった:1/8の雇用統計はゼロではなく「損益分岐」と比べる"
+ },
+ "dek": {
+  "ko": "11월 일자리는 6천 명 줄었지만 실업률은 4.0%였다. 실업률을 지키는 데 필요한 일자리가 월 1.5만~3만 명까지 줄었다는 추정이 있어서다. 12월 시장 예상은 {{CONS_JOBS}}. 발표 전에 볼 기준을 정리했다.",
+  "en": "Payrolls fell by 6,000 in November, but the jobless rate was 4.0%. One reason: the monthly gain needed to hold that rate may now be only 15,000–30,000. The market expects {{CONS_JOBS}} for December. Here are the yardsticks to use before the release.",
+  "es": "El empleo bajó en 6 mil en noviembre, pero el desempleo fue de 4.0%. Una razón: el alza mensual necesaria para mantener esa tasa sería ahora de solo 15 mil a 30 mil. El mercado espera {{CONS_JOBS}} para diciembre. Estas son las varas para antes del dato.",
+  "ja": "11月の雇用は6千人減ったが、失業率は4.0%だった。失業率を保つのに必要な雇用増が月1.5万~3万人まで縮んだという推計があるためだ。12月の市場予想は{{CONS_JOBS}}。発表前に見る基準を整理した。"
+ },
+ "key": {
+  "value": "+47K",
+  "label": {
+   "ko": "9~11월 석 달 평균 일자리 증감(4.7만 명, 허브 계산)",
+   "en": "Average monthly change in jobs, September–November (47,000, our calculation)",
+   "es": "Cambio mensual promedio del empleo, septiembre–noviembre (47 mil, cálculo propio)",
+   "ja": "9~11月の雇用増減の3か月平均(4.7万人、当サイト計算)"
+  }
+ },
+ "points": {
+  "ko": [
+   "손익분기가 크게 낮아졌다. 연준 이코노미스트들의 4월 노트는 이 숫자를 2023~24년 월 15.5만 명, 2025년 8.5만 명으로 추정했고, 2026년에는 1만 명 아래까지 내려갈 수 있다고 봤다. 브루킹스의 12월 추정은 2026년 월 1.5만~3만 명이다.",
+   "석 달 평균은 아직 그 위다. 9월 +3천, 10월 +14.4만, 11월 −6천 명으로 평균 4.7만 명이다(허브 계산). 9·10월은 합쳐서 7.8만 명 낮춰 수정된 숫자다.",
+   "연준은 11월 감소를 크게 보지 않았다. 12월 의사록에서 몇몇 참석자는 11월 감소에 큰 의미를 두지 않는다고 했다. 노동인구 증가에 맞추는 데 필요한 일자리가 많지 않고, 이 통계의 변동이 크다는 이유였다."
+  ],
+  "en": [
+   "Breakeven has dropped sharply. An April note by Fed economists put it at 155,000 a month in 2023–24 and 85,000 in 2025, and said it could fall below 10,000 in 2026. Brookings' December estimate for 2026 is 15,000–30,000 a month.",
+   "The three-month average is still above that. September +3,000, October +144,000 and November −6,000 average 47,000 (our calculation). September and October were revised down by 78,000 combined.",
+   "The Fed did not read much into November. In the December minutes, several participants said they did not take much signal from the decline, because only a modest number of new jobs is needed to keep pace with labor force growth and the series is volatile."
+  ],
+  "es": [
+   "El umbral bajó mucho. Una nota de abril de economistas de la Fed lo estimó en 155 mil al mes en 2023–24 y 85 mil en 2025, y dijo que en 2026 podría caer por debajo de 10 mil. La estimación de Brookings de diciembre para 2026 es de 15 mil a 30 mil al mes.",
+   "El promedio de tres meses sigue por encima. Septiembre +3 mil, octubre +144 mil y noviembre −6 mil promedian 47 mil (cálculo propio). Septiembre y octubre se revisaron a la baja en 78 mil en conjunto.",
+   "La Fed no le dio mucho peso a noviembre. En las minutas de diciembre, varios participantes dijeron que la caída no les daba una señal clara, porque hacen falta pocos empleos nuevos para seguir el ritmo de la fuerza laboral y la serie es volátil."
+  ],
+  "ja": [
+   "損益分岐が大きく下がった。 FRBエコノミストの4月のノートは、2023~24年を月15.5万人、2025年を8.5万人と推計し、2026年は1万人を下回る可能性があるとした。ブルッキングスの12月の推計は2026年で月1.5万~3万人だ。",
+   "3か月平均はまだその上にある。 9月+3千人、10月+14.4万人、11月−6千人で、平均は4.7万人(当サイト計算)。9・10月は合わせて7.8万人下方改定された数字だ。",
+   "FRBは11月の減少を重く見なかった。 12月の議事要旨で数人の参加者は、11月の減少から大きなシグナルは読み取らないとした。労働力人口の伸びに見合う雇用増は多くなく、この統計は振れが大きいという理由だ。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "고용",
+   "연준",
+   "체크리스트"
+  ],
+  "en": [
+   "Jobs",
+   "Fed",
+   "Checklist"
+  ],
+  "es": [
+   "Empleo",
+   "Fed",
+   "Lista de control"
+  ],
+  "ja": [
+   "雇用",
+   "FRB",
+   "チェックリスト"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-08",
+   "text": {
+    "ko": "미국 12월 고용보고서(22:30 한국시간)",
+    "en": "US December jobs report (08:30 ET)",
+    "es": "Informe de empleo de EE. UU. de diciembre (08:30, hora del este)",
+    "ja": "米国 12月雇用統計(米東部時間 08:30)"
+   }
+  }
+ ],
+ "events": [
+  "us-jobs-dec"
+ ]
+}
