@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-30 07:35",
+ "generated_kst": "2026-12-31 07:19",
  "data_updated": "2026-12-29",
  "last_sent_kst": "2026-12-29 09:22",
  "next_send": "2027-01-01",
@@ -1582,28 +1582,28 @@
    "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
    "updated": "2026-12-22",
    "change": "연준 12월 일정표로 확정(12/30)",
-   "result": "",
+   "result": "추가 인상에 '거의 전원' — 10월과 같음, 시기는 적지 않음. 0.25%p 인상은 참석자 전원 지지",
    "i18n": {
     "en": {
      "t": "FOMC minutes",
      "p": "",
      "l": "US Dec 30 (Wed) 14:00",
      "c": "Confirmed by the Fed's December calendar (Dec 30)",
-     "r": ""
+     "r": "\"Almost all\" saw further hikes as appropriate, same as October, with no timing given. All participants backed the quarter-point hike"
     },
     "es": {
      "t": "Minutas del FOMC",
      "p": "",
      "l": "EE. UU., 30 dic (mié) 14:00",
      "c": "Confirmado por el calendario de diciembre de la Fed (30 dic)",
-     "r": ""
+     "r": "\"Casi todos\" ven apropiadas más alzas, igual que en octubre y sin plazo. Todos los participantes apoyaron el alza de un cuarto de punto"
     },
     "ja": {
      "t": "FOMC議事要旨",
      "p": "",
      "l": "米国 12/30(水) 14:00",
      "c": "FRBの12月カレンダーで確定(12/30)",
-     "r": ""
+     "r": "追加利上げに「ほぼ全員」、10月と同じで時期の記載なし。0.25ポイント利上げは参加者全員が支持"
     }
    }
   },
@@ -3297,6 +3297,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }
