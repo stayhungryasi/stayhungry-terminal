@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-31",
-      "commit": "HEAD",
+      "commit": "276a4cc",
       "message": "New US JOBS page: monthly payrolls from first release to latest revision, the three-month average (+47K through November) set against three published breakeven estimates for 2026, and the jobless rate (4.0%) next to the Fed's Q4 projection (4.1%). Open data at /data/us-jobs.json. KEY DATES: the official 2027 dates for FOMC decisions, US jobs, CPI and GDP/PCE are now filled in, so the list no longer thins out after mid-February"
     },
     {
