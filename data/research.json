@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
  "updated": "2026-12-30",
- "count": 57,
+ "count": 58,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,109 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-31",
+   "asof": "2026-12-31",
+   "category": "macro",
+   "title": {
+    "ko": "2026 결과 연감 — 허브가 미리 짚은 일정, 결과는 이랬다",
+    "en": "2026 results yearbook: the events the hub checklisted, and how they turned out",
+    "es": "Anuario de resultados 2026: los eventos que el hub analizó antes y cómo terminaron",
+    "ja": "2026 結果年鑑 — ハブが事前にチェックした日程、結果はこうだった"
+   },
+   "dek": {
+    "ko": "실적 체크리스트 3곳의 가이던스 항목 9개 중 8개가 상회, 1개(브로드컴 총이익률)는 약간 하회. 연준은 두 번, 일본은행은 세 번 올려 예상대로였고, 예상 밖은 오라클 수주잔고 감소와 11월 근원 PCE 3.4%였다. 결과가 빈 일정은 '확인 중'으로 둔다.",
+    "en": "Of 9 guidance items across the three earnings checklists, 8 beat and 1 (Broadcom gross margin) came in slightly below. The Fed's two hikes and the Bank of Japan's three went as expected; the surprises were Oracle's shrinking backlog and November core PCE at 3.4%. Events with no result yet are marked pending.",
+    "es": "De 9 puntos de guía en las tres listas de resultados, 8 superaron y 1 (margen bruto de Broadcom) quedó algo por debajo. Las dos alzas de la Fed y las tres del Banco de Japón fueron lo esperado; las sorpresas fueron la caída de la cartera de Oracle y el PCE subyacente de noviembre en 3.4%. Los eventos sin resultado quedan como pendientes.",
+    "ja": "決算チェックリスト3社のガイダンス項目9つのうち8つが上回り、1つ(ブロードコムの売上総利益率)はやや下回った。FRBの2回、日本銀行の3回の利上げは予想通りで、予想外はオラクルの受注残の減少と11月コアPCEの3.4%だった。結果が空欄の日程は「確認中」とする。"
+   },
+   "key": {
+    "value": "8/9",
+    "label": {
+     "ko": "허브가 실적 체크리스트를 쓴 3곳(브로드컴·오라클·마이크론)의 가이던스 항목 중 결과가 가이던스를 넘은 수",
+     "en": "Guidance items that results beat, across the three companies the hub wrote earnings checklists for (Broadcom, Oracle, Micron)",
+     "es": "Puntos de guía superados por el resultado en las tres empresas con lista de resultados del hub (Broadcom, Oracle, Micron)",
+     "ja": "ハブが決算チェックリストを書いた3社(ブロードコム・オラクル・マイクロン)のガイダンス項目のうち、結果が上回った数"
+    }
+   },
+   "points": {
+    "ko": [
+     "실적: 브로드컴 매출 $354.4억(가이던스 약 $348억), 오라클 매출 +38%(+30~34%), 마이크론 매출 $636.1억($600억~$630억). 브로드컴 비GAAP 매출총이익률만 약 72.6%로 약 73%를 조금 밑돌았다.",
+     "금리: 연준은 9월·12월 인상으로 4.00~4.25%, 일본은행은 6/16 1.0%, 9/18 1.25%, 12/18 1.50%로 1989년 이후 처음 한 해 세 번 올렸다.",
+     "예상 밖: 오라클 수주잔고 $6,640억 → $6,380억, 11월 근원 PCE 3.4%(연준 올해 전망 3.3%). 앤트로픽·스페이스X 락업, 쿼드러플 위칭은 결과 확인 중."
+    ],
+    "en": [
+     "Earnings: Broadcom revenue $35.44B (guide ~$34.8B), Oracle revenue +38% (+30–34%), Micron revenue $63.61B ($60.0–63.0B). Only Broadcom's non-GAAP gross margin, about 72.6%, fell slightly short of ~73%.",
+     "Rates: the Fed's September and December hikes took it to 4.00–4.25%; the Bank of Japan went to 1.0% on Jun 16, 1.25% on Sep 18 and 1.50% on Dec 18, its first three-hike year since 1989.",
+     "Surprises: Oracle backlog $664B → $638B, November core PCE 3.4% (Fed's projection for the year: 3.3%). Anthropic and SpaceX lock-ups and quadruple witching are still pending."
+    ],
+    "es": [
+     "Resultados: ingresos de Broadcom US$35.44 mil millones (guía ~US$34.8 mil millones), ingresos de Oracle +38% (+30–34%), ingresos de Micron US$63.61 mil millones (US$60.0–63.0 mil millones). Solo el margen bruto no GAAP de Broadcom, cerca de 72.6%, quedó algo por debajo de ~73%.",
+     "Tasas: las alzas de septiembre y diciembre llevaron a la Fed a 4.00–4.25%; el Banco de Japón pasó a 1.0% el 16 de jun., 1.25% el 18 de sep. y 1.50% el 18 de dic., su primer año con tres alzas desde 1989.",
+     "Sorpresas: cartera de Oracle US$664 mil millones → US$638 mil millones, PCE subyacente de noviembre 3.4% (proyección anual de la Fed: 3.3%). Los desbloqueos de Anthropic y SpaceX y el cuádruple vencimiento siguen pendientes."
+    ],
+    "ja": [
+     "決算:ブロードコム売上354.4億ドル(ガイダンス約348億ドル)、オラクル売上+38%(+30〜34%)、マイクロン売上636.1億ドル(600億〜630億ドル)。ブロードコムの非GAAP売上総利益率だけが約72.6%で約73%をやや下回った。",
+     "金利:FRBは9月・12月の利上げで4.00〜4.25%、日本銀行は6/16に1.0%、9/18に1.25%、12/18に1.50%と、1989年以来初めて年3回利上げした。",
+     "予想外:オラクル受注残6,640億ドル → 6,380億ドル、11月コアPCE 3.4%(FRBの今年の見通し3.3%)。アンソロピック・スペースXのロックアップ、クアドルプル・ウィッチングは結果確認中。"
+    ]
+   },
+   "tickers": [
+    "AVGO",
+    "ORCL",
+    "MU"
+   ],
+   "tags": {
+    "ko": [
+     "연감",
+     "결과 대조",
+     "2026"
+    ],
+    "en": [
+     "Yearbook",
+     "Result check",
+     "2026"
+    ],
+    "es": [
+     "Anuario",
+     "Contraste de resultados",
+     "2026"
+    ],
+    "ja": [
+     "年鑑",
+     "結果照合",
+     "2026"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2027-01-08",
+     "text": {
+      "ko": "삼성전자 4분기 잠정실적(추정일) — 연감의 '확인 중' 줄 채우기 시작",
+      "en": "Samsung Electronics Q4 preliminary results (est. date): start filling the yearbook's pending rows",
+      "es": "Resultados preliminares del 4T de Samsung Electronics (fecha est.): empezar a completar las filas pendientes del anuario",
+      "ja": "サムスン電子4Q暫定決算(推定日) — 年鑑の「確認中」行を埋め始める"
+     }
+    }
+   ],
+   "slug": "results-yearbook-2026",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 4,
+   "url": "https://stayhungryasi.com/r/results-yearbook-2026/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/results-yearbook-2026/",
+    "en": "https://stayhungryasi.com/r/results-yearbook-2026/en/",
+    "es": "https://stayhungryasi.com/r/results-yearbook-2026/es/",
+    "ja": "https://stayhungryasi.com/r/results-yearbook-2026/ja/"
+   }
+  },
   {
    "date": "2026-12-30",
    "asof": "2026-12-30",
@@ -7046,6 +7149,16 @@
     "ja": "サンタラリーの結果:12/23 → 1/5終値のS&P500騰落率を直近11回の平均(+0.23%)と照合"
    },
    "slug": "seasonality-01-santa-rally-2026-12"
+  },
+  {
+   "date": "2027-01-08",
+   "text": {
+    "ko": "삼성전자 4분기 잠정실적(추정일) — 연감의 '확인 중' 줄 채우기 시작",
+    "en": "Samsung Electronics Q4 preliminary results (est. date): start filling the yearbook's pending rows",
+    "es": "Resultados preliminares del 4T de Samsung Electronics (fecha est.): empezar a completar las filas pendientes del anuario",
+    "ja": "サムスン電子4Q暫定決算(推定日) — 年鑑の「確認中」行を埋め始める"
+   },
+   "slug": "results-yearbook-2026"
   },
   {
    "date": "2027-01-08",
