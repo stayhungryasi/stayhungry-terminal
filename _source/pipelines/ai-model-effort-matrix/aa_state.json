@@ -102,7 +102,7 @@
     "high": 37.4,
     "max": 39.6
    },
-   "timed": false
+   "timed": true
   },
   "ernie-5-5-flash": {
    "name": "ERNIE 5.5 Flash Preview",
@@ -334,13 +334,13 @@
    "name": "Ling 3.3 Flash",
    "vendor": "InclusionAI",
    "price": [
-    null,
-    null
+    0.35,
+    1.4
    ],
    "index": {
     "max": 41.1
    },
-   "timed": false
+   "timed": true
   },
   "mimo-v2-6-pro": {
    "name": "MiMo-V2.6-Pro",

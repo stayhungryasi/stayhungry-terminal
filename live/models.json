@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "ruler": "Artificial Analysis Intelligence Index v5.1.1",
  "update": "on every new model",
  "page": "https://stayhungryasi.com/p/ai-models/",
@@ -12,7 +12,7 @@
   "level": "max",
   "index": 65,
   "cost_usd": 11.54,
-  "minutes": 27.1
+  "minutes": 27.0
  },
  "switch": {
   "from": {
@@ -22,7 +22,7 @@
    "level": "high",
    "index": 58,
    "cost_usd": 11.0,
-   "minutes": 18.9
+   "minutes": 18.6
   },
   "to": {
    "id": "opus56",
@@ -31,7 +31,7 @@
    "level": "high",
    "index": 61,
    "cost_usd": 2.2,
-   "minutes": 6.4
+   "minutes": 6.3
   },
   "cost_pct": 20,
   "higher_on_all_tasks": true
@@ -43,7 +43,7 @@
   "level": "max",
   "index": 61,
   "cost_usd": 8.71,
-  "minutes": 15.8
+  "minutes": 15.9
  },
  "cheapest_index_55": {
   "id": "opus56",
@@ -61,7 +61,7 @@
   "level": "max",
   "index": 43,
   "cost_usd": 4.55,
-  "minutes": 38.1
+  "minutes": 37.5
  },
  "top": [
   {
@@ -71,7 +71,7 @@
    "level": "max",
    "index": 65,
    "cost_usd": 11.54,
-   "minutes": 27.1
+   "minutes": 27.0
   },
   {
    "id": "fable52",
@@ -80,7 +80,7 @@
    "level": "max",
    "index": 62,
    "cost_usd": 32.67,
-   "minutes": 51.1
+   "minutes": 52.0
   },
   {
    "id": "astra63",
@@ -89,7 +89,7 @@
    "level": "max",
    "index": 61,
    "cost_usd": 8.71,
-   "minutes": 15.8
+   "minutes": 15.9
   },
   {
    "id": "sonnet56",
@@ -98,7 +98,7 @@
    "level": "max",
    "index": 59,
    "cost_usd": 7.96,
-   "minutes": 22.0
+   "minutes": 22.1
   },
   {
    "id": "neon",
@@ -107,7 +107,7 @@
    "level": "xhigh",
    "index": 59,
    "cost_usd": 10.81,
-   "minutes": 23.4
+   "minutes": 22.8
   },
   {
    "id": "opus55",
@@ -116,7 +116,7 @@
    "level": "max",
    "index": 55,
    "cost_usd": 12.22,
-   "minutes": 28.7
+   "minutes": 28.1
   },
   {
    "id": "carbon",
@@ -125,7 +125,7 @@
    "level": "high",
    "index": 55,
    "cost_usd": 8.75,
-   "minutes": 30.2
+   "minutes": 31.5
   },
   {
    "id": "helium",
@@ -134,7 +134,7 @@
    "level": "xhigh",
    "index": 55,
    "cost_usd": 3.8,
-   "minutes": 12.8
+   "minutes": 12.6
   },
   {
    "id": "sol62",
@@ -152,7 +152,7 @@
    "level": "max",
    "index": 52,
    "cost_usd": 12.24,
-   "minutes": 37.9
+   "minutes": 36.0
   }
  ],
  "tasks": [
@@ -172,7 +172,7 @@
     "level": "max",
     "index": 65,
     "cost_usd": 11.54,
-    "minutes": 27.1,
+    "minutes": 27.0,
     "score": 9.78
    },
    "value_all": {
@@ -211,8 +211,8 @@
     "level": "max",
     "index": 62,
     "cost_usd": 32.67,
-    "minutes": 51.1,
-    "score": 9.48
+    "minutes": 52.0,
+    "score": 9.47
    },
    "value_all": {
     "id": "opus56",
@@ -250,7 +250,7 @@
     "level": "max",
     "index": 62,
     "cost_usd": 32.67,
-    "minutes": 51.1,
+    "minutes": 52.0,
     "score": 9.65
    },
    "value_all": {
@@ -260,7 +260,7 @@
     "level": "high",
     "index": 61,
     "cost_usd": 2.2,
-    "minutes": 6.4
+    "minutes": 6.3
    },
    "value_claude": {
     "id": "opus56",
@@ -269,7 +269,7 @@
     "level": "high",
     "index": 61,
     "cost_usd": 2.2,
-    "minutes": 6.4
+    "minutes": 6.3
    }
   },
   {
@@ -287,7 +287,7 @@
     "level": "max",
     "index": 65,
     "cost_usd": 11.54,
-    "minutes": 27.1,
+    "minutes": 27.0,
     "score": 9.65
    },
    "value_all": {
@@ -324,7 +324,7 @@
     "level": "max",
     "index": 65,
     "cost_usd": 11.54,
-    "minutes": 27.1,
+    "minutes": 27.0,
     "score": 9.75
    },
    "value_all": {

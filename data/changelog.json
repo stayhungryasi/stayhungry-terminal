@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-30",
+      "commit": "HEAD",
+      "message": "AI models: Dec 30 edition, 35 models × effort levels = 99 combinations on the Artificial Analysis index v5.1.1. Ling 3.3 Flash (41) gets its token price ($0.35/$1.40) and its first cost and time per task: $4.58 and 16 minutes, 3.9 times the cost of DeepSeek V4.1 Flash Max (40, $1.17). DeepSeek V4.1 Flash Low gets its first time (13 minutes). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-30",
       "commit": "50a17d9",
       "message": "New MONTH CALENDAR page: every key date of a month on one screen, with estimated dates marked, and a one-tap image to save. The next month opens by itself in the last days of each month. EARNINGS and KEY DATES now show what the market expects, as a range with its as-of date (Samsung, TSMC, ASML, GE Vernova first), and a result badge once the numbers are out. New research: Samsung's Q4 preliminary results, two yardsticks of 127 and 125 trillion won"
     },
@@ -627,7 +632,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
