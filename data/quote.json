@@ -1,7 +1,7 @@
 {
  "kind": "quote",
  "schema": 1,
- "generated_kst": "2026-12-30 08:00",
+ "generated_kst": "2026-12-31 08:00",
  "anchor": "2026-10-19",
  "send_kst": "08:00",
  "rule": "Weekday picks the theme (0 = Monday). From fresh.from on, a quote is never sent twice: each weekday moves one quote forward per week from fresh.start, and new quotes are only appended. Before that date: index = floor((date - anchor) / 7 days) mod fresh.start. calendar lists the quote id for each day (last 7 days to next 14); use it rather than recomputing. Same rule as quote_card.py slot().",
@@ -19,7 +19,6 @@
   "note": "From this date a quote is never sent twice. Each weekday starts at index start[wd] and moves one quote forward per week. Only append new quotes at the end of a weekday list; never reorder or delete."
  },
  "calendar": {
-  "2026-12-23": "2-6",
   "2026-12-24": "3-6",
   "2026-12-25": "4-6",
   "2026-12-26": "5-6",
@@ -40,9 +39,10 @@
   "2027-01-10": "6-9",
   "2027-01-11": "0-9",
   "2027-01-12": "1-8",
-  "2027-01-13": "2-9"
+  "2027-01-13": "2-9",
+  "2027-01-14": "3-9"
  },
- "runway_days": 18,
+ "runway_days": 17,
  "themes": {
   "0": {
    "tag": "MONDAY · WAR ROOM",
@@ -2645,12 +2645,12 @@
  },
  "count": 69,
  "today": {
-  "date": "2026-12-30",
-  "id": "2-7"
+  "date": "2026-12-31",
+  "id": "3-7"
  },
  "last_run": {
-  "sent_date": "2026-12-30",
-  "run_at_kst": "2026-12-30 08:00:34",
+  "sent_date": "2026-12-31",
+  "run_at_kst": "2026-12-31 08:00:36",
   "trigger": "workflow_dispatch",
   "status": "success"
  },
