@@ -1,8 +1,8 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-31 07:19",
- "data_updated": "2026-12-29",
+ "generated_kst": "2026-12-31 07:28",
+ "data_updated": "2026-12-31",
  "last_sent_kst": "2026-12-29 09:22",
  "next_send": "2027-01-01",
  "schedule": "Tue & Fri 10:00 KST",
@@ -37,7 +37,7 @@
    "HD현대중공업"
   ]
  },
- "count": 74,
+ "count": 90,
  "events": [
   {
    "id": "reinvent",
@@ -3078,6 +3078,48 @@
    }
   },
   {
+   "id": "us-gdp-q4b",
+   "date": "2027-02-25",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 2/25(목) 08:30",
+   "title": "미국 4분기 GDP 잠정치 + 1월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q4 GDP second estimate + January PCE",
+     "p": "",
+     "l": "US Feb 25 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 4T (segunda estimación) + PCE de enero",
+     "p": "",
+     "l": "EE. UU., 25 feb (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第4四半期GDP改定値 + 1月PCE",
+     "p": "",
+     "l": "米国 2/25(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2702m",
    "date": "2027-03-01",
    "time": "09:00",
@@ -3120,6 +3162,90 @@
    }
   },
   {
+   "id": "us-jobs-feb",
+   "date": "2027-03-05",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/5(금) 08:30",
+   "title": "미국 2월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US February jobs report",
+     "p": "",
+     "l": "US Mar 5 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de febrero",
+     "p": "",
+     "l": "EE. UU., 5 mar (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 2月雇用統計",
+     "p": "",
+     "l": "米国 3/5(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-feb",
+   "date": "2027-03-10",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/10(수) 08:30",
+   "title": "미국 2월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US February CPI",
+     "p": "",
+     "l": "US Mar 10 (Wed) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de febrero",
+     "p": "",
+     "l": "EE. UU., 10 mar (mié) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 2月CPI",
+     "p": "",
+     "l": "米国 3/10(水) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2703a",
    "date": "2027-03-11",
    "time": "09:00",
@@ -3156,6 +3282,48 @@
      "t": "韓国関税庁 3月1~10日輸出(半導体を含む速報)",
      "p": "",
      "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "fomc-mar",
+   "date": "2027-03-18",
+   "time": "03:00",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/17(수) 14:00",
+   "title": "FOMC 금리 결정 + 점도표",
+   "point": "날짜는 직전 회의에서 최종 확정",
+   "cat": "연준",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "FOMC rate decision + dot plot",
+     "p": "The Fed finalizes the date at the previous meeting",
+     "l": "US Mar 17 (Wed) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Decisión de tasas del FOMC + gráfico de puntos",
+     "p": "La Fed ratifica la fecha en la reunión anterior",
+     "l": "EE. UU., 17 mar (mié) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "FOMC 政策金利決定 + ドットチャート",
+     "p": "日程は直前の会合で最終確定",
+     "l": "米国 3/17(水) 14:00",
      "c": "",
      "r": ""
     }
@@ -3246,6 +3414,48 @@
    }
   },
   {
+   "id": "us-gdp-q4c",
+   "date": "2027-03-31",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/31(수) 08:30",
+   "title": "미국 4분기 GDP 확정치 + 2월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q4 GDP third estimate + February PCE",
+     "p": "",
+     "l": "US Mar 31 (Wed) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 4T (tercera estimación) + PCE de febrero",
+     "p": "",
+     "l": "EE. UU., 31 mar (mié) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第4四半期GDP確定値 + 2月PCE",
+     "p": "",
+     "l": "米国 3/31(水) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2703m",
    "date": "2027-04-01",
    "time": "09:00",
@@ -3282,6 +3492,468 @@
      "t": "韓国 3月輸出入動向",
      "p": "",
      "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-jobs-mar",
+   "date": "2027-04-02",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/2(금) 08:30",
+   "title": "미국 3월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US March jobs report",
+     "p": "",
+     "l": "US Apr 2 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de marzo",
+     "p": "",
+     "l": "EE. UU., 2 abr (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 3月雇用統計",
+     "p": "",
+     "l": "米国 4/2(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-mar",
+   "date": "2027-04-13",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/13(화) 08:30",
+   "title": "미국 3월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US March CPI",
+     "p": "",
+     "l": "US Apr 13 (Tue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de marzo",
+     "p": "",
+     "l": "EE. UU., 13 abr (mar) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 3月CPI",
+     "p": "",
+     "l": "米国 4/13(火) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "fomc-apr",
+   "date": "2027-04-29",
+   "time": "03:00",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/28(수) 14:00",
+   "title": "FOMC 금리 결정",
+   "point": "날짜는 직전 회의에서 최종 확정",
+   "cat": "연준",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "FOMC rate decision",
+     "p": "The Fed finalizes the date at the previous meeting",
+     "l": "US Apr 28 (Wed) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Decisión de tasas del FOMC",
+     "p": "La Fed ratifica la fecha en la reunión anterior",
+     "l": "EE. UU., 28 abr (mié) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "FOMC 政策金利決定",
+     "p": "日程は直前の会合で最終確定",
+     "l": "米国 4/28(水) 14:00",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q1a",
+   "date": "2027-04-29",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/29(목) 08:30",
+   "title": "미국 1분기 GDP 속보치 + 3월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q1 GDP advance estimate + March PCE",
+     "p": "",
+     "l": "US Apr 29 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 1T (estimación adelantada) + PCE de marzo",
+     "p": "",
+     "l": "EE. UU., 29 abr (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第1四半期GDP速報値 + 3月PCE",
+     "p": "",
+     "l": "米国 4/29(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-jobs-apr",
+   "date": "2027-05-07",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 5/7(금) 08:30",
+   "title": "미국 4월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US April jobs report",
+     "p": "",
+     "l": "US May 7 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de abril",
+     "p": "",
+     "l": "EE. UU., 7 may (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 4月雇用統計",
+     "p": "",
+     "l": "米国 5/7(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-apr",
+   "date": "2027-05-12",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 5/12(수) 08:30",
+   "title": "미국 4월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US April CPI",
+     "p": "",
+     "l": "US May 12 (Wed) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de abril",
+     "p": "",
+     "l": "EE. UU., 12 may (mié) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 4月CPI",
+     "p": "",
+     "l": "米国 5/12(水) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q1b",
+   "date": "2027-05-27",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 5/27(목) 08:30",
+   "title": "미국 1분기 GDP 잠정치 + 4월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q1 GDP second estimate + April PCE",
+     "p": "",
+     "l": "US May 27 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 1T (segunda estimación) + PCE de abril",
+     "p": "",
+     "l": "EE. UU., 27 may (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第1四半期GDP改定値 + 4月PCE",
+     "p": "",
+     "l": "米国 5/27(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-jobs-may",
+   "date": "2027-06-04",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/4(금) 08:30",
+   "title": "미국 5월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US May jobs report",
+     "p": "",
+     "l": "US Jun 4 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de mayo",
+     "p": "",
+     "l": "EE. UU., 4 jun (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 5月雇用統計",
+     "p": "",
+     "l": "米国 6/4(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "fomc-jun",
+   "date": "2027-06-10",
+   "time": "03:00",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/9(수) 14:00",
+   "title": "FOMC 금리 결정 + 점도표",
+   "point": "날짜는 직전 회의에서 최종 확정",
+   "cat": "연준",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "FOMC rate decision + dot plot",
+     "p": "The Fed finalizes the date at the previous meeting",
+     "l": "US Jun 9 (Wed) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Decisión de tasas del FOMC + gráfico de puntos",
+     "p": "La Fed ratifica la fecha en la reunión anterior",
+     "l": "EE. UU., 9 jun (mié) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "FOMC 政策金利決定 + ドットチャート",
+     "p": "日程は直前の会合で最終確定",
+     "l": "米国 6/9(水) 14:00",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-may",
+   "date": "2027-06-10",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/10(목) 08:30",
+   "title": "미국 5월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US May CPI",
+     "p": "",
+     "l": "US Jun 10 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de mayo",
+     "p": "",
+     "l": "EE. UU., 10 jun (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 5月CPI",
+     "p": "",
+     "l": "米国 6/10(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q1c",
+   "date": "2027-06-25",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/25(금) 08:30",
+   "title": "미국 1분기 GDP 확정치 + 5월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q1 GDP third estimate + May PCE",
+     "p": "",
+     "l": "US Jun 25 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 1T (tercera estimación) + PCE de mayo",
+     "p": "",
+     "l": "EE. UU., 25 jun (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第1四半期GDP確定値 + 5月PCE",
+     "p": "",
+     "l": "米国 6/25(金) 08:30",
      "c": "",
      "r": ""
     }
