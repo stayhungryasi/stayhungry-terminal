@@ -29,6 +29,12 @@ KST = timezone(timedelta(hours=9))
 LANGS = ("ko", "en", "es", "ja")
 EXCLUDE = {"2222.SR"}   # Saudi Aramco
 KEEP_PAST_DAYS = 45
+# Dates a company has announced itself, for Top 20 names that neither univertrix's calendar nor the
+# hub schedule lists (D-123). Release time in UTC as the company states it. Used only when both
+# sources lack the company; past rows are ignored, so old lines can be deleted at any time.
+#   JPM: https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-host-fourth-quarter-and-full-year-2026-earnings
+#        (Dec 18, 2026: results about 7:00 a.m. ET, call 8:30 a.m. ET)
+IR_DATES = [{"t": "JPM", "date": "2027-01-14", "hour": "bmo", "utc": "2027-01-14T12:00:00Z"}]
 
 
 def read(p, default=None):
@@ -190,6 +196,9 @@ def main():
             if not x["hour"] and ny.date().isoformat() == x["date"] and (ny.hour, ny.minute) < (9, 30):
                 x["hour"] = "bmo"
             break
+    for r in IR_DATES:
+        if r["t"] in ever and r["date"] >= today and not any(x["t"] == r["t"] and (x.get("date") or "") >= today for x in items):
+            items.append({**r, "src": "ir", "name": names_for(r["t"], name.get(r["t"], r["t"]))})
     prev = read(out / "live/earnings.json", {}) or {}
     cut = (now.date() - timedelta(days=KEEP_PAST_DAYS)).isoformat()
     past = {(x["t"], x["date"]): x for x in (prev.get("past") or []) if x.get("date", "") >= cut}
