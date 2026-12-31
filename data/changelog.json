@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2026-12-31",
-      "commit": "HEAD",
+      "commit": "d73abee",
       "message": "AI models: Dec 31 edition, 36 models × effort levels = 100 combinations on the Artificial Analysis index v5.1.1. New: Xing4.1-flash from China Telecom AI (open weights, index 33), with no token price, cost or time on AA yet. Kimi K3.2 Flash's cost per task fell about 30% at all five levels (Max $1.64 → $1.13). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
     },
     {
