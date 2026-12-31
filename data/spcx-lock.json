@@ -1,8 +1,8 @@
 {
  "kind": "spcx_lock",
  "schema": 1,
- "generated_kst": "2026-12-30 12:33",
- "asof": "2026-12-30",
+ "generated_kst": "2026-12-31 12:43",
+ "asof": "2026-12-31",
  "source": "SpaceX Form 424(b)(4) final prospectus, 2026-06-11 (Shares Eligible for Future Sale / Lock-up Agreements)",
  "units": "shares_m = millions of shares, maximum eligible to sell (up to), not actual sales",
  "ipo": {
@@ -11,10 +11,10 @@
   "float_m": 638.9
  },
  "price": {
-  "last": 154.5,
-  "last_date": "2026-12-29",
-  "chg_pct": 0.02,
-  "vs_ipo_pct": 14.4,
+  "last": 151.0,
+  "last_date": "2026-12-30",
+  "chg_pct": -2.27,
+  "vs_ipo_pct": 11.9,
   "series": [
    [
     "2026-06-12",
@@ -567,6 +567,10 @@
    [
     "2026-12-29",
     154.5
+   ],
+   [
+    "2026-12-30",
+    151.0
    ]
   ],
   "source": "Yahoo Finance daily close"
@@ -594,7 +598,7 @@
   "trade": "2027-02-03",
   "open_utc": "2027-02-03T14:30:00Z",
   "done": false,
-  "dday": 35,
+  "dday": 34,
   "estimated": true,
   "est_text": "'27.1~2월",
   "rule": "earnings",
@@ -604,7 +608,7 @@
   "void": false,
   "void_m": null,
   "vs_eligible_pct": 6.6,
-  "usd_b": 54.4
+  "usd_b": 53.1
  },
  "tranches": [
   {
@@ -616,7 +620,7 @@
    "trade": "2026-08-06",
    "open_utc": "2026-08-06T13:30:00Z",
    "done": true,
-   "dday": -146,
+   "dday": -147,
    "estimated": false,
    "est_text": null,
    "rule": "earnings",
@@ -626,7 +630,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 17.1,
-   "usd_b": 140.8
+   "usd_b": 137.6
   },
   {
    "id": "bonus",
@@ -637,7 +641,7 @@
    "trade": "2026-08-06",
    "open_utc": "2026-08-06T13:30:00Z",
    "done": true,
-   "dday": -146,
+   "dday": -147,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -656,7 +660,7 @@
    "trade": "2026-08-20",
    "open_utc": "2026-08-20T13:30:00Z",
    "done": true,
-   "dday": -132,
+   "dday": -133,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -666,7 +670,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.0,
-   "usd_b": 49.3
+   "usd_b": 48.2
   },
   {
    "id": "d90",
@@ -677,7 +681,7 @@
    "trade": "2026-09-09",
    "open_utc": "2026-09-09T13:30:00Z",
    "done": true,
-   "dday": -112,
+   "dday": -113,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -687,7 +691,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.0,
-   "usd_b": 49.3
+   "usd_b": 48.2
   },
   {
    "id": "aff",
@@ -698,7 +702,7 @@
    "trade": "2026-09-10",
    "open_utc": "2026-09-10T13:30:00Z",
    "done": true,
-   "dday": -111,
+   "dday": -112,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -708,7 +712,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 0.9,
-   "usd_b": 7.1
+   "usd_b": 6.9
   },
   {
    "id": "d105",
@@ -719,7 +723,7 @@
    "trade": "2026-09-24",
    "open_utc": "2026-09-24T13:30:00Z",
    "done": true,
-   "dday": -97,
+   "dday": -98,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -729,7 +733,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.2,
-   "usd_b": 50.7
+   "usd_b": 49.6
   },
   {
    "id": "d120",
@@ -740,7 +744,7 @@
    "trade": "2026-10-09",
    "open_utc": "2026-10-09T13:30:00Z",
    "done": true,
-   "dday": -82,
+   "dday": -83,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -750,7 +754,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.2,
-   "usd_b": 50.7
+   "usd_b": 49.6
   },
   {
    "id": "q3",
@@ -761,7 +765,7 @@
    "trade": "2026-10-22",
    "open_utc": "2026-10-22T13:30:00Z",
    "done": true,
-   "dday": -69,
+   "dday": -70,
    "estimated": false,
    "est_text": null,
    "rule": "earnings",
@@ -771,7 +775,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 24.6,
-   "usd_b": 202.4
+   "usd_b": 197.8
   },
   {
    "id": "d135",
@@ -782,7 +786,7 @@
    "trade": "2026-10-26",
    "open_utc": "2026-10-26T13:30:00Z",
    "done": true,
-   "dday": -65,
+   "dday": -66,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -792,7 +796,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.2,
-   "usd_b": 50.7
+   "usd_b": 49.6
   },
   {
    "id": "d180",
@@ -803,7 +807,7 @@
    "trade": "2026-12-09",
    "open_utc": "2026-12-09T14:30:00Z",
    "done": true,
-   "dday": -21,
+   "dday": -22,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -813,7 +817,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 15.0,
-   "usd_b": 123.2
+   "usd_b": 120.4
   },
   {
    "id": "x_q4",
@@ -824,7 +828,7 @@
    "trade": "2027-02-03",
    "open_utc": "2027-02-03T14:30:00Z",
    "done": false,
-   "dday": 35,
+   "dday": 34,
    "estimated": true,
    "est_text": "'27.1~2월",
    "rule": "earnings",
@@ -834,7 +838,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.4
+   "usd_b": 53.1
   },
   {
    "id": "x_d280",
@@ -845,7 +849,7 @@
    "trade": "2027-03-18",
    "open_utc": "2027-03-18T13:30:00Z",
    "done": false,
-   "dday": 78,
+   "dday": 77,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -855,7 +859,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 3.3,
-   "usd_b": 27.2
+   "usd_b": 26.6
   },
   {
    "id": "x_q1",
@@ -866,7 +870,7 @@
    "trade": "2027-04-28",
    "open_utc": "2027-04-28T13:30:00Z",
    "done": false,
-   "dday": 119,
+   "dday": 118,
    "estimated": true,
    "est_text": "'27.4~5월",
    "rule": "earnings",
@@ -876,7 +880,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.4
+   "usd_b": 53.1
   },
   {
    "id": "x_d340",
@@ -887,7 +891,7 @@
    "trade": "2027-05-17",
    "open_utc": "2027-05-17T13:30:00Z",
    "done": false,
-   "dday": 138,
+   "dday": 137,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -897,7 +901,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 3.3,
-   "usd_b": 27.2
+   "usd_b": 26.6
   },
   {
    "id": "x_d366",
@@ -908,7 +912,7 @@
    "trade": "2027-06-14",
    "open_utc": "2027-06-14T13:30:00Z",
    "done": false,
-   "dday": 166,
+   "dday": 165,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -918,7 +922,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.4
+   "usd_b": 53.1
   },
   {
    "id": "musk",
@@ -929,7 +933,7 @@
    "trade": "2027-06-14",
    "open_utc": "2027-06-14T13:30:00Z",
    "done": false,
-   "dday": 166,
+   "dday": 165,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -939,7 +943,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 120.1,
-   "usd_b": 988.8
+   "usd_b": 966.4
   },
   {
    "id": "x_q2",
@@ -950,7 +954,7 @@
    "trade": "2027-07-28",
    "open_utc": "2027-07-28T13:30:00Z",
    "done": false,
-   "dday": 210,
+   "dday": 209,
    "estimated": true,
    "est_text": "'27.7~8월",
    "rule": "earnings",
@@ -960,7 +964,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.4
+   "usd_b": 53.1
   }
  ],
  "notes": [
