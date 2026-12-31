@@ -2142,5 +2142,37 @@
    "es": "La última sesión coreana es hoy, por eso va primero, junto con las minutas de la Fed y los datos de comercio que salen con el mercado cerrado. Segundo, el próximo martes: ya tratamos la liberación de Anthropic el 25/12, pero la charla de Jensen Huang, recién reportada, cae el mismo día. Tercero, el nuevo informe sobre Samsung, al final porque la fecha es estimada. Quedan fuera: los permisos de equipos en China que vencen el 31/12 (tratados ayer, sin novedades confirmadas), la proximidad de crisis (sin cambios en 25.6), el VIX (15.43, rango normal), los datos de crédito bursátil de Corea (al 24/12, más de dos días) y el lock-up de SpaceX (faltan 36 días).",
    "ja": "今日実際にある韓国市場の最終取引を先頭に置き、休場中に出る議事要旨と輸出入をまとめた。2番目は来週火曜(米国日付)。アンソロピックの解除は12/25にも扱ったが、フアン氏の講演が新たに報じられ、同じ日に重なった。3番目は今日公開したサムスン電子のリサーチで、発表日が推定のため最後に置いた。昨日扱った中国工場の装置承認(12/31期限)は新たに確認できた内容がなく外した。危機接近度(25.6)は変わらず、VIX(15.43)は通常の範囲、韓国の信用取引指標は12/24時点で2日超。スペースXのロックアップ(D-36)はまだ先。"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>오늘 밤이 미국 증시 올해 마지막 거래다.</b></a> S&P 500은 12/30 종가 7,331.44, 올해 +7.1%·12월 −0.18%(허브 계산). 12월도 내리면 9월부터 넉 달 연속 하락이다. 1/1은 휴장.",
+    "en": "<a href=\"#schedule\"><b>Today is Wall Street’s last session of 2026.</b></a> S&P 500 at Wed’s close: +7.1% this year, −0.18% in Dec. A down Dec would be a 4th straight.",
+    "es": "<a href=\"#schedule\"><b>Hoy es la última sesión de 2026 en Wall Street.</b></a> S&P 500 al 30/12: +7.1% en el año, −0.18% en dic. Si cae, sería el 4.º mes seguido.",
+    "ja": "<a href=\"#schedule\"><b>今夜が米国市場の年内最終取引。</b></a>S&P500は12/30終値7,331.44、年初来+7.1%、12月は−0.18%(当サイト計算)。12月も下げれば9月から4か月連続の下落。1/1は休場。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>FOMC 의사록, 추가 인상에 ‘거의 전원’ 그대로.</b></a> 오늘 04:00 공개. 10월과 같은 표현이고 시기는 적지 않았다. 4.00~4.25%로 올린 12월 인상은 참석자 전원이 지지했다.",
+    "en": "<a href=\"#library\"><b>Fed minutes: “almost all” still see further hikes.</b></a> Same wording as October, no timing given. All backed December’s hike to 4.00–4.25%.",
+    "es": "<a href=\"#library\"><b>Minutas de la Fed: “casi todos” aún ven más alzas.</b></a> Igual que en octubre y sin plazo. Todos apoyaron el alza de diciembre a 4.00–4.25%.",
+    "ja": "<a href=\"#library\"><b>FOMC議事要旨、追加利上げは「ほぼ全員」のまま。</b></a>今朝04:00公開。10月と同じ表現で、時期の記載はない。4.00~4.25%への12月の利上げは参加者全員が支持した。"
+   },
+   {
+    "href": "#library",
+    "ko": "<a href=\"#library\"><b>내일(1/1) 11시경, 한국 12월·연간 수출.</b></a> 11월은 1,216.4억 달러로 1년 전보다 +100.2%, 12월 1~20일은 +83.5%였다. 날짜는 보도, 시각은 전년 기준이다.",
+    "en": "<a href=\"#library\"><b>Korea’s December and 2026 exports land Jan 1, ~11:00 KST.</b></a> Nov: $121.64B, +100.2% y/y. Dec 1–20: +83.5%. Date per press.",
+    "es": "<a href=\"#library\"><b>Corea publica el 1/1 sus exportaciones de dic. y 2026.</b></a> Nov.: US$121.64 mil M, +100.2% anual. 1–20/12: +83.5%. Según prensa.",
+    "ja": "<a href=\"#library\"><b>明日(1/1)11時頃、韓国の12月・年間輸出。</b></a>11月は1,216.4億ドルで前年比+100.2%、12月1~20日は+83.5%だった。日付は報道、時刻は前年に基づく。"
+   }
+  ],
+  "why": {
+   "ko": "오늘 밤 실제로 열리는 미국의 올해 마지막 거래를 맨 앞에 두었습니다. 12/28에도 S&P 500의 12월을 다뤘지만, 그때 +1.17%였던 12월 등락이 −0.18%로 바뀌어 다시 썼습니다. 두 번째는 오늘 새벽 공개된 FOMC 의사록의 결과입니다. 세 번째는 내일 나오는 한국 수출이고, 날짜가 보도 기준이라 뒤에 두었습니다. 미국 고용 페이지와 2026 결과 연감은 새로 올라왔지만 오늘 일어나는 일이 아니라 뺐습니다. 12/31에 끝나는 중국 공장 장비 승인은 허브에 새로 확인된 내용이 없고, 앤트로픽 락업 해제(1/5)는 어제 다뤄 확인 일정에만 두었습니다. 위기 근접도(25.6)는 12/28 보고 기준이고 직전과 같습니다. 스페이스X 락업(D-35)은 아직 멉니다.",
+   "en": "The final US session of the year happens today, so it leads. We covered the S&P 500’s December on Dec 28, but the month has since gone from +1.17% to −0.18%. Second is what the Fed minutes, released Wednesday afternoon in Washington, actually said. Third is Korea’s trade data tomorrow, placed last because the date comes from press reports. Left out: the new US jobs page and the 2026 results yearbook (new, but not events happening today), the China fab tool approvals ending Dec 31 (nothing new confirmed on the hub), Anthropic’s Jan 5 lock-up release (covered yesterday, kept as a checkpoint), crisis proximity (25.6 as of the Dec 28 report, unchanged) and the SpaceX lock-up (35 days away).",
+   "es": "La última sesión del año en EE. UU. es hoy, por eso va primero. Ya tratamos el diciembre del S&P 500 el 28/12, pero el mes pasó de +1.17% a −0.18%. Segundo, lo que dijeron las minutas de la Fed, publicadas el miércoles por la tarde en Washington. Tercero, los datos de comercio de Corea de mañana, al final porque la fecha viene de la prensa. Quedan fuera: la nueva página de empleo de EE. UU. y el anuario de resultados 2026 (nuevos, pero no son hechos de hoy), los permisos de equipos en China que vencen el 31/12 (sin novedades confirmadas en el hub), el lock-up de Anthropic del 5/1 (tratado ayer, sigue en las fechas clave), la proximidad de crisis (25.6 según el informe del 28/12, sin cambios) y el lock-up de SpaceX (faltan 35 días).",
+   "ja": "今夜実際に開かれる米国の年内最終取引を先頭に置いた。S&P500の12月は12/28にも扱ったが、当時+1.17%だった12月の騰落が−0.18%に変わった。2番目は今朝公開されたFOMC議事要旨の結果。3番目は明日の韓国の輸出で、日付が報道ベースのため最後に置いた。新しい米国雇用ページと2026結果年鑑は、今日起きる出来事ではないので外した。12/31に期限を迎える中国工場の装置承認は新たに確認できた内容がなく、アンソロピックのロックアップ解除(1/5)は昨日扱ったため確認日程だけに残した。危機接近度(25.6)は12/28報告時点で前回と同じ。スペースXのロックアップ(D-35)はまだ先。"
+  }
  }
 ]
