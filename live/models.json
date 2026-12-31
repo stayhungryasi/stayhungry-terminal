@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "ruler": "Artificial Analysis Intelligence Index v5.1.1",
  "update": "on every new model",
  "page": "https://stayhungryasi.com/p/ai-models/",
- "n_models": 35,
- "n_combos": 99,
+ "n_models": 36,
+ "n_combos": 100,
  "leader": {
   "id": "opus56",
   "model": "Claude Opus 5.6",
@@ -22,7 +22,7 @@
    "level": "high",
    "index": 58,
    "cost_usd": 11.0,
-   "minutes": 18.6
+   "minutes": 18.8
   },
   "to": {
    "id": "opus56",
@@ -42,8 +42,8 @@
   "vendor": "OpenAI",
   "level": "max",
   "index": 61,
-  "cost_usd": 8.71,
-  "minutes": 15.9
+  "cost_usd": 9.33,
+  "minutes": 17.7
  },
  "cheapest_index_55": {
   "id": "opus56",
@@ -61,7 +61,7 @@
   "level": "max",
   "index": 43,
   "cost_usd": 4.55,
-  "minutes": 37.5
+  "minutes": 36.9
  },
  "top": [
   {
@@ -80,7 +80,7 @@
    "level": "max",
    "index": 62,
    "cost_usd": 32.67,
-   "minutes": 52.0
+   "minutes": 52.2
   },
   {
    "id": "astra63",
@@ -88,8 +88,8 @@
    "vendor": "OpenAI",
    "level": "max",
    "index": 61,
-   "cost_usd": 8.71,
-   "minutes": 15.9
+   "cost_usd": 9.33,
+   "minutes": 17.7
   },
   {
    "id": "sonnet56",
@@ -98,7 +98,7 @@
    "level": "max",
    "index": 59,
    "cost_usd": 7.96,
-   "minutes": 22.1
+   "minutes": 22.3
   },
   {
    "id": "neon",
@@ -106,8 +106,8 @@
    "vendor": "Google",
    "level": "xhigh",
    "index": 59,
-   "cost_usd": 10.81,
-   "minutes": 22.8
+   "cost_usd": 10.79,
+   "minutes": 26.1
   },
   {
    "id": "opus55",
@@ -116,7 +116,7 @@
    "level": "max",
    "index": 55,
    "cost_usd": 12.22,
-   "minutes": 28.1
+   "minutes": 28.2
   },
   {
    "id": "carbon",
@@ -124,8 +124,8 @@
    "vendor": "Google",
    "level": "high",
    "index": 55,
-   "cost_usd": 8.75,
-   "minutes": 31.5
+   "cost_usd": 8.74,
+   "minutes": 32.1
   },
   {
    "id": "helium",
@@ -133,8 +133,8 @@
    "vendor": "Google",
    "level": "xhigh",
    "index": 55,
-   "cost_usd": 3.8,
-   "minutes": 12.6
+   "cost_usd": 3.78,
+   "minutes": 12.8
   },
   {
    "id": "sol62",
@@ -143,7 +143,7 @@
    "level": "max",
    "index": 54,
    "cost_usd": 1.14,
-   "minutes": 9.2
+   "minutes": 9.4
   },
   {
    "id": "sonnet55",
@@ -152,7 +152,7 @@
    "level": "max",
    "index": 52,
    "cost_usd": 12.24,
-   "minutes": 36.0
+   "minutes": 36.1
   }
  ],
  "tasks": [
@@ -211,7 +211,7 @@
     "level": "max",
     "index": 62,
     "cost_usd": 32.67,
-    "minutes": 52.0,
+    "minutes": 52.2,
     "score": 9.47
    },
    "value_all": {
@@ -250,7 +250,7 @@
     "level": "max",
     "index": 62,
     "cost_usd": 32.67,
-    "minutes": 52.0,
+    "minutes": 52.2,
     "score": 9.65
    },
    "value_all": {
@@ -348,6 +348,12 @@
   }
  ],
  "new": [
+  {
+   "id": "xing4-1-flash",
+   "model": "Xing4.1-flash",
+   "vendor": "China Telecom AI",
+   "release": "2026-12-30"
+  },
   {
    "id": "ling-3-3-flash",
    "model": "Ling 3.3 Flash",

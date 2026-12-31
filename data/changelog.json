@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2026-12-31",
+      "commit": "HEAD",
+      "message": "AI models: Dec 31 edition, 36 models × effort levels = 100 combinations on the Artificial Analysis index v5.1.1. New: Xing4.1-flash from China Telecom AI (open weights, index 33), with no token price, cost or time on AA yet. Kimi K3.2 Flash's cost per task fell about 30% at all five levels (Max $1.64 → $1.13). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-31",
       "commit": "276a4cc",
       "message": "New US JOBS page: monthly payrolls from first release to latest revision, the three-month average (+47K through November) set against three published breakeven estimates for 2026, and the jobless rate (4.0%) next to the Fed's Q4 projection (4.1%). Open data at /data/us-jobs.json. KEY DATES: the official 2027 dates for FOMC decisions, US jobs, CPI and GDP/PCE are now filled in, so the list no longer thins out after mid-February"
     },
@@ -637,7 +642,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

@@ -573,6 +573,18 @@
     "max": 22.3
    },
    "timed": true
+  },
+  "xing4-1-flash": {
+   "name": "Xing4.1-flash",
+   "vendor": "China Telecom AI",
+   "price": [
+    null,
+    null
+   ],
+   "index": {
+    "max": 32.6
+   },
+   "timed": false
   }
  }
 }
