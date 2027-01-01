@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2027-01-02",
+      "commit": "HEAD",
+      "message": "New MEMORY PRICES page: contract prices of DDR5, DDR4 and NAND chips for 13 months, read from the trade ministry’s original releases. In December DDR5 16Gb fell 9.8% to $46.00 and NAND 128Gb 13.9% to $24.25, yet DDR5’s Q4 average was 5.4% above Q3. Open data: /data/memory-prices.json. New research: Anthropic’s second lock-up release on Jan 5 (up to 303M shares). The Dec 13 lock-up report has a results check and a correction on who can sell"
+    },
+    {
+      "date": "2027-01-02",
       "commit": "180ad9a",
       "message": "The Dec 29 report on the US chip export law opens with a results check: the yearly tool approvals for the Samsung and SK hynix China fabs ended on Dec 31 with no report of 2027 approvals. Counting the 10-day window puts the law on Jan 2, not Jan 1, so the dates that follow move by a day (4/2, 6/1, 8/30)"
     },

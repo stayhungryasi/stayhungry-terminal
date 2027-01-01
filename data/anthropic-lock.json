@@ -1,7 +1,7 @@
 {
   "note": "Anthropic (ANT) lock-up ladder shown on the lock-up page next to SpaceX: dated releases and earnings-linked releases, maximum shares eligible to sell (up to), not actual sales. Anthropic's 424(b)(4) final prospectus (Nov 18, 2026): summary section checked (about 15.5B shares under lock-up, about 3.7B eligible before day 180). Per-date share counts are from press reports quoting the prospectus table (two outlets agree on Dec 15); the per-date table itself was not read. The fourth dated release is Feb 2 (Tuesday), as three reports agree (checked Dec 15); one earlier report said Feb 26. Releases before today's date (KST) are shown as done. All share counts are maximums (up to).",
   "ticker": "ANT",
-  "asof": "2026-12-15",
+  "asof": "2027-01-02",
   "ipo": {
     "first_trade": "2026-11-19",
     "price_usd": 83
@@ -23,7 +23,8 @@
     },
     {
       "date": "2027-01-05",
-      "shares_m": 303
+      "shares_m": 303,
+      "note": "174M Class A + 129M Class N; stockholders under the 180-day and 365-day lock-ups, not employees, per a schedule taken from the prospectus table (search excerpt)"
     },
     {
       "date": "2027-01-19",
