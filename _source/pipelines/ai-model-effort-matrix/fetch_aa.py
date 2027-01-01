@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://artificialanalysis.ai"
 MIN_II = 30
 LV = ["low", "medium", "high", "xhigh", "max"]
-VENDOR = {"Kimi": "Moonshot", "SpaceXAI": "xAI", "Z.ai": "Z AI"}
+VENDOR = {"Kimi": "Moonshot", "SpaceXAI": "xAI", "SpaceX": "xAI", "Z.ai": "Z AI"}
 GROUP = {"Anthropic": "claude", "OpenAI": "openai", "Google": "google", "Meta": "meta"}
 # our key -> (leaderboard score key, model-page key, scale)
 FIELDS = {

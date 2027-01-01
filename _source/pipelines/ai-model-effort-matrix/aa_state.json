@@ -264,17 +264,18 @@
    },
    "timed": true
   },
-  "grok-4-7": {
-   "name": "Grok 4.7",
-   "vendor": "SpaceXAI",
+  "grok-5": {
+   "name": "Grok 5",
+   "vendor": "SpaceX",
    "price": [
     2,
     6
    ],
    "index": {
-    "low": 27.9,
-    "high": 33.7,
-    "xhigh": 34.4
+    "low": 47.7,
+    "medium": 56.8,
+    "high": 59.8,
+    "max": 59.6
    },
    "timed": true
   },
@@ -575,7 +576,7 @@
    "timed": true
   },
   "xing4-1-flash": {
-   "name": "Xing4.1-flash",
+   "name": "Xing4.1-Flash",
    "vendor": "China Telecom AI",
    "price": [
     null,

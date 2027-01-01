@@ -251,5 +251,11 @@
   "vendor": "China Telecom AI",
   "group": "other",
   "note": "오픈 웨이트(Apache 2.0), 공개 API 없음"
+ },
+ "grok-5": {
+  "slug": "grok-5",
+  "vendor": "xAI",
+  "group": "other",
+  "note": "베타, API는 일부 기업만. AA 표기 SpaceX"
  }
 }

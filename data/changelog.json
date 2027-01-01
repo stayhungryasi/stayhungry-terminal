@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2027-01-01",
+      "commit": "HEAD",
+      "message": "AI models: Jan 1 edition, 37 models × effort levels = 104 combinations on the Artificial Analysis index v5.1.1. New: xAI's Grok 5 (beta). High scores 60 at $2.98 and 4.6 minutes per task, second outside Anthropic after GPT-6.3 Astra Max (61). It takes the all-vendor speed pick in company analysis, research and game development, but during the beta only some companies can use its API. No. 1 (Claude Opus 5.6 Max, 65) and all top-quality and value picks are unchanged"
+    },
+    {
+      "date": "2027-01-01",
       "commit": "772a7e1",
       "message": "New research: January effect and January barometer (seasonality check #2), counted with the 2026 year-end close. In the last 11 years January's direction matched the rest of the year 7 times; simply saying 'up' every year was right 9 times. In 2026 January rose 1.37% and February to December rose 4.71%. Listed under S&P MONTHS too"
     },

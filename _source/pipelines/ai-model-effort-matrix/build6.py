@@ -25,9 +25,10 @@ gl = R["glimmer"]["xhigh"]; lg = R["ling-3-3-flash"]["max"]
 ds = R["deepseek"]
 kf = R["kimi32f"]; glmA = R["glm54"]; qw = R["qwen4"]["max"]; mi4 = R["mistral"]["high"]
 xg = R["xing4-1-flash"]["max"]; m5n = R["mistral5n"]["max"]; gk = R["grok"]
-bigShift = (f"<span><b>12/30판 이후 바뀐 것 두 가지.</b> ① 차이나텔레콤 AI의 <b>Xing4.1-flash</b>(오픈 웨이트)가 지수 {xg['ii']}으로 새로 들어왔습니다. AA에 단가·과제당 비용·시간이 아직 없어 점수만 싣고 비용·속도 추천에서는 뺐습니다. "
-            f"② AA가 과제당 비용을 다시 바꿨습니다. Kimi K3.2 Flash는 5개 단계 모두 약 30% 내렸고(최대 $1.64 → {money(k32['cost'])}), Grok 4.7 엑스트라는 $16.07 → {money(gk['xhigh']['cost'])}, GPT-6.3 Astra 최대는 $8.71 → {money(a63['max']['cost'])}입니다. "
-            f"지수 1위(Opus 5.6 최대, {o56['max']['ii']})와 업무별 추천은 모두 그대로입니다.</span>")
+g5 = R["grok-5"]
+bigShift = (f"<span><b>12/31판 이후 바뀐 것.</b> xAI의 <b>Grok 5</b>(12/31 베타 출시)가 새로 들어왔습니다. 높음 단계가 지수 {g5['high']['ii']}·과제당 {money(g5['high']['cost'])}·{mins(g5['high']['time'])}으로, Anthropic 밖에서는 GPT-6.3 Astra 최대({a63['max']['ii']}) 다음입니다. "
+            f"전 벤더 기준 속도 추천이 기업분석·리서치·게임 개발 3개 업무에서 Grok 5로 바뀌었습니다. 다만 베타 동안 API는 일부 기업만 쓸 수 있습니다. "
+            f"지수 1위(Opus 5.6 최대, {o56['max']['ii']})와 최고품질·가성비 추천은 모두 그대로입니다.</span>")
 
 # ---------------- reasons per pick
 def why(scope, tid, k):
@@ -65,15 +66,18 @@ findings = [
  ["v", "검증", f"Opus 5.6과 Fable 5.2의 강점 차이(둘 다 최대). Opus 5.6이 앞서는 곳: Terminal-Bench 4.1 {o56['max']['tb4']}% vs {f52['max']['tb4']}%, AutomationBench {o56['max']['auto']}% vs {f52['max']['auto']}%, FrontierCode 2.0 {o56['max']['fc']}% vs {f52['max']['fc']}%, 환각 억제 {o56['max']['omni']} vs {f52['max']['omni']}. Fable 5.2가 앞서는 곳: HLE-Diamond {f52['max']['hled']}% vs {o56['max']['hled']}%, AA-Briefcase {f52['max']['brief']} vs {o56['max']['brief']}, GDP.pdf {f52['max']['gdppdf']}% vs {o56['max']['gdppdf']}%."],
  ["v", "검증", f"Claude Sonnet 5.6(12/21, $2/$10): AA 지수 {LVS(s56,'ii')}. 높음({s56['high']['ii']}, {money(s56['high']['cost'])})이 Fable 5.2 중간({f52['medium']['ii']}, {money(f52['medium']['cost'])})과 지수가 같고 비용은 {pct(s56['high']['cost'], f52['medium']['cost'])}%입니다. 업무 점수는 {w_son[0]}개 우위·{w_son[1]}개 동급·{w_son[2]}개 열위."],
  ["v", "검증", f"GPT-6.3 Astra는 최대 지수 {a63['max']['ii']}·{money(a63['max']['cost'])}로 Anthropic 밖 1위입니다. Terminal-Bench-Science {a63['max']['tbsci']}%와 FrontierPhysics {a63['max']['phys']}%는 측정 모델 중 최고라 과학 계산 작업에서는 Opus 5.6보다 앞섭니다."],
+ ["v", "검증", f"Grok 5(12/31 베타, $2/$6): AA 지수 {LVS(g5,'ii')}(낮음·중간·높음·최대), 과제당 {LVC(g5)}. Grok 4.7 엑스트라({gk['xhigh']['ii']}, {money(gk['xhigh']['cost'])})보다 높음이 {g5['high']['ii']-gk['xhigh']['ii']}점 높고 비용은 {pct(g5['high']['cost'], gk['xhigh']['cost'])}%입니다. AA-Briefcase는 최대가 {g5['max']['brief']}로 측정 조합 중 1위입니다. 약한 곳은 환각 억제(높음 {g5['high']['omni']}, Opus 5.6 높음 {o56['high']['omni']})와 FrontierPhysics({g5['high']['phys']}% vs {o56['high']['phys']}%)입니다."],
+ ["v", "검증", "Grok 5를 쓸 수 있는 범위: xAI 문서(검색 결과로 확인)에 따르면 베타 동안 API는 선정된 기업 팀만 쓸 수 있고, 단가는 정가의 절반($1/$3, 프롬프트 25.6만 토큰 미만)입니다. 이 페이지의 과제당 비용은 AA가 정가 $2/$6으로 표시한 모델의 값입니다. 앱의 기본 노력 단계는 확인하지 못했습니다."],
  ["v", "검증", f"구글 신작 Gemini Helium(12/18, $1.50/$7.50): 엑스트라 지수 {hel['xhigh']['ii']}·과제당 {money(hel['xhigh']['cost'])}로 같은 단가의 Gemini 4 Hydrogen({hy['xhigh']['ii']}, {money(hy['xhigh']['cost'])})보다 높습니다. 구글 최상위는 여전히 Gemini 4 Neon({neo['xhigh']['ii']}, {money(neo['xhigh']['cost'])})."],
- ["v", "검증", f"과제당 1달러대: Opus 5.6 낮음({money(o56['low']['cost'])})과 중간({money(o56['medium']['cost'])})이 지수 {o56['low']['ii']}로 가장 높고, 그다음이 지수 {sol['max']['ii']}인 GPT-6.2 Sol 최대({money(sol['max']['cost'])})·GPT-6.3 Astra 중간({money(a63['medium']['cost'])})·Sonnet 5.6 높음({money(s56['high']['cost'])})입니다. 1달러 아래에서는 GPT-6.2 Sol 엑스트라({sol['xhigh']['ii']}, {money(sol['xhigh']['cost'])})가 1위입니다."],
+ ["v", "검증", f"과제당 1달러대: Opus 5.6 낮음({money(o56['low']['cost'])})과 중간({money(o56['medium']['cost'])})이 지수 {o56['low']['ii']}로 가장 높고, 그다음이 Grok 5 중간({g5['medium']['ii']}, {money(g5['medium']['cost'])}), 그 뒤가 지수 {sol['max']['ii']}인 GPT-6.2 Sol 최대({money(sol['max']['cost'])})·GPT-6.3 Astra 중간({money(a63['medium']['cost'])})·Sonnet 5.6 높음({money(s56['high']['cost'])})입니다. 1달러 아래에서는 GPT-6.2 Sol 엑스트라({sol['xhigh']['ii']}, {money(sol['xhigh']['cost'])})가 1위입니다."],
  ["v", "검증", f"경량급: Meta Muse Ember 1.1($0.07/$0.35)이 지수 {em['ii']}·과제당 {money(em['cost'])}로 Claude Haiku 5.5 최대({hk['max']['ii']}, {money(hk['max']['cost'])})보다 지수가 높고 비용은 {pct(em['cost'], hk['max']['cost'])}%입니다. 업무 점수는 {w_em[0]}개 우위·{w_em[1]}개 동급·{w_em[2]}개 열위."],
  ["v", "검증", f"오픈 웨이트 1위는 Kimi K3.1 Pro(지수 {kimi['ii']}, {money(kimi['cost'])}), 그다음은 Ling 3.3 Flash({lg['ii']}, {money(lg['cost'])}), DeepSeek V4.1 Flash({ds['ii']}, {money(ds['cost'])}), Mistral 5 Flash({m5['ii']}, {money(m5['cost'])}), GLM-5.4({glm['ii']}, {money(glm['cost'])})입니다. GLM-5.4는 상업 이용에 조건이 있습니다. Kimi는 GDP.pdf {kimi['gdppdf']}%로 전체 1위지만 과제당 {mins(kimi['time'])}이 걸립니다."],
- ["v", "검증", f"속도: 지수 55 이상 조합 중 과제당 시간이 가장 짧은 것은 Opus 5.6 낮음({mins(o56['low']['time'])}, 지수 {o56['low']['ii']})이고, Opus 5.6 중간({mins(o56['medium']['time'])}, {o56['medium']['ii']})과 GPT-6.3 Astra 높음({mins(a63['high']['time'])}, {a63['high']['ii']})이 뒤를 잇습니다. 최대로 올리면 Opus 5.6도 {mins(o56['max']['time'])}이 걸립니다."],
+ ["v", "검증", f"속도: 지수 55 이상 조합 중 과제당 시간이 가장 짧은 것은 Grok 5 중간({mins(g5['medium']['time'])}, 지수 {g5['medium']['ii']})이고, Opus 5.6 낮음({mins(o56['low']['time'])}, {o56['low']['ii']})과 Grok 5 높음({mins(g5['high']['time'])}, {g5['high']['ii']})이 뒤를 잇습니다. 최대로 올리면 Opus 5.6은 {mins(o56['max']['time'])}, Grok 5는 {mins(g5['max']['time'])}이 걸립니다."],
+ ["x", "정정", "12/31판까지 지수 55 이상에서 가장 빠른 조합은 Opus 5.6 낮음이라고 썼지만, Grok 5가 들어오면서 Grok 5 중간으로 바뀌었습니다. 지금 누구나 API로 쓸 수 있는 모델만 보면 여전히 Opus 5.6 낮음입니다."],
  ["v", "검증", f"Ling 3.3 Flash(12/25, 오픈 웨이트, MIT, $0.35/$1.40): 지수 {lg['ii']}로 DeepSeek V4.1 Flash 최대({ds['ii']})보다 {lg['ii']-ds['ii']}점 높습니다. 환각 억제 {lg['omni']} vs {ds['omni']}, Terminal-Bench 4.1 {lg['tb4']}% vs {ds['tb4']}%, AutomationBench {lg['auto']}% vs {ds['auto']}%는 앞서고, FrontierCode 2.0 {lg['fc']}% vs {ds['fc']}%, Terminal-Bench-Science {lg['tbsci']}% vs {ds['tbsci']}%는 뒤집니다. 전체 파라미터는 5,600억 개, 한 번에 쓰는 것은 250억 개입니다. 과제당 {mins(lg['time'])}으로 DeepSeek 최대({mins(ds['time'])})보다 빠르지만, 비용은 {money(lg['cost'])} vs {money(ds['cost'])}로 훨씬 비쌉니다. AA 내역을 보면 Ling 비용의 94%가 입력 쪽(캐시 포함)에서 나옵니다."],
- ["v", "검증", f"Xing4.1-flash(12/30, 차이나텔레콤 AI, 오픈 웨이트, Apache 2.0): 지수 {xg['ii']}으로 Mistral 5 Nano({m5n['ii']})보다 {m5n['ii']-xg['ii']}점 낮습니다. Terminal-Bench 4.1 {xg['tb4']}% vs {m5n['tb4']}%, Terminal-Bench-Science {xg['tbsci']}% vs {m5n['tbsci']}%, 환각 억제 {xg['omni']} vs {m5n['omni']}은 앞서고, FrontierCode 2.0 {xg['fc']}% vs {m5n['fc']}%, GDP.pdf {xg['gdppdf']}% vs {m5n['gdppdf']}%, HLE-Diamond {xg['hled']}% vs {m5n['hled']}%, AA-Briefcase {xg['brief']} vs {m5n['brief']}은 뒤집니다. 전체 파라미터는 2,850억 개, 한 번에 쓰는 것은 170억 개입니다. AA에 공개 API가 없는 것으로 나와 단가·과제당 비용·시간은 미측정입니다. 회사의 별도 출시 발표문은 확인하지 못했습니다."],
+ ["v", "검증", f"Xing4.1-Flash(12/30, 차이나텔레콤 AI, 오픈 웨이트, Apache 2.0): 지수 {xg['ii']}으로 Mistral 5 Nano({m5n['ii']})보다 {m5n['ii']-xg['ii']}점 낮습니다. Terminal-Bench 4.1 {xg['tb4']}% vs {m5n['tb4']}%, Terminal-Bench-Science {xg['tbsci']}% vs {m5n['tbsci']}%, 환각 억제 {xg['omni']} vs {m5n['omni']}은 앞서고, FrontierCode 2.0 {xg['fc']}% vs {m5n['fc']}%, GDP.pdf {xg['gdppdf']}% vs {m5n['gdppdf']}%, HLE-Diamond {xg['hled']}% vs {m5n['hled']}%, AA-Briefcase {xg['brief']} vs {m5n['brief']}은 뒤집니다. 전체 파라미터는 2,850억 개, 한 번에 쓰는 것은 170억 개입니다. AA에 공개 API가 없는 것으로 나와 단가·과제당 비용·시간은 미측정입니다. 회사의 별도 출시 발표문은 확인하지 못했습니다."],
  ["v", "검증", f"Kimi K3.2 Flash(12/21, $0.30/$1.20): AA 지수 {LVS(kf,'ii')}(낮음 → 최대), 과제당 {LVC(kf)}. 최대는 Kimi K3.1 Pro({k31['ii']}, {money(k31['cost'])})보다 지수가 {k32['ii']-k31['ii']}점 높고 비용은 {pct(k32['cost'], k31['cost'])}%입니다. 다만 환각 억제는 {k32['omni']} vs {k31['omni']}, Terminal-Bench 4.1은 {k32['tb4']}% vs {k31['tb4']}%로 뒤집니다. 출력 토큰이 과제당 {k32['out']}k로 많아 초당 {k32['speed']}토큰의 속도에도 {mins(k32['time'])}이 걸립니다. 가중치는 아직 공개 전입니다."],
- ["v", "검증", f"AA가 바꾼 과제당 비용(12/26판 → 이번 판): Gemini 4 Neon 중간 $2.18 → {money(neo['medium']['cost'])}, 엑스트라 $7.54 → {money(neo['xhigh']['cost'])}. GLM-5.4 낮음 $3.43 → {money(glmA['low']['cost'])}, 최대 $6.57 → {money(glmA['max']['cost'])}. Qwen4 Max $3.65 → {money(qw['cost'])}. Mistral Large 4 $2.77 → {money(mi4['cost'])}. Gemini Helium 낮음 $0.21 → {money(hel['low']['cost'])}. 이번 판에서는 Kimi K3.2 Flash 최대 $1.64 → {money(k32['cost'])}, Grok 4.7 높음 $13.13 → {money(gk['high']['cost'])}, GPT-6.3 Astra 최대 $8.71 → {money(a63['max']['cost'])}도 바뀌었습니다. 토큰 단가와 출력 토큰 수는 그대로라 입력 쪽 비용이 바뀐 것으로 보입니다(추정). AA가 밝힌 이유는 확인하지 못했습니다."],
+ ["v", "검증", f"AA가 바꾼 과제당 비용(12/26판 이후): Gemini 4 Neon 중간 $2.18 → {money(neo['medium']['cost'])}, 엑스트라 $7.54 → {money(neo['xhigh']['cost'])}. GLM-5.4 낮음 $3.43 → {money(glmA['low']['cost'])}, 최대 $6.57 → {money(glmA['max']['cost'])}. Qwen4 Max $3.65 → {money(qw['cost'])}. Mistral Large 4 $2.77 → {money(mi4['cost'])}. Gemini Helium 낮음 $0.21 → {money(hel['low']['cost'])}. 12/31판에서는 Kimi K3.2 Flash 최대 $1.64 → {money(k32['cost'])}, Grok 4.7 높음 $13.13 → {money(gk['high']['cost'])}, GPT-6.3 Astra 최대 $8.71 → {money(a63['max']['cost'])}도 바뀌었습니다. 토큰 단가와 출력 토큰 수는 그대로라 입력 쪽 비용이 바뀐 것으로 보입니다(추정). AA가 밝힌 이유는 확인하지 못했습니다."],
  ["v", "검증", f"Muse Glimmer 1.5(12/18, 오픈 웨이트, $0.30/$1.20): 지수 {gl['ii']}에 과제당 {money(gl['cost'])}, {mins(gl['time'])}입니다. 같은 Meta의 Muse Ember 1.1 최대({em['ii']}, {money(em['cost'])}, {mins(em['time'])})가 지수와 비용에서 크게 앞서고 시간은 비슷합니다."],
  ["x", "정정", f"12/23판에서 Muse Glimmer 1.5를 과제당 249분으로 가장 느린 모델이라고 썼지만, 지금 AA 값은 {mins(gl['time'])}(출력 초당 {gl['speed']}토큰)입니다. 12/24판에서는 17분, 12/26판에서는 11분이었습니다. AA의 속도와 시간은 실시간 값이라 제공사에 따라 크게 달라집니다. 지금 가장 오래 걸리는 조합은 Fable 5.2 최대({mins(f52['max']['time'])})입니다."],
  ["x", "정정", "12/22 첫 판의 속도 추천(Fable 5.2 낮음·중간)은 Opus 5.6과 Sonnet 5.6의 시간이 측정되기 전 결과라 모두 바뀌었습니다."],
@@ -97,6 +101,8 @@ PAIRS_RAW = [
  (("opus56", "max"), ("astra63", "max"), "Claude 1위 vs GPT 1위"),
  (("opus56", "medium"), ("astra63", "medium"), "기본값 대 기본값: Opus 5.6 vs Astra"),
  (("neon", "xhigh"), ("opus56", "xhigh"), "구글 1위 vs Opus 5.6 엑스트라"),
+ (("grok-5", "medium"), ("opus56", "low"), "빠른 모델끼리: Grok 5 중간 vs Opus 5.6 최저"),
+ (("grok-5", "high"), ("astra63", "high"), "Anthropic 밖 경쟁: Grok 5 vs Astra"),
  (("sol62", "max"), ("opus56", "low"), "GPT 가성비 vs Opus 5.6 최저"),
  (("kimi", "max"), ("sonnet56", "low"), "오픈 웨이트 1위 vs Sonnet 5.6 최저"),
  (("ember11", "max"), ("haiku55", "max"), "경량급: Meta vs Anthropic"),
@@ -128,6 +134,7 @@ effNotes = {
  "ember11": f"높음에서 최대까지 지수 +{gain('ember11','high','max')}, 과제당 비용은 모두 {money(e11['max']['cost'])} 이하입니다. 과제당 시간은 높음 {mins(e11['high']['time'])}, 엑스트라 {mins(e11['xhigh']['time'])}, 최대 {mins(e11['max']['time'])}입니다.",
  "kimi32f": f"낮음→높음에서 지수가 {gain('kimi32f','low','high')}점 오르고, 엑스트라→최대는 +{gain('kimi32f','xhigh','max')}점에 비용 ×{k32['cost']/kf['xhigh']['cost']:.1f}입니다. 환각 억제는 최대({k32['omni']})에서만 0을 넘습니다.",
  "deepseek": f"낮음에서 최대까지 지수 +{gain('deepseek','low','max')}, 비용 ×{R['deepseek']['max']['cost']/R['deepseek']['low']['cost']:.1f}입니다. 과제당 시간은 낮음 {mins(R['deepseek']['low']['time'])}, 높음 {mins(R['deepseek']['high']['time'])}, 최대 {mins(R['deepseek']['max']['time'])}입니다.",
+ "grok-5": f"낮음→높음에서 지수가 {gain('grok-5','low','high')}점 오릅니다. 최대는 높음과 지수가 같고({g5['max']['ii']}) 비용만 ×{g5['max']['cost']/g5['high']['cost']:.1f}이며, 5개 업무 점수는 모두 높음보다 낮습니다.",
  "helium": f"낮음→중간 구간에서 지수가 {gain('helium','low','medium')}점 올라 가장 크게 뛰고, 엑스트라까지 꾸준히 오릅니다.",
 }
 AAM = "https://artificialanalysis.ai/models/"
@@ -164,7 +171,7 @@ formula = [
  f"모든 점수는 AA Intelligence Index {RULER} 기준으로 그 모델·노력 조합을 직접 잰 값에서만 나옵니다. 다른 모델 곡선을 빌리거나 보간한 값은 없습니다.",
  "추천: 최고품질 = 최고점의 97% 이상 중 과제당 비용 최소, 가성비 = 90% 이상 중 비용 최소, 속도 = 75% 이상 중 과제당 시간 최소. ‘Claude’ 추천은 Claude 모델만, ‘전 벤더’는 전부를 후보로 씁니다.",
  "과제당 비용·시간은 AA가 지수 전체 과제를 돌릴 때의 평균입니다. 구독 앱의 사용량 소모와 비례한다는 보장은 없습니다.",
- "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5는 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 값이 있어 비교용으로 실었습니다. 과제당 비용과 시간이 없는 모델(Muse Wonder Full, Xing4.1-flash)은 점수만 싣고 비용·속도 추천에서 뺐습니다.",
+ "GPT-6.3 Astra의 Persistent 모드는 노력 단계가 아니라서 뺐습니다. Claude Opus 5.5·Sonnet 5.5와 Grok 4.7은 AA 순위표에서 빠졌지만(후속 모델로 대체) 모델 페이지에 값이 있어 비교용으로 실었습니다. 과제당 비용과 시간이 없는 모델(Muse Wonder Full, Xing4.1-Flash)은 점수만 싣고 비용·속도 추천에서 뺐습니다.",
 ]
 v5note = ("<span><b>왜 12/16판과 숫자가 다른가.</b> Artificial Analysis가 12월에 지수를 v5.0.2에서 v5.1로, 다시 v5.1.1로 바꿨습니다. "
           "빠진 벤치: CritPt v2(Hard). 새로 들어온 벤치: FrontierPhysics(같은 가중치 10%). 새 버전으로 다시 잰 벤치: AutomationBench-AA v1.0.6 → v1.5, GDP.pdf v1.0 → v1.1. v5.1.1(12/23)에서는 Terminal-Bench 4.1과 Terminal-Bench-Science 0.1을 mini-swe-agent 3.1.0(긴 작업 기록을 요약하는 기능 포함)으로 돌리고, FrontierPhysics는 도구 실행 중 20시간 제한에 걸린 시도도 채점합니다. 가중치는 그대로입니다. "
@@ -174,6 +181,8 @@ sources = [
  ["Claude Platform Docs", "Models overview — 단가·기본 노력", "https://platform.claude.com/docs/en/about-claude/models/overview"],
  ["Claude Platform Docs", "Effort — 단계·기본값", "https://platform.claude.com/docs/en/build-with-claude/effort"],
  ["Artificial Analysis", f"방법론 — {RULER} 벤치·가중치", "https://artificialanalysis.ai/methodology/intelligence-benchmarking"],
+ ["xAI", "News — Introducing Grok 5 (2026-12-31)", "https://x.ai/news"],
+ ["xAI Docs", "Grok 모델·단가", "https://docs.x.ai/docs/models"],
  ["Artificial Analysis", "모델 순위표", "https://artificialanalysis.ai/leaderboards/models"],
 ] + [["Artificial Analysis", f"{m['label']} 모델 페이지", AAM + m["slug"]] for m in d["models"]]
 prompts = {
