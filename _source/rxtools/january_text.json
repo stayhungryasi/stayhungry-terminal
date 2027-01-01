@@ -1,0 +1,220 @@
+{
+ "text": {
+  "kind": {
+   "ko": "1월 효과·1월 바로미터",
+   "en": "January barometer",
+   "es": "Barómetro de enero",
+   "ja": "1月バロメーター"
+  },
+  "title": {
+   "ko": "1월이 오르면 그해가 오를까 — 최근 11년 중 7번 맞았다. '무조건 오른다'는 9번 맞았다",
+   "en": "Does January call the year? Right 7 times in 11, but 'always up' was right 9 times",
+   "es": "¿Enero marca el año? Acertó 7 de 11 veces; decir 'siempre sube' acertó 9",
+   "ja": "1月が上がればその年も上がるのか — 直近11年で的中7回、「必ず上がる」なら9回"
+  },
+  "dek": {
+   "ko": "'1월의 방향이 그해의 방향'이라는 1월 바로미터를 S&P 500 최근 11년으로 세었다. 1월과 2~12월의 방향이 같았던 해는 7번이다. 아무것도 보지 않고 매년 '오른다'고만 했으면 9번 맞았다. 1월에 소형주가 강하다는 '1월 효과'는 이와 다른 이야기다.",
+   "en": "The January barometer says January's direction sets the year's. Over the last 11 years of the S&P 500, January and the following 11 months moved the same way 7 times. Simply saying 'up' every year would have been right 9 times. The 'January effect', about small caps doing well in January, is a different claim.",
+   "es": "El barómetro de enero dice que la dirección de enero marca la del año. En los últimos 11 años del S&P 500, enero y los 11 meses siguientes fueron en la misma dirección 7 veces. Decir 'sube' cada año habría acertado 9. El 'efecto enero', sobre las empresas pequeñas, es otra afirmación.",
+   "ja": "「1月の方向がその年の方向」という1月バロメーターを、S&P 500の直近11年で数えた。1月と2〜12月の方向が一致した年は7回。何も見ずに毎年「上がる」と言うだけなら9回当たっていた。1月に小型株が強いという「1月効果」は別の話である。"
+  },
+  "verdict": {
+   "ko": "1월 바로미터는 11번 중 7번 맞았다. 매년 '오른다'고만 했으면 9번 맞았다. 1월이 내린 4번도 그 뒤 {du}번은 올랐다.",
+   "en": "The January barometer was right 7 times in 11. Saying 'up' every year was right 9 times. Even after the 4 down Januaries, the rest of the year rose {du} times.",
+   "es": "El barómetro de enero acertó 7 de 11 veces. Decir 'sube' cada año acertó 9. Incluso tras los 4 eneros a la baja, el resto del año subió {du} veces.",
+   "ja": "1月バロメーターは11回中7回的中。毎年「上がる」と言うだけなら9回的中。1月が下げた4回も、その後{du}回は上昇した。"
+  },
+  "points": {
+   "ko": [
+    "2027년 1월은 1/4(월)에 시작해 1/29(금)에 끝난다. 그 안에 고용(1/8), CPI(1/13), FOMC 결정(미국 1/27), PCE(1/28)가 모두 있다.",
+    "1월 자체는 평범했다. S&P 500의 1월 평균은 {ja}, 상승 7/11. 다른 달은 평균 {oa}, 상승 {ou}/{on}({op}%). 평균 순위는 열두 달 중 {rk}위다.",
+    "1월이 오른 7번 뒤 2~12월은 {uu}번 상승(중앙값 {um}), 내린 4번 뒤에는 {du}번 상승(중앙값 {dm})했다."
+   ],
+   "en": [
+    "January 2027 runs from Mon, Jan 4 to Fri, Jan 29. It holds the jobs report (Jan 8), CPI (Jan 13), the FOMC decision (Jan 27) and PCE (Jan 28).",
+    "January itself was ordinary: the S&P 500 averaged {ja} and rose 7 times in 11. Other months averaged {oa} and rose {ou} of {on} times ({op}%). January ranks no. {rk} of 12 by average.",
+    "After the 7 up Januaries, February to December rose {uu} times (median {um}). After the 4 down ones it rose {du} times (median {dm})."
+   ],
+   "es": [
+    "Enero de 2027 va del lunes 4 al viernes 29. Incluye el empleo (8 de ene.), el IPC (13), la decisión de la FOMC (27) y el PCE (28).",
+    "Enero en sí fue un mes común: el S&P 500 promedió {ja} y subió 7 de 11 veces. Los demás meses promediaron {oa} y subieron {ou} de {on} veces ({op}%). Por promedio, enero es el n.º {rk} de 12.",
+    "Tras los 7 eneros al alza, de febrero a diciembre subió {uu} veces (mediana {um}). Tras los 4 a la baja, {du} veces (mediana {dm})."
+   ],
+   "ja": [
+    "2027年1月は1/4(月)に始まり1/29(金)に終わる。その間に雇用統計(1/8)、CPI(1/13)、FOMC決定(米国1/27)、PCE(1/28)がすべてある。",
+    "1月自体は平凡だった。S&P 500の1月平均は{ja}、上昇7/11。ほかの月は平均{oa}、上昇{ou}/{on}({op}%)。平均では12か月中{rk}位。",
+    "1月が上昇した7回の後、2〜12月は{uu}回上昇(中央値{um})。下落した4回の後は{du}回上昇(中央値{dm})。"
+   ]
+  },
+  "counter": {
+   "ko": [
+    "1월이 내렸는데 남은 해가 오른 3번: 2016({j16} → {r16}), 2020({j20} → {r20}), 2021({j21} → {r21}).",
+    "1월이 크게 올랐는데 남은 해가 내린 1번: 2018({j18} → {r18})."
+   ],
+   "en": [
+    "January fell but the rest of the year rose, 3 times: 2016 ({j16} → {r16}), 2020 ({j20} → {r20}), 2021 ({j21} → {r21}).",
+    "January rose strongly but the rest of the year fell, once: 2018 ({j18} → {r18})."
+   ],
+   "es": [
+    "Enero bajó y el resto del año subió, 3 veces: 2016 ({j16} → {r16}), 2020 ({j20} → {r20}), 2021 ({j21} → {r21}).",
+    "Enero subió con fuerza y el resto del año bajó, 1 vez: 2018 ({j18} → {r18})."
+   ],
+   "ja": [
+    "1月は下落、残りの年は上昇が3回:2016({j16} → {r16})、2020({j20} → {r20})、2021({j21} → {r21})。",
+    "1月は大きく上昇、残りの年は下落が1回:2018({j18} → {r18})。"
+   ]
+  },
+  "limit": {
+   "ko": "표본이 11번뿐이라 7번과 9번의 차이는 두 해에 불과하다. 대체로 오르던 시기라 '무조건 상승'이 유리했다. 1950년부터 센 장기 통계에서는 1월이 오른 해가 더 좋았다.",
+   "en": "Only 11 cases: the gap between 7 and 9 is two years. The market mostly rose in this period, which favors 'always up'. In long-run counts since 1950, years with an up January did better.",
+   "es": "Solo hay 11 casos: la diferencia entre 7 y 9 son dos años. El mercado subió casi siempre en este periodo, lo que favorece a 'siempre sube'. En los registros desde 1950, los años con enero al alza fueron mejores.",
+   "ja": "標本は11回だけで、7回と9回の差は2年分にすぎない。おおむね上昇相場だったため「必ず上がる」が有利だった。1950年からの長期統計では、1月が上昇した年のほうが成績が良かった。"
+  },
+  "notes": {
+   "ko": [
+    "1월 바로미터: 1972년 예일 허쉬가 만든 말로, 1월의 방향이 그해의 방향이라는 주장이다. LPL 집계로 1950년 이후 1월이 오른 해의 2~12월은 평균 +12.2%, 87%가 상승했고, 1월이 내린 해는 평균 +2.1%였다. 알머낵은 88년 적중률을 85.2%로 쓰지만, 거의 움직이지 않은 9개 해를 틀린 것으로 넣으면 75.0%, 모든 오류를 세면 68.2%라고 함께 밝힌다(2026년 1월 글).",
+    "1월 효과: 12월에 세금을 줄이려고 판 주식을 1월에 되사면서 소형주가 강해진다는 관찰이다. 1976년 연구는 1904~1974년 뉴욕증시 동일가중 지수에서 1월 평균 3.48%, 다른 달 0.42%를 보고했다. 그 뒤 집계는 엇갈린다. 블룸버그 집계를 인용한 보도는 러셀2000의 1월 평균이 1980년대 중반부터 30년간 1.7%였다가 2014년 이후 0.1%로 줄었다고 전한다. 2006년 논문은 소형주의 1월 효과가 계속 관찰된다고 썼다. 2026년 1월에는 러셀2000이 5.31% 올라 S&P 500(1.37%)을 앞섰다.",
+    "계산: 허브가 모은 S&P 500 일별 종가(Yahoo ^GSPC, 2015-01-02~{last})로 1월은 전년 마지막 종가 → 1월 마지막 종가, 2~12월은 1월 마지막 종가 → 12월 마지막 종가를 셌다. 배당은 뺐다. 소형주 숫자는 허브에 자료가 없어 모두 인용이고, 인용한 글은 원문 접속이 막혀 검색 발췌로 확인했다."
+   ],
+   "en": [
+    "The January barometer, coined by Yale Hirsch in 1972, says January's direction is the year's direction. By LPL's count since 1950, February to December averaged +12.2% and rose 87% of the time after an up January, against +2.1% on average after a down one. The Almanac quotes 85.2% accuracy over 88 years, and itself adds that it is 75.0% counting 9 flat years as misses and 68.2% counting all errors (January 2026 article).",
+    "The January effect is about small caps: shares sold in December for tax losses are bought back in January. A 1976 study reported average returns of 3.48% in January and 0.42% in other months for an equal-weighted NYSE index over 1904–1974. Later counts disagree. A report quoting Bloomberg data says the Russell 2000's January average fell from 1.7% over three decades from the mid-1980s to 0.1% since 2014. A 2006 paper found the small-cap January effect still there. In January 2026 the Russell 2000 rose 5.31%, ahead of the S&P 500's 1.37%.",
+    "Method: S&P 500 daily closes kept by this site (Yahoo ^GSPC, 2015-01-02 to {last}). January = last close of the prior year to the last January close; February to December = last January close to the last December close. No dividends. This site has no small-cap data, so those figures are all quoted. The quoted pages could not be opened directly and were checked through search excerpts."
+   ],
+   "es": [
+    "El barómetro de enero, creado por Yale Hirsch en 1972, dice que la dirección de enero es la del año. Según LPL, desde 1950, tras un enero al alza, de febrero a diciembre el promedio fue +12.2% y subió el 87% de las veces; tras uno a la baja, +2.1% de promedio. El Almanac cita un acierto del 85.2% en 88 años y aclara que es 75.0% si 9 años planos cuentan como error y 68.2% con todos los errores (artículo de enero de 2026).",
+    "El efecto enero trata de las empresas pequeñas: lo vendido en diciembre por pérdidas fiscales se recompra en enero. Un estudio de 1976 halló un promedio de 3.48% en enero y 0.42% en los demás meses para un índice NYSE de igual ponderación (1904–1974). Los conteos posteriores difieren. Una nota con datos de Bloomberg dice que el promedio de enero del Russell 2000 bajó de 1.7% en tres décadas desde mediados de los 80 a 0.1% desde 2014. Un artículo académico de 2006 halló que el efecto seguía presente. En enero de 2026 el Russell 2000 subió 5.31%, más que el S&P 500 (1.37%).",
+    "Método: cierres diarios del S&P 500 guardados por este sitio (Yahoo ^GSPC, 2015-01-02 a {last}). Enero = último cierre del año previo al último de enero; febrero a diciembre = último cierre de enero al último de diciembre. Sin dividendos. El sitio no tiene datos de empresas pequeñas, así que esas cifras son citas. Las páginas citadas no se pudieron abrir y se revisaron con extractos de búsqueda."
+   ],
+   "ja": [
+    "1月バロメーター:1972年にイェール・ハーシュが作った言葉で、1月の方向がその年の方向だという主張。LPLの集計では1950年以降、1月が上昇した年の2〜12月は平均+12.2%、87%が上昇し、1月が下落した年は平均+2.1%だった。アルマナックは88年間の的中率を85.2%とするが、ほぼ横ばいの9年を外れに数えると75.0%、すべての誤りを数えると68.2%だと自ら記している(2026年1月の記事)。",
+    "1月効果:12月に節税のため売られた株が1月に買い戻され、小型株が強くなるという観察。1976年の研究は1904〜1974年のNYSE均等加重指数で1月平均3.48%、ほかの月0.42%と報告した。その後の集計は分かれる。ブルームバーグのデータを引用した報道は、ラッセル2000の1月平均が1980年代半ばからの30年間の1.7%から2014年以降は0.1%に縮んだと伝える。2006年の論文は小型株の1月効果が引き続き観察されるとした。2026年1月はラッセル2000が5.31%上昇し、S&P 500(1.37%)を上回った。",
+    "計算:当サイトが集めたS&P 500日次終値(Yahoo ^GSPC、2015-01-02〜{last})で、1月は前年最後の終値 → 1月最後の終値、2〜12月は1月最後の終値 → 12月最後の終値。配当は含まない。小型株の数字は当サイトに資料がなくすべて引用で、引用元は原文を開けず検索の抜粋で確認した。"
+   ]
+  }
+ },
+ "key_label": {
+  "ko": "1월과 2~12월의 방향이 같았던 해. 매년 '오른다'고만 하면 9/11",
+  "en": "Years January and the next 11 months agreed; 'always up' scored 9/11",
+  "es": "Años en que enero y los 11 meses siguientes coincidieron; 'siempre sube': 9/11",
+  "ja": "1月と2〜12月の方向が一致した年。毎年「上がる」なら9/11"
+ },
+ "table": {
+  "title": {
+   "ko": "S&P 500의 1월과 남은 해, 최근 11번",
+   "en": "S&P 500: January and the rest of the year, last 11",
+   "es": "S&P 500: enero y el resto del año, últimos 11",
+   "ja": "S&P 500の1月と残りの年、直近11回"
+  },
+  "cols": {
+   "ko": [
+    "해",
+    "1월",
+    "2~12월",
+    "바로미터"
+   ],
+   "en": [
+    "Year",
+    "January",
+    "Feb–Dec",
+    "Barometer right?"
+   ],
+   "es": [
+    "Año",
+    "Enero",
+    "Feb.–dic.",
+    "¿Acertó?"
+   ],
+   "ja": [
+    "年",
+    "1月",
+    "2〜12月",
+    "バロメーター"
+   ]
+  },
+  "summary": {
+   "ko": "바로미터 적중 7/11 · '무조건 오른다' 적중 9/11 · 1월 상승 7/11",
+   "en": "Barometer right 7/11 · 'always up' right 9/11 · January up 7/11",
+   "es": "Barómetro 7/11 · 'siempre sube' 9/11 · enero al alza 7/11",
+   "ja": "バロメーター的中7/11・「必ず上がる」的中9/11・1月上昇7/11"
+  }
+ },
+ "chart_title": {
+  "ko": "해마다 2~12월 등락률(S&P 500)",
+  "en": "February to December change each year (S&P 500)",
+  "es": "Cambio de febrero a diciembre cada año (S&P 500)",
+  "ja": "年ごとの2〜12月の騰落率(S&P 500)"
+ },
+ "sources": [
+  {
+   "t": "Yahoo Finance, S&P 500 (^GSPC) daily closes",
+   "u": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+  },
+  {
+   "t": "LPL Research, January barometer since 1950 (Jan 2026)",
+   "u": "https://www.lpl.com/research/blog/a-cold-january-but-the-stock-barometer-remains-positive.html"
+  },
+  {
+   "t": "Stock Trader's Almanac, January Barometer 101 (Jan 2026)",
+   "u": "https://www.stocktradersalmanac.com/Alert/20260115_1.aspx"
+  },
+  {
+   "t": "Economies (MDPI), quoting Rozeff and Kinney 1976",
+   "u": "https://www.mdpi.com/2227-7099/9/4/168"
+  },
+  {
+   "t": "Gulf Times, Russell 2000 January average (Bloomberg data)",
+   "u": "https://www.gulf-times.com/article/697970/business/is-us-stock-markets-january-effect-real"
+  },
+  {
+   "t": "Haug and Hirschey 2006, The January Effect",
+   "u": "https://ideas.repec.org/a/taf/ufajxx/v62y2006i5p78-88.html"
+  },
+  {
+   "t": "Cboe, Index Insights January 2026",
+   "u": "https://www.cboe.com/insights/posts/index-insights-january-2026/"
+  }
+ ],
+ "tags": {
+  "ko": [
+   "1월 효과",
+   "S&P 500",
+   "계절성"
+  ],
+  "en": [
+   "January effect",
+   "S&P 500",
+   "Seasonality"
+  ],
+  "es": [
+   "Efecto enero",
+   "S&P 500",
+   "Estacionalidad"
+  ],
+  "ja": [
+   "1月効果",
+   "S&P500",
+   "季節性"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-30",
+   "text": {
+    "ko": "2027년 1월 결과: 12/31 → 1/29 종가 S&P 500 등락률을 표에 채움",
+    "en": "January 2027 result: S&P 500 change from the Dec 31 to the Jan 29 close goes into the table",
+    "es": "Resultado de enero de 2027: cambio del S&P 500 del cierre del 31 de dic. al del 29 de ene.",
+    "ja": "2027年1月の結果:12/31 → 1/29終値のS&P 500騰落率を表に記入"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "text": {
+    "ko": "1월 바로미터 결과: 2027년 2~12월이 1월과 같은 방향이었는지 대조",
+    "en": "Barometer result: did February to December 2027 go the way of January?",
+    "es": "Resultado del barómetro: ¿febrero a diciembre de 2027 siguió a enero?",
+    "ja": "バロメーターの結果:2027年2〜12月が1月と同じ方向だったか照合"
+   }
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "slug": "seasonality-02-january-barometer-2027-01",
+ "date": "2027-01-01",
+ "asof": "2026-12-31 종가",
+ "category": "macro",
+ "series": "seasonality",
+ "seasonality": {
+  "no": 2,
+  "events": [
+   "us-hol-ny"
+  ],
+  "event_date": "2027-01-04",
+  "kind": {
+   "ko": "1월 효과·1월 바로미터",
+   "en": "January barometer",
+   "es": "Barómetro de enero",
+   "ja": "1月バロメーター"
+  }
+ },
+ "title": {
+  "ko": "1월이 오르면 그해가 오를까 — 최근 11년 중 7번 맞았다. '무조건 오른다'는 9번 맞았다",
+  "en": "Does January call the year? Right 7 times in 11, but 'always up' was right 9 times",
+  "es": "¿Enero marca el año? Acertó 7 de 11 veces; decir 'siempre sube' acertó 9",
+  "ja": "1月が上がればその年も上がるのか — 直近11年で的中7回、「必ず上がる」なら9回"
+ },
+ "dek": {
+  "ko": "'1월의 방향이 그해의 방향'이라는 1월 바로미터를 S&P 500 최근 11년으로 세었다. 1월과 2~12월의 방향이 같았던 해는 7번이다. 아무것도 보지 않고 매년 '오른다'고만 했으면 9번 맞았다. 1월에 소형주가 강하다는 '1월 효과'는 이와 다른 이야기다.",
+  "en": "The January barometer says January's direction sets the year's. Over the last 11 years of the S&P 500, January and the following 11 months moved the same way 7 times. Simply saying 'up' every year would have been right 9 times. The 'January effect', about small caps doing well in January, is a different claim.",
+  "es": "El barómetro de enero dice que la dirección de enero marca la del año. En los últimos 11 años del S&P 500, enero y los 11 meses siguientes fueron en la misma dirección 7 veces. Decir 'sube' cada año habría acertado 9. El 'efecto enero', sobre las empresas pequeñas, es otra afirmación.",
+  "ja": "「1月の方向がその年の方向」という1月バロメーターを、S&P 500の直近11年で数えた。1月と2〜12月の方向が一致した年は7回。何も見ずに毎年「上がる」と言うだけなら9回当たっていた。1月に小型株が強いという「1月効果」は別の話である。"
+ },
+ "key": {
+  "value": "7/11",
+  "label": {
+   "ko": "1월과 2~12월의 방향이 같았던 해. 매년 '오른다'고만 하면 9/11",
+   "en": "Years January and the next 11 months agreed; 'always up' scored 9/11",
+   "es": "Años en que enero y los 11 meses siguientes coincidieron; 'siempre sube': 9/11",
+   "ja": "1月と2〜12月の方向が一致した年。毎年「上がる」なら9/11"
+  }
+ },
+ "points": {
+  "ko": [
+   "2027년 1월은 1/4(월)에 시작해 1/29(금)에 끝난다. 그 안에 고용(1/8), CPI(1/13), FOMC 결정(미국 1/27), PCE(1/28)가 모두 있다.",
+   "1월 자체는 평범했다. S&P 500의 1월 평균은 +1.41%, 상승 7/11. 다른 달은 평균 +0.97%, 상승 85/132(64%). 평균 순위는 열두 달 중 5위다.",
+   "1월이 오른 7번 뒤 2~12월은 6번 상승(중앙값 +17.0%), 내린 4번 뒤에는 3번 상승(중앙값 +15.9%)했다."
+  ],
+  "en": [
+   "January 2027 runs from Mon, Jan 4 to Fri, Jan 29. It holds the jobs report (Jan 8), CPI (Jan 13), the FOMC decision (Jan 27) and PCE (Jan 28).",
+   "January itself was ordinary: the S&P 500 averaged +1.41% and rose 7 times in 11. Other months averaged +0.97% and rose 85 of 132 times (64%). January ranks no. 5 of 12 by average.",
+   "After the 7 up Januaries, February to December rose 6 times (median +17.0%). After the 4 down ones it rose 3 times (median +15.9%)."
+  ],
+  "es": [
+   "Enero de 2027 va del lunes 4 al viernes 29. Incluye el empleo (8 de ene.), el IPC (13), la decisión de la FOMC (27) y el PCE (28).",
+   "Enero en sí fue un mes común: el S&P 500 promedió +1.41% y subió 7 de 11 veces. Los demás meses promediaron +0.97% y subieron 85 de 132 veces (64%). Por promedio, enero es el n.º 5 de 12.",
+   "Tras los 7 eneros al alza, de febrero a diciembre subió 6 veces (mediana +17.0%). Tras los 4 a la baja, 3 veces (mediana +15.9%)."
+  ],
+  "ja": [
+   "2027年1月は1/4(月)に始まり1/29(金)に終わる。その間に雇用統計(1/8)、CPI(1/13)、FOMC決定(米国1/27)、PCE(1/28)がすべてある。",
+   "1月自体は平凡だった。S&P 500の1月平均は+1.41%、上昇7/11。ほかの月は平均+0.97%、上昇85/132(64%)。平均では12か月中5位。",
+   "1月が上昇した7回の後、2〜12月は6回上昇(中央値+17.0%)。下落した4回の後は3回上昇(中央値+15.9%)。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "계절성 팩트체크",
+   "1월 효과",
+   "S&P 500",
+   "계절성"
+  ],
+  "en": [
+   "Seasonality check",
+   "January effect",
+   "S&P 500",
+   "Seasonality"
+  ],
+  "es": [
+   "Verificación estacional",
+   "Efecto enero",
+   "S&P 500",
+   "Estacionalidad"
+  ],
+  "ja": [
+   "季節性ファクトチェック",
+   "1月効果",
+   "S&P500",
+   "季節性"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-30",
+   "text": {
+    "ko": "2027년 1월 결과: 12/31 → 1/29 종가 S&P 500 등락률을 표에 채움",
+    "en": "January 2027 result: S&P 500 change from the Dec 31 to the Jan 29 close goes into the table",
+    "es": "Resultado de enero de 2027: cambio del S&P 500 del cierre del 31 de dic. al del 29 de ene.",
+    "ja": "2027年1月の結果:12/31 → 1/29終値のS&P 500騰落率を表に記入"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "text": {
+    "ko": "1월 바로미터 결과: 2027년 2~12월이 1월과 같은 방향이었는지 대조",
+    "en": "Barometer result: did February to December 2027 go the way of January?",
+    "es": "Resultado del barómetro: ¿febrero a diciembre de 2027 siguió a enero?",
+    "ja": "バロメーターの結果:2027年2〜12月が1月と同じ方向だったか照合"
+   }
+  }
+ ],
+ "cards": {
+  "ko": {
+   "label": "카드뉴스 · 계절성 팩트체크 #2",
+   "files": [
+    [
+     "card-01.webp",
+     "card-01.webp",
+     "1월이 오르면 그해가 오를까 — 최근 11년 중 7번 맞았다. '무조건 오른다'는 9번 맞았다 1/3"
+    ],
+    [
+     "card-02.webp",
+     "card-02.webp",
+     "1월이 오르면 그해가 오를까 — 최근 11년 중 7번 맞았다. '무조건 오른다'는 9번 맞았다 2/3"
+    ],
+    [
+     "card-03.webp",
+     "card-03.webp",
+     "1월이 오르면 그해가 오를까 — 최근 11년 중 7번 맞았다. '무조건 오른다'는 9번 맞았다 3/3"
+    ]
+   ]
+  },
+  "en": {
+   "label": "Cards · SEASONALITY CHECK #2",
+   "files": [
+    [
+     "card-01.en.webp",
+     "card-01.en.webp",
+     "Does January call the year? Right 7 times in 11, but 'always up' was right 9 times 1/3"
+    ],
+    [
+     "card-02.en.webp",
+     "card-02.en.webp",
+     "Does January call the year? Right 7 times in 11, but 'always up' was right 9 times 2/3"
+    ],
+    [
+     "card-03.en.webp",
+     "card-03.en.webp",
+     "Does January call the year? Right 7 times in 11, but 'always up' was right 9 times 3/3"
+    ]
+   ]
+  },
+  "es": {
+   "label": "Tarjetas · VERIFICACIÓN ESTACIONAL #2",
+   "files": [
+    [
+     "card-01.es.webp",
+     "card-01.es.webp",
+     "¿Enero marca el año? Acertó 7 de 11 veces; decir 'siempre sube' acertó 9 1/3"
+    ],
+    [
+     "card-02.es.webp",
+     "card-02.es.webp",
+     "¿Enero marca el año? Acertó 7 de 11 veces; decir 'siempre sube' acertó 9 2/3"
+    ],
+    [
+     "card-03.es.webp",
+     "card-03.es.webp",
+     "¿Enero marca el año? Acertó 7 de 11 veces; decir 'siempre sube' acertó 9 3/3"
+    ]
+   ]
+  },
+  "ja": {
+   "label": "カードニュース · 季節性ファクトチェック #2",
+   "files": [
+    [
+     "card-01.ja.webp",
+     "card-01.ja.webp",
+     "1月が上がればその年も上がるのか — 直近11年で的中7回、「必ず上がる」なら9回 1/3"
+    ],
+    [
+     "card-02.ja.webp",
+     "card-02.ja.webp",
+     "1月が上がればその年も上がるのか — 直近11年で的中7回、「必ず上がる」なら9回 2/3"
+    ],
+    [
+     "card-03.ja.webp",
+     "card-03.ja.webp",
+     "1月が上がればその年も上がるのか — 直近11年で的中7回、「必ず上がる」なら9回 3/3"
+    ]
+   ]
+  }
+ }
+}
