@@ -1,67 +1,67 @@
 {
   "note": "Korean exports by month: total, semiconductors and computers (USD 100 million, % change from a year earlier, first releases of the trade ministry) plus the latest 1-10 or 1-20 day customs flash. `calc` is computed by this site from those rounded figures: growth without chips, growth without chips and computers, the chip share now and a year ago, and the chip part of the increase. Checked against the original ministry and customs releases. Customs flash and ministry months use different item definitions for computers.",
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "unit": "USD 100 million; yy = % change from a year earlier, as first released",
   "months": [
-    "2026-06",
     "2026-07",
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "total": {
     "usd": [
-      1022.5,
       988.9,
       982.5,
       1209.4,
       1152.8,
-      1216.4
+      1216.4,
+      1413
     ],
     "yy": [
-      70.9,
       62.8,
       68.7,
       83.5,
       93.7,
-      100.2
+      100.2,
+      103.3
     ]
   },
   "chips": {
     "usd": [
-      448.2,
       410.1,
       466.5,
       603,
       564.4,
-      629.8
+      629.8,
+      744.5
     ],
     "yy": [
-      199.5,
       178.8,
       209,
       262.8,
       259.4,
-      264.9
+      264.9,
+      258.5
     ]
   },
   "computers": {
     "usd": [
-      54.1,
       47.9,
       62.4,
       70,
       58.5,
-      71.3
+      71.3,
+      106.7
     ],
     "yy": [
-      308.8,
       404,
       419.5,
       435.3,
       496.6,
-      410.3
+      410.3,
+      421.9
     ]
   },
   "flash": {
@@ -82,17 +82,9 @@
     ]
   },
   "research": "korea-exports-ex-chips-2026-12",
-  "src": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view",
+  "src": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295",
   "flash_src": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794646",
   "calc": [
-    {
-      "month": "2026-06",
-      "ex_chips": 28,
-      "ex_chips_computers": 19.5,
-      "chip_share": 43.8,
-      "chip_share_year_ago": 25,
-      "chip_part_of_growth": 70.4
-    },
     {
       "month": "2026-07",
       "ex_chips": 25.7,
@@ -132,6 +124,14 @@
       "chip_share": 51.8,
       "chip_share_year_ago": 28.4,
       "chip_part_of_growth": 75.1
+    },
+    {
+      "month": "2026-12",
+      "ex_chips": 37.2,
+      "ex_chips_computers": 20.3,
+      "chip_share": 52.7,
+      "chip_share_year_ago": 29.9,
+      "chip_part_of_growth": 74.8
     }
   ],
   "flash_calc": {

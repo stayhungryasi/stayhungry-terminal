@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "asof": "2026-12-25",
+ "asof": "2027-01-01",
  "category": "macro",
  "title": {
   "ko": "한국 수출 83.5% 증가, 반도체를 빼면 26%, 컴퓨터까지 빼면 12% — 1/1 연간 발표 전에 볼 숫자",
@@ -9,10 +9,10 @@
   "ja": "韓国の輸出83.5%増、半導体を除くと26%、コンピューターも除くと12% — 1/1の年間発表の前に見る数字"
  },
  "dek": {
-  "ko": "12월 1~20일에 늘어난 수출의 약 77%가 반도체다. 나머지 산업도 늘고 있지만 전체 숫자보다 훨씬 느리다. 연간 총액은 지금 속도면 1조 1,800억 달러 안팎이다.",
-  "en": "Chips made up about 77% of the increase in Dec 1–20 exports. The rest of industry is growing too, but far more slowly than the total. At the current pace the year ends near $1.18 trillion.",
-  "es": "Cerca de 77% del aumento del 1 al 20 de diciembre fueron chips. El resto de la industria también crece, pero mucho más despacio que el total. Al ritmo actual, el año cierra cerca de 1.18 billones de dólares.",
-  "ja": "12月1~20日に増えた輸出の約77%が半導体だ。残りの産業も伸びているが、全体の数字よりずっと遅い。今の速さなら年間総額は1兆1,800億ドル前後になる。"
+  "ko": "12월 1~20일에 늘어난 수출의 약 77%가 반도체다. 나머지 산업도 늘고 있지만 전체 숫자보다 훨씬 느리다. 1/1 결과: 연간 1조 1,931억 달러, 12월은 반도체를 빼면 37% 증가.",
+  "en": "Chips made up about 77% of the increase in Dec 1–20 exports. The rest of industry is growing too, but far more slowly than the total. Jan 1 result: $1.1931 trillion for the year, and December grew 37% without chips.",
+  "es": "Cerca de 77% del aumento del 1 al 20 de diciembre fueron chips. El resto de la industria también crece, pero mucho más despacio que el total. Resultado del 1 de enero: 1.1931 billones de dólares en el año y diciembre +37% sin chips.",
+  "ja": "12月1~20日に増えた輸出の約77%が半導体だ。残りの産業も伸びているが、全体の数字よりずっと遅い。1/1の結果:年間1兆1,931億ドル、12月は半導体を除くと37%増。"
  },
  "key": {
   "value": "+26%",
