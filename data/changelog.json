@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2027-01-01",
+      "commit": "HEAD",
+      "message": "KOREA EXPORTS now has December: $141.3B (+103.3%), chips $74.45B (+258.5%), 52.7% of the total. Without chips exports rose 37%, without computers too about 20%. Full-year 2026: $1.1931 trillion (+68.2%). The Dec 25 report opens with a results check"
+    },
+    {
+      "date": "2027-01-01",
       "commit": "09eb64f",
       "message": "AI models: Jan 1 edition, 37 models × effort levels = 104 combinations on the Artificial Analysis index v5.1.1. New: xAI's Grok 5 (beta). High scores 60 at $2.98 and 4.6 minutes per task, second outside Anthropic after GPT-6.3 Astra Max (61). It takes the all-vendor speed pick in company analysis, research and game development, but during the beta only some companies can use its API. No. 1 (Claude Opus 5.6 Max, 65) and all top-quality and value picks are unchanged"
     },
