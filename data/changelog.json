@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2027-01-02",
-      "commit": "HEAD",
+      "commit": "180ad9a",
       "message": "The Dec 29 report on the US chip export law opens with a results check: the yearly tool approvals for the Samsung and SK hynix China fabs ended on Dec 31 with no report of 2027 approvals. Counting the 10-day window puts the law on Jan 2, not Jan 1, so the dates that follow move by a day (4/2, 6/1, 8/30)"
     },
     {
