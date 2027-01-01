@@ -1,7 +1,7 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2027-01-01 12:45",
+ "generated_kst": "2027-01-01 13:05",
  "data_updated": "2027-01-01",
  "last_sent_kst": "2027-01-01 09:23",
  "next_send": "2027-01-05",
@@ -704,7 +704,7 @@
    "imp": 2,
    "status": "report",
    "country": "kr",
-   "source": "https://www.fnnews.com/news/202701010908465827",
+   "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295",
    "updated": "2027-01-01",
    "change": "발표 완료, 시각 11:00경 → 09:00경(보도 시각 기준)",
    "result": "12월 1,413억 달러, 전년 대비 +103.3%, 반도체 744.5억 달러(+258.5%). 연간 1조 1,931억 달러(+68.2%)",
