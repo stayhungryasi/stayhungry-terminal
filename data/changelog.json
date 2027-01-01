@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2027-01-02",
+      "commit": "HEAD",
+      "message": "The Dec 29 report on the US chip export law opens with a results check: the yearly tool approvals for the Samsung and SK hynix China fabs ended on Dec 31 with no report of 2027 approvals. Counting the 10-day window puts the law on Jan 2, not Jan 1, so the dates that follow move by a day (4/2, 6/1, 8/30)"
+    },
+    {
       "date": "2027-01-01",
       "commit": "d6950d2",
       "message": "KOREA EXPORTS now has December: $141.3B (+103.3%), chips $74.45B (+258.5%), 52.7% of the total. Without chips exports rose 37%, without computers too about 20%. Full-year 2026: $1.1931 trillion (+68.2%). The Dec 25 report opens with a results check"
