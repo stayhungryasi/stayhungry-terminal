@@ -9,329 +9,8 @@ X-WR-CALDESC:Schedule information\, not investment advice. stayhungryasi.com
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:reinvent@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261205
-SUMMARY:AWS re:Invent (Las Vegas)
-DESCRIPTION:Trainium\nUS local date\nhttps://aws.amazon.com/events/reinvent
- /\nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://aws.amazon.com/events/reinvent/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kr-exp-nov@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261201T000000Z
-DTEND:20261201T003000Z
-SUMMARY:Korea November trade data (est.)
-DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\nSchedule information\, not
-  investment advice.\nstayhungryasi.com
-CATEGORIES:한국 매크로
-URL:https://www.motie.go.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:gtcdc@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261201T190000Z
-DTEND:20261201T193000Z
-SUMMARY:NVIDIA GTC DC: Jensen Huang keynote
-DESCRIPTION:US Dec 1 (Tue) 14:00\n04:00 KST\nhttps://www.nvidia.com/en-us/g
- tc-dc/attend/\nSchedule information\, not investment advice.\nstayhungryas
- i.com
-CATEGORIES:AI·산업
-URL:https://www.nvidia.com/en-us/gtc-dc/attend/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:crdo-q@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261201T210500Z
-DTEND:20261201T213500Z
-SUMMARY:★ Credo FQ2 results
-DESCRIPTION:US Dec 1 (Tue)\, after the close\n≈ 06:05 KST\nhttps://s205.q
- 4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-Quarter-Fiscal-Ye
- ar-2027-Financial-Results-Conference-Call-2026.pdf\nSchedule information\,
-  not investment advice.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://s205.q4cdn.com/511065572/files/doc_news/Credo-Schedules-Second-
- Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call-2026.pdf
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mrvl-q@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261201T213000Z
-DTEND:20261201T220000Z
-SUMMARY:Marvell FQ3 results
-DESCRIPTION:Custom silicon\nUS Dec 1 (Tue)\, after the close\; call 1:30 p.
- m. PT\n≈ 06:30 KST\nhttps://investor.marvell.com/news-events/press-relea
- ses/detail/1041/marvell-technology-inc-announces-conference-call-to-review
- -third-quarter-of-fiscal-year-2027-financial-results\nSchedule information
- \, not investment advice.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://investor.marvell.com/news-events/press-releases/detail/1041/mar
- vell-technology-inc-announces-conference-call-to-review-third-quarter-of-f
- iscal-year-2027-financial-results
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sp-rebal-ann@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:S&P quarterly rebalance announcement (after the close)
-DESCRIPTION:US local date\nhttps://press.spglobal.com/2026-12-04-Cheniere-E
- nergy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-4
- 00-and-S-P-SmallCap-600\nSchedule information\, not investment advice.\nst
- ayhungryasi.com
-CATEGORIES:지수
-URL:https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Scien
- ces-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsla-agm-2026@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261203T210000Z
-DTEND:20261203T213000Z
-SUMMARY:Tesla annual shareholder meeting
-DESCRIPTION:Election of three directors\, advisory vote on pay\, auditor ra
- tification\nUS Dec 3 (Thu)\, 3:00 PM CT\n06:00 KST\nhttps://www.votetesla.
- com/annual-meeting-details/\nSchedule information\, not investment advice.
- \nstayhungryasi.com
-CATEGORIES:공시
-URL:https://www.votetesla.com/annual-meeting-details/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-jobs-nov@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261204T133000Z
-DTEND:20261204T140000Z
-SUMMARY:★ US November jobs report
-DESCRIPTION:US Dec 4 (Fri) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule/n
- ews_release/empsit.htm\nSchedule information\, not investment advice.\nsta
- yhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/empsit.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:spcx-lock180@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261209T143000Z
-DTEND:20261209T150000Z
-SUMMARY:SpaceX 180-day lock-up expiry\, remaining shares (up to 798M)
-DESCRIPTION:US Dec 9 (Wed)\, tradable from the open (contract expiry Dec 8\
- , Tue\, after the close)\n23:30 KST\nhttps://www.sec.gov/cgi-bin/browse-ed
- gar?action=getcompany&CIK=0001181412&type=424B4&dateb=&owner=include&count
- =40\nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:우주
-URL:https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=00011814
- 12&type=424B4&dateb=&owner=include&count=40
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kr-quad@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Futures & options simultaneous expiration (quadruple witching)
-DESCRIPTION:https://www.krx.co.kr/\nSchedule information\, not investment a
- dvice.\nstayhungryasi.com
-CATEGORIES:시장
-URL:https://www.krx.co.kr/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tsmc-rev-nov@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:TSMC November monthly revenue
-DESCRIPTION:https://investor.tsmc.com/\nSchedule information\, not investme
- nt advice.\nstayhungryasi.com
-CATEGORIES:AI·산업
-URL:https://investor.tsmc.com/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:fomc-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261209T190000Z
-DTEND:20261209T193000Z
-SUMMARY:★ FOMC rate decision + dot plot
-DESCRIPTION:Same day as AVGO results\nUS Dec 9 (Wed) 14:00\n04:00 KST\nhttp
- s://www.federalreserve.gov/monetarypolicy/fomccalendars.htm\nSchedule info
- rmation\, not investment advice.\nstayhungryasi.com
-CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-q@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261209T210500Z
-DTEND:20261209T213500Z
-SUMMARY:★ Broadcom Q4 FY26 results
-DESCRIPTION:AI $21.7B · FY27 $115B · financial exposure\nUS Dec 9 (Wed)\,
-  after the close\n≈ 06:05 KST\nhttps://www.webull.com/news/1551109593791
- 7952\nSchedule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://www.webull.com/news/15511095937917952
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cpi-nov@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261210T133000Z
-DTEND:20261210T140000Z
-SUMMARY:★ US November CPI
-DESCRIPTION:US Dec 10 (Thu) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule/
- news_release/cpi.htm\nSchedule information\, not investment advice.\nstayh
- ungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/cpi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kr-k200-eff@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:KOSPI 200 / KOSDAQ 150 periodic rebalancing effective
-DESCRIPTION:Confirmed by KRX on Nov 18: KOSPI 200 adds 11\, drops 12 (incl.
-  Hyosung\, Daeduck Electronics\, Seoul Guarantee Insurance in)\; KOSDAQ 15
- 0 swaps 16\nhttps://news.mtn.co.kr/article/2026111816262536506\nSchedule i
- nformation\, not investment advice.\nstayhungryasi.com
-CATEGORIES:지수
-URL:https://news.mtn.co.kr/article/2026111816262536506
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:russell-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Russell December reconstitution effective (after the close)
-DESCRIPTION:US local date\nhttps://mondovisione.com/media-and-resources/new
- s/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-s
- chedule-202691\nSchedule information\, not investment advice.\nstayhungrya
- si.com
-CATEGORIES:지수
-URL:https://mondovisione.com/media-and-resources/news/ftse-russell-announce
- s-december-2026-russell-us-indexes-reconstitution-schedule-202691
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cr@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:US continuing resolution (CR) expires
-DESCRIPTION:Shutdown deadline\nUS local date\nhttps://cra.org/govaffairs/bl
- og/2026/09/fy2027-sept-update/\nSchedule information\, not investment advi
- ce.\nstayhungryasi.com
-CATEGORIES:정치
-URL:https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kr-exp-2612a@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261211T000000Z
-DTEND:20261211T003000Z
-SUMMARY:Korea Customs: Dec 1–10 exports (flash\, incl. chips)
-DESCRIPTION:09:00 KST\nhttps://www.korea.kr/briefing/pressReleaseView.do?ne
- wsId=156793319\nSchedule information\, not investment advice.\nstayhungrya
- si.com
-CATEGORIES:한국 매크로
-URL:https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ndx-recon@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:★ Nasdaq-100 annual reconstitution announcement (effective before
-  the open Dec 21)
-DESCRIPTION:Anthropic already confirmed on Dec 3\; other additions and remo
- vals\nUS Dec 11 (Fri) after close\nhttps://finviz.com/news/430081/anthropi
- c-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-decem
- ber-reconstitution\nSchedule information\, not investment advice.\nstayhun
- gryasi.com
-CATEGORIES:지수
-URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
- ex-inclusion-to-coincide-with-annual-december-reconstitution
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:anth-lock1@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Anthropic's first dated lock-up release (reported)
-DESCRIPTION:Up to 303M shares (174M Class A + 129M Class N)\nUS local date\
- nhttps://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthro
- picpbc-424b4.htm\nSchedule information\, not investment advice.\nstayhungr
- yasi.com
-CATEGORIES:IPO
-URL:https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anth
- ropicpbc-424b4.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:orcl-q@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261214T210500Z
-DTEND:20261214T213500Z
-SUMMARY:Oracle FQ2 results
-DESCRIPTION:US Dec 14 (Mon)\, after the close\n≈ 06:05 KST\nhttps://inves
- tor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-it
- s-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx\nSche
- dule information\, not investment advice.\nstayhungryasi.com
-CATEGORIES:실적
-URL:https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets
- -the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/de
- fault.aspx
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-ppi-nov@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20261215T133000Z
-DTEND:20261215T140000Z
-SUMMARY:US November PPI
-DESCRIPTION:US Dec 15 (Tue) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule/
- news_release/ppi.htm\nSchedule information\, not investment advice.\nstayh
- ungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/ppi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-10k@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:★ AVGO FY26 10-K filed
-DESCRIPTION:Check the two AI-rack backstops (up to ~$29B and ~$43B\; overla
- p unconfirmed) and whether any of the up-to-$42B convertible notes were is
- sued\nUS local date\nhttps://investors.broadcom.com/static-files/eb060c5e-
- fb54-4e4f-b7eb-635123acbd29\nSchedule information\, not investment advice.
- \nstayhungryasi.com
-CATEGORIES:공시
-URL:https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635
- 123acbd29
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:us-quad@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:US quadruple witching + S&P quarterly rebalance effective
@@ -345,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mu-q@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261217T213000Z
 DTEND:20261217T220000Z
 SUMMARY:Micron FQ1 results
@@ -360,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boj-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261218T030000Z
 DTEND:20261218T033000Z
 SUMMARY:Bank of Japan policy decision
@@ -374,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-ndx@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:★ Anthropic (ANT) joins the Nasdaq-100
@@ -389,7 +68,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2612b@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261221T000000Z
 DTEND:20261221T003000Z
 SUMMARY:Korea Customs: Dec 1–20 exports (flash\, incl. chips)
@@ -402,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:starship-16@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261221T211300Z
 DTEND:20261221T214300Z
 SUMMARY:Starship Flight 16
@@ -416,7 +95,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q3c@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 SUMMARY:US Q3 GDP third estimate + November PCE
@@ -429,7 +108,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-hol-xmas@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Korea market holiday (Christmas)
@@ -441,7 +120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-hol-xmas@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:US market holiday (Christmas)\; early close at 13:00 on Dec 24
@@ -453,7 +132,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-yearend-last@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Korea: last trade date for Dec 31 dividends and the major-sharehold
@@ -467,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-yearend-ex@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Korea: ex-dividend date for Dec 31 record-date stocks
@@ -480,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-close@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Korea Exchange year-end holiday
@@ -493,7 +172,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-min-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261230T190000Z
 DTEND:20261230T193000Z
 SUMMARY:FOMC minutes
@@ -506,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-hol-ny@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Korea market holiday (New Year's Day)
@@ -518,7 +197,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-hol-ny@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:US market holiday (New Year's Day)
@@ -530,19 +209,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T023000Z
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T000000Z
+DTEND:20270101T003000Z
 SUMMARY:Korea December & full-year trade data (reported)
-DESCRIPTION:≈ 11:00 KST\nhttps://www.news1.kr/economy/trend/6399257\nSche
- dule information\, not investment advice.\nstayhungryasi.com
+DESCRIPTION:≈ 09:00 KST\nhttps://www.fnnews.com/news/202701010908465827\n
+ Schedule information\, not investment advice.\nstayhungryasi.com
 CATEGORIES:한국 매크로
-URL:https://www.news1.kr/economy/trend/6399257
+URL:https://www.fnnews.com/news/202701010908465827
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-congress-120@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270103T170000Z
 DTEND:20270103T173000Z
 SUMMARY:120th US Congress convenes
@@ -557,7 +236,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-lock2@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Anthropic's second dated lock-up release (reported)
@@ -571,7 +250,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ces27@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:CES 2027 (Las Vegas)
@@ -583,7 +262,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nvda-ces27@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270105T200000Z
 DTEND:20270105T203000Z
 SUMMARY:Nvidia CEO Jensen Huang's CES talk (reported)
@@ -596,7 +275,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sec-q4p@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:★ Samsung Electronics Q4 preliminary results (est.)
@@ -608,7 +287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tsmc-rev-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:TSMC December monthly revenue
@@ -620,7 +299,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270108T133000Z
 DTEND:20270108T140000Z
 SUMMARY:★ US December jobs report
@@ -633,7 +312,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-hc-2027@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:J.P. Morgan Healthcare Conference (San Francisco)
@@ -647,7 +326,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2701a@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270111T000000Z
 DTEND:20270111T003000Z
 SUMMARY:Korea Customs: Jan 1–10 exports (flash\, incl. chips) (est.)
@@ -659,7 +338,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270113T133000Z
 DTEND:20270113T140000Z
 SUMMARY:★ US December CPI
@@ -672,7 +351,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-opt-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:KOSPI 200 options expiration
@@ -684,7 +363,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T013000Z
 SUMMARY:Bank of Korea Monetary Policy Board meeting
@@ -696,7 +375,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tsmc-q4@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270114T060000Z
 DTEND:20270114T063000Z
 SUMMARY:TSMC Q4 earnings call
@@ -715,7 +394,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-opex-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:US monthly options expiration
@@ -727,7 +406,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ppi-dec@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270115T133000Z
 DTEND:20270115T140000Z
 SUMMARY:US December PPI
@@ -739,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-hol-mlk@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:US market holiday (Martin Luther King Jr. Day)
@@ -751,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-lock3@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Anthropic's third dated lock-up release (reported)
@@ -765,7 +444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2701b@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270121T000000Z
 DTEND:20270121T003000Z
 SUMMARY:Korea Customs: Jan 1–20 exports (flash\, incl. chips) (est.)
@@ -777,7 +456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boj-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270122T030000Z
 DTEND:20270122T033000Z
 SUMMARY:Bank of Japan policy decision
@@ -789,7 +468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asml-q4@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270127T060000Z
 DTEND:20270127T063000Z
 SUMMARY:ASML Q4 results
@@ -802,7 +481,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gev-q4@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270127T123000Z
 DTEND:20270127T130000Z
 SUMMARY:GE Vernova Q4 results
@@ -816,20 +495,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270127T190000Z
 DTEND:20270127T193000Z
 SUMMARY:★ FOMC rate decision
 DESCRIPTION:US Jan 27 (Wed) 14:00\n04:00 KST\nhttps://www.federalreserve.go
- v/monetarypolicy/fomccalendars.htm\nSchedule information\, not investment 
- advice.\nstayhungryasi.com
+ v/monetarypolicy/fomcminutes20261209.htm\nSchedule information\, not inves
+ tment advice.\nstayhungryasi.com
 CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q4a@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270128T133000Z
 DTEND:20270128T140000Z
 SUMMARY:US Q4 GDP advance estimate + December PCE
@@ -842,7 +521,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:starship-17@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Starship Flight 17 (est.)
@@ -856,7 +535,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2701m@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270201T000000Z
 DTEND:20270201T003000Z
 SUMMARY:Korea January trade data (est.)
@@ -868,7 +547,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-lock4@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Anthropic's fourth dated lock-up release (reported)
@@ -882,7 +561,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270205T133000Z
 DTEND:20270205T140000Z
 SUMMARY:★ US January jobs report
@@ -894,8 +573,32 @@ URL:https://www.bls.gov/schedule/2027/02_sched.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-hol-seol@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Korea market holiday (Lunar New Year) (est.)
+DESCRIPTION:https://nextinsight.kr/korea-stock-market-holidays-2027/\nSched
+ ule information\, not investment advice.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://nextinsight.kr/korea-stock-market-holidays-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-hol-seol-sub@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Korea market holiday (Lunar New Year substitute holiday) (est.)
+DESCRIPTION:https://nextinsight.kr/korea-stock-market-holidays-2027/\nSched
+ ule information\, not investment advice.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://nextinsight.kr/korea-stock-market-holidays-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2702a@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270211T000000Z
 DTEND:20270211T003000Z
 SUMMARY:Korea Customs: Feb 1–10 exports (flash\, incl. chips) (est.)
@@ -907,7 +610,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-jan@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270211T133000Z
 DTEND:20270211T140000Z
 SUMMARY:★ US January CPI
@@ -919,8 +622,20 @@ URL:https://www.bls.gov/schedule/2027/02_sched.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:us-hol-pres@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:US market holiday (Presidents' Day)
+DESCRIPTION:US local date\nhttps://www.nyse.com/trade/hours-calendars\nSche
+ dule information\, not investment advice.\nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.nyse.com/trade/hours-calendars
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2702b@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270222T000000Z
 DTEND:20270222T003000Z
 SUMMARY:Korea Customs: Feb 1–20 exports (flash\, incl. chips) (est.)
@@ -932,7 +647,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q4b@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270225T133000Z
 DTEND:20270225T140000Z
 SUMMARY:US Q4 GDP second estimate + January PCE
@@ -945,7 +660,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2702m@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270301T000000Z
 DTEND:20270301T003000Z
 SUMMARY:Korea February trade data (est.)
@@ -957,7 +672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-feb@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270305T133000Z
 DTEND:20270305T140000Z
 SUMMARY:★ US February jobs report
@@ -970,7 +685,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-feb@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270310T133000Z
 DTEND:20270310T140000Z
 SUMMARY:★ US February CPI
@@ -983,7 +698,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2703a@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270311T000000Z
 DTEND:20270311T003000Z
 SUMMARY:Korea Customs: Mar 1–10 exports (flash\, incl. chips) (est.)
@@ -995,7 +710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-mar@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270317T180000Z
 DTEND:20270317T183000Z
 SUMMARY:★ FOMC rate decision + dot plot
@@ -1009,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cr-mar@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:★ US continuing resolution (CR) expires
@@ -1024,7 +739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2703b@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270322T000000Z
 DTEND:20270322T003000Z
 SUMMARY:Korea Customs: Mar 1–20 exports (flash\, incl. chips) (est.)
@@ -1036,7 +751,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q4c@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270331T123000Z
 DTEND:20270331T130000Z
 SUMMARY:US Q4 GDP third estimate + February PCE
@@ -1049,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2703m@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270401T000000Z
 DTEND:20270401T003000Z
 SUMMARY:Korea March trade data (est.)
@@ -1061,7 +776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-mar@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270402T123000Z
 DTEND:20270402T130000Z
 SUMMARY:★ US March jobs report
@@ -1074,7 +789,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-mar@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270413T123000Z
 DTEND:20270413T130000Z
 SUMMARY:★ US March CPI
@@ -1087,7 +802,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-apr@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270428T180000Z
 DTEND:20270428T183000Z
 SUMMARY:★ FOMC rate decision
@@ -1101,7 +816,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q1a@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270429T123000Z
 DTEND:20270429T130000Z
 SUMMARY:US Q1 GDP advance estimate + March PCE
@@ -1114,7 +829,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-apr@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270507T123000Z
 DTEND:20270507T130000Z
 SUMMARY:★ US April jobs report
@@ -1127,7 +842,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-apr@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270512T123000Z
 DTEND:20270512T130000Z
 SUMMARY:★ US April CPI
@@ -1140,7 +855,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q1b@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270527T123000Z
 DTEND:20270527T130000Z
 SUMMARY:US Q1 GDP second estimate + April PCE
@@ -1153,7 +868,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-may@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270604T123000Z
 DTEND:20270604T130000Z
 SUMMARY:★ US May jobs report
@@ -1166,7 +881,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-jun@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270609T180000Z
 DTEND:20270609T183000Z
 SUMMARY:★ FOMC rate decision + dot plot
@@ -1180,7 +895,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-may@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270610T123000Z
 DTEND:20270610T130000Z
 SUMMARY:★ US May CPI
@@ -1193,7 +908,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q1c@stayhungryasi.com
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270625T123000Z
 DTEND:20270625T130000Z
 SUMMARY:US Q1 GDP third estimate + May PCE
