@@ -29,6 +29,12 @@ KST = timezone(timedelta(hours=9))
 LANGS = ("ko", "en", "es", "ja")
 EXCLUDE = {"2222.SR"}   # Saudi Aramco
 KEEP_PAST_DAYS = 45
+# Dates a company has announced itself, for Top 20 names that neither univertrix's calendar nor the
+# hub schedule lists (D-123). Release time in UTC as the company states it. Used only when both
+# sources lack the company; past rows are ignored, so old lines can be deleted at any time.
+#   JPM: https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorganchase-host-fourth-quarter-and-full-year-2026-earnings
+#        (Dec 18, 2026: results about 7:00 a.m. ET, call 8:30 a.m. ET)
+IR_DATES = [{"t": "JPM", "date": "2027-01-14", "hour": "bmo", "utc": "2027-01-14T12:00:00Z"}]
 
 
 def read(p, default=None):
@@ -147,12 +153,16 @@ def main():
     # EARNINGS page at 0 upcoming. Fill the companies it misses from the hub's own schedule
     # (data/schedule.json, from schedule-bot). Those times are KST: a US release before noon KST
     # is the prior US day after the close.
+    # The schedule writes Korean tickers bare ("005930"), the ranking with the exchange ("005930.KS").
+    def ranked(tk):
+        return next((t for t in (tk, f"{tk}.KS", f"{tk}.KQ") if t in ever), tk)
+
     have = {x["t"] for x in items if (x.get("date") or "") >= today}
     sched = read(out / "data/schedule.json", {}) or {}
     for e in sched.get("events") or []:
         if e.get("cat") != "실적" or not e.get("date"):
             continue
-        for tk in e.get("tickers") or []:
+        for tk in map(ranked, e.get("tickers") or []):
             if tk not in ever or tk in have:
                 continue
             d, hour = e["date"], ""
@@ -160,15 +170,21 @@ def main():
                 d, hour = (date.fromisoformat(d) - timedelta(days=1)).isoformat(), "amc"
             if d < today:
                 continue
-            items.append({"t": tk, "date": d, "hour": hour, "src": "schedule",
-                          "name": names_for(tk, name.get(tk, tk))})
+            row = {"t": tk, "date": d, "hour": hour, "src": "schedule", "name": names_for(tk, name.get(tk, tk))}
+            if e.get("country") == "kr" and (not e.get("time") or e.get("approx")):
+                # no confirmed clock time: without one the page would assume the US close, a day late
+                # in Korea. Use 09:00 KST and mark it as an estimate.
+                at = datetime.fromisoformat(f"{d}T{e.get('time') or '09:00'}:00+09:00")
+                row["utc"] = at.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                row["est"] = True
+            items.append(row)
             have.add(tk)
     # clock time: a calendar row only knows the session, and TSMC or ASML report on their own local
     # clock, not around the US close (2026-12-23: TSMC was shown at 16:00 ET). When the schedule
     # has an exact time for the same report, pass it on; est = the company has not confirmed the date.
     for x in items:
         for e in sched.get("events") or []:
-            if (e.get("cat") != "실적" or x["t"] not in (e.get("tickers") or []) or not e.get("time")
+            if (e.get("cat") != "실적" or x["t"] not in map(ranked, e.get("tickers") or []) or not e.get("time")
                     or e.get("approx") or not e.get("date") or not x.get("date")
                     or abs((date.fromisoformat(e["date"]) - date.fromisoformat(x["date"])).days) > 1):
                 continue
@@ -180,6 +196,9 @@ def main():
             if not x["hour"] and ny.date().isoformat() == x["date"] and (ny.hour, ny.minute) < (9, 30):
                 x["hour"] = "bmo"
             break
+    for r in IR_DATES:
+        if r["t"] in ever and r["date"] >= today and not any(x["t"] == r["t"] and (x.get("date") or "") >= today for x in items):
+            items.append({**r, "src": "ir", "name": names_for(r["t"], name.get(r["t"], r["t"]))})
     prev = read(out / "live/earnings.json", {}) or {}
     cut = (now.date() - timedelta(days=KEEP_PAST_DAYS)).isoformat()
     past = {(x["t"], x["date"]): x for x in (prev.get("past") or []) if x.get("date", "") >= cut}

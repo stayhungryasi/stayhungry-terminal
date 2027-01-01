@@ -38,6 +38,7 @@
     "anthropic-lock.json",
     "index-events.json",
     "us-prices.json",
+    "us-jobs.json",
     "kr-exports.json",
     "research.json",
     "rank.json",
@@ -47,7 +48,7 @@
     "status.json",
     "changelog.json"
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

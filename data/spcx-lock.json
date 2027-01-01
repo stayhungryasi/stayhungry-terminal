@@ -1,8 +1,8 @@
 {
  "kind": "spcx_lock",
  "schema": 1,
- "generated_kst": "2026-12-27 11:38",
- "asof": "2026-12-27",
+ "generated_kst": "2026-12-31 12:43",
+ "asof": "2026-12-31",
  "source": "SpaceX Form 424(b)(4) final prospectus, 2026-06-11 (Shares Eligible for Future Sale / Lock-up Agreements)",
  "units": "shares_m = millions of shares, maximum eligible to sell (up to), not actual sales",
  "ipo": {
@@ -11,10 +11,10 @@
   "float_m": 638.9
  },
  "price": {
-  "last": 155.15,
-  "last_date": "2026-12-24",
-  "chg_pct": 0.15,
-  "vs_ipo_pct": 14.9,
+  "last": 151.0,
+  "last_date": "2026-12-30",
+  "chg_pct": -2.27,
+  "vs_ipo_pct": 11.9,
   "series": [
    [
     "2026-06-12",
@@ -559,6 +559,18 @@
    [
     "2026-12-24",
     155.15
+   ],
+   [
+    "2026-12-28",
+    154.47
+   ],
+   [
+    "2026-12-29",
+    154.5
+   ],
+   [
+    "2026-12-30",
+    151.0
    ]
   ],
   "source": "Yahoo Finance daily close"
@@ -586,7 +598,7 @@
   "trade": "2027-02-03",
   "open_utc": "2027-02-03T14:30:00Z",
   "done": false,
-  "dday": 38,
+  "dday": 34,
   "estimated": true,
   "est_text": "'27.1~2월",
   "rule": "earnings",
@@ -596,7 +608,7 @@
   "void": false,
   "void_m": null,
   "vs_eligible_pct": 6.6,
-  "usd_b": 54.6
+  "usd_b": 53.1
  },
  "tranches": [
   {
@@ -608,7 +620,7 @@
    "trade": "2026-08-06",
    "open_utc": "2026-08-06T13:30:00Z",
    "done": true,
-   "dday": -143,
+   "dday": -147,
    "estimated": false,
    "est_text": null,
    "rule": "earnings",
@@ -618,7 +630,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 17.1,
-   "usd_b": 141.4
+   "usd_b": 137.6
   },
   {
    "id": "bonus",
@@ -629,7 +641,7 @@
    "trade": "2026-08-06",
    "open_utc": "2026-08-06T13:30:00Z",
    "done": true,
-   "dday": -143,
+   "dday": -147,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -648,7 +660,7 @@
    "trade": "2026-08-20",
    "open_utc": "2026-08-20T13:30:00Z",
    "done": true,
-   "dday": -129,
+   "dday": -133,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -658,7 +670,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.0,
-   "usd_b": 49.5
+   "usd_b": 48.2
   },
   {
    "id": "d90",
@@ -669,7 +681,7 @@
    "trade": "2026-09-09",
    "open_utc": "2026-09-09T13:30:00Z",
    "done": true,
-   "dday": -109,
+   "dday": -113,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -679,7 +691,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.0,
-   "usd_b": 49.5
+   "usd_b": 48.2
   },
   {
    "id": "aff",
@@ -690,7 +702,7 @@
    "trade": "2026-09-10",
    "open_utc": "2026-09-10T13:30:00Z",
    "done": true,
-   "dday": -108,
+   "dday": -112,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -700,7 +712,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 0.9,
-   "usd_b": 7.1
+   "usd_b": 6.9
   },
   {
    "id": "d105",
@@ -711,7 +723,7 @@
    "trade": "2026-09-24",
    "open_utc": "2026-09-24T13:30:00Z",
    "done": true,
-   "dday": -94,
+   "dday": -98,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -721,7 +733,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.2,
-   "usd_b": 51.0
+   "usd_b": 49.6
   },
   {
    "id": "d120",
@@ -732,7 +744,7 @@
    "trade": "2026-10-09",
    "open_utc": "2026-10-09T13:30:00Z",
    "done": true,
-   "dday": -79,
+   "dday": -83,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -742,7 +754,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.2,
-   "usd_b": 51.0
+   "usd_b": 49.6
   },
   {
    "id": "q3",
@@ -753,7 +765,7 @@
    "trade": "2026-10-22",
    "open_utc": "2026-10-22T13:30:00Z",
    "done": true,
-   "dday": -66,
+   "dday": -70,
    "estimated": false,
    "est_text": null,
    "rule": "earnings",
@@ -763,7 +775,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 24.6,
-   "usd_b": 203.2
+   "usd_b": 197.8
   },
   {
    "id": "d135",
@@ -774,7 +786,7 @@
    "trade": "2026-10-26",
    "open_utc": "2026-10-26T13:30:00Z",
    "done": true,
-   "dday": -62,
+   "dday": -66,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -784,7 +796,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.2,
-   "usd_b": 51.0
+   "usd_b": 49.6
   },
   {
    "id": "d180",
@@ -795,7 +807,7 @@
    "trade": "2026-12-09",
    "open_utc": "2026-12-09T14:30:00Z",
    "done": true,
-   "dday": -18,
+   "dday": -22,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -805,7 +817,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 15.0,
-   "usd_b": 123.7
+   "usd_b": 120.4
   },
   {
    "id": "x_q4",
@@ -816,7 +828,7 @@
    "trade": "2027-02-03",
    "open_utc": "2027-02-03T14:30:00Z",
    "done": false,
-   "dday": 38,
+   "dday": 34,
    "estimated": true,
    "est_text": "'27.1~2월",
    "rule": "earnings",
@@ -826,7 +838,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.6
+   "usd_b": 53.1
   },
   {
    "id": "x_d280",
@@ -837,7 +849,7 @@
    "trade": "2027-03-18",
    "open_utc": "2027-03-18T13:30:00Z",
    "done": false,
-   "dday": 81,
+   "dday": 77,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -847,7 +859,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 3.3,
-   "usd_b": 27.3
+   "usd_b": 26.6
   },
   {
    "id": "x_q1",
@@ -858,7 +870,7 @@
    "trade": "2027-04-28",
    "open_utc": "2027-04-28T13:30:00Z",
    "done": false,
-   "dday": 122,
+   "dday": 118,
    "estimated": true,
    "est_text": "'27.4~5월",
    "rule": "earnings",
@@ -868,7 +880,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.6
+   "usd_b": 53.1
   },
   {
    "id": "x_d340",
@@ -879,7 +891,7 @@
    "trade": "2027-05-17",
    "open_utc": "2027-05-17T13:30:00Z",
    "done": false,
-   "dday": 141,
+   "dday": 137,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -889,7 +901,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 3.3,
-   "usd_b": 27.3
+   "usd_b": 26.6
   },
   {
    "id": "x_d366",
@@ -900,7 +912,7 @@
    "trade": "2027-06-14",
    "open_utc": "2027-06-14T13:30:00Z",
    "done": false,
-   "dday": 169,
+   "dday": 165,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -910,7 +922,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.6
+   "usd_b": 53.1
   },
   {
    "id": "musk",
@@ -921,7 +933,7 @@
    "trade": "2027-06-14",
    "open_utc": "2027-06-14T13:30:00Z",
    "done": false,
-   "dday": 169,
+   "dday": 165,
    "estimated": false,
    "est_text": null,
    "rule": "date",
@@ -931,7 +943,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 120.1,
-   "usd_b": 993.0
+   "usd_b": 966.4
   },
   {
    "id": "x_q2",
@@ -942,7 +954,7 @@
    "trade": "2027-07-28",
    "open_utc": "2027-07-28T13:30:00Z",
    "done": false,
-   "dday": 213,
+   "dday": 209,
    "estimated": true,
    "est_text": "'27.7~8월",
    "rule": "earnings",
@@ -952,7 +964,7 @@
    "void": false,
    "void_m": null,
    "vs_eligible_pct": 6.6,
-   "usd_b": 54.6
+   "usd_b": 53.1
   }
  ],
  "notes": [
@@ -970,11 +982,11 @@
    "src": "live/spcx-lock/curve.webp"
   }
  ],
- "cards_kst": "2026-12-21 11:14",
- "message_html": "🛰 <b>주간 스페이스X 락업 레이더</b> | 12/21(월)\n\n▶ <b>다음 해제 '27.1~2월 (D-44)</b>\n   최대 <b>3.5억주</b> ≈ 542억 달러 — 확장투자자 20% · 4Q실적\n   현재 유통가능 물량 대비 <b>+7%</b>\n\n📅 <b>이어지는 해제</b>\n · '27.3.18 목 — 1.8억주 (확장투자자 10% · 280일)\n · '27.4~5월 추정 — 3.5억주 (확장투자자 20% · 1Q실적)\n · '27.5.17 월 — 1.8억주 (확장투자자 10% · 340일)\n · '27.6.14 월 거래개시 (계약 6/12) — 3.5억주 (확장투자자 20% · 366일)\n\n🔒 <b>남은 잠금 물량 81.6억주</b> (전체의 61%)\n   2026 잔여 0.0억 · 2027 확장투자자 17.6억 · 머스크 64.0억\n✅ 해제 완료 9회 46.9억주 → 유통가능 39.5%\n💵 SPCX $154.00 (12/18 종가, 공모가 대비 +14.1%)\n\n<i>※ 모두 '최대 매도 가능' 물량이며 실제 매도량이 아닙니다. 주관사 조기면제·회사 매매창구에 따라 달라질 수 있음. 출처: SpaceX 424B4 투자설명서</i>\n\n🌐 stayhungryasi.com",
+ "cards_kst": "2026-12-28 11:53",
+ "message_html": "🛰 <b>주간 스페이스X 락업 레이더</b> | 12/28(월)\n\n▶ <b>다음 해제 '27.1~2월 (D-37)</b>\n   최대 <b>3.5억주</b> ≈ 546억 달러 — 확장투자자 20% · 4Q실적\n   현재 유통가능 물량 대비 <b>+7%</b>\n\n📅 <b>이어지는 해제</b>\n · '27.3.18 목 — 1.8억주 (확장투자자 10% · 280일)\n · '27.4~5월 추정 — 3.5억주 (확장투자자 20% · 1Q실적)\n · '27.5.17 월 — 1.8억주 (확장투자자 10% · 340일)\n · '27.6.14 월 거래개시 (계약 6/12) — 3.5억주 (확장투자자 20% · 366일)\n\n🔒 <b>남은 잠금 물량 81.6억주</b> (전체의 61%)\n   2026 잔여 0.0억 · 2027 확장투자자 17.6억 · 머스크 64.0억\n✅ 해제 완료 9회 46.9억주 → 유통가능 39.5%\n💵 SPCX $155.15 (12/24 종가, 공모가 대비 +14.9%)\n\n<i>※ 모두 '최대 매도 가능' 물량이며 실제 매도량이 아닙니다. 주관사 조기면제·회사 매매창구에 따라 달라질 수 있음. 출처: SpaceX 424B4 투자설명서</i>\n\n🌐 stayhungryasi.com",
  "sent": false,
  "mode": null,
- "last_sent_kst": "2026-12-21 11:14",
+ "last_sent_kst": "2026-12-28 11:53",
  "schedule": "Mondays + the day before each unlock, 08:17 KST",
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",

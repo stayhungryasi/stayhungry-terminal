@@ -9,138 +9,8 @@ X-WR-CALDESC:한국시간 기준 일정 정보이며 투자 권유가 아닙니�
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:kr-k200-eff@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:코스피200·코스닥150 정기변경 적용
-DESCRIPTION:https://news.mtn.co.kr/article/2026111816262536506\n한국시
- 간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungrya
- si.com
-CATEGORIES:지수
-URL:https://news.mtn.co.kr/article/2026111816262536506
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:russell-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:러셀 12월 재구성 적용(장 마감 후)
-DESCRIPTION:미국 현지 날짜\nhttps://mondovisione.com/media-and-resour
- ces/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstit
- ution-schedule-202691\n한국시간 기준 일정 정보이며 투자 권
- 유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:지수
-URL:https://mondovisione.com/media-and-resources/news/ftse-russell-announce
- s-december-2026-russell-us-indexes-reconstitution-schedule-202691
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-cr@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:미국 임시예산(CR) 만료
-DESCRIPTION:셧다운 시한\n미국 현지 날짜\nhttps://cra.org/govaffa
- irs/blog/2026/09/fy2027-sept-update/\n한국시간 기준 일정 정보이
- 며 투자 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:정치
-URL:https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kr-exp-2612a@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART:20261211T000000Z
-DTEND:20261211T003000Z
-SUMMARY:관세청 12월 1~10일 수출(반도체 포함 속보)
-DESCRIPTION:09:00 KST\nhttps://www.korea.kr/briefing/pressReleaseView.do?ne
- wsId=156793319\n한국시간 기준 일정 정보이며 투자 권유가 
- 아닙니다.\nstayhungryasi.com
-CATEGORIES:한국 매크로
-URL:https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ndx-recon@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:★ 나스닥100 연간 재구성 발표
-DESCRIPTION:앤트로픽은 12/3 편입 확정\, 나머지 편입·편출\n
- 미국 12/11(금) 장 마감 후\nhttps://finviz.com/news/430081/anthropic
- -pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-decemb
- er-reconstitution\n한국시간 기준 일정 정보이며 투자 권유
- 가 아닙니다.\nstayhungryasi.com
-CATEGORIES:지수
-URL:https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-ind
- ex-inclusion-to-coincide-with-annual-december-reconstitution
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:anth-lock1@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:앤트로픽 첫 기한형 락업 해제 (보도)
-DESCRIPTION:최대 3.03억 주\n미국 현지 날짜\nhttps://www.sec.gov/A
- rchives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm\n한
- 국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayh
- ungryasi.com
-CATEGORIES:IPO
-URL:https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anth
- ropicpbc-424b4.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:orcl-q@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART:20261214T210500Z
-DTEND:20261214T213500Z
-SUMMARY:오라클 FQ2 실적
-DESCRIPTION:미국 12/14(월) 장 마감 후\n≈ 06:05 KST\nhttps://invest
- or.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its
- -Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx\n한
- 국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayh
- ungryasi.com
-CATEGORIES:실적
-URL:https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets
- -the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/de
- fault.aspx
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:us-ppi-nov@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART:20261215T133000Z
-DTEND:20261215T140000Z
-SUMMARY:미국 11월 PPI
-DESCRIPTION:미국 12/15(화) 08:30\n22:30 KST\nhttps://www.bls.gov/schedul
- e/news_release/ppi.htm\n한국시간 기준 일정 정보이며 투자 권
- 유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:미국 매크로
-URL:https://www.bls.gov/schedule/news_release/ppi.htm
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:avgo-10k@stayhungryasi.com
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:★ AVGO FY26 10-K 제출
-DESCRIPTION:AI 랙 백스톱 2건·전환사채 한도 $420억 확인\n미
- 국 현지 날짜\nhttps://investors.broadcom.com/static-files/eb060c5e-fb
- 54-4e4f-b7eb-635123acbd29\n한국시간 기준 일정 정보이며 투자 
- 권유가 아닙니다.\nstayhungryasi.com
-CATEGORIES:공시
-URL:https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635
- 123acbd29
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:us-quad@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:미국 쿼드러플 위칭 + S&P 분기 리밸런싱 적용
@@ -153,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mu-q@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261217T213000Z
 DTEND:20261217T220000Z
 SUMMARY:마이크론 FQ1 실적
@@ -169,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boj-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261218T030000Z
 DTEND:20261218T033000Z
 SUMMARY:일본은행 금융정책 결정
@@ -183,7 +53,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-ndx@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:★ 앤트로픽(ANT) 나스닥100 편입 적용
@@ -199,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2612b@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261221T000000Z
 DTEND:20261221T003000Z
 SUMMARY:관세청 12월 1~20일 수출(반도체 포함 속보)
@@ -212,7 +82,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:starship-16@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261221T211300Z
 DTEND:20261221T214300Z
 SUMMARY:스타십 16차 비행
@@ -227,7 +97,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q3c@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261223T133000Z
 DTEND:20261223T140000Z
 SUMMARY:미국 3분기 GDP 확정치 + 11월 PCE
@@ -240,7 +110,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-hol-xmas@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:한국 증시 휴장(성탄절)
@@ -252,7 +122,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-hol-xmas@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:미국 증시 휴장(성탄절)\, 12/24 13시 조기 폐장
@@ -265,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-yearend-last@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:한국 12월 말 기준일 배당·대주주 판정 마지막 체
@@ -279,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-yearend-ex@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:한국 12월 말 기준일 종목 배당락일
@@ -292,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-close@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:한국거래소 연말 휴장
@@ -306,7 +176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-min-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261230T190000Z
 DTEND:20261230T193000Z
 SUMMARY:FOMC 의사록
@@ -319,7 +189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-hol-ny@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:한국 증시 휴장(신정)
@@ -331,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-hol-ny@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:미국 증시 휴장(신정)
@@ -344,19 +214,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270101T000000Z
 DTEND:20270101T003000Z
-SUMMARY:한국 12월·연간 수출입동향 (추정)
-DESCRIPTION:09:00 KST\nhttps://www.motie.go.kr/\n한국시간 기준 일정
-  정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
+SUMMARY:한국 12월·연간 수출입동향 (보도)
+DESCRIPTION:≈ 09:00 KST\nhttps://www.fnnews.com/news/202701010908465827\n
+ 한국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nst
+ ayhungryasi.com
 CATEGORIES:한국 매크로
-URL:https://www.motie.go.kr/
+URL:https://www.fnnews.com/news/202701010908465827
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-congress-120@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270103T170000Z
 DTEND:20270103T173000Z
 SUMMARY:미국 제120대 의회 출범
@@ -371,7 +242,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-lock2@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:앤트로픽 두 번째 기한형 락업 해제 (보도)
@@ -386,7 +257,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ces27@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:CES 2027(라스베이거스)
@@ -397,8 +268,35 @@ URL:https://www.ces.tech/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nvda-ces27@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270105T200000Z
+DTEND:20270105T203000Z
+SUMMARY:엔비디아 젠슨 황 CES 연설 (보도)
+DESCRIPTION:초청 행사\, 회사 공식 발표 전\n미국 1/5(화) 12:00
+  PT\n≈ 05:00 KST\nhttps://mbiz.heraldcorp.com/article/10970793\n한국
+ 시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhung
+ ryasi.com
+CATEGORIES:AI·산업
+URL:https://mbiz.heraldcorp.com/article/10970793
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sec-q4p@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:★ 삼성전자 4분기 잠정실적 (추정)
+DESCRIPTION:https://www.knowingasset.com/app/calendar/13581\n한국시간 
+ 기준 일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.c
+ om
+CATEGORIES:실적
+URL:https://www.knowingasset.com/app/calendar/13581
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:tsmc-rev-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:TSMC 12월 월매출
@@ -411,7 +309,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270108T133000Z
 DTEND:20270108T140000Z
 SUMMARY:★ 미국 12월 고용보고서
@@ -424,7 +322,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jpm-hc-2027@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:JP모건 헬스케어 콘퍼런스(샌프란시스코)
@@ -438,7 +336,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2701a@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270111T000000Z
 DTEND:20270111T003000Z
 SUMMARY:관세청 1월 1~10일 수출(반도체 포함 속보) (추정)
@@ -450,7 +348,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270113T133000Z
 DTEND:20270113T140000Z
 SUMMARY:★ 미국 12월 CPI
@@ -463,7 +361,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-opt-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:코스피200 옵션 만기
@@ -475,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270114T010000Z
 DTEND:20270114T013000Z
 SUMMARY:한국은행 금통위(통화정책방향 결정)
@@ -488,7 +386,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tsmc-q4@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270114T060000Z
 DTEND:20270114T063000Z
 SUMMARY:TSMC 4분기 실적 설명회
@@ -507,7 +405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-opex-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:미국 월간 옵션 만기
@@ -520,7 +418,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-ppi-dec@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270115T133000Z
 DTEND:20270115T140000Z
 SUMMARY:미국 12월 PPI
@@ -533,7 +431,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-hol-mlk@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:미국 증시 휴장(마틴 루터 킹 데이)
@@ -546,7 +444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-lock3@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:앤트로픽 세 번째 기한형 락업 해제 (보도)
@@ -561,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2701b@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270121T000000Z
 DTEND:20270121T003000Z
 SUMMARY:관세청 1월 1~20일 수출(반도체 포함 속보) (추정)
@@ -573,7 +471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boj-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270122T030000Z
 DTEND:20270122T033000Z
 SUMMARY:일본은행 금융정책 결정
@@ -586,7 +484,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asml-q4@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270127T060000Z
 DTEND:20270127T063000Z
 SUMMARY:ASML 4분기 실적
@@ -599,7 +497,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gev-q4@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270127T123000Z
 DTEND:20270127T130000Z
 SUMMARY:GE 버노바 4분기 실적
@@ -614,20 +512,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fomc-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270127T190000Z
 DTEND:20270127T193000Z
 SUMMARY:★ FOMC 금리 결정
 DESCRIPTION:미국 1/27(수) 14:00\n04:00 KST\nhttps://www.federalreserve.g
- ov/monetarypolicy/fomccalendars.htm\n한국시간 기준 일정 정보이
- 며 투자 권유가 아닙니다.\nstayhungryasi.com
+ ov/monetarypolicy/fomcminutes20261209.htm\n한국시간 기준 일정 정
+ 보이며 투자 권유가 아닙니다.\nstayhungryasi.com
 CATEGORIES:연준
-URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+URL:https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-gdp-q4a@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270128T133000Z
 DTEND:20270128T140000Z
 SUMMARY:미국 4분기 GDP 속보치 + 12월 PCE
@@ -640,7 +538,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:starship-17@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:스타십 17차 비행 (추정)
@@ -654,7 +552,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2701m@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270201T000000Z
 DTEND:20270201T003000Z
 SUMMARY:한국 1월 수출입동향 (추정)
@@ -666,7 +564,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anth-lock4@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:앤트로픽 네 번째 기한형 락업 해제 (보도)
@@ -681,7 +579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-jobs-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270205T133000Z
 DTEND:20270205T140000Z
 SUMMARY:★ 미국 1월 고용보고서
@@ -693,8 +591,34 @@ URL:https://www.bls.gov/schedule/2027/02_sched.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kr-hol-seol@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:한국 증시 휴장(설 연휴) (추정)
+DESCRIPTION:https://nextinsight.kr/korea-stock-market-holidays-2027/\n한
+ 국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayh
+ ungryasi.com
+CATEGORIES:시장
+URL:https://nextinsight.kr/korea-stock-market-holidays-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:kr-hol-seol-sub@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:한국 증시 휴장(설 대체공휴일) (추정)
+DESCRIPTION:https://nextinsight.kr/korea-stock-market-holidays-2027/\n한
+ 국시간 기준 일정 정보이며 투자 권유가 아닙니다.\nstayh
+ ungryasi.com
+CATEGORIES:시장
+URL:https://nextinsight.kr/korea-stock-market-holidays-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2702a@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270211T000000Z
 DTEND:20270211T003000Z
 SUMMARY:관세청 2월 1~10일 수출(반도체 포함 속보) (추정)
@@ -706,7 +630,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:us-cpi-jan@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270211T133000Z
 DTEND:20270211T140000Z
 SUMMARY:★ 미국 1월 CPI
@@ -718,8 +642,21 @@ URL:https://www.bls.gov/schedule/2027/02_sched.htm
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:us-hol-pres@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:미국 증시 휴장(대통령의 날)
+DESCRIPTION:미국 현지 날짜\nhttps://www.nyse.com/trade/hours-calendar
+ s\n한국시간 기준 일정 정보이며 투자 권유가 아닙니다.\
+ nstayhungryasi.com
+CATEGORIES:시장
+URL:https://www.nyse.com/trade/hours-calendars
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2702b@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270222T000000Z
 DTEND:20270222T003000Z
 SUMMARY:관세청 2월 1~20일 수출(반도체 포함 속보) (추정)
@@ -730,8 +667,21 @@ URL:https://www.customs.go.kr/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:us-gdp-q4b@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270225T133000Z
+DTEND:20270225T140000Z
+SUMMARY:미국 4분기 GDP 잠정치 + 1월 PCE
+DESCRIPTION:미국 2/25(목) 08:30\n22:30 KST\nhttps://www.bea.gov/news/sch
+ edule/next-year\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bea.gov/news/schedule/next-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2702m@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270301T000000Z
 DTEND:20270301T003000Z
 SUMMARY:한국 2월 수출입동향 (추정)
@@ -742,8 +692,34 @@ URL:https://www.motir.go.kr/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:us-jobs-feb@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270305T133000Z
+DTEND:20270305T140000Z
+SUMMARY:★ 미국 2월 고용보고서
+DESCRIPTION:미국 3/5(금) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule/
+ 2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-feb@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270310T133000Z
+DTEND:20270310T140000Z
+SUMMARY:★ 미국 2월 CPI
+DESCRIPTION:미국 3/10(수) 08:30\n22:30 KST\nhttps://www.bls.gov/schedule
+ /2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2703a@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270311T000000Z
 DTEND:20270311T003000Z
 SUMMARY:관세청 3월 1~10일 수출(반도체 포함 속보) (추정)
@@ -754,8 +730,22 @@ URL:https://www.customs.go.kr/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fomc-mar@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270317T180000Z
+DTEND:20270317T183000Z
+SUMMARY:★ FOMC 금리 결정 + 점도표
+DESCRIPTION:날짜는 직전 회의에서 최종 확정\n미국 3/17(수) 1
+ 4:00\n03:00 KST\nhttps://www.federalreserve.gov/monetarypolicy/fomccalenda
+ rs.htm\n한국시간 기준 일정 정보이며 투자 권유가 아닙니
+ 다.\nstayhungryasi.com
+CATEGORIES:연준
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:us-cr-mar@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:★ 미국 임시예산(CR) 만료
@@ -770,7 +760,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kr-exp-2703b@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270322T000000Z
 DTEND:20270322T003000Z
 SUMMARY:관세청 3월 1~20일 수출(반도체 포함 속보) (추정)
@@ -781,8 +771,21 @@ URL:https://www.customs.go.kr/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:us-gdp-q4c@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270331T123000Z
+DTEND:20270331T130000Z
+SUMMARY:미국 4분기 GDP 확정치 + 2월 PCE
+DESCRIPTION:미국 3/31(수) 08:30\n21:30 KST\nhttps://www.bea.gov/news/sch
+ edule/next-year\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bea.gov/news/schedule/next-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:kr-exp-2703m@stayhungryasi.com
-DTSTAMP:20261225T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270401T000000Z
 DTEND:20270401T003000Z
 SUMMARY:한국 3월 수출입동향 (추정)
@@ -790,6 +793,151 @@ DESCRIPTION:≈ 09:00 KST\nhttps://www.motir.go.kr/\n한국시간 기준
  일정 정보이며 투자 권유가 아닙니다.\nstayhungryasi.com
 CATEGORIES:한국 매크로
 URL:https://www.motir.go.kr/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-jobs-mar@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270402T123000Z
+DTEND:20270402T130000Z
+SUMMARY:★ 미국 3월 고용보고서
+DESCRIPTION:미국 4/2(금) 08:30\n21:30 KST\nhttps://www.bls.gov/schedule/
+ 2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-mar@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270413T123000Z
+DTEND:20270413T130000Z
+SUMMARY:★ 미국 3월 CPI
+DESCRIPTION:미국 4/13(화) 08:30\n21:30 KST\nhttps://www.bls.gov/schedule
+ /2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-apr@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270428T180000Z
+DTEND:20270428T183000Z
+SUMMARY:★ FOMC 금리 결정
+DESCRIPTION:날짜는 직전 회의에서 최종 확정\n미국 4/28(수) 1
+ 4:00\n03:00 KST\nhttps://www.federalreserve.gov/monetarypolicy/fomccalenda
+ rs.htm\n한국시간 기준 일정 정보이며 투자 권유가 아닙니
+ 다.\nstayhungryasi.com
+CATEGORIES:연준
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-q1a@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270429T123000Z
+DTEND:20270429T130000Z
+SUMMARY:미국 1분기 GDP 속보치 + 3월 PCE
+DESCRIPTION:미국 4/29(목) 08:30\n21:30 KST\nhttps://www.bea.gov/news/sch
+ edule/next-year\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bea.gov/news/schedule/next-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-jobs-apr@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270507T123000Z
+DTEND:20270507T130000Z
+SUMMARY:★ 미국 4월 고용보고서
+DESCRIPTION:미국 5/7(금) 08:30\n21:30 KST\nhttps://www.bls.gov/schedule/
+ 2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-apr@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270512T123000Z
+DTEND:20270512T130000Z
+SUMMARY:★ 미국 4월 CPI
+DESCRIPTION:미국 5/12(수) 08:30\n21:30 KST\nhttps://www.bls.gov/schedule
+ /2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-q1b@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270527T123000Z
+DTEND:20270527T130000Z
+SUMMARY:미국 1분기 GDP 잠정치 + 4월 PCE
+DESCRIPTION:미국 5/27(목) 08:30\n21:30 KST\nhttps://www.bea.gov/news/sch
+ edule/next-year\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bea.gov/news/schedule/next-year
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-jobs-may@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270604T123000Z
+DTEND:20270604T130000Z
+SUMMARY:★ 미국 5월 고용보고서
+DESCRIPTION:미국 6/4(금) 08:30\n21:30 KST\nhttps://www.bls.gov/schedule/
+ 2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fomc-jun@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270609T180000Z
+DTEND:20270609T183000Z
+SUMMARY:★ FOMC 금리 결정 + 점도표
+DESCRIPTION:날짜는 직전 회의에서 최종 확정\n미국 6/9(수) 14
+ :00\n03:00 KST\nhttps://www.federalreserve.gov/monetarypolicy/fomccalendar
+ s.htm\n한국시간 기준 일정 정보이며 투자 권유가 아닙니
+ 다.\nstayhungryasi.com
+CATEGORIES:연준
+URL:https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-cpi-may@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270610T123000Z
+DTEND:20270610T130000Z
+SUMMARY:★ 미국 5월 CPI
+DESCRIPTION:미국 6/10(목) 08:30\n21:30 KST\nhttps://www.bls.gov/schedule
+ /2027/home.htm\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bls.gov/schedule/2027/home.htm
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:us-gdp-q1c@stayhungryasi.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270625T123000Z
+DTEND:20270625T130000Z
+SUMMARY:미국 1분기 GDP 확정치 + 5월 PCE
+DESCRIPTION:미국 6/25(금) 08:30\n21:30 KST\nhttps://www.bea.gov/news/sch
+ edule/next-year\n한국시간 기준 일정 정보이며 투자 권유가 
+ 아닙니다.\nstayhungryasi.com
+CATEGORIES:미국 매크로
+URL:https://www.bea.gov/news/schedule/next-year
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

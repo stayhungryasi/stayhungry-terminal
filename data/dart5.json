@@ -1,16 +1,16 @@
 {
  "kind": "dart5",
  "schema": 1,
- "generated_kst": "2026-12-26 02:12",
+ "generated_kst": "2027-01-01 02:51",
  "last_run": {
-  "at_kst": "2026-12-26 02:12",
-  "target": "20261226",
+  "at_kst": "2027-01-01 02:51",
+  "target": "20270101",
   "range": [
-   "20261222",
-   "20261226"
+   "20261228",
+   "20270101"
   ],
-  "disclosures": 388,
-  "big": 160,
+  "disclosures": 586,
+  "big": 211,
   "watch_matched": 4,
   "flagged": 0
  },
@@ -134,6 +134,36 @@
   }
  ],
  "items": [
+  {
+   "rcept_no": "20261230000960",
+   "rcept_dt": "20261230",
+   "corp": "지니언스",
+   "code": "263860",
+   "filer": "J.P.MORGANSECURITIESPLC",
+   "filer_name": "J.P. Morgan PLC",
+   "filer_desc": "IB 본체 (트레이딩·대차)",
+   "label": "J.P. Morgan",
+   "tier": "tier2",
+   "badge": "watch",
+   "icon": "👀",
+   "why": "ib_some",
+   "comment": "IB 본체, 장내매수 일부 동반 — 후속 공시 관찰",
+   "ratio_before": 0.0,
+   "ratio_after": 5.76,
+   "ratio_delta": 5.76,
+   "purpose": "단순투자",
+   "reason": "신규보고의무 발생",
+   "quote": "94,300원 (+21.68%)",
+   "key": "장내매수 35.2%, 나머지는 기존보유·대차",
+   "parse_ok": true,
+   "by_type": {
+    "기존보유 편입": 335964,
+    "장내매수": 184297,
+    "대차·On-Lend": 2595
+   },
+   "onmarket_ratio": 0.3525,
+   "dart": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000960"
+  },
   {
    "rcept_no": "20261222000502",
    "rcept_dt": "20261222",
@@ -2383,7 +2413,7 @@
    "dart": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260914000204"
   }
  ],
- "count": 78,
+ "count": 79,
  "schedule": "Weekdays 19:10 KST",
  "source": "OpenDART (Financial Supervisory Service)",
  "telegram": "https://t.me/stayhungryasi",

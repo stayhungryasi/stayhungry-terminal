@@ -1,10 +1,10 @@
 {
  "kind": "schedule",
  "schema": 1,
- "generated_kst": "2026-12-25 09:58",
- "data_updated": "2026-12-25",
- "last_sent_kst": "2026-12-25 09:23",
- "next_send": "2026-12-29",
+ "generated_kst": "2027-01-01 09:23",
+ "data_updated": "2027-01-01",
+ "last_sent_kst": "2027-01-01 09:23",
+ "next_send": "2027-01-05",
  "schedule": "Tue & Fri 10:00 KST",
  "window": {
   "past_days": 14,
@@ -37,405 +37,8 @@
    "HD현대중공업"
   ]
  },
- "count": 58,
+ "count": 70,
  "events": [
-  {
-   "id": "kr-k200-eff",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "코스피200·코스닥150 정기변경 적용",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "kr",
-   "source": "https://news.mtn.co.kr/article/2026111816262536506",
-   "updated": "2026-12-11",
-   "change": "거래소 11/18 확정 반영: 추정 → 확정",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "KOSPI 200 / KOSDAQ 150 periodic rebalancing effective",
-     "p": "Confirmed by KRX on Nov 18: KOSPI 200 adds 11, drops 12 (incl. Hyosung, Daeduck Electronics, Seoul Guarantee Insurance in); KOSDAQ 150 swaps 16",
-     "l": "",
-     "c": "Confirmed by KRX on Nov 18: estimated → confirmed",
-     "r": ""
-    },
-    "es": {
-     "t": "Entra en vigor el rebalanceo periódico del KOSPI 200 y KOSDAQ 150",
-     "p": "Confirmado por KRX el 18 nov: KOSPI 200 incorpora 11 y excluye 12 (entran Hyosung, Daeduck Electronics, Seoul Guarantee Insurance, entre otras); KOSDAQ 150 cambia 16",
-     "l": "",
-     "c": "Confirmado por KRX el 18 nov: estimado → confirmado",
-     "r": ""
-    },
-    "ja": {
-     "t": "KOSPI200・KOSDAQ150 定期変更適用",
-     "p": "韓国取引所が11/18確定:KOSPI200は11銘柄採用・12銘柄除外(暁星・大徳電子・ソウル保証保険など採用)、KOSDAQ150は16銘柄入替",
-     "l": "",
-     "c": "韓国取引所11/18確定を反映:推定 → 確定",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "russell-dec",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "러셀 12월 재구성 적용(장 마감 후)",
-   "point": "",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://mondovisione.com/media-and-resources/news/ftse-russell-announces-december-2026-russell-us-indexes-reconstitution-schedule-202691",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Russell December reconstitution effective (after the close)",
-     "p": "",
-     "l": "US local date",
-     "c": "",
-     "r": ""
-    },
-    "es": {
-     "t": "Entra en vigor la reconstitución de diciembre de Russell (tras el cierre)",
-     "p": "",
-     "l": "fecha local de EE. UU.",
-     "c": "",
-     "r": ""
-    },
-    "ja": {
-     "t": "ラッセル 12月銘柄入替 適用(引け後)",
-     "p": "",
-     "l": "米国現地日付",
-     "c": "",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "us-cr",
-   "date": "2026-12-11",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "미국 임시예산(CR) 만료",
-   "point": "셧다운 시한",
-   "cat": "정치",
-   "tickers": [],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://cra.org/govaffairs/blog/2026/09/fy2027-sept-update/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "임시예산 연장 통과(하원 344대 74·상원 82대 14) — 3/19까지, 셧다운 없음",
-   "i18n": {
-    "en": {
-     "t": "US continuing resolution (CR) expires",
-     "p": "Shutdown deadline",
-     "l": "US local date",
-     "c": "",
-     "r": "Stopgap extension passed (House 344–74, Senate 82–14) — through Mar 19, no shutdown"
-    },
-    "es": {
-     "t": "Vence la resolución continua (CR) de EE. UU.",
-     "p": "Fecha límite para el cierre del gobierno",
-     "l": "fecha local de EE. UU.",
-     "c": "",
-     "r": "Prórroga presupuestaria aprobada (Cámara 344–74, Senado 82–14) — hasta el 19 mar, sin cierre"
-    },
-    "ja": {
-     "t": "米国 つなぎ予算(CR)期限切れ",
-     "p": "政府閉鎖の期限",
-     "l": "米国現地日付",
-     "c": "",
-     "r": "つなぎ予算延長が可決(下院344対74・上院82対14)— 3/19まで、政府閉鎖なし"
-    }
-   }
-  },
-  {
-   "id": "kr-exp-2612a",
-   "date": "2026-12-11",
-   "time": "09:00",
-   "approx": false,
-   "end": null,
-   "local": "",
-   "title": "관세청 12월 1~10일 수출(반도체 포함 속보)",
-   "point": "",
-   "cat": "한국 매크로",
-   "tickers": [],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "kr",
-   "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793319",
-   "updated": "",
-   "change": "",
-   "result": "377억 달러, 전년 대비 +83.4%, 반도체 181억 달러(+243.8%)로 비중 48.1%",
-   "i18n": {
-    "en": {
-     "t": "Korea Customs: Dec 1–10 exports (flash, incl. chips)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "$37.7B, +83.4% y/y; chips $18.1B (+243.8%), 48.1% of the total"
-    },
-    "es": {
-     "t": "Aduanas de Corea: exportaciones del 1 al 10 de diciembre (avance, con chips)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "37.7 mil millones de dólares, +83.4% anual; chips 18.1 mil millones (+243.8%), 48.1% del total"
-    },
-    "ja": {
-     "t": "韓国関税庁 12月1~10日輸出(半導体を含む速報)",
-     "p": "",
-     "l": "",
-     "c": "",
-     "r": "377億ドル、前年比+83.4%、半導体181億ドル(+243.8%)で比率48.1%"
-    }
-   }
-  },
-  {
-   "id": "ndx-recon",
-   "date": "2026-12-12",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 12/11(금) 장 마감 후",
-   "title": "나스닥100 연간 재구성 발표",
-   "point": "앤트로픽은 12/3 편입 확정, 나머지 편입·편출",
-   "cat": "지수",
-   "tickers": [],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution",
-   "updated": "2026-12-09",
-   "change": "나스닥 12/3 공지로 확정: 추정 → 확정, 발표 12/11(미국) 장 마감 후 = 한국 12/12",
-   "result": "편입 ANT·GM·HLT·KMB·MDLN, 편출 ALNY·CRWV·DXCM·MCHP·ODFL — 12/21 장 전 적용",
-   "i18n": {
-    "en": {
-     "t": "Nasdaq-100 annual reconstitution announcement (effective before the open Dec 21)",
-     "p": "Anthropic already confirmed on Dec 3; other additions and removals",
-     "l": "US Dec 11 (Fri) after close",
-     "c": "Confirmed by Nasdaq's Dec 3 notice: estimated → confirmed, announced after the US close on Dec 11 (Dec 12 KST)",
-     "r": "Added ANT, GM, HLT, KMB, MDLN; removed ALNY, CRWV, DXCM, MCHP, ODFL; effective before the open Dec 21"
-    },
-    "es": {
-     "t": "Anuncio de la reconstitución anual del Nasdaq-100 (vigente antes de la apertura del 21 dic)",
-     "p": "Anthropic ya confirmada el 3 dic; demás altas y bajas",
-     "l": "EE. UU. 11 dic (vie) tras el cierre",
-     "c": "Confirmado por el aviso de Nasdaq del 3 dic: estimado → confirmado, anuncio tras el cierre del 11 dic en EE. UU. (12 dic KST)",
-     "r": "Altas: ANT, GM, HLT, KMB, MDLN; bajas: ALNY, CRWV, DXCM, MCHP, ODFL; vigente antes de la apertura del 21 dic"
-    },
-    "ja": {
-     "t": "ナスダック100 年次銘柄入替発表(12/21寄り付き前適用)",
-     "p": "アンソロピックは12/3に採用確定、その他の採用・除外",
-     "l": "米国 12/11(金) 引け後",
-     "c": "ナスダック12/3発表で確定:推定 → 確定、米国12/11引け後発表(日本時間12/12)",
-     "r": "採用 ANT・GM・HLT・KMB・MDLN、除外 ALNY・CRWV・DXCM・MCHP・ODFL(12/21寄り付き前適用)"
-    }
-   }
-  },
-  {
-   "id": "anth-lock1",
-   "date": "2026-12-15",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "앤트로픽 첫 기한형 락업 해제",
-   "point": "최대 3.03억 주",
-   "cat": "IPO",
-   "tickers": [
-    "ANT"
-   ],
-   "imp": 2,
-   "status": "report",
-   "country": "us",
-   "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
-   "updated": "2026-12-15",
-   "change": "4번째 해제일 2/2로 정리(보도 3곳 일치, D-050)",
-   "result": "",
-   "i18n": {
-    "en": {
-     "t": "Anthropic's first dated lock-up release",
-     "p": "Up to 303M shares (174M Class A + 129M Class N)",
-     "l": "US local date",
-     "c": "Fourth release set to Feb 2 (three reports agree, D-050)",
-     "r": ""
-    },
-    "es": {
-     "t": "Primera liberación fechada del lock-up de Anthropic",
-     "p": "Hasta 303M acciones (174M Clase A + 129M Clase N)",
-     "l": "fecha local de EE. UU.",
-     "c": "Cuarta liberación fijada el 2 de feb. (tres reportes coinciden, D-050)",
-     "r": ""
-    },
-    "ja": {
-     "t": "アンソロピック 初の期日型ロックアップ解除",
-     "p": "最大3.03億株(A 1.74億 + N 1.29億)",
-     "l": "米国現地日付",
-     "c": "4回目の解除日を2/2に整理(報道3件一致、D-050)",
-     "r": ""
-    }
-   }
-  },
-  {
-   "id": "orcl-q",
-   "date": "2026-12-15",
-   "time": "06:05",
-   "approx": true,
-   "end": null,
-   "local": "미국 12/14(월) 장 마감 후",
-   "title": "오라클 FQ2 실적",
-   "point": "",
-   "cat": "실적",
-   "tickers": [
-    "ORCL"
-   ],
-   "imp": 2,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx",
-   "updated": "2026-12-11",
-   "change": "회사 공지(12/7)로 확정, 12/14 장 마감 후 발표 → 12/15 06:05경",
-   "result": "매출 $221억(+38%, 가이던스 +30~34%) 상회·클라우드 $143억(+80%)·RPO $6,380억(1분기 $6,640억)",
-   "i18n": {
-    "en": {
-     "t": "Oracle FQ2 results",
-     "p": "",
-     "l": "US Dec 14 (Mon), after the close",
-     "c": "Confirmed by company notice (Dec 7): Dec 14 after the close → Dec 15 ~06:05 KST",
-     "r": "Revenue $22.1B (+38%, guide +30–34%), above; cloud $14.3B (+80%); RPO $638B (Q1: $664B)"
-    },
-    "es": {
-     "t": "Resultados del FQ2 de Oracle",
-     "p": "",
-     "l": "EE. UU., 14 dic (lun), tras el cierre",
-     "c": "Confirmado por aviso de la empresa (7 dic): 14 dic tras el cierre → 15 dic ~06:05 KST",
-     "r": "Ingresos US$22.1 mil millones (+38%, guía +30–34%), por encima; nube US$14.3 mil millones (+80%); RPO US$638 mil millones (1T: US$664 mil millones)"
-    },
-    "ja": {
-     "t": "オラクル FQ2決算",
-     "p": "",
-     "l": "米国 12/14(月) 引け後",
-     "c": "会社発表(12/7)で確定、12/14引け後発表 → 12/15 06:05頃",
-     "r": "売上221億ドル(+38%、ガイダンス+30~34%)上回る・クラウド143億ドル(+80%)・RPO 6,380億ドル(第1四半期6,640億ドル)"
-    }
-   }
-  },
-  {
-   "id": "us-ppi-nov",
-   "date": "2026-12-15",
-   "time": "22:30",
-   "approx": false,
-   "end": null,
-   "local": "미국 12/15(화) 08:30",
-   "title": "미국 11월 PPI",
-   "point": "",
-   "cat": "미국 매크로",
-   "tickers": [],
-   "imp": 1,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "전월 대비 −0.1%, 전년 대비 5.7%, 근원(식품·에너지·유통 제외) 전월 +0.4%·전년 4.9%",
-   "i18n": {
-    "en": {
-     "t": "US November PPI",
-     "p": "",
-     "l": "US Dec 15 (Tue) 08:30",
-     "c": "",
-     "r": "−0.1% m/m, 5.7% y/y; core (ex food, energy, trade) +0.4% m/m, 4.9% y/y"
-    },
-    "es": {
-     "t": "IPP de EE. UU. de noviembre",
-     "p": "",
-     "l": "EE. UU., 15 dic (mar) 08:30",
-     "c": "",
-     "r": "−0.1% mensual, 5.7% anual; subyacente (sin alimentos, energía ni comercio) +0.4% mensual, 4.9% anual"
-    },
-    "ja": {
-     "t": "米国 11月PPI",
-     "p": "",
-     "l": "米国 12/15(火) 08:30",
-     "c": "",
-     "r": "前月比−0.1%、前年比5.7%、コア(食品・エネルギー・流通除く)前月比+0.4%・前年比4.9%"
-    }
-   },
-   "cons": {
-    "k": "PPI 전년",
-    "i18n": {
-     "en": "PPI y/y",
-     "es": "IPP anual",
-     "ja": "PPI前年比"
-    },
-    "lo": 5.9,
-    "hi": 5.9,
-    "u": "%",
-    "act": 5.7,
-    "src": "https://www.fxbrokertrust.com/insights/us-november-ppi-rises-57-yoy-below-expected-59"
-   }
-  },
-  {
-   "id": "avgo-10k",
-   "date": "2026-12-16",
-   "time": null,
-   "approx": false,
-   "end": null,
-   "local": "미국 현지 날짜",
-   "title": "AVGO FY26 10-K 제출",
-   "point": "AI 랙 백스톱 2건·전환사채 한도 $420억 확인",
-   "cat": "공시",
-   "tickers": [
-    "AVGO"
-   ],
-   "imp": 3,
-   "status": "confirmed",
-   "country": "us",
-   "source": "https://investors.broadcom.com/static-files/eb060c5e-fb54-4e4f-b7eb-635123acbd29",
-   "updated": "2026-12-15",
-   "change": "포인트 보강: 백스톱 2건·전환사채 한도(D-051)",
-   "result": "12/16 제출 — AI 랙 보증 한도를 6월분 $290억·10월분 $430억으로 각각 기재, 구매 약정 $1,304.7억(11/1 기준)",
-   "i18n": {
-    "en": {
-     "t": "AVGO FY26 10-K filed",
-     "p": "Check the two AI-rack backstops (up to ~$29B and ~$43B; overlap unconfirmed) and whether any of the up-to-$42B convertible notes were issued",
-     "l": "US local date",
-     "c": "Point expanded: two backstops and the convertible note cap (D-051)",
-     "r": "Filed Dec 16: AI-rack guarantee caps listed separately at $29B (June) and $43B (October); purchase commitments $130.47B at Nov 1"
-    },
-    "es": {
-     "t": "10-K FY26 de AVGO presentado",
-     "p": "Revisar los dos respaldos de racks de IA (hasta ~US$29 mil millones y ~US$43 mil millones; superposición sin confirmar) y si se emitió alguna de las notas convertibles de hasta US$42 mil millones",
-     "l": "fecha local de EE. UU.",
-     "c": "Punto ampliado: dos respaldos y el tope de notas convertibles (D-051)",
-     "r": "Presentado el 16 dic: topes de garantía de racks de IA por separado, US$29 mil millones (junio) y US$43 mil millones (octubre); compromisos de compra de US$130.47 mil millones al 1 nov"
-    },
-    "ja": {
-     "t": "AVGO FY26 10-K 提出",
-     "p": "AIラック・バックストップ2件(最大約290億ドル・約430億ドル、重複は未確認)と、上限420億ドルの転換社債の発行有無を確認",
-     "l": "米国現地日付",
-     "c": "ポイント補強:バックストップ2件・転換社債上限(D-051)",
-     "r": "12/16提出:AIラック保証の上限を6月分290億ドル・10月分430億ドルと個別に記載、購入約定1,304.7億ドル(11/1時点)"
-    }
-   }
-  },
   {
    "id": "us-quad",
    "date": "2026-12-18",
@@ -978,28 +581,28 @@
    "source": "https://www.federalreserve.gov/newsevents/2026-december.htm",
    "updated": "2026-12-22",
    "change": "연준 12월 일정표로 확정(12/30)",
-   "result": "",
+   "result": "추가 인상에 '거의 전원' — 10월과 같음, 시기는 적지 않음. 0.25%p 인상은 참석자 전원 지지",
    "i18n": {
     "en": {
      "t": "FOMC minutes",
      "p": "",
      "l": "US Dec 30 (Wed) 14:00",
      "c": "Confirmed by the Fed's December calendar (Dec 30)",
-     "r": ""
+     "r": "\"Almost all\" saw further hikes as appropriate, same as October, with no timing given. All participants backed the quarter-point hike"
     },
     "es": {
      "t": "Minutas del FOMC",
      "p": "",
      "l": "EE. UU., 30 dic (mié) 14:00",
      "c": "Confirmado por el calendario de diciembre de la Fed (30 dic)",
-     "r": ""
+     "r": "\"Casi todos\" ven apropiadas más alzas, igual que en octubre y sin plazo. Todos los participantes apoyaron el alza de un cuarto de punto"
     },
     "ja": {
      "t": "FOMC議事要旨",
      "p": "",
      "l": "米国 12/30(水) 14:00",
      "c": "FRBの12月カレンダーで確定(12/30)",
-     "r": ""
+     "r": "追加利上げに「ほぼ全員」、10月と同じで時期の記載なし。0.25ポイント利上げは参加者全員が支持"
     }
    }
   },
@@ -1091,7 +694,7 @@
    "id": "kr-exp-dec",
    "date": "2027-01-01",
    "time": "09:00",
-   "approx": false,
+   "approx": true,
    "end": null,
    "local": "",
    "title": "한국 12월·연간 수출입동향",
@@ -1099,33 +702,33 @@
    "cat": "한국 매크로",
    "tickers": [],
    "imp": 2,
-   "status": "estimated",
+   "status": "report",
    "country": "kr",
-   "source": "https://www.motie.go.kr/",
-   "updated": "2026-10-09",
-   "change": "",
-   "result": "",
+   "source": "https://www.fnnews.com/news/202701010908465827",
+   "updated": "2027-01-01",
+   "change": "발표 완료, 시각 11:00경 → 09:00경(보도 시각 기준)",
+   "result": "12월 1,413억 달러, 전년 대비 +103.3%, 반도체 744.5억 달러(+258.5%). 연간 1조 1,931억 달러(+68.2%)",
    "i18n": {
     "en": {
      "t": "Korea December & full-year trade data",
      "p": "",
      "l": "",
-     "c": "",
-     "r": ""
+     "c": "Released; time moved about 11:00 → about 09:00 based on press timestamps",
+     "r": "December $141.3B, +103.3% y/y; chips $74.45B (+258.5%). Full year $1.1931T (+68.2%)"
     },
     "es": {
      "t": "Comercio exterior de Corea de diciembre y anual",
      "p": "",
      "l": "",
-     "c": "",
-     "r": ""
+     "c": "Publicado; hora aprox. 11:00 → aprox. 09:00 según la hora de las notas de prensa",
+     "r": "Diciembre: 141.3 mil millones de dólares, +103.3% anual; chips 74.45 mil millones (+258.5%). Año completo: 1.1931 billones de dólares (+68.2%)"
     },
     "ja": {
      "t": "韓国 12月・年間輸出入動向",
      "p": "",
      "l": "",
-     "c": "",
-     "r": ""
+     "c": "発表済み、時刻11:00頃→09:00頃(報道時刻に基づく)",
+     "r": "12月1,413億ドル、前年比+103.3%、半導体744.5億ドル(+258.5%)。年間1兆1,931億ドル(+68.2%)"
     }
    }
   },
@@ -1258,6 +861,113 @@
    }
   },
   {
+   "id": "nvda-ces27",
+   "date": "2027-01-06",
+   "time": "05:00",
+   "approx": true,
+   "end": null,
+   "local": "미국 1/5(화) 12:00 PT",
+   "title": "엔비디아 젠슨 황 CES 연설",
+   "point": "초청 행사, 회사 공식 발표 전",
+   "cat": "AI·산업",
+   "tickers": [
+    "NVDA"
+   ],
+   "imp": 2,
+   "status": "report",
+   "country": "us",
+   "source": "https://mbiz.heraldcorp.com/article/10970793",
+   "updated": "2026-12-29",
+   "change": "신규: 1/5(현지) 연설 보도",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Nvidia CEO Jensen Huang's CES talk",
+     "p": "Invitation-only; not yet announced by the company",
+     "l": "US Jan 5 (Tue) 12:00 PT",
+     "c": "New: Jan 5 (local) talk per press reports",
+     "r": ""
+    },
+    "es": {
+     "t": "Charla de Jensen Huang (Nvidia) en CES",
+     "p": "Solo con invitación; la empresa aún no la anuncia",
+     "l": "EE. UU., 5 ene (mar) 12:00 PT",
+     "c": "Nuevo: charla el 5 ene (hora local) según prensa",
+     "r": ""
+    },
+    "ja": {
+     "t": "エヌビディア ジェンスン・フアンCEOのCES講演",
+     "p": "招待制、会社の公式発表前",
+     "l": "米国 1/5(火) 12:00 PT",
+     "c": "新規:1/5(現地)講演の報道",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "sec-q4p",
+   "date": "2027-01-08",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "삼성전자 4분기 잠정실적",
+   "point": "",
+   "cat": "실적",
+   "tickers": [
+    "005930"
+   ],
+   "imp": 3,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://www.knowingasset.com/app/calendar/13581",
+   "updated": "2026-12-29",
+   "change": "신규: 전년 관례 기준 추정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Samsung Electronics Q4 preliminary results",
+     "p": "",
+     "l": "",
+     "c": "New: estimate based on last year's timing",
+     "r": ""
+    },
+    "es": {
+     "t": "Resultados preliminares del 4T de Samsung Electronics",
+     "p": "",
+     "l": "",
+     "c": "Nuevo: estimación según la fecha del año pasado",
+     "r": ""
+    },
+    "ja": {
+     "t": "サムスン電子 第4四半期暫定決算",
+     "p": "",
+     "l": "",
+     "c": "新規:前年の日程に基づく推定",
+     "r": ""
+    }
+   },
+   "cons": {
+    "k": "영업이익",
+    "i18n": {
+     "en": "Operating profit",
+     "es": "Utilidad operativa",
+     "ja": "営業利益"
+    },
+    "lo": 125,
+    "hi": 127,
+    "u": "조원",
+    "act": null,
+    "src": "https://news.futunn.com/en/post/1008482956/brokerages-successively-lower-earnings-forecasts-samsung-electronics-quarterly-operating-profit",
+    "ui": {
+     "en": " trillion won",
+     "es": " billones de wones",
+     "ja": "兆ウォン"
+    },
+    "asof": "2026-12-29"
+   }
+  },
+  {
    "id": "tsmc-rev-dec",
    "date": "2027-01-08",
    "time": null,
@@ -1341,6 +1051,25 @@
      "c": "BLS 2027年1月の公表日程で確定(日時変更なし)",
      "r": ""
     }
+   },
+   "cons": {
+    "k": "비농업 고용 증가",
+    "i18n": {
+     "en": "Nonfarm payrolls",
+     "es": "Nóminas no agrícolas",
+     "ja": "非農業部門雇用者数"
+    },
+    "lo": 67,
+    "hi": 70,
+    "u": "천 명",
+    "act": null,
+    "src": "https://finance.yahoo.com/markets/stocks/articles/jobs-data-could-early-2027-110133448.html",
+    "ui": {
+     "en": "k",
+     "es": " mil",
+     "ja": "千人"
+    },
+    "asof": "2026-12-31"
    }
   },
   {
@@ -1595,6 +1324,21 @@
      "c": "",
      "r": ""
     }
+   },
+   "cons": {
+    "k": "매출",
+    "i18n": {
+     "en": "Revenue",
+     "es": "Ingresos",
+     "ja": "売上高"
+    },
+    "lo": 52.6,
+    "hi": 53.6,
+    "u": "B",
+    "act": null,
+    "src": "https://www.benzinga.com/quote/TSM/earnings-forecasts",
+    "pre": "$",
+    "asof": "2026-12-29"
    }
   },
   {
@@ -1893,6 +1637,21 @@
      "c": "",
      "r": ""
     }
+   },
+   "cons": {
+    "k": "매출",
+    "i18n": {
+     "en": "Revenue",
+     "es": "Ingresos",
+     "ja": "売上高"
+    },
+    "lo": 14.8,
+    "hi": 14.8,
+    "u": "B",
+    "act": null,
+    "src": "https://www.chartmill.com/stock/quote/ASML.AS/estimates",
+    "pre": "€",
+    "asof": "2026-12-29"
    }
   },
   {
@@ -1937,6 +1696,21 @@
      "c": "新規:会社IRイベントページで確定",
      "r": ""
     }
+   },
+   "cons": {
+    "k": "주당순이익",
+    "i18n": {
+     "en": "EPS",
+     "es": "BPA",
+     "ja": "EPS"
+    },
+    "lo": 6.93,
+    "hi": 6.98,
+    "u": "",
+    "act": null,
+    "src": "https://www.zacks.com/commentary/3047322/bull-of-the-day-ge-vernova-gev",
+    "pre": "$",
+    "asof": "2026-12-18"
    }
   },
   {
@@ -1953,30 +1727,30 @@
    "imp": 3,
    "status": "confirmed",
    "country": "us",
-   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-   "updated": "2026-10-09",
-   "change": "",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+   "updated": "2027-01-01",
+   "change": "12월 회의 의사록에서 다음 회의 1/26~27로 확정(날짜·시각 변동 없음)",
    "result": "",
    "i18n": {
     "en": {
      "t": "FOMC rate decision",
      "p": "",
      "l": "US Jan 27 (Wed) 14:00",
-     "c": "",
+     "c": "December minutes confirm the next meeting for Jan 26–27 (date and time unchanged)",
      "r": ""
     },
     "es": {
      "t": "Decisión de tasas del FOMC",
      "p": "",
      "l": "EE. UU., 27 ene (mié) 14:00",
-     "c": "",
+     "c": "Las minutas de diciembre confirman la próxima reunión para el 26–27 ene (sin cambio de fecha ni hora)",
      "r": ""
     },
     "ja": {
      "t": "FOMC 政策金利決定",
      "p": "",
      "l": "米国 1/27(水) 14:00",
-     "c": "",
+     "c": "12月会合の議事要旨で次回会合1/26~27を確定(日時変更なし)",
      "r": ""
     }
    }
@@ -2196,6 +1970,90 @@
    }
   },
   {
+   "id": "kr-hol-seol",
+   "date": "2027-02-08",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "한국 증시 휴장(설 연휴)",
+   "point": "",
+   "cat": "시장",
+   "tickers": [],
+   "imp": 1,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://nextinsight.kr/korea-stock-market-holidays-2027/",
+   "updated": "2027-01-01",
+   "change": "신규: 관공서 공휴일 기준, 거래소 공고 전",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea market holiday (Lunar New Year)",
+     "p": "",
+     "l": "",
+     "c": "New: based on public holidays; exchange notice pending",
+     "r": ""
+    },
+    "es": {
+     "t": "Feriado bursátil en Corea (Año Nuevo Lunar)",
+     "p": "",
+     "l": "",
+     "c": "Nuevo: según feriados oficiales; falta el aviso de la bolsa",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国市場 休場(旧正月連休)",
+     "p": "",
+     "l": "",
+     "c": "新規:官公庁の祝日に基づく、取引所の公告前",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "kr-hol-seol-sub",
+   "date": "2027-02-09",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "",
+   "title": "한국 증시 휴장(설 대체공휴일)",
+   "point": "",
+   "cat": "시장",
+   "tickers": [],
+   "imp": 1,
+   "status": "estimated",
+   "country": "kr",
+   "source": "https://nextinsight.kr/korea-stock-market-holidays-2027/",
+   "updated": "2027-01-01",
+   "change": "신규: 관공서 공휴일 기준, 거래소 공고 전",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "Korea market holiday (Lunar New Year substitute holiday)",
+     "p": "",
+     "l": "",
+     "c": "New: based on public holidays; exchange notice pending",
+     "r": ""
+    },
+    "es": {
+     "t": "Feriado bursátil en Corea (día sustituto del Año Nuevo Lunar)",
+     "p": "",
+     "l": "",
+     "c": "Nuevo: según feriados oficiales; falta el aviso de la bolsa",
+     "r": ""
+    },
+    "ja": {
+     "t": "韓国市場 休場(旧正月の振替休日)",
+     "p": "",
+     "l": "",
+     "c": "新規:官公庁の祝日に基づく、取引所の公告前",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2702a",
    "date": "2027-02-11",
    "time": "09:00",
@@ -2280,6 +2138,48 @@
    }
   },
   {
+   "id": "us-hol-pres",
+   "date": "2027-02-15",
+   "time": null,
+   "approx": false,
+   "end": null,
+   "local": "미국 현지 날짜",
+   "title": "미국 증시 휴장(대통령의 날)",
+   "point": "",
+   "cat": "시장",
+   "tickers": [],
+   "imp": 1,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.nyse.com/trade/hours-calendars",
+   "updated": "2027-01-01",
+   "change": "신규: NYSE 2027년 휴장 일정으로 확정",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US market holiday (Presidents' Day)",
+     "p": "",
+     "l": "US local date",
+     "c": "New: confirmed by the NYSE 2027 holiday calendar",
+     "r": ""
+    },
+    "es": {
+     "t": "Feriado bursátil en EE. UU. (Día de los Presidentes)",
+     "p": "",
+     "l": "fecha local de EE. UU.",
+     "c": "Nuevo: confirmado por el calendario de feriados 2027 de la NYSE",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国市場 休場(大統領の日)",
+     "p": "",
+     "l": "米国現地日付",
+     "c": "新規:NYSEの2027年休場日程で確定",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2702b",
    "date": "2027-02-22",
    "time": "09:00",
@@ -2316,6 +2216,48 @@
      "t": "韓国関税庁 2月1~20日輸出(半導体を含む速報)",
      "p": "",
      "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q4b",
+   "date": "2027-02-25",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 2/25(목) 08:30",
+   "title": "미국 4분기 GDP 잠정치 + 1월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q4 GDP second estimate + January PCE",
+     "p": "",
+     "l": "US Feb 25 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 4T (segunda estimación) + PCE de enero",
+     "p": "",
+     "l": "EE. UU., 25 feb (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第4四半期GDP改定値 + 1月PCE",
+     "p": "",
+     "l": "米国 2/25(木) 08:30",
      "c": "",
      "r": ""
     }
@@ -2364,6 +2306,90 @@
    }
   },
   {
+   "id": "us-jobs-feb",
+   "date": "2027-03-05",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/5(금) 08:30",
+   "title": "미국 2월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US February jobs report",
+     "p": "",
+     "l": "US Mar 5 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de febrero",
+     "p": "",
+     "l": "EE. UU., 5 mar (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 2月雇用統計",
+     "p": "",
+     "l": "米国 3/5(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-feb",
+   "date": "2027-03-10",
+   "time": "22:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/10(수) 08:30",
+   "title": "미국 2월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US February CPI",
+     "p": "",
+     "l": "US Mar 10 (Wed) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de febrero",
+     "p": "",
+     "l": "EE. UU., 10 mar (mié) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 2月CPI",
+     "p": "",
+     "l": "米国 3/10(水) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2703a",
    "date": "2027-03-11",
    "time": "09:00",
@@ -2400,6 +2426,48 @@
      "t": "韓国関税庁 3月1~10日輸出(半導体を含む速報)",
      "p": "",
      "l": "",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "fomc-mar",
+   "date": "2027-03-18",
+   "time": "03:00",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/17(수) 14:00",
+   "title": "FOMC 금리 결정 + 점도표",
+   "point": "날짜는 직전 회의에서 최종 확정",
+   "cat": "연준",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "FOMC rate decision + dot plot",
+     "p": "The Fed finalizes the date at the previous meeting",
+     "l": "US Mar 17 (Wed) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Decisión de tasas del FOMC + gráfico de puntos",
+     "p": "La Fed ratifica la fecha en la reunión anterior",
+     "l": "EE. UU., 17 mar (mié) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "FOMC 政策金利決定 + ドットチャート",
+     "p": "日程は直前の会合で最終確定",
+     "l": "米国 3/17(水) 14:00",
      "c": "",
      "r": ""
     }
@@ -2490,6 +2558,48 @@
    }
   },
   {
+   "id": "us-gdp-q4c",
+   "date": "2027-03-31",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 3/31(수) 08:30",
+   "title": "미국 4분기 GDP 확정치 + 2월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q4 GDP third estimate + February PCE",
+     "p": "",
+     "l": "US Mar 31 (Wed) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 4T (tercera estimación) + PCE de febrero",
+     "p": "",
+     "l": "EE. UU., 31 mar (mié) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第4四半期GDP確定値 + 2月PCE",
+     "p": "",
+     "l": "米国 3/31(水) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
    "id": "kr-exp-2703m",
    "date": "2027-04-01",
    "time": "09:00",
@@ -2530,6 +2640,468 @@
      "r": ""
     }
    }
+  },
+  {
+   "id": "us-jobs-mar",
+   "date": "2027-04-02",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/2(금) 08:30",
+   "title": "미국 3월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US March jobs report",
+     "p": "",
+     "l": "US Apr 2 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de marzo",
+     "p": "",
+     "l": "EE. UU., 2 abr (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 3月雇用統計",
+     "p": "",
+     "l": "米国 4/2(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-mar",
+   "date": "2027-04-13",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/13(화) 08:30",
+   "title": "미국 3월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US March CPI",
+     "p": "",
+     "l": "US Apr 13 (Tue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de marzo",
+     "p": "",
+     "l": "EE. UU., 13 abr (mar) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 3月CPI",
+     "p": "",
+     "l": "米国 4/13(火) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "fomc-apr",
+   "date": "2027-04-29",
+   "time": "03:00",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/28(수) 14:00",
+   "title": "FOMC 금리 결정",
+   "point": "날짜는 직전 회의에서 최종 확정",
+   "cat": "연준",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "FOMC rate decision",
+     "p": "The Fed finalizes the date at the previous meeting",
+     "l": "US Apr 28 (Wed) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Decisión de tasas del FOMC",
+     "p": "La Fed ratifica la fecha en la reunión anterior",
+     "l": "EE. UU., 28 abr (mié) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "FOMC 政策金利決定",
+     "p": "日程は直前の会合で最終確定",
+     "l": "米国 4/28(水) 14:00",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q1a",
+   "date": "2027-04-29",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 4/29(목) 08:30",
+   "title": "미국 1분기 GDP 속보치 + 3월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q1 GDP advance estimate + March PCE",
+     "p": "",
+     "l": "US Apr 29 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 1T (estimación adelantada) + PCE de marzo",
+     "p": "",
+     "l": "EE. UU., 29 abr (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第1四半期GDP速報値 + 3月PCE",
+     "p": "",
+     "l": "米国 4/29(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-jobs-apr",
+   "date": "2027-05-07",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 5/7(금) 08:30",
+   "title": "미국 4월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US April jobs report",
+     "p": "",
+     "l": "US May 7 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de abril",
+     "p": "",
+     "l": "EE. UU., 7 may (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 4月雇用統計",
+     "p": "",
+     "l": "米国 5/7(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-apr",
+   "date": "2027-05-12",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 5/12(수) 08:30",
+   "title": "미국 4월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US April CPI",
+     "p": "",
+     "l": "US May 12 (Wed) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de abril",
+     "p": "",
+     "l": "EE. UU., 12 may (mié) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 4月CPI",
+     "p": "",
+     "l": "米国 5/12(水) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q1b",
+   "date": "2027-05-27",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 5/27(목) 08:30",
+   "title": "미국 1분기 GDP 잠정치 + 4월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q1 GDP second estimate + April PCE",
+     "p": "",
+     "l": "US May 27 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 1T (segunda estimación) + PCE de abril",
+     "p": "",
+     "l": "EE. UU., 27 may (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第1四半期GDP改定値 + 4月PCE",
+     "p": "",
+     "l": "米国 5/27(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-jobs-may",
+   "date": "2027-06-04",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/4(금) 08:30",
+   "title": "미국 5월 고용보고서",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US May jobs report",
+     "p": "",
+     "l": "US Jun 4 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Informe de empleo de EE. UU. de mayo",
+     "p": "",
+     "l": "EE. UU., 4 jun (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 5月雇用統計",
+     "p": "",
+     "l": "米国 6/4(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "fomc-jun",
+   "date": "2027-06-10",
+   "time": "03:00",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/9(수) 14:00",
+   "title": "FOMC 금리 결정 + 점도표",
+   "point": "날짜는 직전 회의에서 최종 확정",
+   "cat": "연준",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "FOMC rate decision + dot plot",
+     "p": "The Fed finalizes the date at the previous meeting",
+     "l": "US Jun 9 (Wed) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "Decisión de tasas del FOMC + gráfico de puntos",
+     "p": "La Fed ratifica la fecha en la reunión anterior",
+     "l": "EE. UU., 9 jun (mié) 14:00",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "FOMC 政策金利決定 + ドットチャート",
+     "p": "日程は直前の会合で最終確定",
+     "l": "米国 6/9(水) 14:00",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-cpi-may",
+   "date": "2027-06-10",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/10(목) 08:30",
+   "title": "미국 5월 CPI",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 3,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bls.gov/schedule/2027/home.htm",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US May CPI",
+     "p": "",
+     "l": "US Jun 10 (Thu) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "IPC de EE. UU. de mayo",
+     "p": "",
+     "l": "EE. UU., 10 jun (jue) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 5月CPI",
+     "p": "",
+     "l": "米国 6/10(木) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
+  },
+  {
+   "id": "us-gdp-q1c",
+   "date": "2027-06-25",
+   "time": "21:30",
+   "approx": false,
+   "end": null,
+   "local": "미국 6/25(금) 08:30",
+   "title": "미국 1분기 GDP 확정치 + 5월 PCE",
+   "point": "",
+   "cat": "미국 매크로",
+   "tickers": [],
+   "imp": 2,
+   "status": "confirmed",
+   "country": "us",
+   "source": "https://www.bea.gov/news/schedule/next-year",
+   "updated": "",
+   "change": "",
+   "result": "",
+   "i18n": {
+    "en": {
+     "t": "US Q1 GDP third estimate + May PCE",
+     "p": "",
+     "l": "US Jun 25 (Fri) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "es": {
+     "t": "PIB de EE. UU. del 1T (tercera estimación) + PCE de mayo",
+     "p": "",
+     "l": "EE. UU., 25 jun (vie) 08:30",
+     "c": "",
+     "r": ""
+    },
+    "ja": {
+     "t": "米国 第1四半期GDP確定値 + 5月PCE",
+     "p": "",
+     "l": "米国 6/25(金) 08:30",
+     "c": "",
+     "r": ""
+    }
+   }
   }
  ],
  "ics": {
@@ -2541,6 +3113,6 @@
  "telegram": "https://t.me/stayhungryasi",
  "credit": "stayhungryasi.com",
  "note": "Written by the key-dates bot (schedule-bot) after each refresh. Schedule information, not investment advice. Dates can change.",
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "live": "https://stayhungryasi.com/live/schedule.json"
 }

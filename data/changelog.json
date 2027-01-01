@@ -2,6 +2,36 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2026-12-31",
+      "commit": "d73abee",
+      "message": "AI models: Dec 31 edition, 36 models × effort levels = 100 combinations on the Artificial Analysis index v5.1.1. New: Xing4.1-flash from China Telecom AI (open weights, index 33), with no token price, cost or time on AA yet. Kimi K3.2 Flash's cost per task fell about 30% at all five levels (Max $1.64 → $1.13). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-31",
+      "commit": "276a4cc",
+      "message": "New US JOBS page: monthly payrolls from first release to latest revision, the three-month average (+47K through November) set against three published breakeven estimates for 2026, and the jobless rate (4.0%) next to the Fed's Q4 projection (4.1%). Open data at /data/us-jobs.json. KEY DATES: the official 2027 dates for FOMC decisions, US jobs, CPI and GDP/PCE are now filled in, so the list no longer thins out after mid-February"
+    },
+    {
+      "date": "2026-12-30",
+      "commit": "a5260e3",
+      "message": "AI models: Dec 30 edition, 35 models × effort levels = 99 combinations on the Artificial Analysis index v5.1.1. Ling 3.3 Flash (41) gets its token price ($0.35/$1.40) and its first cost and time per task: $4.58 and 16 minutes, 3.9 times the cost of DeepSeek V4.1 Flash Max (40, $1.17). DeepSeek V4.1 Flash Low gets its first time (13 minutes). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-30",
+      "commit": "50a17d9",
+      "message": "New MONTH CALENDAR page: every key date of a month on one screen, with estimated dates marked, and a one-tap image to save. The next month opens by itself in the last days of each month. EARNINGS and KEY DATES now show what the market expects, as a range with its as-of date (Samsung, TSMC, ASML, GE Vernova first), and a result badge once the numbers are out. New research: Samsung's Q4 preliminary results, two yardsticks of 127 and 125 trillion won"
+    },
+    {
+      "date": "2026-12-29",
+      "commit": "f462989",
+      "message": "AI models: Dec 29 edition, 35 models × effort levels = 99 combinations. Kimi K3.2 Flash now has all five effort levels on the Artificial Analysis index v5.1.1 (28 at Low to 44 at Max, $0.35 to $1.64 per task) and its first time per task (36 minutes at Max). DeepSeek V4.1 Flash gains a Low level (35, $0.77). AA changed the cost per task of some models, for example Gemini 4 Neon Extra $7.54 → $10.81 and Qwen4 Max $3.65 → $2.38. No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
+    },
+    {
+      "date": "2026-12-29",
+      "commit": "6d5ebce",
+      "message": "New research: the US chip export law expected to take effect on Jan 1, and the dates that matter for the Samsung and SK hynix fabs in China. KEY DATES: a ＋ on every upcoming date saves just that one to Google Calendar or as an .ics file. 5% FILINGS: the update time now says what really happens (scheduled for weekday evenings, usually lands early the next morning, Korea time)"
+    },
+    {
       "date": "2026-12-28",
       "commit": "d5d9269",
       "message": "Two new pages. BY MONTH: how the S&P 500 did in each calendar month since 2015, with years up, average, median, best and worst year, and every month of every year; it updates itself after each US session, with open data at /data/spx-months.json. OPEN DATA: all 33 JSON files behind the site in one readable list, with what each holds, when it was last updated and a button to open it. File addresses are unchanged"
@@ -612,7 +642,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

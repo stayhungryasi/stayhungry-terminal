@@ -1,7 +1,7 @@
 {
  "name": "Stayhungry.ASI research library",
- "updated": "2026-12-27",
- "count": 55,
+ "updated": "2026-12-31",
+ "count": 58,
  "feed": "https://stayhungryasi.com/r/feed.xml",
  "rule": "Pure research only: no affiliation, client or internal-review content, no buy/sell instructions. Korean originals (full translations in en/es/ja where listed in langs); briefs in 4 languages. Not investment advice.",
  "credit": "stayhungryasi.com",
@@ -52,6 +52,342 @@
   }
  },
  "reports": [
+  {
+   "date": "2026-12-31",
+   "asof": "2026-12-31",
+   "category": "macro",
+   "title": {
+    "ko": "2026 결과 연감 — 허브가 미리 짚은 일정, 결과는 이랬다",
+    "en": "2026 results yearbook: the events the hub checklisted, and how they turned out",
+    "es": "Anuario de resultados 2026: los eventos que el hub analizó antes y cómo terminaron",
+    "ja": "2026 結果年鑑 — ハブが事前にチェックした日程、結果はこうだった"
+   },
+   "dek": {
+    "ko": "실적 체크리스트 3곳의 가이던스 항목 9개 중 8개가 상회, 1개(브로드컴 총이익률)는 약간 하회. 연준은 두 번, 일본은행은 세 번 올려 예상대로였고, 예상 밖은 오라클 수주잔고 감소와 11월 근원 PCE 3.4%였다. 결과가 빈 일정은 '확인 중'으로 둔다.",
+    "en": "Of 9 guidance items across the three earnings checklists, 8 beat and 1 (Broadcom gross margin) came in slightly below. The Fed's two hikes and the Bank of Japan's three went as expected; the surprises were Oracle's shrinking backlog and November core PCE at 3.4%. Events with no result yet are marked pending.",
+    "es": "De 9 puntos de guía en las tres listas de resultados, 8 superaron y 1 (margen bruto de Broadcom) quedó algo por debajo. Las dos alzas de la Fed y las tres del Banco de Japón fueron lo esperado; las sorpresas fueron la caída de la cartera de Oracle y el PCE subyacente de noviembre en 3.4%. Los eventos sin resultado quedan como pendientes.",
+    "ja": "決算チェックリスト3社のガイダンス項目9つのうち8つが上回り、1つ(ブロードコムの売上総利益率)はやや下回った。FRBの2回、日本銀行の3回の利上げは予想通りで、予想外はオラクルの受注残の減少と11月コアPCEの3.4%だった。結果が空欄の日程は「確認中」とする。"
+   },
+   "key": {
+    "value": "8/9",
+    "label": {
+     "ko": "허브가 실적 체크리스트를 쓴 3곳(브로드컴·오라클·마이크론)의 가이던스 항목 중 결과가 가이던스를 넘은 수",
+     "en": "Guidance items that results beat, across the three companies the hub wrote earnings checklists for (Broadcom, Oracle, Micron)",
+     "es": "Puntos de guía superados por el resultado en las tres empresas con lista de resultados del hub (Broadcom, Oracle, Micron)",
+     "ja": "ハブが決算チェックリストを書いた3社(ブロードコム・オラクル・マイクロン)のガイダンス項目のうち、結果が上回った数"
+    }
+   },
+   "points": {
+    "ko": [
+     "실적: 브로드컴 매출 $354.4억(가이던스 약 $348억), 오라클 매출 +38%(+30~34%), 마이크론 매출 $636.1억($600억~$630억). 브로드컴 비GAAP 매출총이익률만 약 72.6%로 약 73%를 조금 밑돌았다.",
+     "금리: 연준은 9월·12월 인상으로 4.00~4.25%, 일본은행은 6/16 1.0%, 9/18 1.25%, 12/18 1.50%로 1989년 이후 처음 한 해 세 번 올렸다.",
+     "예상 밖: 오라클 수주잔고 $6,640억 → $6,380억, 11월 근원 PCE 3.4%(연준 올해 전망 3.3%). 앤트로픽·스페이스X 락업, 쿼드러플 위칭은 결과 확인 중."
+    ],
+    "en": [
+     "Earnings: Broadcom revenue $35.44B (guide ~$34.8B), Oracle revenue +38% (+30–34%), Micron revenue $63.61B ($60.0–63.0B). Only Broadcom's non-GAAP gross margin, about 72.6%, fell slightly short of ~73%.",
+     "Rates: the Fed's September and December hikes took it to 4.00–4.25%; the Bank of Japan went to 1.0% on Jun 16, 1.25% on Sep 18 and 1.50% on Dec 18, its first three-hike year since 1989.",
+     "Surprises: Oracle backlog $664B → $638B, November core PCE 3.4% (Fed's projection for the year: 3.3%). Anthropic and SpaceX lock-ups and quadruple witching are still pending."
+    ],
+    "es": [
+     "Resultados: ingresos de Broadcom US$35.44 mil millones (guía ~US$34.8 mil millones), ingresos de Oracle +38% (+30–34%), ingresos de Micron US$63.61 mil millones (US$60.0–63.0 mil millones). Solo el margen bruto no GAAP de Broadcom, cerca de 72.6%, quedó algo por debajo de ~73%.",
+     "Tasas: las alzas de septiembre y diciembre llevaron a la Fed a 4.00–4.25%; el Banco de Japón pasó a 1.0% el 16 de jun., 1.25% el 18 de sep. y 1.50% el 18 de dic., su primer año con tres alzas desde 1989.",
+     "Sorpresas: cartera de Oracle US$664 mil millones → US$638 mil millones, PCE subyacente de noviembre 3.4% (proyección anual de la Fed: 3.3%). Los desbloqueos de Anthropic y SpaceX y el cuádruple vencimiento siguen pendientes."
+    ],
+    "ja": [
+     "決算:ブロードコム売上354.4億ドル(ガイダンス約348億ドル)、オラクル売上+38%(+30〜34%)、マイクロン売上636.1億ドル(600億〜630億ドル)。ブロードコムの非GAAP売上総利益率だけが約72.6%で約73%をやや下回った。",
+     "金利:FRBは9月・12月の利上げで4.00〜4.25%、日本銀行は6/16に1.0%、9/18に1.25%、12/18に1.50%と、1989年以来初めて年3回利上げした。",
+     "予想外:オラクル受注残6,640億ドル → 6,380億ドル、11月コアPCE 3.4%(FRBの今年の見通し3.3%)。アンソロピック・スペースXのロックアップ、クアドルプル・ウィッチングは結果確認中。"
+    ]
+   },
+   "tickers": [
+    "AVGO",
+    "ORCL",
+    "MU"
+   ],
+   "tags": {
+    "ko": [
+     "연감",
+     "결과 대조",
+     "2026"
+    ],
+    "en": [
+     "Yearbook",
+     "Result check",
+     "2026"
+    ],
+    "es": [
+     "Anuario",
+     "Contraste de resultados",
+     "2026"
+    ],
+    "ja": [
+     "年鑑",
+     "結果照合",
+     "2026"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2027-01-08",
+     "text": {
+      "ko": "삼성전자 4분기 잠정실적(추정일) — 연감의 '확인 중' 줄 채우기 시작",
+      "en": "Samsung Electronics Q4 preliminary results (est. date): start filling the yearbook's pending rows",
+      "es": "Resultados preliminares del 4T de Samsung Electronics (fecha est.): empezar a completar las filas pendientes del anuario",
+      "ja": "サムスン電子4Q暫定決算(推定日) — 年鑑の「確認中」行を埋め始める"
+     }
+    }
+   ],
+   "slug": "results-yearbook-2026",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 4,
+   "url": "https://stayhungryasi.com/r/results-yearbook-2026/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/results-yearbook-2026/",
+    "en": "https://stayhungryasi.com/r/results-yearbook-2026/en/",
+    "es": "https://stayhungryasi.com/r/results-yearbook-2026/es/",
+    "ja": "https://stayhungryasi.com/r/results-yearbook-2026/ja/"
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "asof": "2026-12-30",
+   "category": "ai",
+   "title": {
+    "ko": "삼성전자 4분기 잠정실적, 127조 원과 125조 원 중 어느 기준으로 볼까",
+    "en": "Samsung Q4 preliminary results: judge them against 127 trillion won, or 125?",
+    "es": "Preliminares del 4T de Samsung: ¿la vara son 127 billones de wones o 125?",
+    "ja": "サムスン電子の第4四半期暫定決算、127兆ウォンと125兆ウォンのどちらで測るか"
+   },
+   "dek": {
+    "ko": "증권사 20곳 평균은 영업이익 127.0조 원, 12/17 이후 나온 다섯 곳 평균은 125.1조 원이다. 1/8(추정) 발표 전에 볼 기준과 순서를 정리했다.",
+    "en": "Twenty brokers average KRW 127.0 trillion in operating profit; the five that published since 12/17 average 125.1 trillion. Which yardsticks to use, and in what order, before the 1/8 (estimated) release.",
+    "es": "Veinte casas promedian 127.0 billones de wones de utilidad operativa; las cinco que publicaron desde el 12/17, 125.1 billones. Qué varas usar y en qué orden antes del dato, estimado para el 1/8 (8 de enero).",
+    "ja": "証券会社20社の平均は営業利益127.0兆ウォン、12/17以降の5社平均は125.1兆ウォン。1/8(推定)の発表前に、見る基準と順番を整理した。"
+   },
+   "key": {
+    "value": "127.0 vs 125.1",
+    "label": {
+     "ko": "4분기 영업이익 예상(조 원): 20곳 평균과 12/17 이후 다섯 곳 평균",
+     "en": "Expected Q4 operating profit (KRW trillion): average of 20 brokers vs the five since 12/17",
+     "es": "Utilidad operativa esperada del 4T (billones de wones): 20 casas y las cinco desde el 12/17",
+     "ja": "第4四半期の営業利益予想(兆ウォン):20社平均と12/17以降の5社平均"
+    }
+   },
+   "points": {
+    "ko": [
+     "기준이 두 개다. 최근 두 달 20곳 평균은 매출 218.5조 원, 영업이익 127.0조 원이다. 12월에 새로 나온 여섯 곳은 123.0조~126.3조 원으로 모두 그 아래다.",
+     "그래도 사상 최대다. 3분기 확정치는 매출 195.3조 원, 영업이익 107.4조 원이다. 12월 추정치 중 가장 낮은 123.0조 원이 나와도 3분기보다 14.5% 많다(허브 계산).",
+     "발표 당일에는 부문별 숫자가 나오지 않는다. 잠정실적은 회사 전체의 매출과 영업이익만 알려 준다. 3분기 영업이익의 99.2%(106.5조 원)가 반도체였다. 반도체와 스마트폰을 나눠 보려면 1월 말 확정 실적을 기다려야 한다."
+    ],
+    "en": [
+     "There are two yardsticks. The two-month average of 20 brokers is revenue of KRW 218.5 trillion and operating profit of 127.0 trillion. The six estimates published in December run from 123.0 to 126.3 trillion, all below it.",
+     "It would still be a record. Final Q3 figures were revenue of KRW 195.3 trillion and operating profit of 107.4 trillion. Even the lowest December estimate, 123.0 trillion, is 14.5% above Q3 (our calculation).",
+     "No division figures come out on the day. Preliminary results give only company-wide revenue and operating profit. Chips made 99.2% of Q3 operating profit (KRW 106.5 trillion). Splitting chips from phones has to wait for the final results in late January."
+    ],
+    "es": [
+     "Hay dos varas. El promedio de dos meses de 20 casas es de 218.5 billones de wones en ingresos y 127.0 billones en utilidad operativa. Las seis estimaciones publicadas en diciembre van de 123.0 a 126.3 billones, todas por debajo.",
+     "Aun así sería récord. Las cifras finales del 3T fueron 195.3 billones de wones en ingresos y 107.4 billones en utilidad operativa. Incluso la estimación más baja de diciembre, 123.0 billones, supera al 3T en 14.5% (cálculo nuestro).",
+     "Ese día no habrá cifras por división. Los resultados preliminares solo dan ingresos y utilidad operativa de toda la empresa. Los chips aportaron el 99.2% de la utilidad operativa del 3T (106.5 billones). Para separar chips y teléfonos hay que esperar a los resultados finales de fines de enero."
+    ],
+    "ja": [
+     "基準が二つある。 直近2か月の20社平均は売上高218.5兆ウォン、営業利益127.0兆ウォン。12月に新しく出た6社は123.0兆〜126.3兆ウォンで、すべてそれを下回る。",
+     "それでも過去最高だ。 第3四半期の確定値は売上高195.3兆ウォン、営業利益107.4兆ウォン。12月の予想で最も低い123.0兆ウォンでも第3四半期を14.5%上回る(当サイト計算)。",
+     "発表当日に部門別の数字は出ない。 暫定決算で分かるのは会社全体の売上高と営業利益だけだ。第3四半期の営業利益の99.2%(106.5兆ウォン)が半導体だった。半導体とスマートフォンを分けて見るには1月末の確定決算を待つ必要がある。"
+    ]
+   },
+   "tickers": [
+    "005930"
+   ],
+   "tags": {
+    "ko": [
+     "삼성전자",
+     "실적",
+     "메모리"
+    ],
+    "en": [
+     "Samsung",
+     "Earnings",
+     "Memory"
+    ],
+    "es": [
+     "Samsung",
+     "Resultados",
+     "Memoria"
+    ],
+    "ja": [
+     "サムスン電子",
+     "決算",
+     "メモリー"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2027-01-08",
+     "text": {
+      "ko": "삼성전자 4분기 잠정실적(추정일)",
+      "en": "Samsung Q4 preliminary results (estimated date)",
+      "es": "Preliminares del 4T de Samsung (fecha estimada)",
+      "ja": "サムスン電子 第4四半期暫定決算(推定日)"
+     }
+    }
+   ],
+   "events": [
+    "sec-q4p"
+   ],
+   "slug": "samsung-q4-preliminary-checklist-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 14,
+   "url": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/",
+    "en": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/samsung-q4-preliminary-checklist-2026-12/ja/"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "asof": "2026-12-29",
+   "category": "ai",
+   "title": {
+    "ko": "미국 반도체 수출통제법, 1/1 법률로 — 삼성·SK하이닉스 중국 공장이 볼 날짜",
+    "en": "US chip export law due Jan 1: the dates that matter for Samsung and SK hynix fabs in China",
+    "es": "La ley de chips de EE. UU., prevista para el 1 de ene.: las fechas clave para las fábricas de Samsung y SK hynix en China",
+    "ja": "米国の半導体輸出規制法、1/1成立へ — サムスン・SKハイニックスの中国工場が見る日付"
+   },
+   "dek": {
+    "ko": "12/31에 1년짜리 장비 반입 승인이 끝나고, 1/1에 새 법이 서명 없이 법률이 될 전망이다. 기존 공장을 빼 주는 조항은 있지만 매년 받는 승인을 대신하지는 않는다. 남은 물음은 SK하이닉스 다롄 2공장이 기존 공장으로 인정되느냐다.",
+    "en": "One-year tool approvals end on Dec 31, and a new law is expected to take effect unsigned on Jan 1. It carves out existing fabs, but that does not replace the yearly approval. The open question is whether SK hynix’s Dalian fab 2 counts as an existing fab.",
+    "es": "Los permisos anuales de equipos terminan el 31 de dic. y la nueva ley entraría en vigor sin firma el 1 de ene. Exceptúa las fábricas existentes, pero no sustituye el permiso anual. Queda por ver si la planta 2 de SK hynix en Dalian cuenta como fábrica existente.",
+    "ja": "12/31に1年間の装置搬入承認が切れ、1/1に新法が署名なしで成立する見通し。既存工場を除く条項はあるが、毎年の承認の代わりにはならない。残る問いは、SKハイニックスの大連第2工場が既存工場と認められるかだ。"
+   },
+   "key": {
+    "value": "12/31",
+    "label": {
+     "ko": "삼성·SK하이닉스 중국 공장의 2026년 장비 반입 승인이 끝나는 날",
+     "en": "Day the 2026 tool approvals for the Samsung and SK hynix China fabs end",
+     "es": "Día (mes/día) en que vencen los permisos de equipos de 2026 de Samsung y SK hynix en China",
+     "ja": "サムスン・SKハイニックス中国工場の2026年分の装置搬入承認が切れる日"
+    }
+   },
+   "points": {
+    "ko": [
+     "법은 대통령 서명 없이 간다. 수출통제 현대화법(S. 6088)은 상원을 만장일치로, 하원을 12/21에 331대 0으로 통과했다. 트럼프 대통령은 12/27 서명하지 않겠지만 법률이 되는 것을 막지도 않겠다고 했다. 여러 보도는 그 날을 1/1로 본다.",
+     "2026년분 장비 반입 승인은 12/31에 끝난다. 삼성전자 시안(낸드), SK하이닉스 우시(D램)·다롄(낸드)이 대상이다. 2027년분은 협의 중이라는 보도까지만 확인했다.",
+     "법의 장비 규칙은 150일 뒤다. 1/1에 법률이 되면 5/31, 한 번 미루면 최대 8/29다(허브 계산)."
+    ],
+    "en": [
+     "The law goes ahead without a signature. The Export Controls Modernization Act (S. 6088) cleared the Senate unanimously and the House 331 to 0 on 12/21. On 12/27 President Trump said he would not sign it but would let it become law. Several reports put that date at 1/1.",
+     "The 2026 tool approvals end on 12/31. They cover Samsung in Xi’an (NAND) and SK hynix in Wuxi (DRAM) and Dalian (NAND). On 2027 we could confirm only reports that talks were under way.",
+     "The equipment rules come 150 days later. If it becomes law on 1/1, that is 5/31, or 8/29 at the latest with the one-time delay (our calculation)."
+    ],
+    "es": [
+     "La ley avanza sin firma. La Export Controls Modernization Act (S. 6088) pasó el Senado por unanimidad y la Cámara por 331 a 0 el 12/21. El 12/27 el presidente Trump dijo que no la firmará, pero que dejará que sea ley. Varios medios sitúan esa fecha en el 1/1.",
+     "Los permisos de equipos de 2026 terminan el 12/31. Cubren a Samsung en Xi’an (NAND) y a SK hynix en Wuxi (DRAM) y Dalian (NAND). Sobre 2027 solo pudimos confirmar noticias de que se negociaba.",
+     "Las reglas de equipos llegan 150 días después. Si es ley el 1/1, sería el 5/31, o a más tardar el 8/29 con la única prórroga (cálculo nuestro)."
+    ],
+    "ja": [
+     "法律は大統領の署名なしで進む。 輸出管理現代化法(S. 6088)は上院を全会一致で、下院を12/21に331対0で通過した。トランプ大統領は12/27、署名はしないが成立は妨げないと述べた。複数の報道は成立日を1/1とみる。",
+     "2026年分の装置搬入の承認は12/31に切れる。 対象はサムスン電子の西安(NAND)、SKハイニックスの無錫(DRAM)・大連(NAND)。2027年分は協議中という報道までしか確認できなかった。",
+     "法律の装置規則は150日後。 1/1に成立すれば5/31、一度延期すれば最長で8/29となる(当サイト計算)。"
+    ]
+   },
+   "tickers": [
+    "005930",
+    "000660"
+   ],
+   "tags": {
+    "ko": [
+     "수출통제",
+     "반도체",
+     "중국"
+    ],
+    "en": [
+     "Export controls",
+     "Chips",
+     "China"
+    ],
+    "es": [
+     "Control de exportaciones",
+     "Chips",
+     "China"
+    ],
+    "ja": [
+     "輸出規制",
+     "半導体",
+     "中国"
+    ]
+   },
+   "checkpoints": [
+    {
+     "date": "2026-12-31",
+     "text": {
+      "ko": "삼성·SK 중국 공장의 2026년 장비 반입 승인 만료",
+      "en": "2026 tool approvals for the Samsung and SK hynix China fabs expire",
+      "es": "Vencen los permisos de equipos de 2026 de las fábricas de Samsung y SK hynix en China",
+      "ja": "サムスン・SKの中国工場の2026年分の装置搬入承認が失効"
+     }
+    },
+    {
+     "date": "2027-01-01",
+     "text": {
+      "ko": "수출통제 현대화법이 서명 없이 법률이 될 전망",
+      "en": "Export Controls Modernization Act expected to become law unsigned",
+      "es": "Se espera que la Export Controls Modernization Act sea ley sin firma",
+      "ja": "輸出管理現代化法が署名なしで成立する見通し"
+     }
+    },
+    {
+     "date": "2027-04-01",
+     "text": {
+      "ko": "상무부가 의회에 핵심 장비·대상 공장 목록 제출(90일)",
+      "en": "Commerce sends Congress its list of key equipment and covered fabs (90 days)",
+      "es": "Comercio envía al Congreso la lista de equipos clave y fábricas cubiertas (90 días)",
+      "ja": "商務省が重要装置と対象工場のリストを議会に提出(90日)"
+     }
+    },
+    {
+     "date": "2027-05-31",
+     "text": {
+      "ko": "핵심 장비와 정비에 대한 미국 규칙(150일)",
+      "en": "US rules on key equipment and its servicing (150 days)",
+      "es": "Reglas de EE. UU. sobre equipos clave y su mantenimiento (150 días)",
+      "ja": "重要装置と保守に対する米国の規則(150日)"
+     }
+    }
+   ],
+   "slug": "us-chip-export-law-korea-fabs-2026-12",
+   "kind": "doc",
+   "langs": [
+    "ko",
+    "en",
+    "es",
+    "ja"
+   ],
+   "minutes": 4,
+   "sources": 10,
+   "url": "https://stayhungryasi.com/r/us-chip-export-law-korea-fabs-2026-12/",
+   "urls": {
+    "ko": "https://stayhungryasi.com/r/us-chip-export-law-korea-fabs-2026-12/",
+    "en": "https://stayhungryasi.com/r/us-chip-export-law-korea-fabs-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/us-chip-export-law-korea-fabs-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/us-chip-export-law-korea-fabs-2026-12/ja/"
+   }
+  },
   {
    "date": "2026-12-27",
    "asof": "2026-12-24",
@@ -165,7 +501,7 @@
   },
   {
    "date": "2026-12-26",
-   "asof": "2026-12-26",
+   "asof": "2026-12-31",
    "category": "macro",
    "title": {
     "ko": "'대부분'에서 '거의 전원'으로 — 12/31 새벽 FOMC 의사록에서 볼 단어 하나",
@@ -174,10 +510,10 @@
     "ja": "「大半」から「ほぼ全員」へ — 12/31未明のFOMC議事要旨で見る一つの単語"
    },
    "dek": {
-    "ko": "연준 의사록에서 추가 인상을 본 참석자는 9월 '대부분', 10월 '거의 전원'이었고 12월에 실제로 올렸다. 이번에는 2027년 추가 인상에 어떤 단어가 붙는지가 새 정보다. 발표일의 S&P 500은 보통 날보다 덜 움직였다.",
-    "en": "Those seeing another hike as appropriate went from \"most\" in September to \"almost all\" in October, and the Fed hiked in December. What is new this time is the word on further hikes in 2027. The S&P 500 has moved less than usual on minutes days.",
-    "es": "Quienes veían apropiada otra alza pasaron de \"la mayoría\" en septiembre a \"casi todos\" en octubre, y la Fed subió en diciembre. Lo nuevo ahora es la palabra sobre más alzas en 2027. El S&P 500 se ha movido menos de lo normal en los días de minutas.",
-    "ja": "追加利上げが適切とみた参加者は9月「大半」、10月「ほぼ全員」で、12月に実際に利上げした。今回新しいのは、2027年の追加利上げに付く単語である。公表日のS&P500の動きは普段の日より小さかった。"
+    "ko": "결과(12/31): 추가 인상에 붙은 단어는 '거의 전원'으로 10월과 같았고, 시기는 적지 않았다. 연준 의사록에서 추가 인상을 본 참석자는 9월 '대부분', 10월 '거의 전원'이었고 12월에 실제로 올렸다. 이번에는 2027년 추가 인상에 어떤 단어가 붙는지가 새 정보다. 발표일의 S&P 500은 보통 날보다 덜 움직였다.",
+    "en": "Result (Dec 30): the word on further hikes stayed at \"almost all\", as in October, with no timing given. Those seeing another hike as appropriate went from \"most\" in September to \"almost all\" in October, and the Fed hiked in December. What is new this time is the word on further hikes in 2027. The S&P 500 has moved less than usual on minutes days.",
+    "es": "Resultado (30 de dic.): la palabra sobre más alzas siguió en \"casi todos\", como en octubre, sin plazo. Quienes veían apropiada otra alza pasaron de \"la mayoría\" en septiembre a \"casi todos\" en octubre, y la Fed subió en diciembre. Lo nuevo ahora es la palabra sobre más alzas en 2027. El S&P 500 se ha movido menos de lo normal en los días de minutas.",
+    "ja": "結果(12/31):追加利上げに付いた単語は10月と同じ「ほぼ全員」で、時期の記載はなかった。追加利上げが適切とみた参加者は9月「大半」、10月「ほぼ全員」で、12月に実際に利上げした。今回新しいのは、2027年の追加利上げに付く単語である。公表日のS&P500の動きは普段の日より小さかった。"
    },
    "key": {
     "value": "0.33%",
@@ -235,15 +571,6 @@
    },
    "checkpoints": [
     {
-     "date": "2026-12-31",
-     "text": {
-      "ko": "12월 회의 의사록(04:00 한국시간) — 2027년 추가 인상에 붙은 단어 확인",
-      "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): check the word on further hikes in 2027",
-      "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): ver la palabra sobre más alzas en 2027",
-      "ja": "12月会合の議事要旨(04:00 日本時間) — 2027年の追加利上げに付いた単語を確認"
-     }
-    },
-    {
      "date": "2027-01-28",
      "text": {
       "ko": "1월 FOMC 결정(04:00 한국시간)",
@@ -264,8 +591,8 @@
     "es",
     "ja"
    ],
-   "minutes": 3,
-   "sources": 8,
+   "minutes": 4,
+   "sources": 10,
    "url": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/",
    "urls": {
     "ko": "https://stayhungryasi.com/r/fomc-minutes-next-hike-word-2026-12/",
@@ -276,49 +603,49 @@
   },
   {
    "date": "2026-12-26",
-   "asof": "2026-12-26",
+   "asof": "2026-12-31",
    "category": "macro",
    "title": {
-    "ko": "연준 의사록 단어 추적표 — 추가 인상에 붙은 말, 1월 '몇몇'에서 10월 '거의 전원'으로",
-    "en": "Fed minutes wording tracker: support for further hikes, from \"several\" in January to \"almost all\" in October",
-    "es": "Rastreador de palabras de las minutas de la Fed: más alzas, de \"varios\" en enero a \"casi todos\" en octubre",
-    "ja": "FRB議事要旨の単語トラッカー — 追加利上げに付いた言葉、1月「数名」から10月「ほぼ全員」へ"
+    "ko": "연준 의사록 단어 추적표 — 추가 인상에 붙은 말, 1월 '몇몇'에서 12월 '거의 전원'으로",
+    "en": "Fed minutes wording tracker: support for further hikes, from \"several\" in January to \"almost all\" in December",
+    "es": "Rastreador de palabras de las minutas de la Fed: más alzas, de \"varios\" en enero a \"casi todos\" en diciembre",
+    "ja": "FRB議事要旨の単語トラッカー — 追加利上げに付いた言葉、1月「数名」から12月「ほぼ全員」へ"
    },
    "dek": {
-    "ko": "연준은 의견을 사람 수 대신 단어로 적는다. 2026년 의사록 7건의 원문에서 추가 인상, 물가 위험, 고용 위험에 붙은 단어를 회의별로 옮겼다. 의사록이 나올 때마다 한 줄씩 는다.",
-    "en": "The Fed reports views in words, not head counts. From the original text of seven 2026 minutes, this lists the word attached to further hikes, inflation risk and employment risk at each meeting. A row is added with every release.",
-    "es": "La Fed expresa las opiniones con palabras, no con conteos. A partir del texto original de siete minutas de 2026, esta tabla recoge la palabra asociada a más alzas, al riesgo de inflación y al de empleo en cada reunión. Se añade una fila con cada publicación.",
-    "ja": "FRBは意見を人数ではなく単語で書く。2026年の議事要旨7回分の原文から、追加利上げ・物価リスク・雇用リスクに付いた単語を会合ごとに書き写した。公表のたびに1行増える。"
+    "ko": "연준은 의견을 사람 수 대신 단어로 적는다. 2026년 의사록 8건의 원문에서 추가 인상, 물가 위험, 고용 위험에 붙은 단어를 회의별로 옮겼다. 의사록이 나올 때마다 한 줄씩 는다.",
+    "en": "The Fed reports views in words, not head counts. From the original text of the eight 2026 minutes, this lists the word attached to further hikes, inflation risk and employment risk at each meeting. A row is added with every release.",
+    "es": "La Fed expresa las opiniones con palabras, no con conteos. A partir del texto original de las ocho minutas de 2026, esta tabla recoge la palabra asociada a más alzas, al riesgo de inflación y al de empleo en cada reunión. Se añade una fila con cada publicación.",
+    "ja": "FRBは意見を人数ではなく単語で書く。2026年の議事要旨8回分の原文から、追加利上げ・物価リスク・雇用リスクに付いた単語を会合ごとに書き写した。公表のたびに1行増える。"
    },
    "key": {
     "value": "Almost all",
     "label": {
-     "ko": "10월 회의 의사록이 추가 인상에 붙인 단어('거의 전원')",
-     "en": "The word the October minutes attached to further hikes",
-     "es": "La palabra que las minutas de octubre asociaron a más alzas (\"casi todos\")",
-     "ja": "10月会合の議事要旨が追加利上げに付けた単語(「ほぼ全員」)"
+     "ko": "12월 회의 의사록이 추가 인상에 붙인 단어('거의 전원'). 10월과 같다",
+     "en": "The word the December minutes attached to further hikes, same as October",
+     "es": "La palabra que las minutas de diciembre asociaron a más alzas (\"casi todos\"), igual que en octubre",
+     "ja": "12月会合の議事要旨が追加利上げに付けた単語(「ほぼ全員」)。10月と同じ"
     }
    },
    "points": {
     "ko": [
-     "추가 인상 표현: 1월 몇몇 → 3월 일부 → 4월 과반 → 6·7월 다수 → 9월 대부분 → 10월 거의 전원.",
-     "고용 위험은 3월 '압도적 다수가 하방'에서 9월 '거의 전원이 대체로 균형'으로 바뀌었다. 물가 위험은 1년 내내 위쪽이었다.",
-     "문장의 조건이 회의마다 달라 단어만 일대일로 비교할 수 없다. 12월 회의 줄은 12/31 04:00(한국시간) 발표 뒤 채운다."
+     "추가 인상 표현: 1월 몇몇 → 3월 일부 → 4월 과반 → 6·7월 다수 → 9월 대부분 → 10·12월 거의 전원.",
+     "고용 위험은 3월 '압도적 다수가 하방'에서 12월 '대부분이 대체로 균형'으로 바뀌었다. 물가 위험은 1년 내내 위쪽이었다.",
+     "문장의 조건이 회의마다 달라 단어만 일대일로 비교할 수 없다. 10월의 '앞으로 몇 달 안에'는 12월 문장에 없다."
     ],
     "en": [
-     "Wording on further hikes: several (Jan), some (Mar), a majority (Apr), many (Jun and Jul), most (Sep), almost all (Oct).",
-     "Employment risk went from \"vast majority: downside\" in March to \"almost all: broadly balanced\" in September. Inflation risk pointed up all year.",
-     "Conditions differ by meeting, so the words cannot be compared one to one. The December row is filled after the Dec 30, 2:00 p.m. ET release."
+     "Wording on further hikes: several (Jan), some (Mar), a majority (Apr), many (Jun and Jul), most (Sep), almost all (Oct and Dec).",
+     "Employment risk went from \"vast majority: downside\" in March to \"most: broadly balanced\" in December. Inflation risk pointed up all year.",
+     "Conditions differ by meeting, so the words cannot be compared one to one. October's \"in the months ahead\" is not in the December sentence."
     ],
     "es": [
-     "Expresiones sobre más alzas: varios (ene.), algunos (mar.), más de la mitad (abr.), muchos (jun. y jul.), la mayoría (sep.), casi todos (oct.).",
-     "El riesgo de empleo pasó de \"la gran mayoría: a la baja\" en marzo a \"casi todos: equilibrado en general\" en septiembre. El de inflación apuntó al alza todo el año.",
-     "Las condiciones cambian en cada reunión, así que las palabras no se comparan una a una. La fila de diciembre se completa tras la publicación del 30 de dic., 14:00 ET."
+     "Expresiones sobre más alzas: varios (ene.), algunos (mar.), más de la mitad (abr.), muchos (jun. y jul.), la mayoría (sep.), casi todos (oct. y dic.).",
+     "El riesgo de empleo pasó de \"la gran mayoría: a la baja\" en marzo a \"la mayoría: equilibrado en general\" en diciembre. El de inflación apuntó al alza todo el año.",
+     "Las condiciones cambian en cada reunión, así que las palabras no se comparan una a una. El \"en los próximos meses\" de octubre no aparece en la frase de diciembre."
     ],
     "ja": [
-     "追加利上げの表現:1月 数名 → 3月 一部 → 4月 過半数 → 6・7月 多く → 9月 大半 → 10月 ほぼ全員。",
-     "雇用リスクは3月「圧倒的多数が下振れ」から9月「ほぼ全員がおおむね均衡」に変わった。物価リスクは一年中、上振れ方向だった。",
-     "文の条件が会合ごとに違うため、単語だけを一対一で比べることはできない。12月会合の行は12/31 04:00(日本時間)の公表後に埋める。"
+     "追加利上げの表現:1月 数名 → 3月 一部 → 4月 過半数 → 6・7月 多く → 9月 大半 → 10・12月 ほぼ全員。",
+     "雇用リスクは3月「圧倒的多数が下振れ」から12月「大半がおおむね均衡」に変わった。物価リスクは一年中、上振れ方向だった。",
+     "文の条件が会合ごとに違うため、単語だけを一対一で比べることはできない。10月の「今後数か月に」は12月の文にはない。"
     ]
    },
    "tickers": [],
@@ -346,12 +673,12 @@
    },
    "checkpoints": [
     {
-     "date": "2026-12-31",
+     "date": "2027-02-18",
      "text": {
-      "ko": "12월 회의 의사록(04:00 한국시간) — 마지막 줄 채우기",
-      "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): fill the last row",
-      "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): completar la última fila",
-      "ja": "12月会合の議事要旨(04:00 日本時間) — 最後の行を埋める"
+      "ko": "1월 회의 의사록(04:00 한국시간, 회의 3주 뒤 공개 규칙 기준 예상) — 새 줄 채우기",
+      "en": "Minutes of the January meeting (expected Feb 17, 2:00 p.m. ET, three weeks after the meeting): fill the new row",
+      "es": "Minutas de la reunión de enero (previstas para el 17 de feb., 14:00 ET, tres semanas después): completar la nueva fila",
+      "ja": "1月会合の議事要旨(04:00 日本時間、会合3週間後の公表ルールに基づく見込み) — 新しい行を埋める"
      }
     }
    ],
@@ -366,8 +693,8 @@
     "es",
     "ja"
    ],
-   "minutes": 2,
-   "sources": 9,
+   "minutes": 3,
+   "sources": 10,
    "url": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/",
    "urls": {
     "ko": "https://stayhungryasi.com/r/fed-minutes-wording-tracker/",
@@ -1659,13 +1986,19 @@
    "slug": "rates-fx-gold-banks-map-2026-12",
    "kind": "doc",
    "langs": [
-    "ko"
+    "ko",
+    "en",
+    "es",
+    "ja"
    ],
    "minutes": 2,
    "sources": 0,
    "url": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/",
    "urls": {
-    "ko": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/"
+    "ko": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/",
+    "en": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/en/",
+    "es": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/es/",
+    "ja": "https://stayhungryasi.com/r/rates-fx-gold-banks-map-2026-12/ja/"
    }
   },
   {
@@ -6748,34 +7081,14 @@
  ],
  "upcoming_checkpoints": [
   {
-   "date": "2026-12-28",
-   "text": {
-    "ko": "12월 말 기준일에 맞는 마지막 체결일(12/30 결제)",
-    "en": "Last trade date for a Dec 31 record date (settles Dec 30)",
-    "es": "Último día de operación para el registro del 31 de dic. (liquida el 30)",
-    "ja": "12月末基準に間に合う最終約定日(12/30受渡)"
-   },
-   "slug": "korea-year-end-deadlines-2026-12"
-  },
-  {
    "date": "2026-12-31",
    "text": {
-    "ko": "12월 회의 의사록(04:00 한국시간) — 2027년 추가 인상에 붙은 단어 확인",
-    "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): check the word on further hikes in 2027",
-    "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): ver la palabra sobre más alzas en 2027",
-    "ja": "12月会合の議事要旨(04:00 日本時間) — 2027年の追加利上げに付いた単語を確認"
+    "ko": "삼성·SK 중국 공장의 2026년 장비 반입 승인 만료",
+    "en": "2026 tool approvals for the Samsung and SK hynix China fabs expire",
+    "es": "Vencen los permisos de equipos de 2026 de las fábricas de Samsung y SK hynix en China",
+    "ja": "サムスン・SKの中国工場の2026年分の装置搬入承認が失効"
    },
-   "slug": "fomc-minutes-next-hike-word-2026-12"
-  },
-  {
-   "date": "2026-12-31",
-   "text": {
-    "ko": "12월 회의 의사록(04:00 한국시간) — 마지막 줄 채우기",
-    "en": "Minutes of the December meeting (Dec 30, 2:00 p.m. ET): fill the last row",
-    "es": "Minutas de la reunión de diciembre (30 de dic., 14:00 ET): completar la última fila",
-    "ja": "12月会合の議事要旨(04:00 日本時間) — 最後の行を埋める"
-   },
-   "slug": "fed-minutes-wording-tracker"
+   "slug": "us-chip-export-law-korea-fabs-2026-12"
   },
   {
    "date": "2026-12-31",
@@ -6786,6 +7099,16 @@
     "ja": "ロケットラボのNeutron初打ち上げが年内に実現するか"
    },
    "slug": "ai-uncorrelated-growth"
+  },
+  {
+   "date": "2027-01-01",
+   "text": {
+    "ko": "수출통제 현대화법이 서명 없이 법률이 될 전망",
+    "en": "Export Controls Modernization Act expected to become law unsigned",
+    "es": "Se espera que la Export Controls Modernization Act sea ley sin firma",
+    "ja": "輸出管理現代化法が署名なしで成立する見通し"
+   },
+   "slug": "us-chip-export-law-korea-fabs-2026-12"
   },
   {
    "date": "2027-01-01",
@@ -6826,6 +7149,26 @@
     "ja": "サンタラリーの結果:12/23 → 1/5終値のS&P500騰落率を直近11回の平均(+0.23%)と照合"
    },
    "slug": "seasonality-01-santa-rally-2026-12"
+  },
+  {
+   "date": "2027-01-08",
+   "text": {
+    "ko": "삼성전자 4분기 잠정실적(추정일) — 연감의 '확인 중' 줄 채우기 시작",
+    "en": "Samsung Electronics Q4 preliminary results (est. date): start filling the yearbook's pending rows",
+    "es": "Resultados preliminares del 4T de Samsung Electronics (fecha est.): empezar a completar las filas pendientes del anuario",
+    "ja": "サムスン電子4Q暫定決算(推定日) — 年鑑の「確認中」行を埋め始める"
+   },
+   "slug": "results-yearbook-2026"
+  },
+  {
+   "date": "2027-01-08",
+   "text": {
+    "ko": "삼성전자 4분기 잠정실적(추정일)",
+    "en": "Samsung Q4 preliminary results (estimated date)",
+    "es": "Preliminares del 4T de Samsung (fecha estimada)",
+    "ja": "サムスン電子 第4四半期暫定決算(推定日)"
+   },
+   "slug": "samsung-q4-preliminary-checklist-2026-12"
   },
   {
    "date": "2027-01-08",
@@ -6938,6 +7281,16 @@
    "slug": "fed-sep-vs-actual-tracker-2026-12"
   },
   {
+   "date": "2027-02-18",
+   "text": {
+    "ko": "1월 회의 의사록(04:00 한국시간, 회의 3주 뒤 공개 규칙 기준 예상) — 새 줄 채우기",
+    "en": "Minutes of the January meeting (expected Feb 17, 2:00 p.m. ET, three weeks after the meeting): fill the new row",
+    "es": "Minutas de la reunión de enero (previstas para el 17 de feb., 14:00 ET, tres semanas después): completar la nueva fila",
+    "ja": "1月会合の議事要旨(04:00 日本時間、会合3週間後の公表ルールに基づく見込み) — 新しい行を埋める"
+   },
+   "slug": "fed-minutes-wording-tracker"
+  },
+  {
    "date": "2027-03-23",
    "text": {
     "ko": "절반이 된 날부터 63거래일째. VIX가 20과 25를 다시 넘었는지 결과 대조",
@@ -6948,6 +7301,16 @@
    "slug": "vix-halved-after-spike-2026-12"
   },
   {
+   "date": "2027-04-01",
+   "text": {
+    "ko": "상무부가 의회에 핵심 장비·대상 공장 목록 제출(90일)",
+    "en": "Commerce sends Congress its list of key equipment and covered fabs (90 days)",
+    "es": "Comercio envía al Congreso la lista de equipos clave y fábricas cubiertas (90 días)",
+    "ja": "商務省が重要装置と対象工場のリストを議会に提出(90日)"
+   },
+   "slug": "us-chip-export-law-korea-fabs-2026-12"
+  },
+  {
    "date": "2027-04-19",
    "text": {
     "ko": "메타 클래스C 델라웨어 재판 시작(4월 23일까지)",
@@ -6956,6 +7319,16 @@
     "ja": "メタのクラスCをめぐるデラウェア州での審理開始(4月23日まで)"
    },
    "slug": "dual-class-fact-check-2026-11"
+  },
+  {
+   "date": "2027-05-31",
+   "text": {
+    "ko": "핵심 장비와 정비에 대한 미국 규칙(150일)",
+    "en": "US rules on key equipment and its servicing (150 days)",
+    "es": "Reglas de EE. UU. sobre equipos clave y su mantenimiento (150 días)",
+    "ja": "重要装置と保守に対する米国の規則(150日)"
+   },
+   "slug": "us-chip-export-law-korea-fabs-2026-12"
   },
   {
    "date": "2027-06-12",

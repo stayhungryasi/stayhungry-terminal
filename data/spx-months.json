@@ -2,8 +2,8 @@
  "kind": "spx-months",
  "schema": 1,
  "start": "2015-02",
- "through": "2026-11",
- "asof": "2026-12-24",
+ "through": "2026-12",
+ "asof": "2026-12-31",
  "months": [
   {
    "m": 1,
@@ -183,10 +183,10 @@
   },
   {
    "m": 12,
-   "n": 11,
+   "n": 12,
    "up": 6,
-   "avg": -0.11,
-   "median": 0.98,
+   "avg": -0.19,
+   "median": 0.47,
    "best": [
     2023,
     4.42
@@ -199,10 +199,10 @@
   }
  ],
  "all": {
-  "n": 142,
+  "n": 143,
   "up": 92,
-  "avg": 1.01,
-  "median": 1.5
+  "avg": 1.0,
+  "median": 1.46
  },
  "years": [
   [
@@ -406,18 +406,14 @@
     -0.45,
     -0.93,
     -3.1,
-    null
+    -1.08
    ]
   ]
  ],
- "now": {
-  "month": "2026-12",
-  "change": 1.17,
-  "sessions": 18
- },
+ "now": null,
  "method": "Monthly change = last close of the previous month to last close of the month (%), price index without dividends. `n` = number of years counted, `up` = years the month rose, `rank` = order by average, `best`/`worst` = [year, change]. `years` = [year, [Jan..Dec]]. `now` = the month in progress, not counted. Only 11-12 cases per month, so one year can move an average a lot. Past record only, not a forecast.",
  "source": "Yahoo Finance ^GSPC daily close (breaking_bot data/cache/IDX_GSPC.csv)",
  "credit": "stayhungryasi.com",
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "live": "https://stayhungryasi.com/live/spx-months.json"
 }

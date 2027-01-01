@@ -244,6 +244,12 @@
   "slug": "ling-3-3-flash",
   "vendor": "InclusionAI",
   "group": "other",
-  "note": "오픈 웨이트(MIT). AA에 단가·비용·시간 없음"
+  "note": "오픈 웨이트(MIT)"
+ },
+ "xing4-1-flash": {
+  "slug": "xing4-1-flash",
+  "vendor": "China Telecom AI",
+  "group": "other",
+  "note": "오픈 웨이트(Apache 2.0), 공개 API 없음"
  }
 }

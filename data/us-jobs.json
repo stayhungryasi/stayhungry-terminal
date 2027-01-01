@@ -1,0 +1,140 @@
+{
+  "note": "US jobs on one page: monthly change in nonfarm payrolls (first, second and third estimate), unemployment rate, and three published estimates of breakeven employment growth in 2026 (the monthly gain that keeps the unemployment rate steady). `calc` is computed by this site: the latest estimate of each month and its three-month average. BLS figures were read from excerpts of the official releases.",
+  "asof": "2026-12-31",
+  "unit": "thousands of jobs, change from the previous month (seasonally adjusted); unemployment rate in %",
+  "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "first": [
+    57,
+    -23,
+    162,
+    29,
+    165,
+    -6
+  ],
+  "second": [
+    20,
+    21,
+    133,
+    60,
+    144,
+    null
+  ],
+  "third": [
+    31,
+    -10,
+    186,
+    3,
+    null,
+    null
+  ],
+  "unemployment": [
+    4.2,
+    4.1,
+    4.1,
+    4.2,
+    4.1,
+    4
+  ],
+  "earnings": {
+    "month": "2026-11",
+    "yy": 3,
+    "mm": 0.2
+  },
+  "margin": 122,
+  "breakeven": [
+    {
+      "id": "brookings",
+      "name": {
+        "ko": "브루킹스",
+        "en": "Brookings",
+        "es": "Brookings",
+        "ja": "ブルッキングス"
+      },
+      "published": "2026-12",
+      "lo": 15,
+      "hi": 30,
+      "src": "https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/"
+    },
+    {
+      "id": "feds-note",
+      "name": {
+        "ko": "연준 이코노미스트 노트",
+        "en": "Fed economists' note",
+        "es": "Nota de economistas de la Fed",
+        "ja": "FRBエコノミストのノート"
+      },
+      "published": "2026-04",
+      "lo": null,
+      "hi": 10,
+      "src": "https://www.federalreserve.gov/econres/notes/feds-notes/labor-force-growth-breakeven-employment-and-potential-gdp-growth-20260402.html"
+    },
+    {
+      "id": "st-louis-fed",
+      "name": {
+        "ko": "세인트루이스 연은",
+        "en": "St. Louis Fed",
+        "es": "Fed de San Luis",
+        "ja": "セントルイス連銀"
+      },
+      "published": "2026-03",
+      "lo": 15,
+      "hi": 87,
+      "src": "https://www.stlouisfed.org/on-the-economy/2026/mar/breakeven-employment-growth-estimate-range-widens-2026"
+    }
+  ],
+  "fed": {
+    "sep_date": "2026-12-09",
+    "quarter": [
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "q4_unemployment": 4.1,
+    "src": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  },
+  "research": "us-dec-jobs-breakeven-checklist-2027-01",
+  "src": "https://www.bls.gov/news.release/empsit.nr0.htm",
+  "revisions_src": "https://www.bls.gov/web/empsit/cesnaicsrev.htm",
+  "calc": [
+    {
+      "month": "2026-06",
+      "latest": 31,
+      "avg3": null
+    },
+    {
+      "month": "2026-07",
+      "latest": -10,
+      "avg3": null
+    },
+    {
+      "month": "2026-08",
+      "latest": 186,
+      "avg3": 69
+    },
+    {
+      "month": "2026-09",
+      "latest": 3,
+      "avg3": 59.7
+    },
+    {
+      "month": "2026-10",
+      "latest": 144,
+      "avg3": 111
+    },
+    {
+      "month": "2026-11",
+      "latest": -6,
+      "avg3": 47
+    }
+  ],
+  "updated": "2026-12-31",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-29",
+ "asof": "2026-12-29",
+ "category": "ai",
+ "title": {
+  "ko": "미국 반도체 수출통제법, 1/1 법률로 — 삼성·SK하이닉스 중국 공장이 볼 날짜",
+  "en": "US chip export law due Jan 1: the dates that matter for Samsung and SK hynix fabs in China",
+  "es": "La ley de chips de EE. UU., prevista para el 1 de ene.: las fechas clave para las fábricas de Samsung y SK hynix en China",
+  "ja": "米国の半導体輸出規制法、1/1成立へ — サムスン・SKハイニックスの中国工場が見る日付"
+ },
+ "dek": {
+  "ko": "12/31에 1년짜리 장비 반입 승인이 끝나고, 1/1에 새 법이 서명 없이 법률이 될 전망이다. 기존 공장을 빼 주는 조항은 있지만 매년 받는 승인을 대신하지는 않는다. 남은 물음은 SK하이닉스 다롄 2공장이 기존 공장으로 인정되느냐다.",
+  "en": "One-year tool approvals end on Dec 31, and a new law is expected to take effect unsigned on Jan 1. It carves out existing fabs, but that does not replace the yearly approval. The open question is whether SK hynix’s Dalian fab 2 counts as an existing fab.",
+  "es": "Los permisos anuales de equipos terminan el 31 de dic. y la nueva ley entraría en vigor sin firma el 1 de ene. Exceptúa las fábricas existentes, pero no sustituye el permiso anual. Queda por ver si la planta 2 de SK hynix en Dalian cuenta como fábrica existente.",
+  "ja": "12/31に1年間の装置搬入承認が切れ、1/1に新法が署名なしで成立する見通し。既存工場を除く条項はあるが、毎年の承認の代わりにはならない。残る問いは、SKハイニックスの大連第2工場が既存工場と認められるかだ。"
+ },
+ "key": {
+  "value": "12/31",
+  "label": {
+   "ko": "삼성·SK하이닉스 중국 공장의 2026년 장비 반입 승인이 끝나는 날",
+   "en": "Day the 2026 tool approvals for the Samsung and SK hynix China fabs end",
+   "es": "Día (mes/día) en que vencen los permisos de equipos de 2026 de Samsung y SK hynix en China",
+   "ja": "サムスン・SKハイニックス中国工場の2026年分の装置搬入承認が切れる日"
+  }
+ },
+ "points": {
+  "ko": [
+   "법은 대통령 서명 없이 간다. 수출통제 현대화법(S. 6088)은 상원을 만장일치로, 하원을 12/21에 331대 0으로 통과했다. 트럼프 대통령은 12/27 서명하지 않겠지만 법률이 되는 것을 막지도 않겠다고 했다. 여러 보도는 그 날을 1/1로 본다.",
+   "2026년분 장비 반입 승인은 12/31에 끝난다. 삼성전자 시안(낸드), SK하이닉스 우시(D램)·다롄(낸드)이 대상이다. 2027년분은 협의 중이라는 보도까지만 확인했다.",
+   "법의 장비 규칙은 150일 뒤다. 1/1에 법률이 되면 5/31, 한 번 미루면 최대 8/29다(허브 계산)."
+  ],
+  "en": [
+   "The law goes ahead without a signature. The Export Controls Modernization Act (S. 6088) cleared the Senate unanimously and the House 331 to 0 on 12/21. On 12/27 President Trump said he would not sign it but would let it become law. Several reports put that date at 1/1.",
+   "The 2026 tool approvals end on 12/31. They cover Samsung in Xi’an (NAND) and SK hynix in Wuxi (DRAM) and Dalian (NAND). On 2027 we could confirm only reports that talks were under way.",
+   "The equipment rules come 150 days later. If it becomes law on 1/1, that is 5/31, or 8/29 at the latest with the one-time delay (our calculation)."
+  ],
+  "es": [
+   "La ley avanza sin firma. La Export Controls Modernization Act (S. 6088) pasó el Senado por unanimidad y la Cámara por 331 a 0 el 12/21. El 12/27 el presidente Trump dijo que no la firmará, pero que dejará que sea ley. Varios medios sitúan esa fecha en el 1/1.",
+   "Los permisos de equipos de 2026 terminan el 12/31. Cubren a Samsung en Xi’an (NAND) y a SK hynix en Wuxi (DRAM) y Dalian (NAND). Sobre 2027 solo pudimos confirmar noticias de que se negociaba.",
+   "Las reglas de equipos llegan 150 días después. Si es ley el 1/1, sería el 5/31, o a más tardar el 8/29 con la única prórroga (cálculo nuestro)."
+  ],
+  "ja": [
+   "法律は大統領の署名なしで進む。 輸出管理現代化法(S. 6088)は上院を全会一致で、下院を12/21に331対0で通過した。トランプ大統領は12/27、署名はしないが成立は妨げないと述べた。複数の報道は成立日を1/1とみる。",
+   "2026年分の装置搬入の承認は12/31に切れる。 対象はサムスン電子の西安(NAND)、SKハイニックスの無錫(DRAM)・大連(NAND)。2027年分は協議中という報道までしか確認できなかった。",
+   "法律の装置規則は150日後。 1/1に成立すれば5/31、一度延期すれば最長で8/29となる(当サイト計算)。"
+  ]
+ },
+ "tickers": [
+  "005930",
+  "000660"
+ ],
+ "tags": {
+  "ko": [
+   "수출통제",
+   "반도체",
+   "중국"
+  ],
+  "en": [
+   "Export controls",
+   "Chips",
+   "China"
+  ],
+  "es": [
+   "Control de exportaciones",
+   "Chips",
+   "China"
+  ],
+  "ja": [
+   "輸出規制",
+   "半導体",
+   "中国"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2026-12-31",
+   "text": {
+    "ko": "삼성·SK 중국 공장의 2026년 장비 반입 승인 만료",
+    "en": "2026 tool approvals for the Samsung and SK hynix China fabs expire",
+    "es": "Vencen los permisos de equipos de 2026 de las fábricas de Samsung y SK hynix en China",
+    "ja": "サムスン・SKの中国工場の2026年分の装置搬入承認が失効"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "text": {
+    "ko": "수출통제 현대화법이 서명 없이 법률이 될 전망",
+    "en": "Export Controls Modernization Act expected to become law unsigned",
+    "es": "Se espera que la Export Controls Modernization Act sea ley sin firma",
+    "ja": "輸出管理現代化法が署名なしで成立する見通し"
+   }
+  },
+  {
+   "date": "2027-04-01",
+   "text": {
+    "ko": "상무부가 의회에 핵심 장비·대상 공장 목록 제출(90일)",
+    "en": "Commerce sends Congress its list of key equipment and covered fabs (90 days)",
+    "es": "Comercio envía al Congreso la lista de equipos clave y fábricas cubiertas (90 días)",
+    "ja": "商務省が重要装置と対象工場のリストを議会に提出(90日)"
+   }
+  },
+  {
+   "date": "2027-05-31",
+   "text": {
+    "ko": "핵심 장비와 정비에 대한 미국 규칙(150일)",
+    "en": "US rules on key equipment and its servicing (150 days)",
+    "es": "Reglas de EE. UU. sobre equipos clave y su mantenimiento (150 días)",
+    "ja": "重要装置と保守に対する米国の規則(150日)"
+   }
+  }
+ ]
+}

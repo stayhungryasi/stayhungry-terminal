@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26",
+ "asof": "2026-12-31",
  "ruler": "v5.1.1",
  "models": {
   "fable52": {
@@ -547,14 +547,30 @@
    "slug": "ling-3-3-flash",
    "label": "Ling 3.3 Flash",
    "vendor": "InclusionAI",
-   "price": null,
+   "price": [
+    0.35,
+    1.4
+   ],
    "open": true,
    "group": "other",
    "release": "2026-12-25",
    "apiDefault": null,
    "appDefault": null,
    "supersededBy": null,
-   "note": "오픈 웨이트(MIT). AA에 단가·비용·시간 없음"
+   "note": "오픈 웨이트(MIT)"
+  },
+  "xing4-1-flash": {
+   "slug": "xing4-1-flash",
+   "label": "Xing4.1-flash",
+   "vendor": "China Telecom AI",
+   "price": null,
+   "open": true,
+   "group": "other",
+   "release": "2026-12-30",
+   "apiDefault": null,
+   "appDefault": null,
+   "supersededBy": null,
+   "note": "오픈 웨이트(Apache 2.0), 공개 API 없음"
   }
  },
  "rows": {
@@ -573,12 +589,12 @@
     "cost": 3.74,
     "out": 45.8,
     "reas": 20.3,
-    "speed": 109,
-    "time": 421.8
+    "speed": 106,
+    "time": 433.9
    },
    "medium": {
     "ii": 54,
-    "brief": 1615,
+    "brief": 1614,
     "omni": 64,
     "auto": 63.4,
     "gdppdf": 40.4,
@@ -590,12 +606,12 @@
     "cost": 4.57,
     "out": 54.7,
     "reas": 25.1,
-    "speed": 105,
-    "time": 520.9
+    "speed": 107,
+    "time": 510.5
    },
    "high": {
     "ii": 58,
-    "brief": 1672,
+    "brief": 1671,
     "omni": 64,
     "auto": 68.6,
     "gdppdf": 41.6,
@@ -608,7 +624,7 @@
     "out": 121.6,
     "reas": 69.0,
     "speed": 108,
-    "time": 1130.8
+    "time": 1126.0
    },
    "xhigh": {
     "ii": 59,
@@ -625,11 +641,11 @@
     "out": 198.3,
     "reas": 124.1,
     "speed": 108,
-    "time": 1831.9
+    "time": 1834.5
    },
    "max": {
     "ii": 62,
-    "brief": 1778,
+    "brief": 1777,
     "omni": 67,
     "auto": 81.3,
     "gdppdf": 43.6,
@@ -641,14 +657,14 @@
     "cost": 32.67,
     "out": 333.7,
     "reas": 224.1,
-    "speed": 108,
-    "time": 3098.8
+    "speed": 106,
+    "time": 3133.5
    }
   },
   "opus56": {
    "low": {
     "ii": 59,
-    "brief": 1615,
+    "brief": 1614,
     "omni": 65,
     "auto": 79.4,
     "gdppdf": 42.0,
@@ -660,12 +676,12 @@
     "cost": 1.44,
     "out": 30.9,
     "reas": 10.1,
-    "speed": 117,
-    "time": 263.5
+    "speed": 118,
+    "time": 261.7
    },
    "medium": {
     "ii": 59,
-    "brief": 1646,
+    "brief": 1645,
     "omni": 65,
     "auto": 82.1,
     "gdppdf": 41.0,
@@ -677,8 +693,8 @@
     "cost": 1.62,
     "out": 34.4,
     "reas": 11.7,
-    "speed": 122,
-    "time": 282.5
+    "speed": 120,
+    "time": 286.8
    },
    "high": {
     "ii": 61,
@@ -694,12 +710,12 @@
     "cost": 2.2,
     "out": 44.8,
     "reas": 16.9,
-    "speed": 122,
-    "time": 366.0
+    "speed": 119,
+    "time": 375.9
    },
    "xhigh": {
     "ii": 62,
-    "brief": 1700,
+    "brief": 1699,
     "omni": 67,
     "auto": 85.7,
     "gdppdf": 41.8,
@@ -711,12 +727,12 @@
     "cost": 3.48,
     "out": 68.2,
     "reas": 30.3,
-    "speed": 123,
-    "time": 555.1
+    "speed": 118,
+    "time": 578.4
    },
    "max": {
     "ii": 65,
-    "brief": 1757,
+    "brief": 1756,
     "omni": 69,
     "auto": 91.8,
     "gdppdf": 42.0,
@@ -728,14 +744,14 @@
     "cost": 11.54,
     "out": 199.7,
     "reas": 115.8,
-    "speed": 125,
-    "time": 1592.0
+    "speed": 123,
+    "time": 1621.0
    }
   },
   "sonnet56": {
    "low": {
     "ii": 46,
-    "brief": 1427,
+    "brief": 1426,
     "omni": 56,
     "auto": 73.6,
     "gdppdf": 39.6,
@@ -747,12 +763,12 @@
     "cost": 0.56,
     "out": 24.6,
     "reas": 9.1,
-    "speed": 156,
-    "time": 157.6
+    "speed": 153,
+    "time": 161.1
    },
    "medium": {
     "ii": 49,
-    "brief": 1496,
+    "brief": 1495,
     "omni": 57,
     "auto": 74.1,
     "gdppdf": 40.2,
@@ -765,7 +781,7 @@
     "out": 32.1,
     "reas": 13.0,
     "speed": 156,
-    "time": 205.5
+    "time": 206.1
    },
    "high": {
     "ii": 54,
@@ -781,8 +797,8 @@
     "cost": 1.42,
     "out": 56.7,
     "reas": 27.6,
-    "speed": 160,
-    "time": 355.1
+    "speed": 157,
+    "time": 362.2
    },
    "xhigh": {
     "ii": 57,
@@ -798,12 +814,12 @@
     "cost": 2.84,
     "out": 100.3,
     "reas": 56.3,
-    "speed": 162,
-    "time": 617.8
+    "speed": 159,
+    "time": 631.5
    },
    "max": {
     "ii": 59,
-    "brief": 1731,
+    "brief": 1732,
     "omni": 62,
     "auto": 83.4,
     "gdppdf": 39.2,
@@ -815,8 +831,8 @@
     "cost": 7.96,
     "out": 223.2,
     "reas": 139.6,
-    "speed": 170,
-    "time": 1316.5
+    "speed": 167,
+    "time": 1336.2
    }
   },
   "haiku55": {
@@ -834,8 +850,8 @@
     "cost": 0.18,
     "out": 39.8,
     "reas": 22.6,
-    "speed": 221,
-    "time": 180.3
+    "speed": 228,
+    "time": 174.7
    },
    "medium": {
     "ii": 22,
@@ -851,12 +867,12 @@
     "cost": 0.46,
     "out": 70.2,
     "reas": 43.0,
-    "speed": 223,
-    "time": 315.1
+    "speed": 225,
+    "time": 311.6
    },
    "high": {
     "ii": 26,
-    "brief": 1434,
+    "brief": 1433,
     "omni": 5,
     "auto": 33.7,
     "gdppdf": 29.6,
@@ -868,8 +884,8 @@
     "cost": 0.84,
     "out": 109.4,
     "reas": 71.1,
-    "speed": 228,
-    "time": 479.7
+    "speed": 235,
+    "time": 465.7
    },
    "xhigh": {
     "ii": 31,
@@ -886,7 +902,7 @@
     "out": 164.1,
     "reas": 115.3,
     "speed": 241,
-    "time": 680.0
+    "time": 681.3
    },
    "max": {
     "ii": 34,
@@ -902,8 +918,8 @@
     "cost": 2.28,
     "out": 281.3,
     "reas": 212.1,
-    "speed": 257,
-    "time": 1092.8
+    "speed": 253,
+    "time": 1111.9
    }
   },
   "opus55": {
@@ -922,11 +938,11 @@
     "out": 23.6,
     "reas": 8.5,
     "speed": null,
-    "time": 208.3
+    "time": 210.9
    },
    "medium": {
     "ii": 45,
-    "brief": 1609,
+    "brief": 1608,
     "omni": 40,
     "auto": 52.9,
     "gdppdf": 39.8,
@@ -939,7 +955,7 @@
     "out": 53.3,
     "reas": 24.6,
     "speed": null,
-    "time": 467.3
+    "time": 486.2
    },
    "high": {
     "ii": 48,
@@ -956,7 +972,7 @@
     "out": 72.9,
     "reas": 37.3,
     "speed": null,
-    "time": 632.4
+    "time": 645.9
    },
    "xhigh": {
     "ii": 54,
@@ -973,11 +989,11 @@
     "out": 124.9,
     "reas": 74.2,
     "speed": null,
-    "time": 1095.3
+    "time": 1078.4
    },
    "max": {
     "ii": 55,
-    "brief": 1787,
+    "brief": 1786,
     "omni": 48,
     "auto": 64.7,
     "gdppdf": 39.4,
@@ -990,7 +1006,7 @@
     "out": 201.8,
     "reas": 133.9,
     "speed": null,
-    "time": 1675.8
+    "time": 1690.4
    }
   },
   "sonnet55": {
@@ -1009,7 +1025,7 @@
     "out": 27.1,
     "reas": 11.7,
     "speed": null,
-    "time": 194.0
+    "time": 190.5
    },
    "medium": {
     "ii": 28,
@@ -1026,7 +1042,7 @@
     "out": 38.9,
     "reas": 18.4,
     "speed": null,
-    "time": 278.3
+    "time": 275.1
    },
    "high": {
     "ii": 38,
@@ -1043,7 +1059,7 @@
     "out": 73.1,
     "reas": 39.2,
     "speed": null,
-    "time": 514.8
+    "time": 514.3
    },
    "xhigh": {
     "ii": 46,
@@ -1060,7 +1076,7 @@
     "out": 151.5,
     "reas": 95.6,
     "speed": null,
-    "time": 1058.4
+    "time": 1081.8
    },
    "max": {
     "ii": 52,
@@ -1077,7 +1093,7 @@
     "out": 349.0,
     "reas": 244.7,
     "speed": null,
-    "time": 2269.9
+    "time": 2167.9
    }
   },
   "astra63": {
@@ -1095,12 +1111,12 @@
     "cost": 0.41,
     "out": 3.9,
     "reas": 0.2,
-    "speed": 48,
-    "time": 81.4
+    "speed": 52,
+    "time": 75.6
    },
    "medium": {
     "ii": 54,
-    "brief": 1486,
+    "brief": 1487,
     "omni": 41,
     "auto": 71.3,
     "gdppdf": 45.2,
@@ -1112,8 +1128,8 @@
     "cost": 1.2,
     "out": 9.8,
     "reas": 1.3,
-    "speed": 50,
-    "time": 196.3
+    "speed": 56,
+    "time": 177.4
    },
    "high": {
     "ii": 58,
@@ -1126,11 +1142,11 @@
     "tbsci": 78.1,
     "phys": 27.7,
     "hled": 66.0,
-    "cost": 2.39,
+    "cost": 2.4,
     "out": 17.1,
     "reas": 3.9,
-    "speed": 51,
-    "time": 337.8
+    "speed": 53,
+    "time": 319.8
    },
    "xhigh": {
     "ii": 59,
@@ -1143,15 +1159,15 @@
     "tbsci": 79.0,
     "phys": 29.1,
     "hled": 69.1,
-    "cost": 3.38,
+    "cost": 3.39,
     "out": 23.9,
     "reas": 7.4,
-    "speed": 46,
-    "time": 526.0
+    "speed": 51,
+    "time": 471.9
    },
    "max": {
     "ii": 61,
-    "brief": 1748,
+    "brief": 1747,
     "omni": 43,
     "auto": 82.4,
     "gdppdf": 47.6,
@@ -1160,17 +1176,17 @@
     "tbsci": 82.9,
     "phys": 35.2,
     "hled": 73.9,
-    "cost": 8.71,
+    "cost": 9.33,
     "out": 52.6,
     "reas": 26.5,
-    "speed": 47,
-    "time": 1112.0
+    "speed": 49,
+    "time": 1063.9
    }
   },
   "sol62": {
    "low": {
     "ii": 36,
-    "brief": 1229,
+    "brief": 1230,
     "omni": 25,
     "auto": 52.8,
     "gdppdf": 40.0,
@@ -1182,12 +1198,12 @@
     "cost": 0.22,
     "out": 8.1,
     "reas": 1.7,
-    "speed": 64,
-    "time": 126.8
+    "speed": 74,
+    "time": 109.2
    },
    "medium": {
     "ii": 48,
-    "brief": 1491,
+    "brief": 1490,
     "omni": 34,
     "auto": 64.7,
     "gdppdf": 41.2,
@@ -1199,8 +1215,8 @@
     "cost": 0.47,
     "out": 16.8,
     "reas": 4.9,
-    "speed": 65,
-    "time": 256.8
+    "speed": 76,
+    "time": 219.9
    },
    "high": {
     "ii": 51,
@@ -1216,12 +1232,12 @@
     "cost": 0.65,
     "out": 23.9,
     "reas": 8.7,
-    "speed": 67,
-    "time": 355.9
+    "speed": 77,
+    "time": 310.1
    },
    "xhigh": {
     "ii": 52,
-    "brief": 1571,
+    "brief": 1572,
     "omni": 39,
     "auto": 68.6,
     "gdppdf": 45.2,
@@ -1233,8 +1249,8 @@
     "cost": 0.73,
     "out": 27.9,
     "reas": 11.4,
-    "speed": 67,
-    "time": 417.2
+    "speed": 78,
+    "time": 357.5
    },
    "max": {
     "ii": 54,
@@ -1250,8 +1266,8 @@
     "cost": 1.14,
     "out": 45.4,
     "reas": 23.5,
-    "speed": 66,
-    "time": 690.2
+    "speed": 80,
+    "time": 565.2
    }
   },
   "terra61": {
@@ -1269,8 +1285,8 @@
     "cost": 0.0783,
     "out": 5.6,
     "reas": 1.2,
-    "speed": 59,
-    "time": 94.5
+    "speed": 65,
+    "time": 86.4
    },
    "medium": {
     "ii": 34,
@@ -1286,8 +1302,8 @@
     "cost": 0.2,
     "out": 13.7,
     "reas": 4.9,
-    "speed": 63,
-    "time": 217.0
+    "speed": 68,
+    "time": 202.4
    },
    "high": {
     "ii": 38,
@@ -1303,8 +1319,8 @@
     "cost": 0.31,
     "out": 20.5,
     "reas": 8.9,
-    "speed": 62,
-    "time": 328.5
+    "speed": 67,
+    "time": 307.3
    },
    "xhigh": {
     "ii": 41,
@@ -1320,12 +1336,12 @@
     "cost": 0.46,
     "out": 30.2,
     "reas": 15.4,
-    "speed": 63,
-    "time": 481.6
+    "speed": 68,
+    "time": 443.7
    },
    "max": {
     "ii": 47,
-    "brief": 1396,
+    "brief": 1397,
     "omni": 30,
     "auto": 64.0,
     "gdppdf": 42.6,
@@ -1337,8 +1353,8 @@
     "cost": 1.08,
     "out": 66.3,
     "reas": 41.5,
-    "speed": 65,
-    "time": 1022.7
+    "speed": 73,
+    "time": 914.4
    }
   },
   "luna": {
@@ -1356,8 +1372,8 @@
     "cost": 0.0048,
     "out": 3.5,
     "reas": 0.6,
-    "speed": 112,
-    "time": 31.7
+    "speed": 126,
+    "time": 28.1
    },
    "medium": {
     "ii": 16,
@@ -1373,8 +1389,8 @@
     "cost": 0.0524,
     "out": 23.5,
     "reas": 13.0,
-    "speed": 120,
-    "time": 196.1
+    "speed": 125,
+    "time": 187.6
    },
    "high": {
     "ii": 19,
@@ -1390,8 +1406,8 @@
     "cost": 0.11,
     "out": 40.7,
     "reas": 26.0,
-    "speed": 126,
-    "time": 322.5
+    "speed": 135,
+    "time": 301.2
    },
    "xhigh": {
     "ii": 21,
@@ -1407,12 +1423,12 @@
     "cost": 0.16,
     "out": 52.7,
     "reas": 35.4,
-    "speed": 132,
-    "time": 397.8
+    "speed": 140,
+    "time": 376.5
    },
    "max": {
     "ii": 24,
-    "brief": 1334,
+    "brief": 1335,
     "omni": -8,
     "auto": 45.9,
     "gdppdf": 39.4,
@@ -1424,14 +1440,14 @@
     "cost": 0.27,
     "out": 89.6,
     "reas": 66.8,
-    "speed": 137,
-    "time": 655.9
+    "speed": 143,
+    "time": 626.2
    }
   },
   "neon": {
    "low": {
     "ii": 39,
-    "brief": 1291,
+    "brief": 1290,
     "omni": 48,
     "auto": 70.4,
     "gdppdf": 43.6,
@@ -1443,8 +1459,8 @@
     "cost": 1.02,
     "out": 25.6,
     "reas": 9.5,
-    "speed": 124,
-    "time": 207.2
+    "speed": 117,
+    "time": 219.6
    },
    "medium": {
     "ii": 51,
@@ -1457,15 +1473,15 @@
     "tbsci": 54.8,
     "phys": 12.0,
     "hled": 63.6,
-    "cost": 2.18,
+    "cost": 3.58,
     "out": 57.0,
     "reas": 24.8,
-    "speed": 124,
-    "time": 461.5
+    "speed": 126,
+    "time": 453.7
    },
    "high": {
     "ii": 57,
-    "brief": 1624,
+    "brief": 1622,
     "omni": 54,
     "auto": 87.3,
     "gdppdf": 42.0,
@@ -1477,8 +1493,8 @@
     "cost": 4.36,
     "out": 102.5,
     "reas": 47.5,
-    "speed": 125,
-    "time": 821.3
+    "speed": 117,
+    "time": 873.6
    },
    "xhigh": {
     "ii": 59,
@@ -1491,17 +1507,17 @@
     "tbsci": 71.9,
     "phys": 24.6,
     "hled": 71.3,
-    "cost": 7.54,
+    "cost": 10.79,
     "out": 158.0,
     "reas": 81.2,
-    "speed": 127,
-    "time": 1247.2
+    "speed": 101,
+    "time": 1568.6
    }
   },
   "carbon": {
    "low": {
     "ii": 50,
-    "brief": 1567,
+    "brief": 1556,
     "omni": 39,
     "auto": 75.6,
     "gdppdf": 43.4,
@@ -1513,12 +1529,12 @@
     "cost": 8.05,
     "out": 92.3,
     "reas": 25.8,
-    "speed": 76,
-    "time": 1206.7
+    "speed": 68,
+    "time": 1348.6
    },
    "medium": {
     "ii": 53,
-    "brief": 1602,
+    "brief": 1595,
     "omni": 47,
     "auto": 76.7,
     "gdppdf": 38.0,
@@ -1527,15 +1543,15 @@
     "tbsci": 62.9,
     "phys": 15.6,
     "hled": 67.4,
-    "cost": 7.45,
+    "cost": 7.44,
     "out": 114.6,
     "reas": 57.9,
-    "speed": 85,
-    "time": 1350.3
+    "speed": 68,
+    "time": 1672.9
    },
    "high": {
     "ii": 55,
-    "brief": 1611,
+    "brief": 1603,
     "omni": 54,
     "auto": 77.5,
     "gdppdf": 41.2,
@@ -1544,11 +1560,11 @@
     "tbsci": 65.7,
     "phys": 12.7,
     "hled": 69.1,
-    "cost": 8.75,
+    "cost": 8.74,
     "out": 133.7,
     "reas": 72.3,
-    "speed": 78,
-    "time": 1714.5
+    "speed": 69,
+    "time": 1927.8
    }
   },
   "hydrogen": {
@@ -1566,12 +1582,12 @@
     "cost": 0.41,
     "out": 16.0,
     "reas": 6.4,
-    "speed": 187,
-    "time": 85.3
+    "speed": 179,
+    "time": 89.0
    },
    "medium": {
     "ii": 36,
-    "brief": 1296,
+    "brief": 1297,
     "omni": 42,
     "auto": 68.7,
     "gdppdf": 41.8,
@@ -1583,8 +1599,8 @@
     "cost": 0.95,
     "out": 45.7,
     "reas": 22.1,
-    "speed": 193,
-    "time": 236.6
+    "speed": 175,
+    "time": 261.0
    },
    "high": {
     "ii": 47,
@@ -1600,12 +1616,12 @@
     "cost": 2.19,
     "out": 97.3,
     "reas": 50.4,
-    "speed": 191,
-    "time": 509.9
+    "speed": 193,
+    "time": 505.6
    },
    "xhigh": {
     "ii": 51,
-    "brief": 1560,
+    "brief": 1561,
     "omni": 46,
     "auto": 85.4,
     "gdppdf": 38.0,
@@ -1614,17 +1630,17 @@
     "tbsci": 55.2,
     "phys": 14.8,
     "hled": 58.8,
-    "cost": 3.74,
+    "cost": 3.72,
     "out": 172.2,
     "reas": 98.8,
-    "speed": 204,
-    "time": 845.1
+    "speed": 187,
+    "time": 921.4
    }
   },
   "musefull": {
    "max": {
     "ii": 46,
-    "brief": 1729,
+    "brief": 1714,
     "omni": 31,
     "auto": 66.8,
     "gdppdf": 50.0,
@@ -1655,12 +1671,12 @@
     "cost": 5.64,
     "out": 85.9,
     "reas": 48.5,
-    "speed": 178,
-    "time": 482.0
+    "speed": 238,
+    "time": 361.8
    },
    "max": {
     "ii": 40,
-    "brief": 1659,
+    "brief": 1645,
     "omni": 25,
     "auto": 56.0,
     "gdppdf": 46.2,
@@ -1672,8 +1688,8 @@
     "cost": 8.32,
     "out": 116.7,
     "reas": 69.5,
-    "speed": 172,
-    "time": 678.3
+    "speed": 252,
+    "time": 463.8
    }
   },
   "ember11": {
@@ -1691,8 +1707,8 @@
     "cost": 0.066,
     "out": 84.3,
     "reas": 50.0,
-    "speed": 281,
-    "time": 299.7
+    "speed": 296,
+    "time": 284.5
    },
    "xhigh": {
     "ii": 36,
@@ -1708,12 +1724,12 @@
     "cost": 0.08,
     "out": 103.5,
     "reas": 68.8,
-    "speed": 292,
-    "time": 354.7
+    "speed": 287,
+    "time": 360.1
    },
    "max": {
     "ii": 37,
-    "brief": 1568,
+    "brief": 1567,
     "omni": 7,
     "auto": 61.4,
     "gdppdf": 43.0,
@@ -1725,14 +1741,14 @@
     "cost": 0.0932,
     "out": 114.7,
     "reas": 77.2,
-    "speed": 281,
-    "time": 408.3
+    "speed": 284,
+    "time": 403.5
    }
   },
   "kimi": {
    "max": {
     "ii": 43,
-    "brief": 1662,
+    "brief": 1661,
     "omni": 30,
     "auto": 73.2,
     "gdppdf": 50.6,
@@ -1744,8 +1760,8 @@
     "cost": 4.55,
     "out": 79.8,
     "reas": 45.0,
-    "speed": 33,
-    "time": 2439.8
+    "speed": 36,
+    "time": 2211.4
    }
   },
   "minimax4": {
@@ -1763,8 +1779,8 @@
     "cost": 1.19,
     "out": 132.7,
     "reas": 91.6,
-    "speed": 90,
-    "time": 1477.4
+    "speed": 81,
+    "time": 1643.0
    },
    "max": {
     "ii": 43,
@@ -1780,8 +1796,8 @@
     "cost": 1.8,
     "out": 181.9,
     "reas": 126.1,
-    "speed": 89,
-    "time": 2053.3
+    "speed": 79,
+    "time": 2292.5
    }
   },
   "qwen4": {
@@ -1796,11 +1812,11 @@
     "tbsci": 23.3,
     "phys": 2.5,
     "hled": 44.9,
-    "cost": 3.65,
+    "cost": 2.38,
     "out": 119.4,
     "reas": 76.6,
-    "speed": 81,
-    "time": 1469.6
+    "speed": 90,
+    "time": 1331.4
    }
   },
   "glm54": {
@@ -1815,11 +1831,11 @@
     "tbsci": 15.7,
     "phys": 1.3,
     "hled": 14.3,
-    "cost": 3.43,
+    "cost": 8.42,
     "out": 47.9,
     "reas": 26.1,
-    "speed": 77,
-    "time": 625.0
+    "speed": 93,
+    "time": 515.9
    },
    "max": {
     "ii": 37,
@@ -1832,17 +1848,34 @@
     "tbsci": 24.8,
     "phys": 2.2,
     "hled": 36.9,
-    "cost": 6.57,
+    "cost": 9.25,
     "out": 86.9,
     "reas": 48.8,
-    "speed": 92,
-    "time": 949.4
+    "speed": 110,
+    "time": 791.3
    }
   },
   "deepseek": {
+   "low": {
+    "ii": 35,
+    "brief": 1604,
+    "omni": 3,
+    "auto": 71.1,
+    "gdppdf": 37.8,
+    "fc": 25.2,
+    "tb4": 46.0,
+    "tbsci": 30.5,
+    "phys": 2.5,
+    "hled": 24.4,
+    "cost": 0.77,
+    "out": 188.3,
+    "reas": 127.4,
+    "speed": 236,
+    "time": 798.5
+   },
    "high": {
     "ii": 37,
-    "brief": 1621,
+    "brief": 1619,
     "omni": 1,
     "auto": 74.4,
     "gdppdf": 35.0,
@@ -1854,12 +1887,12 @@
     "cost": 1.14,
     "out": 278.8,
     "reas": 194.3,
-    "speed": 196,
-    "time": 1424.5
+    "speed": 221,
+    "time": 1261.3
    },
    "max": {
     "ii": 40,
-    "brief": 1632,
+    "brief": 1631,
     "omni": -1,
     "auto": 75.8,
     "gdppdf": 38.8,
@@ -1871,8 +1904,8 @@
     "cost": 1.17,
     "out": 292.4,
     "reas": 204.2,
-    "speed": 213,
-    "time": 1372.6
+    "speed": 225,
+    "time": 1301.3
    }
   },
   "step5": {
@@ -1890,8 +1923,8 @@
     "cost": 1.9,
     "out": 62.8,
     "reas": 33.1,
-    "speed": 164,
-    "time": 382.1
+    "speed": 165,
+    "time": 381.7
    }
   },
   "ergo": {
@@ -1909,14 +1942,14 @@
     "cost": 2.15,
     "out": 195.4,
     "reas": 124.3,
-    "speed": 330,
-    "time": 592.2
+    "speed": 324,
+    "time": 603.0
    }
   },
   "grok": {
    "low": {
     "ii": 28,
-    "brief": 1489,
+    "brief": 1488,
     "omni": 27,
     "auto": 50.2,
     "gdppdf": 42.2,
@@ -1925,11 +1958,11 @@
     "tbsci": 5.2,
     "phys": 3.2,
     "hled": 18.5,
-    "cost": 4.38,
+    "cost": 4.28,
     "out": 51.0,
     "reas": 24.8,
-    "speed": 65,
-    "time": 790.4
+    "speed": 66,
+    "time": 771.8
    },
    "high": {
     "ii": 34,
@@ -1942,15 +1975,15 @@
     "tbsci": 11.4,
     "phys": 6.5,
     "hled": 23.6,
-    "cost": 13.13,
+    "cost": 11.6,
     "out": 108.2,
     "reas": 67.5,
-    "speed": 72,
-    "time": 1509.9
+    "speed": 70,
+    "time": 1538.1
    },
    "xhigh": {
     "ii": 34,
-    "brief": 1629,
+    "brief": 1628,
     "omni": 31,
     "auto": 68.7,
     "gdppdf": 45.2,
@@ -1959,11 +1992,11 @@
     "tbsci": 13.3,
     "phys": 5.7,
     "hled": 23.2,
-    "cost": 16.07,
+    "cost": 14.48,
     "out": 126.3,
     "reas": 80.8,
-    "speed": 65,
-    "time": 1957.4
+    "speed": 67,
+    "time": 1886.9
    }
   },
   "hy4": {
@@ -1981,8 +2014,8 @@
     "cost": 1.19,
     "out": 85.7,
     "reas": 57.1,
-    "speed": 95,
-    "time": 906.4
+    "speed": 90,
+    "time": 951.4
    }
   },
   "inkling": {
@@ -2000,8 +2033,8 @@
     "cost": 1.39,
     "out": 202.5,
     "reas": 117.3,
-    "speed": 130,
-    "time": 1562.3
+    "speed": 125,
+    "time": 1615.7
    }
   },
   "mimo": {
@@ -2019,14 +2052,14 @@
     "cost": 0.32,
     "out": 145.6,
     "reas": 102.6,
-    "speed": 60,
-    "time": 2413.1
+    "speed": 213,
+    "time": 684.7
    }
   },
   "mistral": {
    "high": {
     "ii": 24,
-    "brief": 1343,
+    "brief": 1344,
     "omni": 5,
     "auto": 58.8,
     "gdppdf": 32.2,
@@ -2035,11 +2068,11 @@
     "tbsci": 4.3,
     "phys": 2.0,
     "hled": 17.3,
-    "cost": 2.77,
+    "cost": 1.79,
     "out": 100.6,
     "reas": 64.4,
-    "speed": 105,
-    "time": 957.1
+    "speed": 106,
+    "time": 949.2
    }
   },
   "helium": {
@@ -2054,15 +2087,15 @@
     "tbsci": 2.4,
     "phys": 1.8,
     "hled": 33.7,
-    "cost": 0.21,
+    "cost": 0.27,
     "out": 13.9,
     "reas": 3.8,
-    "speed": 198,
-    "time": 70.3
+    "speed": 196,
+    "time": 71.0
    },
    "medium": {
     "ii": 40,
-    "brief": 1518,
+    "brief": 1516,
     "omni": 44,
     "auto": 69.8,
     "gdppdf": 42.0,
@@ -2074,12 +2107,12 @@
     "cost": 0.91,
     "out": 44.3,
     "reas": 14.9,
-    "speed": 221,
-    "time": 200.6
+    "speed": 212,
+    "time": 208.6
    },
    "high": {
     "ii": 50,
-    "brief": 1653,
+    "brief": 1654,
     "omni": 47,
     "auto": 80.5,
     "gdppdf": 36.4,
@@ -2091,12 +2124,12 @@
     "cost": 2.25,
     "out": 96.4,
     "reas": 37.8,
-    "speed": 217,
-    "time": 443.1
+    "speed": 209,
+    "time": 461.8
    },
    "xhigh": {
     "ii": 55,
-    "brief": 1751,
+    "brief": 1752,
     "omni": 48,
     "auto": 85.2,
     "gdppdf": 37.4,
@@ -2105,17 +2138,17 @@
     "tbsci": 62.4,
     "phys": 20.1,
     "hled": 64.7,
-    "cost": 3.8,
+    "cost": 3.78,
     "out": 166.0,
     "reas": 81.7,
-    "speed": 229,
-    "time": 726.1
+    "speed": 216,
+    "time": 768.2
    }
   },
   "mistral5f": {
    "max": {
     "ii": 37,
-    "brief": 1673,
+    "brief": 1672,
     "omni": 8,
     "auto": 79.3,
     "gdppdf": 47.8,
@@ -2127,14 +2160,14 @@
     "cost": 0.97,
     "out": 134.7,
     "reas": 83.4,
-    "speed": 154,
-    "time": 877.4
+    "speed": 172,
+    "time": 781.6
    }
   },
   "mistral5n": {
    "max": {
     "ii": 34,
-    "brief": 1590,
+    "brief": 1591,
     "omni": 6,
     "auto": 75.2,
     "gdppdf": 45.6,
@@ -2146,14 +2179,14 @@
     "cost": 0.57,
     "out": 136.1,
     "reas": 88.0,
-    "speed": 291,
-    "time": 467.3
+    "speed": 282,
+    "time": 481.9
    }
   },
   "subq": {
    "max": {
     "ii": 38,
-    "brief": 1605,
+    "brief": 1604,
     "omni": 1,
     "auto": 76.1,
     "gdppdf": 37.2,
@@ -2165,14 +2198,14 @@
     "cost": 0.92,
     "out": 277.0,
     "reas": 171.8,
-    "speed": 147,
-    "time": 1879.1
+    "speed": 145,
+    "time": 1908.7
    }
   },
   "glimmer": {
    "xhigh": {
     "ii": 31,
-    "brief": 1543,
+    "brief": 1545,
     "omni": -6,
     "auto": 54.7,
     "gdppdf": 44.4,
@@ -2184,11 +2217,79 @@
     "cost": 2.77,
     "out": 74.5,
     "reas": 39.5,
-    "speed": 110,
-    "time": 678.8
+    "speed": 210,
+    "time": 355.6
    }
   },
   "kimi32f": {
+   "low": {
+    "ii": 28,
+    "brief": 1588,
+    "omni": -19,
+    "auto": 65.7,
+    "gdppdf": 38.4,
+    "fc": 9.6,
+    "tb4": 35.9,
+    "tbsci": 23.3,
+    "phys": 2.5,
+    "hled": 12.6,
+    "cost": 0.24,
+    "out": 65.8,
+    "reas": 33.6,
+    "speed": 148,
+    "time": 443.1
+   },
+   "medium": {
+    "ii": 33,
+    "brief": 1677,
+    "omni": -15,
+    "auto": 71.8,
+    "gdppdf": 43.8,
+    "fc": 18.9,
+    "tb4": 47.0,
+    "tbsci": 25.7,
+    "phys": 6.1,
+    "hled": 17.5,
+    "cost": 0.4,
+    "out": 102.9,
+    "reas": 54.2,
+    "speed": 141,
+    "time": 732.0
+   },
+   "high": {
+    "ii": 39,
+    "brief": 1727,
+    "omni": -4,
+    "auto": 74.8,
+    "gdppdf": 50.4,
+    "fc": 25.0,
+    "tb4": 54.5,
+    "tbsci": 38.6,
+    "phys": 7.6,
+    "hled": 27.5,
+    "cost": 0.55,
+    "out": 139.2,
+    "reas": 75.2,
+    "speed": 150,
+    "time": 930.4
+   },
+   "xhigh": {
+    "ii": 41,
+    "brief": 1720,
+    "omni": 0,
+    "auto": 76.4,
+    "gdppdf": 49.4,
+    "fc": 29.3,
+    "tb4": 52.5,
+    "tbsci": 33.3,
+    "phys": 13.9,
+    "hled": 34.0,
+    "cost": 0.67,
+    "out": 179.6,
+    "reas": 100.5,
+    "speed": 158,
+    "time": 1139.5
+   },
    "max": {
     "ii": 44,
     "brief": 1747,
@@ -2200,17 +2301,17 @@
     "tbsci": 37.6,
     "phys": 10.4,
     "hled": 39.3,
-    "cost": 1.64,
+    "cost": 1.13,
     "out": 296.9,
     "reas": 171.4,
-    "speed": null,
-    "time": null
+    "speed": 149,
+    "time": 1991.1
    }
   },
   "ling-3-3-flash": {
    "max": {
     "ii": 41,
-    "brief": 1633,
+    "brief": 1632,
     "omni": 20,
     "auto": 78.7,
     "gdppdf": 38.0,
@@ -2219,9 +2320,28 @@
     "tbsci": 39.0,
     "phys": 1.4,
     "hled": 37.1,
-    "cost": null,
+    "cost": 4.58,
     "out": 194.5,
     "reas": 120.0,
+    "speed": 199,
+    "time": 978.1
+   }
+  },
+  "xing4-1-flash": {
+   "max": {
+    "ii": 33,
+    "brief": 1422,
+    "omni": 14,
+    "auto": 70.4,
+    "gdppdf": 23.6,
+    "fc": 18.0,
+    "tb4": 50.0,
+    "tbsci": 32.4,
+    "phys": 1.5,
+    "hled": 14.8,
+    "cost": null,
+    "out": 132.9,
+    "reas": 83.7,
     "speed": null,
     "time": null
    }
