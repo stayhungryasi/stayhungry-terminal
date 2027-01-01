@@ -2174,5 +2174,37 @@
    "es": "La última sesión del año en EE. UU. es hoy, por eso va primero. Ya tratamos el diciembre del S&P 500 el 28/12, pero el mes pasó de +1.17% a −0.18%. Segundo, lo que dijeron las minutas de la Fed, publicadas el miércoles por la tarde en Washington. Tercero, los datos de comercio de Corea de mañana, al final porque la fecha viene de la prensa. Quedan fuera: la nueva página de empleo de EE. UU. y el anuario de resultados 2026 (nuevos, pero no son hechos de hoy), los permisos de equipos en China que vencen el 31/12 (sin novedades confirmadas en el hub), el lock-up de Anthropic del 5/1 (tratado ayer, sigue en las fechas clave), la proximidad de crisis (25.6 según el informe del 28/12, sin cambios) y el lock-up de SpaceX (faltan 35 días).",
    "ja": "今夜実際に開かれる米国の年内最終取引を先頭に置いた。S&P500の12月は12/28にも扱ったが、当時+1.17%だった12月の騰落が−0.18%に変わった。2番目は今朝公開されたFOMC議事要旨の結果。3番目は明日の韓国の輸出で、日付が報道ベースのため最後に置いた。新しい米国雇用ページと2026結果年鑑は、今日起きる出来事ではないので外した。12/31に期限を迎える中国工場の装置承認は新たに確認できた内容がなく、アンソロピックのロックアップ解除(1/5)は昨日扱ったため確認日程だけに残した。危機接近度(25.6)は12/28報告時点で前回と同じ。スペースXのロックアップ(D-35)はまだ先。"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "lines": [
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>한국 12월 수출 1,413억 달러, 1년 전보다 +103.3%.</b></a> 오늘 09시경 발표. 반도체가 744.5억 달러(+258.5%)였고, 2026년 연간은 1조 1,931억 달러(+68.2%)다. 보도 기준이다.",
+    "en": "<a href=\"#schedule\"><b>Korea’s December exports: $141.3B, +103.3% y/y.</b></a> Chips made up $74.45B (+258.5%). Full-year 2026: $1.1931T, +68.2%. Out today, per press.",
+    "es": "<a href=\"#schedule\"><b>Corea exportó US$141.3 mil M en diciembre, +103.3% anual.</b></a> Chips: US$74.45 mil M (+258.5%). Año 2026: +68.2%. Según prensa.",
+    "ja": "<a href=\"#schedule\"><b>韓国の12月輸出は1,413億ドル、前年比+103.3%。</b></a>今日09時頃に発表。半導体は744.5億ドル(+258.5%)、2026年通年は1兆1,931億ドル(+68.2%)。報道ベース。"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>S&P 500, 2026년을 +6.1%로 마감.</b></a> 12/31 종가 7,265.61(허브 계산). 12월은 −1.08%로 9월부터 넉 달 연속 내렸다. 허브 기록이 시작된 2015년 2월 이후 처음이다.",
+    "en": "<a href=\"#schedule\"><b>S&P 500 ends 2026 up 6.1%, at 7,265.61.</b></a> December: −1.08%, a 4th straight monthly drop, the first such run in our data since Feb 2015.",
+    "es": "<a href=\"#schedule\"><b>El S&P 500 cierra 2026 con +6.1%, en 7,265.61.</b></a> Diciembre: −1.08%, cuarta baja mensual seguida, algo inédito en nuestros datos desde 2015.",
+    "ja": "<a href=\"#schedule\"><b>S&P500、2026年は+6.1%で終了。</b></a>12/31終値7,265.61(当サイト計算)。12月は−1.08%で9月から4か月連続の下落。当サイトの記録が始まる2015年2月以降で初めて。"
+   },
+   {
+    "href": "#schedule",
+    "ko": "<a href=\"#schedule\"><b>새해 첫 대형 지표는 1/8(금) 22:30 미국 고용.</b></a> 12월 예상은 6만 7천~7만 명 증가(12/31 기준 보도). 11월은 첫 발표에서 6천 명 줄었고, 실업률은 4.0%였다.",
+    "en": "<a href=\"#schedule\"><b>First big data of 2027: US jobs, Fri Jan 8, 8:30 ET.</b></a> December forecasts: +67K to +70K (press, Dec 31). November’s first print: −6K.",
+    "es": "<a href=\"#schedule\"><b>Primer gran dato de 2027: empleo de EE. UU., vie 8/1.</b></a> Previsión para diciembre: +67 a +70 mil (prensa, 31/12). Noviembre: −6 mil.",
+    "ja": "<a href=\"#schedule\"><b>新年最初の大型指標は1/8(金)22:30の米雇用統計。</b></a>12月の予想は6.7万~7万人増(12/31時点の報道)。11月は速報値で6千人減、失業率は4.0%だった。"
+   }
+  ],
+  "why": {
+   "ko": "오늘 실제로 나온 숫자 두 개를 앞에 두었습니다. 한국 수출은 어제 예고한 일정의 결과이고, S&P 500은 오늘 새벽 마감으로 연간과 12월 수치가 확정됐습니다. 어제 −0.18%였던 12월 등락은 −1.08%로 끝났습니다. 오늘은 한국과 미국 증시가 모두 쉬어서, 세 번째는 날짜가 확정된 다음 대형 지표인 1/8 미국 고용으로 골랐습니다. 삼성전자 잠정실적(1/8)은 날짜가 추정이라 뺐습니다. 앤트로픽 락업 해제와 젠슨 황 연설은 12/30에 다뤘고 달라진 숫자가 없어, 락업만 확인 일정에 두었습니다. 위기 근접도(25.6)는 12/28 보고 기준이고 직전과 같습니다. 스페이스X 락업(D-34)은 아직 멉니다.",
+   "en": "Two numbers that came out today go first. Korea’s exports are the result of the release we flagged yesterday, and Thursday’s close in New York settled the S&P 500’s year and its December, which went from −0.18% to −1.08% on the last day. Korean and US markets are both closed today, so third is the next major release with a confirmed date: US jobs on Jan 8. Left out: Samsung’s preliminary results (Jan 8 is still an estimate), Jensen Huang’s CES talk and Anthropic’s lock-up release (both covered Dec 30 with no new numbers; the lock-up stays as a checkpoint), crisis proximity (25.6 as of the Dec 28 report, unchanged) and the SpaceX lock-up (34 days away).",
+   "es": "Primero van dos cifras conocidas hoy. Las exportaciones de Corea son el resultado del dato que anunciamos ayer, y el cierre del jueves en Nueva York fijó el año y el diciembre del S&P 500, que pasó de −0.18% a −1.08% en el último día. Hoy las bolsas de Corea y EE. UU. están cerradas, así que la tercera línea es el próximo gran dato con fecha confirmada: el empleo de EE. UU. del 8/1. Quedan fuera: los resultados preliminares de Samsung (el 8/1 aún es una estimación), la charla de Jensen Huang en CES y el lock-up de Anthropic (tratados el 30/12 y sin cifras nuevas; el lock-up sigue en las fechas clave), la proximidad de crisis (25.6 según el informe del 28/12, sin cambios) y el lock-up de SpaceX (faltan 34 días).",
+   "ja": "今日出た数字2つを先に置いた。韓国の輸出は昨日予告した発表の結果で、S&P500は今朝の取引終了で年間と12月の数字が確定した。昨日−0.18%だった12月の騰落は−1.08%で終わった。今日は韓国も米国も休場のため、3番目は日付が確定している次の大型指標、1/8の米雇用統計を選んだ。サムスン電子の暫定決算(1/8)は日付が推定なので外した。アンソロピックのロックアップ解除とジェンスン・フアン氏の講演は12/30に扱い、新しい数字がないため、ロックアップだけ確認日程に残した。危機接近度(25.6)は12/28報告時点で前回と同じ。スペースXのロックアップ(D-34)はまだ先。"
+  }
  }
 ]
