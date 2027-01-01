@@ -104,6 +104,7 @@ Base URL: https://stayhungryasi.com/data/
 | spx-months.json | S&P 500 by calendar month since February 2015: years up, average, median, best and worst year, every monthly change and the month in progress (not counted); written by the market bot after each US session |
 | us-jobs.json | US nonfarm payrolls by month (first, second and third estimate), unemployment rate, this site's three-month average, and three published estimates of breakeven employment growth for 2026 |
 | kr-exports.json | Korean exports by month: total, semiconductors, computers (USD 100 million and % y/y, first releases), the latest customs flash, and this site's calculation of growth without chips and the chip share |
+| memory-prices.json | contract prices of DDR5 16Gb, DDR4 8Gb and NAND 128Gb chips for 13 months (US dollars), read from the Korean trade ministry's monthly export releases, with this site's monthly, yearly and quarterly changes |
 | spcx-lock.json | SpaceX (SPCX) lock-up radar: next unlock, full ladder with trading dates, tradable vs locked shares (maximum eligible to sell), close series and the Telegram cards (written every morning by the lock-up bot) |
 | anthropic-lock.json | Anthropic (ANT) lock-up ladder: dated and earnings-linked releases, maximum shares (up to), from a press summary of the 424(b)(4) |
 | earnings.json | earnings dates of the global market-cap Top 20 from univertrix.com (calendar via Finnhub): upcoming with session, reports of the last 45 days, companies with no date yet |

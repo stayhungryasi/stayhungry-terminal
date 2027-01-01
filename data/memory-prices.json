@@ -1,0 +1,148 @@
+{
+  "note": "Fixed (contract) prices of three standard memory chips by month, as written in the monthly export releases of the Korean trade ministry: DDR5 16Gb, DDR4 8Gb and NAND 128Gb, US dollars per chip. Each month was checked against the original release (`src`). Not spot prices, and not the prices of HBM or server modules. `calc` is computed by this site: change from a month and a year earlier, and the average of the latest quarter against the one before. One release (June 2026) prints 35.5 for DDR5 in April 2026 in its headline; the price line of the same release and every other release say 35.00, which is used here.",
+  "asof": "2027-01-01",
+  "unit": "US dollars per chip, monthly fixed (contract) price",
+  "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11",
+    "2026-12"
+  ],
+  "rows": [
+    {
+      "id": "ddr5_16gb",
+      "name": "DDR5 16Gb",
+      "kind": "dram",
+      "usd": [
+        20.8,
+        28.5,
+        30,
+        31,
+        35,
+        37.5,
+        40,
+        45,
+        46.5,
+        48,
+        50,
+        51,
+        46
+      ]
+    },
+    {
+      "id": "ddr4_8gb",
+      "name": "DDR4 8Gb",
+      "kind": "dram",
+      "usd": [
+        9.3,
+        11.5,
+        13,
+        13,
+        16,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27.5,
+        28,
+        28
+      ]
+    },
+    {
+      "id": "nand_128gb",
+      "name": "NAND 128Gb",
+      "kind": "nand",
+      "usd": [
+        5.74,
+        9.46,
+        12.67,
+        17.73,
+        24.16,
+        26.51,
+        28.82,
+        30.05,
+        30.48,
+        30.61,
+        30.61,
+        28.17,
+        24.25
+      ]
+    }
+  ],
+  "dram_export_unit_price_mm": {
+    "2026-12": 6.3
+  },
+  "research": [
+    "samsung-q4-preliminary-checklist-2026-12",
+    "memory-cycle-dashboard-2026-12"
+  ],
+  "src": {
+    "2025-12": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156737804",
+    "2026-01": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156742412",
+    "2026-02": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156746752",
+    "2026-03": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156752287",
+    "2026-04": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156759619",
+    "2026-05": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156764654",
+    "2026-06": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156769043",
+    "2026-07": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156772987",
+    "2026-08": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156776348",
+    "2026-09": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156783912",
+    "2026-10": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156787411",
+    "2026-11": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791678",
+    "2026-12": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295"
+  },
+  "calc": [
+    {
+      "id": "ddr5_16gb",
+      "mm": -9.8,
+      "yy": 121.2,
+      "quarter": {
+        "q": "2026Q4",
+        "prev": "2026Q3",
+        "n": 3,
+        "now": 49,
+        "before": 46.5,
+        "chg": 5.4
+      }
+    },
+    {
+      "id": "ddr4_8gb",
+      "mm": 0,
+      "yy": 201.1,
+      "quarter": {
+        "q": "2026Q4",
+        "prev": "2026Q3",
+        "n": 3,
+        "now": 27.83,
+        "before": 25,
+        "chg": 11.3
+      }
+    },
+    {
+      "id": "nand_128gb",
+      "mm": -13.9,
+      "yy": 322.5,
+      "quarter": {
+        "q": "2026Q4",
+        "prev": "2026Q3",
+        "n": 3,
+        "now": 27.68,
+        "before": 30.38,
+        "chg": -8.9
+      }
+    }
+  ],
+  "updated": "2027-01-01",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

@@ -1,0 +1,105 @@
+{
+ "date": "2027-01-02",
+ "asof": "2027-01-02",
+ "category": "ai",
+ "title": {
+  "ko": "앤트로픽 1/5 두 번째 락업 해제 — 첫 번째는 최고가였다, 이번엔 무엇이 다른가",
+  "en": "Anthropic’s second lock-up release on Jan 5: the first ended at a record close. What is different now?",
+  "es": "Segunda liberación del lock-up de Anthropic, el 5 de ene.: la primera cerró en récord. ¿Qué cambia ahora?",
+  "ja": "アンソロピック1/5の2回目のロックアップ解除 — 1回目は最高値だった、今回は何が違うのか"
+ },
+ "dek": {
+  "ko": "12/15에는 4.88% 올랐다. 이번에도 최대 3.03억 주(약 438억 달러)가 풀리지만, 나스닥100 편입은 끝났고 12/31에 5.65% 내린 뒤다. 2/2까지 세 번을 더하면 최대 10.09억 주다. 주가와 일정은 검색 발췌로 확인했다.",
+  "en": "The stock rose 4.88% on Dec 15. Up to 303M shares (about $43.8B) come free again, but the Nasdaq-100 entry is over and the stock fell 5.65% on Dec 31. Three releases through Feb 2 add up to as many as 1,009M shares. Prices and schedule were checked through search excerpts.",
+  "es": "El 15 de dic. subió 4.88%. Se liberan otra vez hasta 303 millones de acciones (cerca de US$43.8 mil millones), pero la entrada al Nasdaq-100 ya pasó y la acción cayó 5.65% el 31 de dic. Las tres liberaciones hasta el 2 de feb. suman hasta 1,009 millones. Precios y calendario verificados con extractos de búsqueda.",
+  "ja": "12/15は4.88%上げた。今回も最大3.03億株(約438億ドル)が解除されるが、ナスダック100採用は終わり、12/31に5.65%下げた後だ。2/2までの3回を合わせると最大10.09億株。株価と日程は検索の抜粋で確認した。"
+ },
+ "key": {
+  "value": "303M",
+  "label": {
+   "ko": "1/5 해제 최대 주식 수(3.03억 주) — 12/31 종가 144.70달러 기준 약 438억 달러",
+   "en": "Maximum shares released on Jan 5, about $43.8B at the Dec 31 close of $144.70",
+   "es": "Máximo de acciones liberadas el 5 de ene., cerca de US$43.8 mil millones al cierre del 31 de dic. (US$144.70)",
+   "ja": "1/5に解除される最大株数(3.03億株)— 12/31終値144.70ドルで約438億ドル"
+  }
+ },
+ "points": {
+  "ko": [
+   "첫 해제일은 +4.88%. 종가가 123.21달러에서 129.22달러로 올랐다. 같은 날 S&P 500은 1.30% 내렸다. 해제일부터 3거래일 누적은 +11.6%, S&P 500은 +3.0%였다.",
+   "이번 물량은 약 438억 달러. 최대 3.03억 주에 12/31 종가 144.70달러를 곱한 값이다. 12/31 하루 거래량(약 1.08억 주)의 약 2.8배다.",
+   "임직원 몫이 아니라는 정리가 더 구체적이다. 투자설명서 표를 옮긴 일정표는 1/5 물량을 180일·365일 락업에 묶인 주주의 몫으로 적었다. 임직원도 포함된다고 쓴 보도가 있어 원문 확인이 필요하다."
+  ],
+  "en": [
+   "The first release day was +4.88%. The close went from $123.21 to $129.22. The S&P 500 fell 1.30% that day. Over three sessions from the release the stock gained 11.6% and the S&P 500 3.0%.",
+   "This release is worth about $43.8B. That is up to 303M shares at the Dec 31 close of $144.70, about 2.8 times that day’s volume (about 108M shares).",
+   "The more detailed accounts say this is not the employees’ release. A schedule taken from the prospectus table assigns the Jan 5 shares to stockholders under 180-day and 365-day lock-ups. One report says employees are included, so the original needs checking."
+  ],
+  "es": [
+   "El primer día de liberación fue de +4.88%. El cierre pasó de US$123.21 a US$129.22. Ese día el S&P 500 bajó 1.30%. En tres sesiones desde la liberación, la acción ganó 11.6% y el S&P 500, 3.0%.",
+   "Esta liberación vale cerca de US$43.8 mil millones. Son hasta 303 millones de acciones al cierre del 31 de dic., US$144.70: unas 2.8 veces el volumen de ese día (cerca de 108 millones).",
+   "Las fuentes más detalladas dicen que no es la liberación de los empleados. Un calendario tomado de la tabla del prospecto asigna las acciones del 5 de ene. a accionistas con lock-up de 180 y 365 días. Un medio dice que incluye a empleados, así que falta verificar el original."
+  ],
+  "ja": [
+   "最初の解除日は+4.88%。終値は123.21ドルから129.22ドルに上がった。同じ日、S&P 500は1.30%下げた。解除日から3営業日の累計は+11.6%、S&P 500は+3.0%だった。",
+   "今回の株数は約438億ドル分。最大3.03億株に12/31終値の144.70ドルを掛けた値だ。12/31の出来高(約1.08億株)の約2.8倍にあたる。",
+   "従業員の分ではない、という整理のほうが具体的だ。目論見書の表を写した日程表は、1/5の分を180日・365日ロックアップの株主のものとしている。従業員も含むとした報道もあり、原文の確認が要る。"
+  ]
+ },
+ "tickers": [
+  "ANT"
+ ],
+ "tags": {
+  "ko": [
+   "앤트로픽",
+   "락업 해제",
+   "IPO"
+  ],
+  "en": [
+   "Anthropic",
+   "Lock-up expiry",
+   "IPO"
+  ],
+  "es": [
+   "Anthropic",
+   "Fin del lock-up",
+   "OPI"
+  ],
+  "ja": [
+   "アンソロピック",
+   "ロックアップ解除",
+   "IPO"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-05",
+   "text": {
+    "ko": "앤트로픽 두 번째 날짜형 해제(최대 3.03억 주). 당일 등락과 거래량을 12/15(+4.88%, 1.73억 주)와 비교",
+    "en": "Anthropic’s second dated release (up to 303M shares): compare the move and volume with Dec 15 (+4.88%, 173M shares)",
+    "es": "Segunda liberación fechada de Anthropic (hasta 303 millones): comparar variación y volumen con el 15 de dic. (+4.88%, 173 millones)",
+    "ja": "アンソロピック2回目の期日型解除(最大3.03億株)。騰落と出来高を12/15(+4.88%、1.73億株)と比較"
+   }
+  },
+  {
+   "date": "2027-01-19",
+   "text": {
+    "ko": "세 번째 날짜형 해제(최대 3.53억 주)",
+    "en": "Third dated release (up to 353M shares)",
+    "es": "Tercera liberación fechada (hasta 353 millones de acciones)",
+    "ja": "3回目の期日型解除(最大3.53億株)"
+   }
+  },
+  {
+   "date": "2027-02-02",
+   "text": {
+    "ko": "네 번째 날짜형 해제(최대 3.53억 주)",
+    "en": "Fourth dated release (up to 353M shares)",
+    "es": "Cuarta liberación fechada (hasta 353 millones de acciones)",
+    "ja": "4回目の期日型解除(最大3.53億株)"
+   }
+  }
+ ],
+ "events": [
+  "anth-lock2"
+ ]
+}
