@@ -1,7 +1,7 @@
 {
  "slug": "seasonality-02-january-barometer-2027-01",
  "date": "2027-01-01",
- "asof": "2026-12-24 종가",
+ "asof": "2026-12-31 종가",
  "category": "macro",
  "series": "seasonality",
  "seasonality": {
@@ -41,22 +41,22 @@
  "points": {
   "ko": [
    "2027년 1월은 1/4(월)에 시작해 1/29(금)에 끝난다. 그 안에 고용(1/8), CPI(1/13), FOMC 결정(미국 1/27), PCE(1/28)가 모두 있다.",
-   "1월 자체는 평범했다. S&P 500의 1월 평균은 +1.41%, 상승 7/11. 다른 달은 평균 +0.98%, 상승 86/132(65%). 평균 순위는 열두 달 중 5위다.",
+   "1월 자체는 평범했다. S&P 500의 1월 평균은 +1.41%, 상승 7/11. 다른 달은 평균 +0.97%, 상승 85/132(64%). 평균 순위는 열두 달 중 5위다.",
    "1월이 오른 7번 뒤 2~12월은 6번 상승(중앙값 +17.0%), 내린 4번 뒤에는 3번 상승(중앙값 +15.9%)했다."
   ],
   "en": [
    "January 2027 runs from Mon, Jan 4 to Fri, Jan 29. It holds the jobs report (Jan 8), CPI (Jan 13), the FOMC decision (Jan 27) and PCE (Jan 28).",
-   "January itself was ordinary: the S&P 500 averaged +1.41% and rose 7 times in 11. Other months averaged +0.98% and rose 86 of 132 times (65%). January ranks no. 5 of 12 by average.",
+   "January itself was ordinary: the S&P 500 averaged +1.41% and rose 7 times in 11. Other months averaged +0.97% and rose 85 of 132 times (64%). January ranks no. 5 of 12 by average.",
    "After the 7 up Januaries, February to December rose 6 times (median +17.0%). After the 4 down ones it rose 3 times (median +15.9%)."
   ],
   "es": [
    "Enero de 2027 va del lunes 4 al viernes 29. Incluye el empleo (8 de ene.), el IPC (13), la decisión de la FOMC (27) y el PCE (28).",
-   "Enero en sí fue un mes común: el S&P 500 promedió +1.41% y subió 7 de 11 veces. Los demás meses promediaron +0.98% y subieron 86 de 132 veces (65%). Por promedio, enero es el n.º 5 de 12.",
+   "Enero en sí fue un mes común: el S&P 500 promedió +1.41% y subió 7 de 11 veces. Los demás meses promediaron +0.97% y subieron 85 de 132 veces (64%). Por promedio, enero es el n.º 5 de 12.",
    "Tras los 7 eneros al alza, de febrero a diciembre subió 6 veces (mediana +17.0%). Tras los 4 a la baja, 3 veces (mediana +15.9%)."
   ],
   "ja": [
    "2027年1月は1/4(月)に始まり1/29(金)に終わる。その間に雇用統計(1/8)、CPI(1/13)、FOMC決定(米国1/27)、PCE(1/28)がすべてある。",
-   "1月自体は平凡だった。S&P 500の1月平均は+1.41%、上昇7/11。ほかの月は平均+0.98%、上昇86/132(65%)。平均では12か月中5位。",
+   "1月自体は平凡だった。S&P 500の1月平均は+1.41%、上昇7/11。ほかの月は平均+0.97%、上昇85/132(64%)。平均では12か月中5位。",
    "1月が上昇した7回の後、2〜12月は6回上昇(中央値+17.0%)。下落した4回の後は3回上昇(中央値+15.9%)。"
   ]
  },

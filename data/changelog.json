@@ -2,6 +2,11 @@
   "repo": "https://github.com/stayhungryasi/stayhungry-terminal",
   "items": [
     {
+      "date": "2027-01-01",
+      "commit": "HEAD",
+      "message": "New research: January effect and January barometer (seasonality check #2), counted with the 2026 year-end close. In the last 11 years January's direction matched the rest of the year 7 times; simply saying 'up' every year was right 9 times. In 2026 January rose 1.37% and February to December rose 4.71%. Listed under S&P MONTHS too"
+    },
+    {
       "date": "2026-12-31",
       "commit": "d73abee",
       "message": "AI models: Dec 31 edition, 36 models × effort levels = 100 combinations on the Artificial Analysis index v5.1.1. New: Xing4.1-flash from China Telecom AI (open weights, index 33), with no token price, cost or time on AA yet. Kimi K3.2 Flash's cost per task fell about 30% at all five levels (Max $1.64 → $1.13). No. 1 (Claude Opus 5.6 Max, 65) and all picks are unchanged"
@@ -642,7 +647,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
