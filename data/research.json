@@ -162,10 +162,10 @@
     "ja": "アンソロピック1/5の2回目のロックアップ解除 — 1回目は最高値だった、今回は何が違うのか"
    },
    "dek": {
-    "ko": "12/15에는 4.88% 올랐다. 이번에도 최대 3.03억 주(약 438억 달러)가 풀리지만, 나스닥100 편입은 끝났고 12/31에 5.65% 내린 뒤다. 2/2까지 세 번을 더하면 최대 10.09억 주다. 주가와 일정은 검색 발췌로 확인했다.",
-    "en": "The stock rose 4.88% on Dec 15. Up to 303M shares (about $43.8B) come free again, but the Nasdaq-100 entry is over and the stock fell 5.65% on Dec 31. Three releases through Feb 2 add up to as many as 1,009M shares. Prices and schedule were checked through search excerpts.",
-    "es": "El 15 de dic. subió 4.88%. Se liberan otra vez hasta 303 millones de acciones (cerca de US$43.8 mil millones), pero la entrada al Nasdaq-100 ya pasó y la acción cayó 5.65% el 31 de dic. Las tres liberaciones hasta el 2 de feb. suman hasta 1,009 millones. Precios y calendario verificados con extractos de búsqueda.",
-    "ja": "12/15は4.88%上げた。今回も最大3.03億株(約438億ドル)が解除されるが、ナスダック100採用は終わり、12/31に5.65%下げた後だ。2/2までの3回を合わせると最大10.09億株。株価と日程は検索の抜粋で確認した。"
+    "ko": "12/15에는 4.88% 올랐다. 이번에도 최대 3.03억 주(약 438억 달러)가 풀리지만, 나스닥100 편입은 끝났고 12/31에 5.65% 내린 뒤다. 2/2까지 세 번을 더하면 최대 10.09억 주다. 주가와 일정은 출처 원문과 대조했고, 투자설명서는 열지 못했다.",
+    "en": "The stock rose 4.88% on Dec 15. Up to 303M shares (about $43.8B) come free again, but the Nasdaq-100 entry is over and the stock fell 5.65% on Dec 31. Three releases through Feb 2 add up to as many as 1,009M shares. Prices and schedule were checked at the source; the prospectus itself would not open.",
+    "es": "El 15 de dic. subió 4.88%. Se liberan otra vez hasta 303 millones de acciones (cerca de US$43.8 mil millones), pero la entrada al Nasdaq-100 ya pasó y la acción cayó 5.65% el 31 de dic. Las tres liberaciones hasta el 2 de feb. suman hasta 1,009 millones. Precios y calendario cotejados en la fuente; el prospecto no se pudo abrir.",
+    "ja": "12/15は4.88%上げた。今回も最大3.03億株(約438億ドル)が解除されるが、ナスダック100採用は終わり、12/31に5.65%下げた後だ。2/2までの3回を合わせると最大10.09億株。株価と日程は出典の原文と照合し、目論見書は開けなかった。"
    },
    "key": {
     "value": "303M",
@@ -263,7 +263,7 @@
     "es",
     "ja"
    ],
-   "minutes": 3,
+   "minutes": 4,
    "sources": 11,
    "url": "https://stayhungryasi.com/r/anthropic-second-lockup-jan5-2027-01/",
    "urls": {
