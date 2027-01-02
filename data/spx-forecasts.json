@@ -1,0 +1,170 @@
+{
+  "note": "Year-end 2027 S&P 500 forecasts of 15 firms as they stood on 2027-01-02, next to the same firms' original 2026 forecasts and what the index did. These are other firms' forecasts, recorded to be scored against the last close of 2027; this site makes no forecast. `read` is true when the cited article was read in full, false when the number was confirmed only in search excerpts. `calc` is computed by this site.",
+  "asof": "2027-01-02",
+  "year": 2027,
+  "unit": "S&P 500 index level at year end",
+  "final": null,
+  "rows": [
+    {
+      "id": "db",
+      "name": "Deutsche Bank",
+      "f2027": 9000,
+      "f2026": 8000,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/"
+    },
+    {
+      "id": "ubs",
+      "name": "UBS",
+      "f2027": 8900,
+      "f2026": 7500,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/29/wall-street-sees-a-fifth-straight-up-year-for-the-sp-500-the-last-fifth-year-was-2007/"
+    },
+    {
+      "id": "fundstrat",
+      "name": "Fundstrat",
+      "f2027": 8900,
+      "f2026": 7700,
+      "read": false,
+      "src": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html"
+    },
+    {
+      "id": "gs",
+      "name": "Goldman Sachs",
+      "f2027": 8700,
+      "f2026": 7600,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/"
+    },
+    {
+      "id": "ms",
+      "name": "Morgan Stanley",
+      "f2027": 8700,
+      "f2026": 7800,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/"
+    },
+    {
+      "id": "barclays",
+      "name": "Barclays",
+      "f2027": 8700,
+      "f2026": 7400,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/"
+    },
+    {
+      "id": "opco",
+      "name": "Oppenheimer",
+      "f2027": 8550,
+      "f2026": 8100,
+      "read": false,
+      "src": "https://www.thestreet.com/investing/stocks/oppenheimer-makes-a-bold-call-on-sp-500-heading-into-2027-8500"
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC",
+      "f2027": 8500,
+      "f2026": 7500,
+      "read": false,
+      "src": "https://www.newsquawk.com/headlines/hsbc-sets-year-end-2027-sp-500-target-at-8500"
+    },
+    {
+      "id": "sg",
+      "name": "Société Générale",
+      "f2027": 8500,
+      "f2026": 7300,
+      "read": false,
+      "src": "https://www.thestreet.com/investing/wall-street-sp-500-price-targets-2027-goldman-sachs-jp-morgan-morgan-stanley-more"
+    },
+    {
+      "id": "citi",
+      "name": "Citi",
+      "f2027": 8300,
+      "f2026": 7700,
+      "read": false,
+      "src": "https://www.cnbc.com/2026/12/03/citigroup-sp-500-2027-target.html"
+    },
+    {
+      "id": "wfii",
+      "name": "Wells Fargo (WFII)",
+      "f2027": 8300,
+      "f2026": null,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/",
+      "note": "Midpoint of a published 8,200-8,400 range. The 2026 forecast listed under Wells Fargo in press tables may come from another unit, so it is left out."
+    },
+    {
+      "id": "jef",
+      "name": "Jefferies",
+      "f2027": 8200,
+      "f2026": 7500,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/",
+      "was": 9000
+    },
+    {
+      "id": "bofa",
+      "name": "Bank of America",
+      "f2027": 7800,
+      "f2026": 7100,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/"
+    },
+    {
+      "id": "jpm",
+      "name": "JPMorgan",
+      "f2027": 7700,
+      "f2026": 7500,
+      "read": true,
+      "src": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/",
+      "was": 8200
+    },
+    {
+      "id": "stifel",
+      "name": "Stifel",
+      "f2027": 7000,
+      "f2026": null,
+      "read": false,
+      "src": "https://www.benzinga.com/markets/equities/26/12/64534805/sp-500-2027-forecast-wall-street-targets",
+      "note": "Its original 2026 call was a 6,500-7,500 range, and press tables disagree on a single number, so it is left out."
+    }
+  ],
+  "prev": {
+    "year": 2026,
+    "start": 6845.5,
+    "final": 7265.61,
+    "src": [
+      "https://247wallst.com/investing/2026/11/21/the-sp-500-is-now-below-every-wall-street-year-end-target-for-2026/",
+      "https://www.stocktitan.net/articles/wall-street-sp-500-forecasts-2026-vs-actual-close"
+    ],
+    "wider": {
+      "firms": 29,
+      "too_high": 23,
+      "avg_miss_pct": 4.3
+    }
+  },
+  "survey": {
+    "by": "CNBC",
+    "date": "2026-12-15",
+    "firms": 13,
+    "avg": 8423,
+    "median": 8550
+  },
+  "calc": {
+    "f2027": {
+      "firms": 15,
+      "avg": 8383,
+      "vs_2026_close_pct": 15.4
+    },
+    "f2026": {
+      "firms": 13,
+      "avg": 7592,
+      "avg_vs_actual_pct": 4.5,
+      "too_high": 12
+    }
+  },
+  "updated": "2027-01-02",
+  "credit": "stayhungryasi.com",
+  "disclaimer": "Not investment advice."
+}

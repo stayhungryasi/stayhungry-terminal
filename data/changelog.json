@@ -3,6 +3,11 @@
   "items": [
     {
       "date": "2027-01-02",
+      "commit": "HEAD",
+      "message": "New 2027 FORECASTS page: the year-end S&P 500 forecasts of 15 firms (average 8,383), written down now and scored at the end of the year, next to how their 2026 ones did: 12 of 13 were too high. Open data: /data/spx-forecasts.json. BY MONTH now shows the current streak (four months down) with the longest rise and fall since 2015. New research: September to December all fell only in 1930, 1937, 1941 and 2026, checked against daily closes since 1927"
+    },
+    {
+      "date": "2027-01-02",
       "commit": "578f126",
       "message": "New MEMORY PRICES page: contract prices of DDR5, DDR4 and NAND chips for 13 months, read from the trade ministry’s original releases. In December DDR5 16Gb fell 9.8% to $46.00 and NAND 128Gb 13.9% to $24.25, yet DDR5’s Q4 average was 5.4% above Q3. Open data: /data/memory-prices.json. New research: Anthropic’s second lock-up release on Jan 5 (up to 303M shares). The Dec 13 lock-up report has a results check and a correction on who can sell"
     },
@@ -667,7 +672,7 @@
       "message": "Launch in English, Korean, Spanish and Japanese"
     }
   ],
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }

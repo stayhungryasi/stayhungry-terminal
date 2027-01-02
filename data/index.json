@@ -41,6 +41,7 @@
     "us-jobs.json",
     "kr-exports.json",
     "memory-prices.json",
+    "spx-forecasts.json",
     "research.json",
     "rank.json",
     "spacex-3q26.json",
@@ -49,7 +50,7 @@
     "status.json",
     "changelog.json"
   ],
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "credit": "stayhungryasi.com",
   "disclaimer": "Not investment advice."
 }
