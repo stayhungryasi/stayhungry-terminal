@@ -1,0 +1,82 @@
+{
+ "date": "2027-01-02",
+ "asof": "2026-12-31",
+ "category": "macro",
+ "title": {
+  "ko": "S&P 500, 9월부터 넉 달 연속 하락 — 1941년 이후 처음. 이듬해는 어땠나",
+  "en": "The S&P 500 fell four months in a row from September, a first since 1941. What came next?",
+  "es": "El S&P 500 cayó cuatro meses seguidos desde septiembre, algo inédito desde 1941. ¿Qué pasó después?",
+  "ja": "S&P 500、9月から4か月連続下落 — 1941年以来初。翌年はどうだったか"
+ },
+ "dek": {
+  "ko": "1927년부터의 일별 종가로 세어 보니 1930·1937·1941년뿐이었고, 이듬해는 −47%, +25%, +12%로 갈렸다. 그때는 넉 달에 15~34% 내렸고 이번은 5.47%다.",
+  "en": "Counted from daily closes since 1927, it happened only in 1930, 1937 and 1941. The next years went −47%, +25% and +12%. Those four months lost 15% to 34%; this time 5.47%.",
+  "es": "Con cierres diarios desde 1927, solo ocurrió en 1930, 1937 y 1941. Los años siguientes dieron −47%, +25% y +12%. Entonces se perdió entre 15% y 34% en cuatro meses; esta vez, 5.47%.",
+  "ja": "1927年からの日次終値で数えると1930・1937・1941年だけで、翌年は−47%、+25%、+12%と分かれた。当時は4か月で15〜34%下落、今回は5.47%である。"
+ },
+ "key": {
+  "value": "−5.47%",
+  "label": {
+   "ko": "2026년 9~12월 S&P 500. 1930·1937·1941년 같은 넉 달은 −28.22%, −34.23%, −15.47%",
+   "en": "S&P 500, Sep–Dec 2026. The same four months of 1930, 1937 and 1941: −28.22%, −34.23%, −15.47%",
+   "es": "S&P 500, sep–dic de 2026. Los mismos meses de 1930, 1937 y 1941: −28.22%, −34.23%, −15.47%",
+   "ja": "2026年9〜12月のS&P 500。1930・1937・1941年の同じ4か月は−28.22%、−34.23%、−15.47%"
+  }
+ },
+ "points": {
+  "ko": [
+   "1928년 이후 9~12월이 모두 내린 해는 1930·1937·1941·2026년뿐. 이듬해는 −47.07%, +24.55%, +12.43%로 갈렸다.",
+   "가을 석 달이 내리면 12월은 오른다던 1950년 이후 ‘6전 6승’이 깨졌다. 1928년부터 세면 원래 열두 해 중 아홉 해였다.",
+   "계절을 빼면 넉 달 연속 하락은 22번. 12개월 뒤 오른 것은 14번(64%)으로 모든 달의 69%보다 조금 낮다. 과거 기록일 뿐이다."
+  ],
+  "en": [
+   "Since 1928, September to December all fell only in 1930, 1937, 1941 and 2026. The next years: −47.07%, +24.55%, +12.43%.",
+   "The “six for six” December rebound since 1950 is broken. Counted from 1928 it was nine of twelve all along.",
+   "In any season, four straight down months happened 22 times. A year later the index was up 14 times (64%), a bit below 69% for all months. Past record only."
+  ],
+  "es": [
+   "Desde 1928, septiembre a diciembre cayeron todos solo en 1930, 1937, 1941 y 2026. Años siguientes: −47.07%, +24.55%, +12.43%.",
+   "Se rompió el “seis de seis” del rebote de diciembre desde 1950. Contado desde 1928 siempre fue nueve de doce.",
+   "En cualquier época hubo 22 rachas de cuatro meses a la baja. Un año después el índice estaba arriba 14 veces (64%), algo menos que el 69% de todos los meses. Solo es el pasado."
+  ],
+  "ja": [
+   "1928年以降、9〜12月がすべて下落したのは1930・1937・1941・2026年だけ。翌年は−47.07%、+24.55%、+12.43%。",
+   "秋の3か月が下がれば12月は上がるという1950年以降の「6戦6勝」が崩れた。1928年から数えれば元々12年中9年だった。",
+   "季節を問わない4か月連続下落は22回。12か月後の上昇は14回(64%)で、すべての月の69%をやや下回る。過去の記録にすぎない。"
+  ]
+ },
+ "tickers": [],
+ "tags": {
+  "ko": [
+   "S&P 500",
+   "월별 기록",
+   "연속 하락"
+  ],
+  "en": [
+   "S&P 500",
+   "Monthly record",
+   "Losing streak"
+  ],
+  "es": [
+   "S&P 500",
+   "Registro mensual",
+   "Racha a la baja"
+  ],
+  "ja": [
+   "S&P 500",
+   "月別記録",
+   "連続下落"
+  ]
+ },
+ "checkpoints": [
+  {
+   "date": "2027-01-29",
+   "text": {
+    "ko": "1월 마지막 거래일. 다섯 달 연속이 될지 확인(과거 22번 중 11번은 다섯째 달도 내렸다)",
+    "en": "Last session of January: does it become five in a row? In 11 of 22 past cases the fifth month also fell",
+    "es": "Última sesión de enero: ¿serán cinco seguidos? En 11 de 22 casos el quinto mes también cayó",
+    "ja": "1月の最終取引日。5か月連続になるか確認(過去22回中11回は5か月目も下落)"
+   }
+  }
+ ]
+}
