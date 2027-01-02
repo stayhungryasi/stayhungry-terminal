@@ -3,7 +3,7 @@
   "items": [
     {
       "date": "2027-01-02",
-      "commit": "HEAD",
+      "commit": "0788104",
       "message": "New 2027 FORECASTS page: the year-end S&P 500 forecasts of 15 firms (average 8,383), written down now and scored at the end of the year, next to how their 2026 ones did: 12 of 13 were too high. Open data: /data/spx-forecasts.json. BY MONTH now shows the current streak (four months down) with the longest rise and fall since 2015. New research: September to December all fell only in 1930, 1937, 1941 and 2026, checked against daily closes since 1927"
     },
     {
